@@ -68,8 +68,8 @@ function contenu(m: Motif): string {
     </div>
     <div class="fiche">
       <div class="pile">
-        <div class="planche" id="planche" role="img" aria-label="Tracé du motif ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
-          ${svgMotif(m)}
+        <div class="planche" id="planche" role="group" aria-label="Tracé du motif ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
+          ${svgMotif(m, `role="img" aria-label="Tracé du motif ${esc(m.nom)}"`)}
           <div class="commandes">
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="plus" aria-label="Zoomer" title="Zoomer">${icone("zoomplus")}</button>
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="moins" aria-label="Dézoomer" title="Dézoomer">${icone("zoommoins")}</button>

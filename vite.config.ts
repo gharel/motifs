@@ -40,6 +40,7 @@ function serviceWorker(): Plugin {
 export default defineConfig({
   base: "./",
   plugins: [serviceWorker()],
-  build: { target: "es2022", assetsInlineLimit: 0 },
+  // Le corpus (JSON) tient dans le paquet principal : l’appli entière est gardée hors ligne.
+  build: { target: "es2022", assetsInlineLimit: 0, chunkSizeWarningLimit: 1200 },
   test: { include: ["src/**/*.test.ts"] },
 });

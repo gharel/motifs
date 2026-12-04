@@ -6,13 +6,15 @@ Les demandes explicites de l’utilisateur priment sur ce document.
 
 ## État du projet
 
-Cadrage du 4 décembre 2026 : nom **Motifs**, dépôt **public** `gharel/motifs` (code sous MIT), tous les motifs exportables avec avertissement (ADR 0003). Plan, specs et maquette (`maquette/index.html`) validés le même jour, avec les sept propositions 012 à 018, la couleur **bois de fer** et la licence **CC BY 4.0** des tracés : développement et livraison en autonomie, lot par lot.
+Cadrage du 4 décembre 2026 : nom **Motifs**, dépôt **public** `gharel/motifs` (code sous MIT), tous les motifs exportables avec avertissement (ADR 0003). Plan, specs et maquette (`maquette/index.html`) validés le même jour, avec les sept propositions 012 à 018, la couleur **bois de fer** et la licence **CC BY 4.0** des tracés.
+
+Version 1 livrée le 5 décembre 2026 sur gharel.github.io/motifs : specs 001 à 018 codées. Corpus : 52 motifs marquisiens (Handy 1922) ; Polynésie, Nouvelle-Calédonie et Vanuatu encore vides (à relever dans des ouvrages du domaine public). Aucun motif n’a encore d’ordre de tracé documenté (017 attend les dessins sur le sable du Vanuatu). Vérifié : 134 tests Vitest, axe-core sans violation et sans débordement sur 16 écrans à 320, 390, 820 et 1440 px, clair et sombre. Pas encore essayé sur un vrai téléphone ni imprimé.
 
 ## Le produit
 
 Application web installable, hors ligne, sans compte : des motifs du Pacifique (Marquises, Polynésie, Nouvelle-Calédonie, Vanuatu) relevés dans des ouvrages anciens du domaine public, chacun avec sa fiche sourcée ; un atelier pour composer des frises et les enrouler sur une pièce ronde ou conique ; des gabarits à l’échelle en PDF découpé en feuilles ; un calque à l’écran ; une bibliothèque personnelle (photos vectorisées sur l’appareil) ; un carnet de pièces.
 
-## Organisation (prévue)
+## Organisation
 
 ```
 index.html                Coque : en-tête, navigation, écrans

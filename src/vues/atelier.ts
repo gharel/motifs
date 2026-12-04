@@ -105,7 +105,7 @@ function contenu(): string {
       <div class="pile">
         ${f.nom ? `<p><strong>${esc(f.nom)}</strong></p>` : ""}
         <div class="ui-alert alerte-usage" role="note" id="melange" hidden></div>
-        <div class="apercu-frise" id="frise" role="img" aria-label="Aperçu de la frise"></div>
+        <div class="apercu-frise" id="frise" role="img" aria-label="Aperçu de la frise" tabindex="0"></div>
         <p class="ui-note" id="longueur-frise"></p>
         <div class="rangee">
           <a class="ui-btn" href="#/gabarit/frise">${icone("telecharger")}Gabarit à l’échelle</a>

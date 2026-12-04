@@ -22,6 +22,16 @@ export function calibrage(): Calibrage | null {
   return c && c.largeurPx > 0 ? c : null;
 }
 
+/** Sur un écran trop étroit pour la carte couchée, le cadre est dessiné debout (grand côté vertical). */
+function debout(largeurPx: number): boolean {
+  return innerWidth < largeurPx + 80;
+}
+
+function tailleCadre(largeurPx: number): string {
+  const court = (largeurPx * CARTE.h) / CARTE.l;
+  return debout(largeurPx) ? `width:${court}px;height:${largeurPx}px` : `width:${largeurPx}px;height:${court}px`;
+}
+
 function contenu(): string {
   const c = calibrage();
   const largeur = c?.largeurPx ?? Math.round((CARTE.l * 96) / 25.4);
@@ -31,7 +41,8 @@ function contenu(): string {
       <div class="ui-card pile" id="calibrer">
         <h2>Calibrer l’écran</h2>
         <p class="ui-note">Pour le calque à l’échelle : posez une carte bancaire (ou toute carte au format ISO, 85,60${FINE}×${FINE}53,98${" "}mm) sur le cadre, puis ajustez-le à ses bords. Le réglage vaut pour cet appareil.</p>
-        <div class="carte-calibrage" id="cadre" style="width:${largeur}px;height:${(largeur * CARTE.h) / CARTE.l}px">85,60${FINE}×${FINE}53,98${" "}mm</div>
+        <p class="ui-note" id="consigne-debout"${debout(largeur) ? "" : " hidden"}>Écran étroit : posez la carte debout, grand côté à la verticale.</p>
+        <div class="carte-calibrage" id="cadre" style="${tailleCadre(largeur)}">85,60${FINE}×${FINE}53,98${" "}mm</div>
         <div class="rangee">
           <button class="ui-btn ui-btn--outline ui-btn--icon" type="button" data-pas="-1" aria-label="Rétrécir le cadre">−</button>
           <input type="range" id="curseur" min="120" max="900" step="0.5" value="${largeur}" aria-label="Largeur du cadre" style="flex:1 1 160px;width:auto" />
@@ -60,8 +71,8 @@ export const vueReglages: Vue = {
     const regler = (l: number) => {
       const v = Math.min(900, Math.max(120, l));
       curseur.value = String(v);
-      cadre.style.width = `${v}px`;
-      cadre.style.height = `${(v * CARTE.h) / CARTE.l}px`;
+      cadre.setAttribute("style", tailleCadre(v));
+      section.querySelector<HTMLElement>("#consigne-debout")!.hidden = !debout(v);
     };
     curseur.addEventListener("input", () => regler(Number(curseur.value)));
     section.querySelectorAll<HTMLButtonElement>("[data-pas]").forEach((b) => b.addEventListener("click", () => regler(Number(curseur.value) + Number(b.dataset.pas) * 0.5)));

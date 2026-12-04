@@ -1,7 +1,55 @@
 # Motifs
 
-Bibliothèque de motifs du Pacifique pour la sculpture sur bois : Marquises, Polynésie, Vanuatu et Nouvelle-Calédonie. Chaque motif a sa fiche sourcée (nom d'origine, aire culturelle, sens documenté, relevé d'origine) ; l'appli compose des frises, les enroule sur une pièce ronde ou conique et sort des gabarits à l'échelle pour reporter sur le bois.
+Bibliothèque de motifs du Pacifique pour la sculpture sur bois : Marquises, Polynésie, Nouvelle-Calédonie et Vanuatu. Chaque motif a sa fiche sourcée (nom d’origine, aire culturelle, sens documenté, relevé d’origine) ; l’appli compose des frises, les enroule sur une pièce ronde ou conique et sort des gabarits à l’échelle pour reporter sur le bois.
 
-Projet en cours de cadrage : le plan et les specs arrivent dans `docs/`.
+**Ouvrir l’appli : [gharel.github.io/motifs](https://gharel.github.io/motifs/)**. Elle s’installe (PWA), marche hors ligne et ne demande aucun compte : vos motifs, frises et pièces restent sur l’appareil.
 
-Licence du code : MIT.
+## Ce qu’elle fait
+
+- **Catalogue** filtrable par aire, île, type et support, avec une carte des aires.
+- **Fiche** de chaque motif : nom selon la source, traduction seulement si la source la donne (sinon « Sens non documenté »), planche et figure d’origine avec lien vers la page numérisée, statut d’usage.
+- **Atelier de frises** : jusqu’à six motifs, symétries, filets, négatif ; enroulement sur un cylindre, un cône ou un profil mesuré ; partage par lien (motifs du corpus seulement).
+- **Gabarit à l’échelle** : PDF découpé en feuilles A4, A3 ou Lettre avec plan d’assemblage, recouvrement, repères de collage et règle de contrôle de 50 mm ; SVG à l’échelle et PNG 300 ppp.
+- **Calque à l’écran** calibré avec une carte bancaire, écran maintenu allumé, verrou contre les touches involontaires.
+- **Niveaux de profondeur** peints sur un motif ou une frise, hachurés dans le gabarit.
+- **Aperçu sur la pièce** : le motif posé sur la photo de votre pièce, en perspective ou enroulé.
+- **Mes motifs** : une photo de relevé (ou un SVG) cadrée, nettoyée et vectorisée sur l’appareil.
+- **Carnet de pièces** : essence, mesures, étapes, photos d’avancement, journal des heures.
+- **Essences du Pacifique**, **planches d’atelier** imprimables, **apprendre les noms** (boîtes de Leitner).
+- Sauvegarde et restauration de toutes vos données dans un fichier.
+
+## Corpus et sources
+
+Version actuelle : **52 motifs marquisiens** relevés dans Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922, domaine public). Les autres aires viendront avec des relevés tirés d’ouvrages du domaine public. Les ouvrages encore protégés sont cités, jamais reproduits.
+
+La chaîne de relevé est dans `outils/releves/` et se rejoue à l’identique : `python -I outils/releves/rejouer.py` (voir son README).
+
+## Respecter les cultures
+
+Un motif reste attaché à son aire : l’atelier signale les frises qui mélangent des aires, le mot « tribal » n’est jamais employé. Chaque motif porte un statut d’usage ; ceux qui demandent l’accord de leurs détenteurs coutumiers affichent un avertissement avant export. Une communauté peut demander le retrait d’un motif par une issue : il ne reviendra pas.
+
+## Développer
+
+```powershell
+npm ci
+```
+
+```powershell
+npm run dev
+```
+
+```powershell
+npm test
+```
+
+```powershell
+npm run build
+```
+
+Vite et TypeScript sans framework, socle shadcn commun aux applis perso, IndexedDB pour les données. Consignes de travail : [AGENTS.md](AGENTS.md) ; produit : `docs/PLAN.md` ; fonctionnalités : `docs/specs/`.
+
+## Licences
+
+- Code : MIT.
+- Tracés vectoriels : CC BY 4.0 (citez « Motifs, gharel.github.io/motifs » et l’ouvrage d’origine, que le gabarit imprime en pied de page).
+- Les motifs eux-mêmes appartiennent au patrimoine des peuples qui les ont créés.
