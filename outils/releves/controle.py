@@ -75,14 +75,19 @@ def planche(titre, elements, sortie, hauteur_max=HAUTEUR_MAX, largeur_max=LARGEU
         rgb[retire] = (220, 30, 30)
         a = _vignette(Image.fromarray(rgb), hauteur_max, largeur_max)
         e = min(hauteur_max / lh, largeur_max / lw, 1.0)
-        b = rasteriser(d, lw, lh, e).convert("RGB")
+        # rastérisé plus grand puis réduit avec lissage : un trait fin ne se casse pas en pointillés
+        b = rasteriser(d, lw, lh, min(1.0, 4 * e))
+        b = b.resize((max(1, round(lw * e)), max(1, round(lh * e))), Image.LANCZOS).convert("RGB")
         cases.append((legende, a, b))
     # placement en lignes
     largeur_planche = max(LARGEUR_PLANCHE, 2 * largeur_max + 100)
     marge, ecart, haut_leg = 24, 28, 26
     lignes, ligne, x = [], [], marge
+    mesure = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    def largeur_case(c):
+        return max(c[1].width + 12 + c[2].width, round(mesure.textlength(c[0], font=f)))
     for c in cases:
-        larg = c[1].width + 12 + c[2].width
+        larg = largeur_case(c)
         if ligne and x + larg > largeur_planche - marge:
             lignes.append(ligne); ligne, x = [], marge
         ligne.append(c); x += larg + ecart
@@ -102,7 +107,7 @@ def planche(titre, elements, sortie, hauteur_max=HAUTEUR_MAX, largeur_max=LARGEU
             xb = x + a.width + 12
             img.paste(b, (xb, y + haut_leg))
             dr.rectangle((xb - 1, y + haut_leg - 1, xb + b.width, y + haut_leg + b.height), outline=(170, 170, 170))
-            x = xb + b.width + ecart
+            x += largeur_case((legende, a, b)) + ecart
         y += hl
     img.quantize(palette=_palette(), dither=Image.Dither.NONE).save(sortie, optimize=True)
 

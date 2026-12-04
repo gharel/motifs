@@ -34,15 +34,36 @@ CONTROLE = ICI / "controle"
 SOURCES = json.loads((DONNEES / "sources.json").read_text(encoding="utf-8"))
 
 
+def _lire(url):
+    requete = urllib.request.Request(url, headers={"User-Agent": "motifs-releves"})
+    with urllib.request.urlopen(requete) as r:
+        return r.read()
+
+
 def pdf_source(cle, info):
+    """Chemin de la numérisation, téléchargée si absente : un PDF (`telechargement`) ou des images de
+    pages (`images` : modèle d'adresse avec {page}, première et dernière page, résolution) assemblées en PDF."""
     chemin = SCANS / info["fichier"]
     if not chemin.exists():
         SCANS.mkdir(parents=True, exist_ok=True)
-        print(f"Téléchargement de {cle} depuis {info['telechargement']}…")
-        requete = urllib.request.Request(info["telechargement"], headers={"User-Agent": "motifs-releves"})
-        with urllib.request.urlopen(requete) as r, open(chemin.with_suffix(".part"), "wb") as f:
-            shutil.copyfileobj(r, f)
-        chemin.with_suffix(".part").rename(chemin)
+        partiel = chemin.with_suffix(".part")
+        if "images" in info:
+            import fitz  # PyMuPDF
+            im = info["images"]
+            print(f"Téléchargement de {cle} : pages {im['debut']} à {im['fin']} depuis {im['modele']}…")
+            doc = fitz.open()
+            for numero in range(im["debut"], im["fin"] + 1):
+                donnees = _lire(im["modele"].format(page=numero))
+                pixels = fitz.Pixmap(donnees)
+                largeur, hauteur = pixels.width, pixels.height
+                page = doc.new_page(width=largeur * 72 / im["ppp"], height=hauteur * 72 / im["ppp"])
+                page.insert_image(page.rect, stream=donnees)
+            doc.save(partiel)
+        else:
+            print(f"Téléchargement de {cle} depuis {info['telechargement']}…")
+            with open(partiel, "wb") as f:
+                f.write(_lire(info["telechargement"]))
+        partiel.rename(chemin)
     return chemin
 
 
@@ -139,6 +160,9 @@ def rejouer_aire(fichier, planche, dossier_controle, hauteur):
     # planches de contrôle : une par planche (ou page) de chaque ouvrage
     sortie_controle = Path(dossier_controle) / aire
     sortie_controle.mkdir(parents=True, exist_ok=True)
+    if not planche:  # rejeu complet : pas de planche de contrôle orpheline
+        for ancien in sortie_controle.glob("*.png"):
+            ancien.unlink()
     groupes = OrderedDict()
     for m in motifs:
         groupes.setdefault((m["releve"]["source"], cle_planche(m)), []).append(m)
