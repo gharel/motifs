@@ -415,6 +415,10 @@ input[type="range"] {
   border-color: var(--primary);
   color: var(--primary-foreground);
 }
+.puce[aria-pressed="true"] .discret,
+.puce[aria-current="page"] .discret {
+  color: inherit;
+}
 .puce .pastille-aire {
   box-shadow: 0 0 0 1px var(--background);
 }
