@@ -7,7 +7,7 @@ import { AIRES, airesDe, estDuCorpus, motif, phraseMelange, svgMotif, tous, trad
 import { composerFrise, dessinFrise, enrouler, ENROULEMENT_PAR_DEFAUT, svgDessin, type Enroulement, type ResultatEnroulement } from "../dessin";
 import { ecrireFriseCourante, friseCourante, FRISE_VIDE, MAX_SEQUENCE, type FriseCourante } from "../etat-atelier";
 import { annoncer, confirmer, dateCourte, demanderNom, dialogue, esc, FINE, icone, identifiant, lireNombre, mm, pluriel } from "../outils";
-import { ecrire, ecrireReglage, lister, reglage, supprimer } from "../stockage";
+import { ecrire, ecrireReglage, lire, lister, reglage, supprimer } from "../stockage";
 import type { Frise, Symetrie } from "../types";
 import { ajouterAuCarnet } from "./carnet";
 import type { Vue } from "./vue";
@@ -404,10 +404,21 @@ function preparer() {
 }
 
 export const vueAtelier: Vue = {
-  afficher(s, _params, requete) {
+  async afficher(s, _params, requete) {
     section = s;
     f = friseCourante();
     e = enroulementCourant();
+    const aOuvrir = requete.get("frise");
+    if (aOuvrir) {
+      // Lien depuis le carnet : ouvrir la frise enregistrée.
+      history.replaceState(null, "", "#/atelier");
+      const x = await lire("frises", aOuvrir).catch(() => undefined);
+      if (x) {
+        f = { ...FRISE_VIDE, ...x };
+        sauver();
+        annoncer(`Frise «${FINE}${x.nom}${FINE}» ouverte.`);
+      } else annoncer("Cette frise n’existe plus sur cet appareil.");
+    }
     if (requete.has("m")) {
       const partagee = decoderFrise(requete.toString(), estDuCorpus);
       history.replaceState(null, "", "#/atelier");

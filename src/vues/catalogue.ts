@@ -30,7 +30,7 @@ function options(valeurs: [string, string][], courant: string, tous: string): st
   return `<option value="">${esc(tous)}</option>${valeurs.map(([v, l]) => `<option value="${esc(v)}"${v === courant ? " selected" : ""}>${esc(l)}</option>`).join("")}`;
 }
 
-function carte(m: Motif): string {
+export function carte(m: Motif): string {
   const trad = traduction(m);
   const aire = AIRES[m.aire];
   return `<a class="carte-motif" href="#/motif/${encodeURIComponent(m.id)}">
