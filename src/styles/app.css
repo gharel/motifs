@@ -1256,6 +1256,7 @@ label.ui-btn:has(input:focus-visible) {
 .choix-planche {
   position: relative;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2px;
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
@@ -1302,6 +1303,7 @@ label.ui-btn:has(input:focus-visible) {
 .choix-planche .nom {
   font-weight: 500;
   font-size: 14px;
+  overflow-wrap: anywhere;
 }
 
 /* ---------- Repères ---------- */
