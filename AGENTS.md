@@ -51,6 +51,7 @@ docs/                     PLAN.md, BENCHMARK.md, adr/, specs/, captures/
 ## Règles de l’interface
 
 - Socle commun des applis perso : `src/styles/socle-shadcn.css` est une copie du maître `perso/socle/socle-shadcn.css`, à ne pas modifier ici. Inter, contrôles 36 px (44 px au doigt), rayons 8, 14 et 12 px, jamais 999px, barre latérale dès 900 px, onglets en bas sur téléphone. L’appli ne pose que `--marque: oklch(0.5 0.06 55)` et `--marque-sombre: oklch(0.8 0.06 55)` (bois de fer, exception validée) et les couleurs de données des aires.
+- Icône de l’appli : n° 5 « Quatre aires » (triangle, cercles, chevrons, losange), choisie le 5 décembre 2026 parmi les dix de `docs/identite/propositions.html` (`outils/identite/planche.py`). Même dessin dans `public/icones/`, la barre de `index.html` et la carte de la page perso.
 - Thème commun : `skazy-outils:theme`, bouton `#bouton-theme` à trois états, `darkreader-lock`.
 - Textes en français, typographie française (’, « », espaces insécables avant `: ; ! ? »` et entre nombre et unité : « 50 mm »). Pas d’emoji ; icônes Lucide au trait.
 - Vérifier à 320, 390, 820 et 1440 px, clair et sombre, axe-core sans violation, aucun débordement horizontal.
