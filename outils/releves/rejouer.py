@@ -99,8 +99,11 @@ def motif(rel, conf, svg):
         raise ValueError(f"{rel['id']} : l'identifiant doit commencer par {conf['prefixe']}")
     f = {**conf["communs"], **rel["fiche"]}
     r = f["releve"]
+    # Une numérisation assemblée à partir d'images de pages (clé `images`) n'est pas un PDF que le lecteur peut
+    # ouvrir : son numéro de page n'apprend rien, il n'entre pas dans le corpus.
+    page_pdf = None if "images" in conf["sources"][rel["source"]] else rel["pagePdf"]
     releve = _sans_vide([("source", rel["source"]), ("planche", r.get("planche")), ("figure", r.get("figure")),
-                         ("page", r.get("page")), ("pagePdf", rel["pagePdf"]), ("contexte", r.get("contexte"))])
+                         ("page", r.get("page")), ("pagePdf", page_pdf), ("contexte", r.get("contexte"))])
     return _sans_vide([
         ("id", rel["id"]), ("nom", f["nom"]), ("sansNom", f.get("sansNom")),
         ("graphieActuelle", f.get("graphieActuelle")), ("autresNoms", f.get("autresNoms", [])),
@@ -151,7 +154,7 @@ def rejouer_aire(fichier, planche, dossier_controle, hauteur):
             raise SystemExit(f"{rel['id']} : {e}")
         preparer.enregistrer(m, png / f"{rel['id']}.png")
         noir, garde = preparer.selectionner(decoupe, rel.get("seuil", 140), rel.get("tailleMini", 350),
-                                            rel.get("sansBord", False))
+                                            rel.get("sansBord", False), rel.get("silhouette"))
         decoupes[rel["id"]] = (decoupe, noir & ~garde)
     vectoriser(png, svg)
 
@@ -175,7 +178,8 @@ def rejouer_aire(fichier, planche, dossier_controle, hauteur):
         s = SOURCES[source]
         court = s.get("court") or f"{s['auteur'].split(',')[0].split()[-1]} {s['annee']}"
         quoi = f"planche {cle}" if liste[0]["releve"].get("planche") else f"page {cle.lstrip('p')}"
-        titre = f"{court}, {quoi} (page PDF {liste[0]['releve']['pagePdf']}) : découpe | tracé"
+        page_pdf = next(rel["pagePdf"] for rel in releves if rel["id"] == liste[0]["id"])
+        titre = f"{court}, {quoi} (page PDF {page_pdf}) : découpe | tracé"
         if re.fullmatch(r"[IVXLC]+", cle):
             cle_fichier = f"{romain(cle):02d}"
         else:
@@ -187,7 +191,7 @@ def rejouer_aire(fichier, planche, dossier_controle, hauteur):
         with open(sortie, "w", encoding="utf-8", newline="\n") as f:
             json.dump(motifs, f, ensure_ascii=False, indent=2)
             f.write("\n")
-        print(f"{aire} : {len(motifs)} motifs écrits dans {sortie.relative_to(RACINE)}")
+        print(f"{aire} : {len(motifs)} motifs écrits dans {sortie}")
     print(f"{aire} : {len(groupes)} planche(s) de contrôle dans {sortie_controle}")
 
 

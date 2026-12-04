@@ -41,10 +41,27 @@ def decouper(gris, cadre, masques=(), rotation=0):
     return decoupe
 
 
-def selectionner(decoupe, seuil=140, taille_mini=350, sans_bord=False):
-    """Binarise (noir = valeur < seuil) et renvoie (noir, gardé) : gardé exclut les composantes
-    de moins de taille_mini pixels (lettres de renvoi, poussières) et, si demandé, celles qui touchent le bord."""
-    noir = decoupe < seuil
+def silhouette(decoupe, seuil, reglages):
+    """Objet photographié sur fond clair : renvoie sa silhouette pleine (True = objet). Lissage gaussien
+    (`flou`, en pixels), binarisation, puis bouchage des trous intérieurs de moins de `trouMaxi` pixels
+    (reflets sur le bois) ; les trous plus grands (jours à travers l'objet) restent ouverts."""
+    lisse = ndimage.gaussian_filter(decoupe.astype(float), reglages.get("flou", 2))
+    noir = lisse < seuil
+    trous = ndimage.binary_fill_holes(noir) & ~noir
+    etiquettes, n = ndimage.label(trous)
+    if n:
+        tailles = ndimage.sum(trous, etiquettes, range(1, n + 1))
+        petits = np.zeros(n + 1, bool)
+        petits[1:] = tailles < reglages.get("trouMaxi", 0)
+        noir |= petits[etiquettes]
+    return noir
+
+
+def selectionner(decoupe, seuil=140, taille_mini=350, sans_bord=False, reglages_silhouette=None):
+    """Binarise (noir = valeur < seuil, ou silhouette pleine d'un objet photographié si `reglages_silhouette`)
+    et renvoie (noir, gardé) : gardé exclut les composantes de moins de taille_mini pixels (lettres de renvoi,
+    poussières) et, si demandé, celles qui touchent le bord."""
+    noir = silhouette(decoupe, seuil, reglages_silhouette) if reglages_silhouette else decoupe < seuil
     etiquettes, n = ndimage.label(noir, structure=np.ones((3, 3)))
     if n == 0:
         raise ValueError("découpe vide après binarisation")
@@ -58,9 +75,9 @@ def selectionner(decoupe, seuil=140, taille_mini=350, sans_bord=False):
     return noir, garder[etiquettes]
 
 
-def nettoyer(decoupe, seuil=140, taille_mini=350, sans_bord=False):
+def nettoyer(decoupe, seuil=140, taille_mini=350, sans_bord=False, reglages_silhouette=None):
     """Renvoie le motif binaire (True = noir) recadré sur ce qui est gardé, avec une marge blanche."""
-    _, motif = selectionner(decoupe, seuil, taille_mini, sans_bord)
+    _, motif = selectionner(decoupe, seuil, taille_mini, sans_bord, reglages_silhouette)
     ys, xs = np.nonzero(motif)
     if len(ys) == 0:
         raise ValueError("rien ne reste après nettoyage")
@@ -78,7 +95,8 @@ def preparer(pdf, releve, cache=None):
     """Renvoie (découpe en gris, motif binaire) pour un relevé de aires/<aire>.json."""
     gris = rendre_page(pdf, releve["pagePdf"], releve["zoom"], cache)
     decoupe = decouper(gris, releve["cadre"], releve.get("masques", []), releve.get("rotation", 0))
-    motif = nettoyer(decoupe, releve.get("seuil", 140), releve.get("tailleMini", 350), releve.get("sansBord", False))
+    motif = nettoyer(decoupe, releve.get("seuil", 140), releve.get("tailleMini", 350), releve.get("sansBord", False),
+                     releve.get("silhouette"))
     return decoupe, motif
 
 
