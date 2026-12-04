@@ -1,0 +1,1351 @@
+<!doctype html>
+<html lang="fr" data-marque="bois">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="darkreader-lock" />
+<title>Motifs : maquette</title>
+<script>
+  try { var t = JSON.parse(localStorage.getItem('skazy-outils:theme')); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<style>
+@font-face {
+  font-family: 'Inter Variable'; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url(polices/inter-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter Variable'; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url(polices/inter-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* ==========================================================================
+   Socle commun des applis perso (gharel.github.io) : shadcn/ui en CSS pur.
+   Référence : https://ui.shadcn.com, style new-york v4, base neutre, --radius 0.625rem,
+   adapté au tactile (44 px au doigt) et à l'AA (bordures de contrôle 3:1, texte 4,5:1).
+
+   Fichier maître : perso/socle/socle-shadcn.css. Il est recopié TEL QUEL dans les six
+   applis ; une modification se fait ici, puis se recopie partout.
+
+   L'appli importe ce fichier en premier, puis ne pose que sa couleur de marque :
+     :root { --marque: oklch(0.5 C H); --marque-sombre: oklch(0.8 C H); }
+   La police Inter est chargée par l'appli (@fontsource-variable/inter, ou fichiers locaux).
+   Thème : clair par défaut, sombre par le système ou par data-theme="dark" sur <html>.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* Marque (chaque appli la redéfinit) */
+  --marque: oklch(0.205 0 0);
+  --marque-sombre: oklch(0.922 0 0);
+  --gh: #c6f432; /* point vert acide du logo « gh. » */
+
+  /* Police */
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+
+  /* Rayons (shadcn : sm 6, md 8, lg 10, xl 14) ; pastille = moitié d'une ligne, jamais 999px */
+  --radius: 0.625rem;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-pastille: 12px;
+
+  /* Contrôles : 36 px à la souris, 44 px au doigt (voir pointer: coarse plus bas) */
+  --control-h: 36px;
+  --control-h-sm: 32px;
+  --control-h-lg: 40px;
+  --control-px: 16px;
+  --card-p: 24px;
+
+  /* Ombres (Tailwind v4) */
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Mouvement */
+  --duree: 150ms;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Couleurs, thème clair (shadcn neutral ; muted-foreground et input foncés pour l'AA) */
+  /* Couleur de la barre du navigateur (meta theme-color), en hexadécimal : le fond ci-dessous */
+  --theme-color: #ffffff;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: var(--marque);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.52 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  /* red-700 plutôt que red-600 de shadcn : 4,5:1 aussi sur les fonds doux (bouton destructif) */
+  --destructive: oklch(0.505 0.213 27.518);
+  --success: oklch(0.5 0.12 150);
+  --warning: oklch(0.52 0.11 65);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.64 0 0);
+  --ring: var(--primary);
+  --overlay: rgb(0 0 0 / 0.5);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-accent: oklch(0.955 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+
+  /* Teintes douces dérivées (fond 10 à 12 %) */
+  --primary-soft: color-mix(in oklab, var(--primary) 12%, var(--background));
+  --destructive-soft: color-mix(in oklab, var(--destructive) 10%, var(--background));
+  --success-soft: color-mix(in oklab, var(--success) 12%, var(--background));
+  --warning-soft: color-mix(in oklab, var(--warning) 14%, var(--background));
+}
+
+/* Thème sombre : système (sauf clair choisi) ou choisi */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --theme-color: #0a0a0a;
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: var(--marque-sombre);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --success: oklch(0.78 0.13 150);
+    --warning: oklch(0.82 0.12 75);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(0.52 0 0);
+    --overlay: rgb(0 0 0 / 0.6);
+    --sidebar: oklch(0.175 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+    --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+    --primary-soft: color-mix(in oklab, var(--primary) 16%, var(--background));
+    --destructive-soft: color-mix(in oklab, var(--destructive) 16%, var(--background));
+    --success-soft: color-mix(in oklab, var(--success) 16%, var(--background));
+    --warning-soft: color-mix(in oklab, var(--warning) 16%, var(--background));
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --theme-color: #0a0a0a;
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: var(--marque-sombre);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --success: oklch(0.78 0.13 150);
+  --warning: oklch(0.82 0.12 75);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(0.52 0 0);
+  --overlay: rgb(0 0 0 / 0.6);
+  --sidebar: oklch(0.175 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+  --primary-soft: color-mix(in oklab, var(--primary) 16%, var(--background));
+  --destructive-soft: color-mix(in oklab, var(--destructive) 16%, var(--background));
+  --success-soft: color-mix(in oklab, var(--success) 16%, var(--background));
+  --warning-soft: color-mix(in oklab, var(--warning) 16%, var(--background));
+}
+/* Clair choisi : le mode sombre forcé du navigateur ne l'inverse pas */
+:root[data-theme='light'] {
+  color-scheme: only light;
+}
+
+/* Au doigt : cibles de 44 px, champs en 16 px (pas de zoom iOS) */
+@media (pointer: coarse) {
+  :root {
+    --control-h: 44px;
+    --control-h-sm: 44px;
+    --control-h-lg: 48px;
+  }
+}
+@media (max-width: 640px) {
+  :root {
+    --card-p: 16px;
+  }
+}
+
+/* ---------- Base ---------- */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection {
+  background: color-mix(in oklab, var(--primary) 25%, transparent);
+}
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.ui-btn, .ui-input, .ui-switch, .ui-tabs__trigger) {
+    transition: none;
+  }
+}
+
+/* ---------- Bouton ---------- */
+.ui-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  /* Jamais plus large que son conteneur : un libellé long passe sur deux lignes (320 px). */
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--control-h);
+  padding: 6px var(--control-px);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font: 500 var(--text-sm) / 1.25 var(--font-sans);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color var(--duree) var(--ease),
+    color var(--duree) var(--ease),
+    border-color var(--duree) var(--ease);
+}
+.ui-btn:hover {
+  background: color-mix(in oklab, var(--primary) 90%, var(--background));
+}
+.ui-btn:disabled,
+.ui-btn[aria-disabled='true'] {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.ui-btn svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+.ui-btn--secondary {
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+.ui-btn--secondary:hover {
+  background: color-mix(in oklab, var(--secondary), var(--foreground) 5%);
+}
+.ui-btn--outline {
+  background: var(--background);
+  color: var(--foreground);
+  border-color: var(--input);
+  box-shadow: var(--shadow-xs);
+}
+.ui-btn--outline:hover {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+.ui-btn--ghost {
+  background: transparent;
+  color: var(--foreground);
+}
+.ui-btn--ghost:hover {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+.ui-btn--destructive {
+  background: var(--destructive-soft);
+  color: var(--destructive);
+}
+.ui-btn--destructive:hover {
+  background: color-mix(in oklab, var(--destructive) 20%, var(--background));
+}
+.ui-btn--link {
+  background: transparent;
+  color: var(--primary);
+  padding-inline: 0;
+  text-underline-offset: 4px;
+}
+.ui-btn--link:hover {
+  background: transparent;
+  text-decoration: underline;
+}
+.ui-btn--sm {
+  min-height: var(--control-h-sm);
+  padding-inline: 12px;
+  gap: 6px;
+}
+.ui-btn--lg {
+  min-height: var(--control-h-lg);
+  padding-inline: 24px;
+}
+.ui-btn--icon {
+  width: var(--control-h);
+  min-width: var(--control-h);
+  padding: 0;
+}
+.ui-btn--block {
+  width: 100%;
+}
+
+/* ---------- Champs ---------- */
+.ui-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 500 var(--text-sm) / 1 var(--font-sans);
+  color: var(--foreground);
+}
+.ui-input,
+.ui-select,
+.ui-textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-h);
+  padding: 4px 12px;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--foreground);
+  font: 400 var(--text-base) / 1.4 var(--font-sans);
+  box-shadow: var(--shadow-xs);
+  transition:
+    border-color var(--duree) var(--ease),
+    box-shadow var(--duree) var(--ease);
+}
+@media (pointer: fine) {
+  .ui-input,
+  .ui-select,
+  .ui-textarea {
+    font-size: var(--text-sm);
+  }
+}
+.ui-textarea {
+  min-height: 64px;
+  padding-block: 8px;
+}
+.ui-input::placeholder,
+.ui-textarea::placeholder {
+  color: var(--muted-foreground);
+}
+.ui-input:focus-visible,
+.ui-select:focus-visible,
+.ui-textarea:focus-visible {
+  outline: none;
+  border-color: var(--ring);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--ring) 50%, transparent);
+}
+.ui-input[aria-invalid='true'],
+.ui-select[aria-invalid='true'],
+.ui-textarea[aria-invalid='true'] {
+  border-color: var(--destructive);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--destructive) 20%, transparent);
+}
+.ui-input:disabled,
+.ui-select:disabled,
+.ui-textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+:root[data-theme='dark'] :is(.ui-input, .ui-select, .ui-textarea) {
+  background-color: color-mix(in oklab, var(--input) 30%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) :is(.ui-input, .ui-select, .ui-textarea) {
+    background-color: color-mix(in oklab, var(--input) 30%, transparent);
+  }
+}
+.ui-select {
+  appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+.ui-field {
+  display: grid;
+  gap: 8px;
+}
+.ui-field__description {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--muted-foreground);
+}
+
+/* ---------- Carte ---------- */
+.ui-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: var(--card-p);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--card);
+  color: var(--card-foreground);
+  box-shadow: var(--shadow-sm);
+}
+.ui-card__header {
+  display: grid;
+  gap: 6px;
+}
+.ui-card__title {
+  margin: 0;
+  font: 600 var(--text-base) / 1.25 var(--font-sans);
+}
+.ui-card__description {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--muted-foreground);
+}
+
+/* ---------- Badge ---------- */
+.ui-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  padding: 2px 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pastille);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font: 500 var(--text-xs) / 1.33 var(--font-sans);
+}
+.ui-badge svg {
+  width: 12px;
+  height: 12px;
+}
+.ui-badge--secondary {
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+.ui-badge--outline {
+  background: transparent;
+  color: var(--foreground);
+  border-color: var(--border);
+}
+.ui-badge--success {
+  background: var(--success-soft);
+  color: var(--success);
+}
+.ui-badge--warning {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+.ui-badge--destructive {
+  background: var(--destructive-soft);
+  color: var(--destructive);
+}
+
+/* ---------- Onglets / choix exclusif (TabsList shadcn) ---------- */
+.ui-tabs {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 0;
+  padding: 3px;
+  border-radius: var(--radius-lg);
+  background: var(--muted);
+  color: var(--muted-foreground);
+}
+.ui-tabs--block {
+  display: flex;
+  width: 100%;
+}
+.ui-tabs__trigger {
+  display: inline-flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: calc(var(--control-h) - 6px);
+  padding: 4px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: color-mix(in oklab, var(--foreground) 65%, transparent);
+  font: 500 var(--text-sm) / 1.25 var(--font-sans);
+  cursor: pointer;
+  transition:
+    background-color var(--duree) var(--ease),
+    color var(--duree) var(--ease);
+}
+.ui-tabs__trigger:hover {
+  color: var(--foreground);
+}
+.ui-tabs__trigger:is(
+  [aria-selected='true'],
+  [aria-pressed='true'],
+  [aria-checked='true'],
+  [aria-current='true'],
+  .est-actif
+),
+.ui-tabs__trigger:has(input:checked) {
+  background: var(--background);
+  color: var(--foreground);
+  box-shadow: var(--shadow-sm);
+}
+:root[data-theme='dark']
+  .ui-tabs__trigger:is(
+    [aria-selected='true'],
+    [aria-pressed='true'],
+    [aria-checked='true'],
+    [aria-current='true'],
+    .est-actif
+  ),
+:root[data-theme='dark'] .ui-tabs__trigger:has(input:checked) {
+  background: color-mix(in oklab, var(--input) 30%, var(--muted));
+  border-color: var(--input);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light'])
+    .ui-tabs__trigger:is(
+      [aria-selected='true'],
+      [aria-pressed='true'],
+      [aria-checked='true'],
+      [aria-current='true'],
+      .est-actif
+    ),
+  :root:not([data-theme='light']) .ui-tabs__trigger:has(input:checked) {
+    background: color-mix(in oklab, var(--input) 30%, var(--muted));
+    border-color: var(--input);
+  }
+}
+
+/* ---------- Interrupteur (input type=checkbox role=switch) ---------- */
+.ui-switch {
+  appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  width: 32px;
+  height: 18px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: var(--input);
+  cursor: pointer;
+  transition: background-color var(--duree) var(--ease);
+}
+.ui-switch::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--background);
+  transition: transform var(--duree) var(--ease);
+}
+.ui-switch:checked {
+  background: var(--primary);
+}
+.ui-switch:checked::before {
+  transform: translateX(14px);
+  background: var(--primary-foreground);
+}
+.ui-switch:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (pointer: coarse) {
+  .ui-switch {
+    width: 44px;
+    height: 26px;
+    border-radius: 13px;
+  }
+  .ui-switch::before {
+    width: 22px;
+    height: 22px;
+    top: 1px;
+    left: 1px;
+  }
+  .ui-switch:checked::before {
+    transform: translateX(18px);
+  }
+}
+
+/* ---------- Alerte ---------- */
+.ui-alert {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  gap: 2px 12px;
+  align-items: start;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  color: var(--card-foreground);
+  font-size: var(--text-sm);
+}
+.ui-alert > svg {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+}
+.ui-alert__title {
+  grid-column: 2;
+  margin: 0;
+  font-weight: 500;
+}
+.ui-alert__description {
+  grid-column: 2;
+  margin: 0;
+  color: var(--muted-foreground);
+}
+.ui-alert--destructive {
+  color: var(--destructive);
+}
+.ui-alert--destructive .ui-alert__description {
+  color: color-mix(in oklab, var(--destructive) 90%, var(--foreground));
+}
+
+/* ---------- Coque ---------- */
+.ui-appbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+}
+.ui-appbar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font: 600 var(--text-base) / 1.2 var(--font-sans);
+  color: var(--foreground);
+  text-decoration: none;
+}
+.ui-appbar__icon {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+.ui-appbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.ui-note {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--muted-foreground);
+}
+.ui-separator {
+  height: 1px;
+  border: 0;
+  margin: 0;
+  background: var(--border);
+}
+
+/* ---------- Lien vers la page perso : le logo « gh. » (socle/icones/gh.svg) ---------- */
+/* <a class="… ui-gh" href="https://gharel.github.io/perso/" aria-label="Projets perso de Guillaume Harel">
+     <svg viewBox="0 0 100 100"><rect class="ui-gh__tuile" …/><path class="ui-gh__lettres" …/><circle class="ui-gh__point" …/></svg></a> */
+a.ui-gh svg {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  stroke: none;
+}
+.ui-gh .ui-gh__tuile {
+  fill: var(--foreground);
+}
+.ui-gh .ui-gh__lettres {
+  fill: var(--background);
+}
+.ui-gh .ui-gh__point {
+  fill: var(--gh);
+  transition: transform var(--duree) var(--ease);
+}
+.ui-gh:hover .ui-gh__point {
+  transform: translateY(-4px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-gh .ui-gh__point {
+    transition: none;
+  }
+}
+
+</style>
+<style>
+/* ---- Marque : deux propositions à départager ---- */
+:root[data-marque='bois'] { --marque: oklch(0.5 0.06 55); --marque-sombre: oklch(0.8 0.06 55); }
+:root[data-marque='hibiscus'] { --marque: oklch(0.5 0.14 340); --marque-sombre: oklch(0.8 0.11 340); }
+
+/* Couleurs de données : une par aire (toujours doublées du nom) */
+:root {
+  --aire-marquises: oklch(0.55 0.1 55);
+  --aire-polynesie: oklch(0.55 0.1 200);
+  --aire-nc: oklch(0.55 0.1 150);
+  --aire-vanuatu: oklch(0.55 0.1 95);
+  --papier: oklch(0.985 0.004 80);
+  --encre: oklch(0.18 0 0);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: var(--font-sans); background: var(--background); color: var(--foreground); font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+h1 { font-size: 24px; font-weight: 600; letter-spacing: -0.025em; line-height: 1.2; margin: 0; }
+@media (min-width: 640px) { h1 { font-size: 30px; } }
+h2 { font-size: 18px; font-weight: 600; margin: 0; }
+h3 { font-size: 16px; font-weight: 600; margin: 0; }
+p { margin: 0; }
+a { color: var(--primary); }
+svg.icone { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+/* ---- Bandeau de maquette ---- */
+.bandeau-maquette { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 8px 16px; background: var(--muted); border-bottom: 1px solid var(--border); font-size: 13px; color: var(--muted-foreground); }
+.bandeau-maquette .ui-tabs { margin-left: auto; }
+
+/* ---- Coque ---- */
+.entete { position: sticky; top: 0; z-index: 20; background: var(--background); border-bottom: 1px solid var(--border); padding: 0 16px; }
+.coque { display: block; }
+.laterale { display: none; }
+main { padding: 20px 16px calc(96px + env(safe-area-inset-bottom)); max-width: 1180px; margin: 0 auto; }
+.onglets-bas { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--background); border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom); }
+.onglets-bas a { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 2px 6px; min-height: 56px; font-size: 11px; font-weight: 500; color: var(--muted-foreground); text-decoration: none; text-align: center; line-height: 1.2; }
+.onglets-bas a svg.icone { width: 22px; height: 22px; }
+.onglets-bas a[aria-current='page'] { color: var(--foreground); }
+.onglets-bas a[aria-current='page'] svg { color: var(--primary); }
+@media (min-width: 900px) {
+  .coque { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: calc(100vh - 57px); }
+  .laterale { display: flex; flex-direction: column; gap: 2px; padding: 16px 12px; background: var(--sidebar); border-right: 1px solid var(--sidebar-border); position: sticky; top: 57px; height: calc(100vh - 57px); }
+  .laterale a { display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: var(--radius-md); color: var(--sidebar-foreground); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .laterale a:hover { background: var(--sidebar-accent); }
+  .laterale a[aria-current='page'] { background: var(--sidebar-accent); }
+  .laterale a[aria-current='page'] svg { color: var(--primary); }
+  .laterale .pied { margin-top: auto; font-size: 12px; color: var(--muted-foreground); padding: 0 10px; }
+  .onglets-bas { display: none; }
+  main { padding: 28px 32px 48px; }
+}
+.ecran { display: none; }
+.ecran.actif { display: block; }
+.tete-ecran { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.tete-ecran .ui-note { margin-top: 4px; }
+.pile { display: grid; gap: 16px; }
+.rangee { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.rangee > .ui-select { width: auto; flex: 0 1 auto; }
+.bandeau-maquette .ui-tabs__trigger { white-space: nowrap; }
+.ui-card { min-width: 0; }
+
+/* ---- Catalogue ---- */
+.recherche { position: relative; flex: 1 1 260px; }
+.recherche svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--muted-foreground); }
+.recherche .ui-input { padding-left: 34px; width: 100%; }
+.filtres { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0 16px; }
+.puce { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 4px 12px; border: 1px solid var(--input); border-radius: var(--radius-pastille); background: var(--background); color: var(--foreground); font: 500 13px/1.3 var(--font-sans); cursor: pointer; text-align: left; }
+.puce[aria-pressed='true'] { background: var(--primary); border-color: var(--primary); color: var(--primary-foreground); }
+.puce .pastille { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+@media (pointer: coarse) { .puce { min-height: 44px; border-radius: 22px; } }
+.catalogue { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+@media (min-width: 1100px) { .catalogue { grid-template-columns: minmax(0, 1fr) 320px; } }
+.grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 640px) { .grille { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1400px) { .grille { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.carte-motif { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius-xl); background: var(--card); box-shadow: var(--shadow-sm); overflow: hidden; color: inherit; text-decoration: none; }
+.carte-motif:hover { border-color: var(--input); }
+.carte-motif .vignette { position: relative; aspect-ratio: 4 / 3; background: var(--papier); border-bottom: 1px solid var(--border); }
+.carte-motif .vignette svg { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); }
+.carte-motif .texte { padding: 10px 12px 12px; display: grid; gap: 2px; }
+.carte-motif .nom { font-weight: 600; font-size: 15px; }
+.carte-motif .trad { font-size: 13px; color: var(--muted-foreground); }
+.carte-motif .aire { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted-foreground); margin-top: 4px; }
+.pastille-aire { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.trace { fill: var(--encre); }
+.compteur { font-size: 13px; color: var(--muted-foreground); margin-bottom: 10px; }
+.carte-pacifique svg { width: 100%; height: auto; display: block; }
+.carte-pacifique .ile { fill: var(--muted-foreground); }
+.carte-pacifique .zone { fill: none; stroke: var(--input); stroke-width: 1.2; stroke-dasharray: 4 3; }
+.carte-pacifique .zone.active { stroke: var(--primary); stroke-width: 2; stroke-dasharray: none; fill: var(--primary-soft); }
+.carte-pacifique text { font: 500 11px var(--font-sans); fill: var(--foreground); }
+.carte-pacifique .ocean { fill: var(--muted); }
+
+/* ---- Fiche ---- */
+.fiche { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+@media (min-width: 1000px) { .fiche { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; } }
+.planche { background: var(--papier); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 28px; display: grid; place-items: center; min-height: 300px; }
+.planche svg { width: 100%; max-height: 260px; }
+@media (min-width: 1000px) { .planche svg { max-height: 420px; } }
+.titre-fiche { margin-bottom: 20px; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.dl { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 0; }
+.dl div { display: grid; gap: 2px; }
+.dl dt { font-size: 13px; color: var(--muted-foreground); }
+.dl dd { margin: 0; }
+.cite { font-size: 13px; color: var(--muted-foreground); }
+.voisins { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.voisins a { display: grid; gap: 4px; text-decoration: none; color: inherit; font-size: 12px; text-align: center; }
+.voisins .v { aspect-ratio: 1; background: var(--papier); border: 1px solid var(--border); border-radius: var(--radius-md); display: grid; place-items: center; padding: 6px; }
+.voisins svg { width: 100%; height: 100%; }
+.alerte-usage { background: var(--warning-soft); border-color: color-mix(in oklab, var(--warning) 35%, var(--background)); }
+.alerte-usage .ui-alert__title, .alerte-usage svg { color: color-mix(in oklab, var(--warning) 70%, var(--foreground)); }
+
+/* ---- Atelier ---- */
+.atelier { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+@media (min-width: 1100px) { .atelier { grid-template-columns: 340px minmax(0, 1fr); align-items: start; } }
+.champs { display: grid; gap: 14px; }
+.champ-ligne { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.unite { position: relative; }
+.unite .ui-input { width: 100%; padding-right: 40px; font-variant-numeric: tabular-nums; }
+.unite span { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 13px; color: var(--muted-foreground); }
+.sequence { display: flex; flex-wrap: wrap; gap: 8px; }
+.sequence .element { display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 6px; border: 1px solid var(--input); border-radius: var(--radius-md); font-size: 13px; font-weight: 500; }
+.sequence .element .mini { width: 36px; height: 28px; background: var(--papier); border-radius: 6px; display: grid; place-items: center; padding: 2px; }
+.sequence .element .mini svg { width: 100%; height: 100%; }
+.apercu-frise { background: var(--papier); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 20px; overflow-x: auto; }
+.apercu-frise svg { display: block; height: 110px; width: auto; max-width: none; }
+.mesures { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.mesure { border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 12px; }
+.mesure .v { font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.mesure .l { font-size: 12px; color: var(--muted-foreground); }
+.developpe { background: var(--papier); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 12px; }
+.developpe svg { width: 100%; height: auto; display: block; max-height: 360px; }
+.ui-tabs { flex-wrap: wrap; }
+input[type='range'] { width: 100%; accent-color: var(--primary); }
+
+/* ---- Gabarit ---- */
+.gabarit { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1100px) { .gabarit { grid-template-columns: 340px minmax(0, 1fr); align-items: start; } }
+.feuilles { background: var(--muted); border-radius: var(--radius-xl); padding: 20px; }
+.feuilles svg { width: 100%; height: auto; display: block; }
+
+/* ---- Calque ---- */
+.calque { position: relative; background: #fff; border-radius: var(--radius-xl); border: 1px solid var(--border); min-height: 440px; overflow: hidden; display: grid; place-items: center; }
+.calque svg.motif { width: 120%; max-width: none; }
+.calque .barre { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.calque .barre .ui-btn { background: rgb(255 255 255 / 0.92); color: #111; border-color: #999; }
+.calque .etat { position: absolute; top: 12px; left: 12px; font-size: 12px; color: #444; background: rgb(255 255 255 / 0.9); padding: 4px 8px; border-radius: 8px; }
+.carte-calibrage { width: 100%; max-width: 324px; aspect-ratio: 85.6 / 53.98; border: 2px dashed var(--primary); border-radius: 12px; display: grid; place-items: center; font-size: 13px; color: var(--muted-foreground); text-align: center; padding: 8px; }
+
+/* ---- Carnet ---- */
+.pieces { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 700px) { .pieces { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.piece { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 12px; align-items: center; }
+.photo { background: var(--muted); border-radius: var(--radius-md); aspect-ratio: 1; display: grid; place-items: center; color: var(--muted-foreground); font-size: 11px; text-align: center; padding: 4px; }
+.chrono { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.journal { display: grid; gap: 6px; font-variant-numeric: tabular-nums; }
+.journal div { display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding: 6px 0; font-size: 14px; }
+
+/* ---- Mes motifs ---- */
+.etapes { display: flex; flex-wrap: wrap; gap: 6px; counter-reset: e; margin: 0; padding: 0; list-style: none; }
+.etapes li { counter-increment: e; display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted-foreground); }
+.etapes li::before { content: counter(e); display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--input); font-size: 12px; }
+.etapes li.fait::before { background: var(--primary); border-color: var(--primary); color: var(--primary-foreground); }
+.etapes li.encours { color: var(--foreground); font-weight: 500; }
+.etapes li.encours::before { border: 2px solid var(--primary); }
+.cote-a-cote { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 700px) { .cote-a-cote { grid-template-columns: 1fr 1fr; } }
+.cote-a-cote figure { margin: 0; display: grid; gap: 6px; }
+.cote-a-cote .boite { background: var(--papier); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px; display: grid; place-items: center; aspect-ratio: 16 / 9; }
+.cote-a-cote img, .cote-a-cote svg { max-width: 100%; max-height: 100%; }
+.cote-a-cote figcaption { font-size: 12px; color: var(--muted-foreground); }
+
+/* ---- Repères ---- */
+.reperes { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .reperes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.reperes ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.statut { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: start; padding: 8px 0; border-bottom: 1px solid var(--border); }
+.statut:last-child { border-bottom: 0; }
+.pied-app { margin-top: 32px; font-size: 13px; color: var(--muted-foreground); }
+</style>
+</head>
+<body>
+<div class="bandeau-maquette">
+  <span>Maquette de Motifs, données d’exemple : 5 motifs réels relevés dans Handy 1922, planche XX.</span>
+  <div class="ui-tabs" role="group" aria-label="Couleur de marque à départager">
+    <button class="ui-tabs__trigger" type="button" data-choix-marque="bois" aria-pressed="true">A. Bois de fer</button>
+    <button class="ui-tabs__trigger" type="button" data-choix-marque="hibiscus" aria-pressed="false">B. Hibiscus</button>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="ui-appbar">
+    <a class="ui-appbar__brand" href="#catalogue">
+      <svg class="ui-appbar__icon" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="var(--primary)"/><path d="M10 19H54M10 45H54" stroke="var(--primary-foreground)" stroke-width="4" stroke-linecap="round"/><path d="M12 40L18 26L24 40ZM26 40L32 26L38 40ZM40 40L46 26L52 40Z" fill="var(--primary-foreground)"/></svg>
+      Motifs
+    </a>
+    <div class="ui-appbar__actions">
+      <button class="ui-btn ui-btn--outline ui-btn--sm" type="button">Installer</button>
+      <a class="ui-btn ui-btn--ghost ui-btn--icon" href="#reglages" aria-label="Réglages" title="Réglages"><svg class="icone" viewBox="0 0 24 24"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></svg></a>
+      <button id="bouton-theme" class="ui-btn ui-btn--ghost ui-btn--icon" type="button" aria-label="Thème : celui du système. Changer de thème" title="Thème : celui du système. Changer de thème"><svg class="icone" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="coque">
+  <nav class="laterale" aria-label="Navigation principale">
+    <a href="#catalogue" data-nav="catalogue"><svg class="icone" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>Catalogue</a>
+    <a href="#atelier" data-nav="atelier"><svg class="icone" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg>Atelier</a>
+    <a href="#carnet" data-nav="carnet"><svg class="icone" viewBox="0 0 24 24"><path d="M2 6h4M2 10h4M2 14h4M2 18h4"/><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M16 2v20"/></svg>Carnet</a>
+    <a href="#mes-motifs" data-nav="mes-motifs"><svg class="icone" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>Mes motifs</a>
+    <a href="#reperes" data-nav="reperes"><svg class="icone" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Repères</a>
+    <p class="pied">Vos données restent sur cet appareil.</p>
+  </nav>
+
+  <main>
+    <!-- ================= Catalogue ================= -->
+    <section class="ecran" data-ecran="catalogue" data-onglet="catalogue">
+      <div class="tete-ecran">
+        <div>
+          <h1>Catalogue</h1>
+          <p class="ui-note">Motifs relevés dans des ouvrages anciens du domaine public, chacun avec sa source.</p>
+        </div>
+      </div>
+      <div class="catalogue">
+        <div>
+          <div class="rangee">
+            <label class="recherche"><span class="sr-only" hidden>Rechercher</span>
+              <svg class="icone" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input class="ui-input" type="search" placeholder="Nom, traduction, île… (ex. : crabe)" id="recherche" aria-label="Rechercher un motif" />
+            </label>
+            <select class="ui-select" aria-label="Type"><option>Tous les types</option><option>Figure humaine</option><option>Visage et yeux</option><option>Animal</option><option>Végétal</option><option>Objet</option><option>Géométrique</option></select>
+            <select class="ui-select" aria-label="Support"><option>Tous les supports</option><option>Tatouage</option><option>Bois</option><option>Pierre</option><option>Bambou</option><option>Tapa</option><option>Sable</option></select>
+          </div>
+          <div class="filtres" role="group" aria-label="Aire culturelle">
+            <button class="puce" type="button" aria-pressed="true" data-aire="">Toutes les aires</button>
+            <button class="puce" type="button" aria-pressed="false" data-aire="marquises"><span class="pastille" style="background:var(--aire-marquises)"></span>Marquises</button>
+            <button class="puce" type="button" aria-pressed="false" data-aire="polynesie"><span class="pastille" style="background:var(--aire-polynesie)"></span>Polynésie</button>
+            <button class="puce" type="button" aria-pressed="false" data-aire="nc"><span class="pastille" style="background:var(--aire-nc)"></span>Nouvelle-Calédonie</button>
+            <button class="puce" type="button" aria-pressed="false" data-aire="vanuatu"><span class="pastille" style="background:var(--aire-vanuatu)"></span>Vanuatu</button>
+          </div>
+          <p class="compteur" id="compteur">5 motifs</p>
+          <div class="grille" id="grille"></div>
+          <p class="ui-note" id="vide" hidden>Aucun motif ne correspond. Essayez sans accent, ou retirez un filtre.</p>
+        </div>
+        <aside class="ui-card carte-pacifique" aria-labelledby="titre-carte">
+          <div class="ui-card__header">
+            <h2 class="ui-card__title" id="titre-carte">Carte des aires</h2>
+            <p class="ui-card__description">Touchez une aire pour filtrer. Îles grossies, positions réelles.</p>
+          </div>
+          <svg viewBox="0 0 320 170" role="img" aria-label="Carte du Pacifique sud-ouest : Vanuatu, Nouvelle-Calédonie, Polynésie française, Marquises">
+            <rect class="ocean" x="0" y="0" width="320" height="170" rx="10"/>
+            <!-- longitude 160° E (x 0) à 135° O (x 320), latitude 5° S (y 0) à 27° S (y 170) -->
+            <g data-zone="vanuatu"><rect class="zone" x="20" y="45" width="38" height="62" rx="8"/>
+              <circle class="ile" cx="40" cy="62" r="2.4"/><circle class="ile" cx="37" cy="70" r="2.6"/><circle class="ile" cx="43" cy="80" r="2.2"/><circle class="ile" cx="46" cy="90" r="2"/><circle class="ile" cx="48" cy="98" r="2"/>
+              <text x="20" y="40">Vanuatu</text></g>
+            <g data-zone="nc"><rect class="zone" x="4" y="104" width="62" height="40" rx="8"/>
+              <path class="ile" d="M12 116 L44 136 L46 132 L16 113Z"/><circle class="ile" cx="50" cy="120" r="2"/><circle class="ile" cx="56" cy="127" r="2.4"/>
+              <text x="4" y="158">Nouvelle-Calédonie</text></g>
+            <g data-zone="polynesie"><rect class="zone" x="200" y="88" width="92" height="64" rx="8"/>
+              <circle class="ile" cx="218" cy="102" r="2.6"/><circle class="ile" cx="224" cy="104" r="1.8"/><circle class="ile" cx="246" cy="96" r="1.4"/><circle class="ile" cx="256" cy="100" r="1.4"/><circle class="ile" cx="266" cy="106" r="1.4"/><circle class="ile" cx="226" cy="132" r="1.8"/><circle class="ile" cx="238" cy="136" r="1.8"/><circle class="ile" cx="282" cy="126" r="1.8"/>
+              <text x="204" y="165">Polynésie</text></g>
+            <g data-zone="marquises"><rect class="zone" x="244" y="18" width="52" height="40" rx="8"/>
+              <circle class="ile" cx="258" cy="31" r="2.4"/><circle class="ile" cx="264" cy="34" r="1.6"/><circle class="ile" cx="261" cy="39" r="1.8"/><circle class="ile" cx="276" cy="42" r="2.4"/><circle class="ile" cx="274" cy="46" r="1.4"/><circle class="ile" cx="280" cy="50" r="1.6"/>
+              <text x="244" y="13">Marquises</text></g>
+          </svg>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= Fiche ================= -->
+    <section class="ecran" data-ecran="motif" data-onglet="catalogue">
+      <p><a href="#catalogue" class="ui-btn ui-btn--link" style="padding-left:0">Retour au catalogue</a></p>
+      <div class="titre-fiche">            <h1 id="nom-fiche">pakiei</h1>
+            <div class="badges" style="margin-top:8px">
+              <span class="ui-badge ui-badge--outline"><span class="pastille-aire" style="background:var(--aire-marquises)"></span>Marquises</span>
+              <span class="ui-badge ui-badge--secondary">Ua Pou</span>
+              <span class="ui-badge ui-badge--secondary">Animal</span>
+              <span class="ui-badge ui-badge--secondary">Tatouage</span>
+            </div>
+      </div>
+      <div class="fiche">
+        <div class="pile">
+          <div class="planche" id="planche-fiche"></div>
+          <div class="rangee">
+            <a class="ui-btn" href="#atelier"><svg class="icone" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>Ajouter à une frise</a>
+            <a class="ui-btn ui-btn--outline" href="#gabarit">Gabarit à l’échelle</a>
+            <a class="ui-btn ui-btn--outline" href="#calque">Calque</a>
+            <a class="ui-btn ui-btn--ghost" href="#carnet">Ajouter au carnet</a>
+          </div>
+        </div>
+        <div class="pile">
+          <div class="ui-card">
+            <div class="ui-card__header"><h2 class="ui-card__title">Ce que disent les sources</h2></div>
+            <dl class="dl">
+              <div><dt>Traduction du nom</dt><dd><strong id="trad-fiche">crabe</strong> <span class="cite">(« crab »)</span></dd><dd class="cite">Handy 1922, p. 25, table des noms de motifs</dd></div>
+              <div><dt>Sens</dt><dd>Non documenté. Handy note qu’à la fin de la pratique, la seule chose sûre était que les motifs passaient pour décoratifs.</dd><dd class="cite">Handy 1922, p. 24</dd></div>
+            </dl>
+          </div>
+          <div class="ui-card">
+            <div class="ui-card__header"><h2 class="ui-card__title">Relevé</h2></div>
+            <dl class="dl">
+              <div><dt>Source</dt><dd>Willowdean C. Handy, <em>Tattooing in the Marquesas</em>, Bernice P. Bishop Museum Bulletin 1, Honolulu, 1922</dd></div>
+              <div><dt>Emplacement</dt><dd id="releve-fiche">Planche XX, B, f</dd></div>
+              <div><dt>Contexte</dt><dd>Jambe droite d’une femme, ancien style de Ua Pou, seul exemple encore visible lors de l’enquête de 1920-1921</dd></div>
+              <div><dt>Statut</dt><dd>Domaine public · tracé sous CC BY 4.0</dd></div>
+            </dl>
+            <p style="margin-top:12px"><a class="ui-btn ui-btn--outline ui-btn--sm" href="https://archive.org/details/TattooingInTheMarquesas" rel="noopener">Voir la planche numérisée <svg class="icone" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></p>
+          </div>
+          <div class="ui-alert alerte-usage" role="note">
+            <svg class="icone" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <div class="ui-alert__title">Patrimoine vivant des Marquises</div>
+            <div class="ui-alert__description">Ce motif appartient au matatiki, l’art graphique marquisien inscrit à l’inventaire du patrimoine culturel immatériel en 2020. Citez son origine : le gabarit l’imprime en pied de page.</div>
+          </div>
+          <div class="ui-card">
+            <div class="ui-card__header"><h2 class="ui-card__title">Sur la même planche</h2></div>
+            <div class="voisins" id="voisins"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Atelier ================= -->
+    <section class="ecran" data-ecran="atelier" data-onglet="atelier">
+      <div class="tete-ecran">
+        <div><h1>Atelier</h1><p class="ui-note">Composer une frise, puis l’enrouler sur la pièce.</p></div>
+        <div class="rangee"><button class="ui-btn ui-btn--outline" type="button">Enregistrer la frise</button><a class="ui-btn" href="#gabarit">Gabarit à l’échelle</a></div>
+      </div>
+      <div class="atelier">
+        <div class="ui-card champs">
+          <div class="ui-field"><span class="ui-label">Motifs de la frise</span>
+            <div class="sequence" id="sequence"></div>
+            <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" style="justify-self:start"><svg class="icone" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>Ajouter un motif</button>
+          </div>
+          <div class="champ-ligne">
+            <label class="ui-field"><span class="ui-label">Hauteur de bande</span><span class="unite"><input class="ui-input" id="hauteur" type="number" value="40" min="10" max="400" inputmode="decimal"/><span>mm</span></span></label>
+            <label class="ui-field"><span class="ui-label">Espacement</span><span class="unite"><input class="ui-input" id="espacement" type="number" value="4" min="0" max="100" inputmode="decimal"/><span>mm</span></span></label>
+          </div>
+          <label class="ui-field"><span class="ui-label">Répétitions</span><span class="unite"><input class="ui-input" id="repetitions" type="number" value="6" min="1" max="60"/><span>fois</span></span></label>
+          <div class="ui-field"><span class="ui-label" id="l-sym">Symétrie</span>
+            <div class="ui-tabs" role="radiogroup" aria-labelledby="l-sym" id="symetrie">
+              <button class="ui-tabs__trigger" role="radio" aria-checked="true" data-v="translation">Translation</button>
+              <button class="ui-tabs__trigger" role="radio" aria-checked="false" data-v="miroir">Miroir</button>
+              <button class="ui-tabs__trigger" role="radio" aria-checked="false" data-v="retournement">Retournement</button>
+              <button class="ui-tabs__trigger" role="radio" aria-checked="false" data-v="demi-tour">Demi-tour</button>
+            </div>
+          </div>
+          <div class="ui-field"><span class="ui-label" id="l-filets">Filets de bordure</span>
+            <div class="ui-tabs" role="radiogroup" aria-labelledby="l-filets" id="filets">
+              <button class="ui-tabs__trigger" role="radio" aria-checked="false" data-v="0">Aucun</button>
+              <button class="ui-tabs__trigger" role="radio" aria-checked="true" data-v="1">Un</button>
+              <button class="ui-tabs__trigger" role="radio" aria-checked="false" data-v="2">Deux</button>
+            </div>
+          </div>
+          <label class="rangee" style="justify-content:space-between"><span class="ui-label">Négatif (fond plein)</span><input class="ui-switch" type="checkbox" role="switch" id="negatif"/></label>
+        </div>
+        <div class="pile">
+          <div class="apercu-frise" id="frise" aria-label="Aperçu de la frise"></div>
+          <p class="ui-note" id="longueur-frise"></p>
+          <div class="ui-card pile">
+            <div class="ui-card__header"><h2 class="ui-card__title">Enrouler sur la pièce</h2><p class="ui-card__description">La frise tombe juste à la jointure : l’appli ajuste l’espacement au nombre entier de répétitions le plus proche.</p></div>
+            <div class="ui-tabs" role="radiogroup" aria-label="Forme de la pièce" id="forme">
+              <button class="ui-tabs__trigger" role="radio" aria-checked="false" data-v="cylindre">Cylindre</button>
+              <button class="ui-tabs__trigger" role="radio" aria-checked="true" data-v="cone">Cône</button>
+              <button class="ui-tabs__trigger" role="radio" aria-checked="false" data-v="profil">Profil mesuré</button>
+            </div>
+            <div class="champ-ligne">
+              <label class="ui-field"><span class="ui-label">Diamètre en haut</span><span class="unite"><input class="ui-input" id="d1" type="number" value="90"/><span>mm</span></span></label>
+              <label class="ui-field"><span class="ui-label">Diamètre en bas</span><span class="unite"><input class="ui-input" id="d2" type="number" value="130"/><span>mm</span></span></label>
+            </div>
+            <div class="mesures" id="mesures"></div>
+            <div class="developpe" id="developpe" aria-label="Développé à plat"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Gabarit ================= -->
+    <section class="ecran" data-ecran="gabarit" data-onglet="atelier">
+      <div class="tete-ecran"><div><h1>Gabarit à l’échelle</h1><p class="ui-note">pakiei · Marquises · Handy 1922, pl. XX, B, f</p></div></div>
+      <div class="gabarit">
+        <div class="ui-card champs">
+          <label class="ui-field"><span class="ui-label">Hauteur du motif</span><span class="unite"><input class="ui-input" id="g-hauteur" type="number" value="420"/><span>mm</span></span></label>
+          <div class="champ-ligne">
+            <label class="ui-field"><span class="ui-label">Format</span><select class="ui-select" id="g-format"><option value="a4">A4</option><option value="a3">A3</option><option value="lettre">Lettre</option></select></label>
+            <label class="ui-field"><span class="ui-label">Orientation</span><select class="ui-select" id="g-orient"><option value="p">Portrait</option><option value="l">Paysage</option></select></label>
+          </div>
+          <label class="ui-field"><span class="ui-label">Recouvrement</span><span class="unite"><input class="ui-input" id="g-recouv" type="number" value="10"/><span>mm</span></span></label>
+          <div class="ui-field"><span class="ui-label" id="l-style">Style</span>
+            <div class="ui-tabs" role="radiogroup" aria-labelledby="l-style"><button class="ui-tabs__trigger" role="radio" aria-checked="true">Plein</button><button class="ui-tabs__trigger" role="radio" aria-checked="false">Contour</button><button class="ui-tabs__trigger" role="radio" aria-checked="false">Négatif</button></div>
+          </div>
+          <label class="rangee" style="justify-content:space-between"><span class="ui-label">Axes et repère de centre</span><input class="ui-switch" type="checkbox" role="switch" checked/></label>
+          <p class="ui-note">Chaque feuille porte une règle de contrôle de 50 mm : imprimez à 100 % (taille réelle), puis vérifiez-la.</p>
+          <div class="rangee"><button class="ui-btn" type="button"><svg class="icone" viewBox="0 0 24 24"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5"/></svg>Télécharger le PDF</button><button class="ui-btn ui-btn--outline" type="button">SVG</button><button class="ui-btn ui-btn--outline" type="button">PNG 300 ppp</button></div>
+        </div>
+        <div class="pile">
+          <p id="g-resume" style="font-weight:600"></p>
+          <div class="feuilles" id="feuilles"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Calque ================= -->
+    <section class="ecran" data-ecran="calque" data-onglet="atelier">
+      <div class="tete-ecran"><div><h1>Calque</h1><p class="ui-note">Posez une feuille sur l’écran et décalquez : le motif est à la taille réelle.</p></div></div>
+      <div class="calque">
+        <span class="etat">Échelle 1 · écran maintenu allumé · 420 mm, partie visible : haut gauche</span>
+        <svg class="motif" id="calque-motif" aria-label="Motif à l’échelle"></svg>
+        <div class="barre">
+          <button class="ui-btn ui-btn--outline" type="button">Tourner de 90°</button>
+          <button class="ui-btn ui-btn--outline" type="button">Verrouiller</button>
+          <a class="ui-btn ui-btn--outline" href="#motif">Quitter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Carnet ================= -->
+    <section class="ecran" data-ecran="carnet" data-onglet="carnet">
+      <div class="tete-ecran"><div><h1>Carnet</h1><p class="ui-note">Une fiche par sculpture, de l’idée à la finition.</p></div><button class="ui-btn" type="button"><svg class="icone" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>Nouvelle pièce</button></div>
+      <div class="pieces">
+        <div class="ui-card piece"><div class="photo">Photo du 2 déc.</div><div><h3>Tiki de jardin</h3><p class="ui-note">Kohu · 60 cm · 14 h 30</p><div class="badges" style="margin-top:6px"><span class="ui-badge">Taille</span><span class="ui-badge ui-badge--outline">Pour moi</span></div></div></div>
+        <div class="ui-card piece"><div class="photo">Photo du 18 nov.</div><div><h3>Manche de casse-tête</h3><p class="ui-note">Bois de fer · Ø 45 mm · 6 h</p><div class="badges" style="margin-top:6px"><span class="ui-badge ui-badge--secondary">Dégrossi</span><span class="ui-badge ui-badge--outline">Commande</span></div></div></div>
+      </div>
+      <div class="ui-card pile" style="margin-top:16px">
+        <div class="ui-card__header"><h2 class="ui-card__title">Tiki de jardin</h2><p class="ui-card__description">Kohu de Païta · hauteur 600 mm, Ø 130 mm en bas, 90 mm en haut · étape : taille</p></div>
+        <div><h3 style="margin-bottom:8px">Motifs et frises</h3><div class="sequence" id="sequence-carnet"></div></div>
+        <div><h3 style="margin-bottom:8px">Avancement</h3><div class="chrono"><div class="photo">12 nov.</div><div class="photo">20 nov.</div><div class="photo">27 nov.</div><div class="photo">2 déc.</div></div></div>
+        <div><h3 style="margin-bottom:8px">Heures</h3><div class="journal"><div><span>2 déc.</span><span>3 h 15</span></div><div><span>27 nov.</span><span>4 h</span></div><div><span>Total</span><strong>14 h 30</strong></div></div></div>
+        <div class="rangee"><button class="ui-btn ui-btn--outline" type="button"><svg class="icone" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>Ajouter une photo</button><button class="ui-btn ui-btn--outline" type="button">Démarrer une séance</button></div>
+      </div>
+    </section>
+
+    <!-- ================= Mes motifs ================= -->
+    <section class="ecran" data-ecran="mes-motifs" data-onglet="mes-motifs">
+      <div class="tete-ecran"><div><h1>Mes motifs</h1><p class="ui-note">Vos relevés, vectorisés sur cet appareil et jamais envoyés.</p></div><button class="ui-btn" type="button"><svg class="icone" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>Importer une photo</button></div>
+      <div class="ui-card pile">
+        <ol class="etapes"><li class="fait">Photo</li><li class="fait">Recadrer</li><li class="encours">Seuil et nettoyage</li><li>Vectoriser</li><li>Fiche</li></ol>
+        <div class="cote-a-cote">
+          <figure><div class="boite"><img id="photo-import" alt="Photo importée : un motif dessiné à l’encre"/></div><figcaption>Photo importée, recadrée</figcaption></figure>
+          <figure><div class="boite" id="vecteur-import"></div><figcaption>Tracé vectoriel (aperçu)</figcaption></figure>
+        </div>
+        <div class="champ-ligne">
+          <label class="ui-field"><span class="ui-label">Seuil</span><input type="range" min="60" max="220" value="140" aria-label="Seuil"/></label>
+          <label class="ui-field"><span class="ui-label">Retirer les taches de moins de</span><input type="range" min="0" max="2000" value="350" aria-label="Taille des taches"/></label>
+        </div>
+        <div class="rangee"><button class="ui-btn ui-btn--ghost" type="button">Gommer une zone</button><button class="ui-btn" type="button" style="margin-left:auto">Vectoriser</button></div>
+      </div>
+    </section>
+
+    <!-- ================= Repères ================= -->
+    <section class="ecran" data-ecran="reperes" data-onglet="reperes">
+      <div class="tete-ecran"><div><h1>Repères</h1><p class="ui-note">Utiliser ces motifs avec respect, savoir d’où ils viennent.</p></div></div>
+      <div class="reperes">
+        <div class="ui-card pile"><h2>Respecter les cultures</h2>
+          <ul><li>Chaque motif appartient à un peuple et à une aire : Motifs ne les mélange pas et signale une frise qui le fait.</li><li>Un sens ne s’affiche qu’avec sa source. Les sens qui circulent sur les sites de tatouage n’y figurent pas.</li><li>L’origine du motif est imprimée sur chaque gabarit.</li><li>La fiche d’inventaire du matatiki (2020) met en garde contre l’appropriation anonyme et l’amalgame « polynésien ».</li></ul></div>
+        <div class="ui-card"><h2 style="margin-bottom:8px">Statuts d’usage</h2>
+          <div class="statut"><span class="ui-badge ui-badge--warning">Patrimoine vivant</span><span>Marquises et Polynésie : citer l’origine.</span></div>
+          <div class="statut"><span class="ui-badge ui-badge--destructive">Accord coutumier</span><span>Vanuatu (loi de 2000, partie 7) et motifs kanak de clan : avertissement avant l’export.</span></div>
+          <div class="statut"><span class="ui-badge ui-badge--secondary">Kanak</span><span>Savoirs traditionnels : projet de loi du pays en Nouvelle-Calédonie (2026).</span></div>
+          <div class="statut"><span class="ui-badge ui-badge--outline">Personnel</span><span>Vos relevés : pensez à noter leur source.</span></div></div>
+        <div class="ui-card pile"><h2>Sources</h2><ul><li>Handy, W. C. 1922. <em>Tattooing in the Marquesas</em>. Domaine public.</li><li>Von den Steinen, K. 1925-1928. <em>Die Marquesaner und ihre Kunst</em>. Domaine public.</li><li>Cités, non reproduits : Ottino-Garanger 1998 et 2008, Huukena 2011-2016.</li></ul></div>
+        <div class="ui-card pile"><h2>Organisations</h2><ul><li>Marquises : fédération culturelle Motu Haka, association Patutiki, fédération des artisans, Académie marquisienne.</li><li>Nouvelle-Calédonie : ADCK-Centre culturel Tjibaou, musée de Nouvelle-Calédonie, Sénat coutumier.</li><li>Vanuatu : Vanuatu Kaljoral Senta.</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ================= Réglages ================= -->
+    <section class="ecran" data-ecran="reglages" data-onglet="">
+      <div class="tete-ecran"><div><h1>Réglages</h1></div></div>
+      <div class="reperes">
+        <div class="ui-card pile"><h2>Calibrer l’écran</h2><p class="ui-note">Posez une carte bancaire sur le cadre et ajustez-le à ses bords.</p><div class="carte-calibrage">85,60 × 53,98 mm</div><input type="range" min="200" max="400" value="324" aria-label="Taille du cadre"/></div>
+        <div class="ui-card pile"><h2>Sauvegarde</h2><p class="ui-note">Mes motifs, frises et carnet, photos comprises, dans un seul fichier.</p><div class="rangee"><button class="ui-btn" type="button">Sauvegarder</button><button class="ui-btn ui-btn--outline" type="button">Restaurer</button></div>
+          <label class="ui-field"><span class="ui-label">Unité</span><select class="ui-select"><option>Millimètres</option><option>Centimètres</option></select></label></div>
+      </div>
+    </section>
+    <p class="pied-app">Vos données restent sur cet appareil.</p>
+  </main>
+</div>
+
+<nav class="onglets-bas" aria-label="Navigation principale">
+  <a href="#catalogue" data-nav="catalogue"><svg class="icone" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>Catalogue</a>
+  <a href="#atelier" data-nav="atelier"><svg class="icone" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg>Atelier</a>
+  <a href="#carnet" data-nav="carnet"><svg class="icone" viewBox="0 0 24 24"><path d="M2 6h4M2 10h4M2 14h4M2 18h4"/><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M16 2v20"/></svg>Carnet</a>
+  <a href="#mes-motifs" data-nav="mes-motifs"><svg class="icone" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>Mes motifs</a>
+  <a href="#reperes" data-nav="reperes"><svg class="icone" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Repères</a>
+</nav>
+
+<script>
+const MOTIFS = [{"id": "honu", "nom": "honu", "trad": "tortue", "ile": "Ua Pou", "fig": "A, e", "w": 338, "h": 157, "d": "M5.5 4L8 5L9.5 8L23.5 7L24.5 8L71.5 8L72.5 7L104.5 7L107 8L108 37.5L106 45.5L102 53Q99.33333333333333 51.875 100 54.5L92 60.5Q91.1 63.87499999999999 96.5 62L117.5 72L129.5 83L131.5 83L135 79.5L144 62.5L147 59.5L147 57.5L157 41.5L157 38.5L152 26.5L151 10.5L153.5 7L156 24.5Q157.47727272727272 33.022727272727266 163.5 37Q167.83333333333334 40.666666666666664 177.5 39L184 33.5Q188.63636363636363 26.636363636363637 187 13.5L186 11.5L188.5 10L190 11.5L190 28.5L186 38.5L198 54.5L206 70.5L208 79L211.5 78Q218.34928229665073 69.84928229665073 228.5 65Q236.50801282051282 60.23717948717949 247 59L240 49.5L235 37.5L232 26.5L231 13.5L233 8L246.5 7L247.5 8L285.5 8L286.5 7L316.5 7L317.5 6L325.5 6Q328.99999999999994 6.999999999999999 328 12.5L328 14.5L328 32.5Q325.75 33.75 327 38.5L326 41.5L315.5 53Q309.5144230769231 57.51442307692307 300.5 59L292.5 59L285.5 61L253.5 61L248.5 62Q246.16666666666666 64.66666666666667 240.5 64L225 72Q226.125 74.66666666666666 223.5 74L216 80.5L215 85.5L226.5 93L243.5 99L259.5 99L260.5 98L281.5 98L282.5 99L293.5 99L294.5 100L305.5 101L314.5 105L324 114.5L332 131.5L332 139.5L334 151Q330.68750000000006 153.12500000000003 322.5 152Q321.25 149.75 316.5 151L315.5 152L232 152L231 149.5L231 131.5L234 120.5L241.5 108L246 104.5L242.5 102L222.5 95L215.5 90L212.5 90L191 124.5L191 127.5L195 139.5L195 149.5L194 152L190 150.5Q192.86764705882354 132.63235294117646 182.5 128Q177.49999999999994 123.99999999999997 166.5 126L162 129.5L160.5 132Q158.25 131.25 159 133.5L156 139.5L156 151.5L154.5 153Q149.99999999999997 150.99999999999997 152 142.5L156 128.5Q140.52919911012236 113.97080088987765 132.5 92L128.5 93L122.5 98L108.5 105L98 108L98 110.5L106 121.5L108 129.5L108 147.5L105.5 151L65.5 152L64.5 151L53.5 151Q52 153.5 46.5 152L45.5 151L34.5 151L33.5 152L15.5 153L11.5 152L8 148.5Q5.75 143.75 7 135.5Q10.683333333333334 119.18333333333334 20.5 109L30.5 103L37.5 101Q43 102.5 44.5 100L65.5 100L66.5 101L80.5 102L90.5 105L102.5 102L119.5 94L127 88.5L128 85.5L117.5 76L99.5 67L81.5 66L70.5 63L47.5 63L42.5 62L29.5 58L25.5 58L18 50.5L11 34.5L9 27.5L9 21.5L5 13.5L4 5.5L5.5 4Z M85.5 10Q96.62499999999999 8.916666666666666 103 11L105 23.5L105 34.5L101 47.5L97.5 52Q90.59440559440557 57.09440559440558 80.5 59L60.5 59L55.5 60L33.5 56Q24.89285714285713 53.60714285714284 21 46.5L14 31.5L14 26.5L12 22.5L11 13.5L15.5 11L41.5 11L43 12.5L44 18.5L43 21.5L46 30.5L49.5 34Q54.57142857142858 37.42857142857143 64.5 36L70 31.5L73 25.5L73 12.5L74.5 11L84.5 11L85.5 10Z M241.5 10L246.5 11L264.5 11L268 12L269 28.5L273.5 34Q276.66666666666663 36.333333333333336 283.5 35L291 30.5L294 23.5L294 11.5L295.5 10L324 10L324 35.5L322 40.5L312.5 50L294.5 56L259.5 57L250.5 54L246 49.5L240 38.5L237 29.5L235 22.5L235 11L241.5 10Z M49.5 11L67.5 11L69 12.5L70 20.5L67 31Q64.3125 32.875 57.5 32L50 27.5Q45.949999999999996 23.049999999999997 47 13.5L49.5 11Z M273.5 11L288.5 11L289 12.5Q291.8333333333333 15.166666666666666 291 21.5L290 26.5L286.5 30Q276.06818181818176 31.431818181818173 273 25.5Q269.66666666666674 21.83333333333334 271 13.5L273.5 11Z M178.5 42L181.5 42L186 46.5L195 59.5L208 88.5L195 111.5L186.5 122L170.5 120L158.5 125L144 106.5L138 94.5Q138.6 89.9 136 88.5L136 83.5L140 78.5L153 52.5L160.5 43L175.5 44L178.5 42Z M270.5 102L286.5 102L287.5 103L303.5 104L315.5 109L319 112.5L328 131.5L329 146.5L327.5 148L298.5 148L297 146.5L296 134.5L290.5 127L282.5 125Q273.25 126.75 269 133.5Q265.875 139.09722222222223 267 148Q262.50000000000006 149.66666666666669 254.5 149L253.5 148L237 148Q233.88888888888886 142.38888888888889 235 131.5L237 121.5Q239.5833333333333 114.08333333333331 245.5 110L258.5 104L269.5 103L270.5 102Z M46.5 104L77.5 105L87.5 109L97 115Q105.5 124.75 104 145.5L102.5 147L72 147L70 132.5L64.5 126L55.5 125Q48.55 126.54999999999998 45 131.5Q41.857142857142854 135.85714285714286 43 144.5L40.5 148L13.5 148L11 145.5Q10.150000000000002 122.65 22.5 113L36.5 106L46.5 104Z M52.5 130Q62.931818181818166 128.56818181818178 66 134.5L67 136.5L67 147L49.5 147L48.5 148L46 147L47 135.5L50.5 131L52.5 130Z M280.5 130Q288.60714285714283 129.89285714285714 291 135.5L293 145.5L292 148L272.5 148L271 146.5Q269.25 135.75 274.5 132L280.5 130Z"}, {"id": "pakiei", "nom": "pakiei", "trad": "crabe", "ile": "Ua Pou", "fig": "B, f", "w": 114, "h": 174, "d": "M16.5 4L18.5 5L43.5 5L47.5 6L50 8.5L52 11.5Q50.5 17 53 18.5L53 41.5L54 42.5L55 71.5L53 72.5L52 65.5L52 63.5L51 20.5L50 15.5L46.5 12L34.5 12L27.5 10L20.5 10Q19.1 12.6 14.5 12L10 15.5L9 18.5L9 45.5L8 46.5L9 50Q11.6875 51.875 18.5 51L23 50L24 47.5L24 35Q26.666666666666668 33.875 26 36.5L27 38.5L26 41.5L27 42.5L27 50.5L24.5 54L11.5 56L6 52.5L5 50.5L4 22.5L8 10.5L12.5 6L16.5 4Z M98.5 6L104.5 7L108 9.5L109 11.5L109 47.5L110 48.5L110 56.5L105.5 62L102.5 63L87.5 63Q85.75 60.24999999999999 79.5 62Q78 64.5 72.5 63L65 68.5L56 82.5L55 89.5L64.5 102Q67.41666666666667 106.58333333333333 74.5 107L75.5 106L89.5 105Q91.25 107.75 97.5 106L103 110.5L106 118.5L107 142.5L106 147.5L107 149.5Q104.5 151 106 156.5L101.5 163L89.5 165L85.5 164L83.5 164L76 162L74 157.5L73 140.5L75 135.5L78.5 132L83.5 131L85 135Q78.94444444444444 135.30555555555557 76 139.5L75 146.5L77 154.5L79.5 157L85.5 159L100 159L103 147.5L103 118.5L98.5 112L87.5 110L86.5 111L77.5 111Q74.57142857142857 113.57142857142858 68.5 113L64 116.5L60 128.5L60 137.5L58 143.5L57 160.5L53.5 165Q48.374999999999986 167.37499999999997 39.5 166L34 162.5L33 154.5L34 150.5L33 149.5L33 136.5L30.5 134L18.5 134L16.5 133L12.5 134L9 137.5L10 165L13.5 166L19 164L19 161.5L14 156.5L14 154Q16.0625 152.375 21.5 153L23 154.5L24 169L9.5 170L6 165.5Q7.666666666666668 157.33333333333331 5 153.5Q7.25 152.25 6 147.5L5 146.5L5 136.5L8.5 131L10.5 130L21.5 130L22.5 131L34.5 131L36 132.5Q38.374999999999986 137.62499999999997 37 146.5L38 147.5L38 159.5L39 162Q46.71111111111111 162.90000000000003 51 161L53 155.5L53 145.5L54 144.5L56 123.5L60 113.5L65 108.5L64 106L62 106L62 104Q59.333333333333336 105.12499999999999 60 102.5L54 93L25.5 88L21 85.5Q20.25 83.25 22.5 84L23.5 83L50.5 82L52 80.5L61 67L76.5 58L92.5 57L93.5 56L104.5 56L106 54.5L107 44.5L103.5 41Q88.77272727272728 43.22727272727273 82 37.5Q78.625 31.375 80 20.5Q82.5 19 81 13.5L83 9L88.5 7L97.5 7L98.5 6Z M87.5 11L95.5 12L98.5 11L105 12L106 14.5L106 37L88.5 36L84 32.5L84 18.5L85 12L87.5 11Z"}, {"id": "kakaa", "nom": "kaka’a", "trad": "lézard", "ile": "Ua Pou", "fig": "B, c", "w": 285, "h": 145, "d": "M104 4Q109.60000000000001 1.8125 108 7.5L110 10.5L110 22.5L105.5 27L104.5 26L95.5 25Q93.56250000000001 21.437500000000004 87.5 22L53 35.5L58 44.5L64 50.5L78.5 71L85.5 72Q102.15290322580643 60.65290322580644 129.5 60L150.5 68L156.5 69L160.5 72L170.5 72L185 61L205 35.5L205 29.5L203.5 28L182.5 27L181.5 28L158.5 28L149.5 36L145 37L144 31.5Q146.75 29.749999999999996 145 23.5L144 22.5L144 13Q148.6666666666667 12.250000000000004 150 16.5Q149.25 18.75 151.5 18L158.5 24L190.5 25L193.5 24L194.5 25L204.5 25L209 29.5L210 31.5Q202.9396551724138 51.439655172413794 187.5 63L180 69.5L180.5 71L216.5 71L242.5 46Q246.83333333333331 40.83333333333333 257.5 42L269.5 45L278 51.5L279 59.5L270.5 65L263.5 65L253 61Q251.68750000000009 57.666666666666686 256.5 59Q261 63.5 271.5 62L276 58.5Q277.25000000000006 51.25000000000002 272.5 50Q264.8571428571429 44.14285714285714 249.5 46L241 52.5L239.5 55L221 71.5L220 75.5L227 80L242.5 99L247.5 103L256.5 103Q261.5 100 270.5 101L276 96.5L277 89.5L272.5 83Q268.85714285714283 80.14285714285712 261.5 81L257 83L258.5 80L266.5 78Q273.25 79.25 277 83.5Q280.74545454545455 87.75454545454545 281 95.5L275.5 102L257.5 106L246.5 106L242 102.5L222.5 80L214.5 74L178.5 74L176 77.5L182 86.5L204 108.5L204 110L207 111.5L211 118.5L211 122.5Q203.8863636363637 128.38636363636365 188.5 126L187.5 125L174.5 125Q173.24999999999997 127.25 168.5 126L167.5 125L159.5 125L154 129.5L150.5 134L145 135Q143.375 132.93750000000003 144 127.5Q146.5 126 145 120.5L144 118.5L145 115L148.5 115L156.5 122L167.5 123L168.5 122L182.5 122L183.5 123L203.5 123L208 120.5L208 117.5L204 111.5L191.5 99L185 93.5L174 80.5L172 76Q168.375 73.75 159.5 75L149.5 78L144.5 81L140.5 81L121.5 86L105.5 82L95.5 77L91.5 77L89.5 77L81.5 75L74.5 77L56 95.5L49 103.5L48 109L70.5 120L79.5 126L86.5 127L90.5 124L99.5 121L106 121L106 134.5L107 141L104.5 141L74.5 126L71.5 123L64.5 121L43 108.5L43 105.5L62.5 84Q64.75 84.75 64 82.5L69 78.5L68.5 76L59.5 76L49.5 78L40.5 78L33.5 80L24.5 80L17.5 82L9.5 82L6.5 84Q3.4642857142857157 82.0357142857143 4 76.5L5 75.5L5 67.5L4 65L19.5 65L26.5 67L35.5 67L49.5 70L67.5 71L71 72L71 68.5L51 42.5L47 33L60.5 30L75.5 23L78.5 23L104 5.5L104 4Z"}, {"id": "poii", "nom": "po’i’i", "trad": "coquillage enroulé", "ile": "Ua Pou", "fig": "B, a", "w": 764, "h": 352, "d": "M338.5 4L343 5L341.5 8L337.5 8L319.5 15L299.5 25L283 36.5Q283.75 38.75 281.5 38L275 43L273.5 46L264 53.5L258.5 60Q256.25 59.25 257 61.5L239 83.5Q236.0428571428572 92.54285714285716 230 98.5L215 129.5L209 153.5L209 161.5L208 162.5L208 190.5L209 191.5L209 201.5L211 207.5L211 213.5L215 225.5L215 229.5L227 258.5L240 281.5L247 290.5Q262.6944444444445 311.80555555555566 282.5 329L310 347.5L271.5 348L206.5 324L157.5 300L127.5 284Q111.57905405405404 271.42094594594596 92.5 262L56 235Q57.125 232.33333333333334 54.5 233L42.5 224L13.5 197L6 192Q6.750000000000001 188.85416666666669 4 189.5L4 184.5L19 165L27 158.5L28.5 156L31 154.5L35.5 149L40 145.5L41.5 143L90.5 102L129.5 77L168.5 56L255.5 22L276.5 18L293.5 12L305.5 11L319.5 7L332.5 6L338.5 4Z M168.5 127L178.5 127L179 128.5L181 138.5L181 147.5L182 148.5L182 180L178.5 179L119.5 179L115.5 180L112 177.5Q110.5 168 113 162.5L112 161.5L112 151.5L113 150.5L113 142.5L115.5 140L126.5 136L144.5 134L156.5 129L162.5 129L168.5 127Z M100.5 147Q105.31250000000001 145.33333333333331 104 149.5L105 150.5L105 162.5L104 163.5L104 178.5L102.5 180L52 182L52 179.5L63.5 168L85.5 154L100.5 147Z M178.5 185L182 185.5L182 204.5L181 205.5L180 227.5L179 228.5Q180 237.50000000000003 178 242L175.5 243L163.5 243L162.5 242L152.5 242L132.5 236L127.5 236L115.5 232L111 228.5L112 187L114.5 186L149.5 186L151.5 187L152.5 186L177.5 186L178.5 185Z M76.5 186L101.5 186L104 187L104 216.5L103 217.5L103 226Q72.28275666477596 215.4794384571753 52 193.5L48 187.5L75.5 187L76.5 186Z M434.5 7L440.5 7L454.5 10L457 12.5L456 15L494.5 37L520 57.5L539 79.5L543 87Q545.6666666666666 85.875 545 88.5L556 102.5L571 130.5L573 140.5L579 154.5L579 158.5L584 174.5L584 180.5L586 187.5L586 209.5L580 230.5L564 261.5L548 284.5L531.5 302L529 303.5L520.5 313L504.5 326L471.5 347Q468.33333333333337 349.33333333333337 461.5 348L462.5 346L468.5 344L479.5 337L506 311.5L525 289.5Q529.3795454545455 278.37954545454545 537 270.5L549 247.5L555 228.5L558 209.5L560 204.5L561 178.5L559 169.5L559 161.5L555 143.5Q551 138.5 551 129.5L543 110.5L527 82.5L507 58L498 52L496.5 49L469.5 30L433 9.5L434.5 7Z M458.5 12L463.5 12Q474.1166666666666 17.883333333333333 489.5 19L510.5 27L546.5 43L553.5 48L565.5 53L594.5 70L613.5 79L684.5 123L747 171L759 185.5L760 192.5L744 205L741.5 209L692.5 247Q678.1863636363637 253.6863636363636 667.5 264L652.5 271L637.5 281L539.5 330L527.5 334L497.5 348L488.5 348L488.5 347Q505.4 337.40000000000003 517 322.5L556.5 282L564 277Q562.875 274.33333333333337 565.5 275L578.5 263L606.5 245L610.5 241L660.5 214L695.5 200L724.5 194L749 192Q750.125 189.33333333333334 747.5 190L743.5 188L721.5 183L718.5 181L711.5 180L681.5 169L677.5 169L651.5 158L619.5 139L576 106L573.5 102L553 82.5Q540.5084033613447 63.99159663865547 524.5 49L496.5 24L483.5 19L467.5 16Q464.54285714285726 12.95714285714286 458.5 13L458.5 12Z M350.5 47L360.5 47L363 49.5L364 51.5L364 77.5L365 78.5L365 103.5L366 105.5L365 110.5L366 115.5L364.5 117L353.5 117L338.5 121L329.5 125L312 137.5L308 143.5L309.5 145L337.5 145Q339.25 147.75000000000003 345.5 146L346.5 145L363.5 145L366.5 146L367.5 145L392.5 145L393.5 144L459.5 144L461 142.5L458.5 139L436.5 125L413.5 119L403.5 118L398 114.5L398 75.5L397 71.5L398 70.5L398 48L400.5 47L437.5 55L465.5 66Q490.05357142857144 78.44642857142857 508 97.5Q518.9265734265734 110.57342657342657 527 126.5L539 159.5L541 173.5L544 176.5Q539.75 177.75 541 184.5L542 187.5L541 188.5L541 203.5L540 204.5L538 221.5L529 245.5L511 273.5L486 301.5L481 309L479.5 309Q467.6630434782608 322.6630434782608 452.5 333L433.5 339L428.5 342L416.5 343L408.5 341L405 338.5L403 322.5L399 316Q392.6875 312.25 379.5 314L374.5 315L372 317.5L369 329.5L370 331.5Q367.75 332.75 369 337.5L364.5 344L359.5 344L355.5 342L347.5 341L322.5 329L296.5 312L281 297.5L260 270.5L240 231.5L232 205.5L231 175.5L232 174.5L232 164.5Q234.7142857142857 161.2142857142857 234 154.5L240 134.5L255 106.5L270.5 87L286 74.5Q285.25 72.25 287.5 73L310.5 58L326.5 52L336.5 51L350.5 47Z M349.5 49Q357.45833333333337 47.541666666666664 360 51.5L361 53.5L361 73.5L362 74.5L362 94.5L335.5 106L314 123.5L303 139.5L295 156.5L295 163.5L292 173.5L292 200.5L294 211.5L301 232.5Q308.37157809983887 250.12842190016096 321.5 262Q335.1120129870129 273.38798701298697 354 279.5L343 288.5L340 294.5L340 298.5L338 301.5L337 309.5L335 313.5L335 327.5L337 330.5L333.5 332L310 316.5L308.5 314L297 303.5L292 294.5L284 285.5L266 258.5L259 241.5L259 237.5L257 234.5L251 210.5L251 200.5L250 199.5L250 161.5L256 138.5L263 122.5L271 106.5L290.5 80L316.5 61L336.5 52L349.5 49Z M404.5 51L432.5 57L469.5 78L484 89.5L485.5 92L489 94.5L496 103.5L511 130.5L519 153.5L521 171.5L523 178.5L522 182.5L523 183.5L523 207.5L519 227.5L517 230.5L515 239.5L509 250.5L501 270.5L488 290.5L461.5 320L452.5 328Q445.34722222222223 329.34722222222223 441.5 334L438 334L441 322.5L441 304.5Q437.63500000000005 289.36500000000007 426.5 282L420 280L421.5 276Q448.3145320197044 270.8145320197044 464 254.5L475 235.5L480 219.5L480 213.5L482 209.5L483 197.5Q480.5 196 482 190.5L483 188.5L483 186.5L482 184.5L482 172.5L476 151.5L465 137.5L463 132.5L450.5 120Q438.1807692307692 109.31923076923077 422.5 102L401 96L400 54.5L401 52L404.5 51Z M405.5 146L415.5 147L417.5 146L421 148.5L422 159.5Q419.25 161.25 421 167.5L414.5 176L405 171Q399.14285714285717 164.08928571428572 401 148.5L405.5 146Z M428.5 146L438.5 147L441.5 146L445 147L445 168.5L442 174Q439 173 440 176L436.5 176L428 168.5L426 163.5L425 150.5L426 147L428.5 146Z M328.5 147L330.5 148L346.5 148L348 149.5L349 158.5L348 159.5L348 167.5L359 179.5L361 186L365 186L365 181L366.5 181L372 176.5Q374.8333333333333 173.53333333333336 374 168L378 169.5L386 179.5L386 186Q389.8333333333333 186.75 391 183.5L392 179.5L399.5 171Q403.49999999999994 170.50000000000003 404 173.5L409 179.5Q407.75 184.75 410.5 186Q413.8333333333333 187.125 413 184.5Q416.25 175.75 423.5 171L430 174.5L435 180.5L437.5 188L439 186.5L440 179.5L443.5 176L448.5 172L450.5 172L460 180.5L461 185L467 180.5L474.5 164Q476.75 163.25 476 165.5L480 179.5L479 181.5Q481.25000000000006 182.74999999999997 480 187.5L478.5 189L447.5 189Q446 191.5 440.5 190Q439.24999999999994 187.75 434.5 189L433.5 190L350.5 190L349.5 189L315.5 189L312.5 188L311.5 189L295 189L295 170.5L298.5 162L300 164.5L301 172.5L313.5 187Q315.75 187.75 315 185.5L314 183.5L315 181L319 178.5Q319.0833333333333 172.08333333333331 323.5 170L327.5 176L335 180.5L337.5 187L345 177.5L348 169.5L345 171.5L342.5 177L340.5 178L329 173L326 166.5L326 148L328.5 147Z M382.5 147L395.5 147L397 148.5L399 169.5L397 173L390.5 177L379 166.5L377 158.5L377 149.5L382.5 147Z M451 147L465.5 147L469 149.5L470 152.5L470 168.5L465.5 176L460.5 176L451 167.5L451 147Z M306.5 148L321.5 148L322 150.5L323 154.5L322 155.5L322 165.5L320 172.5L314.5 179Q307.6250000000001 177.37500000000003 305 171.5L303 168.5L302 154.5L304 149L306.5 148Z M353.5 148L370.5 148L372 149.5L372 166.5L365.5 177L362.5 177L357 173L352 163.5L352 152.5L351 151.5L353.5 148Z M367.5 193L394.5 193L395.5 194L408.5 194L410 195.5Q410.75 197.75 408.5 197L397.5 202L387.5 210L385.5 210L381.5 205L369.5 198L358.5 197L357.5 196L340.5 196L329.5 200L319 209.5Q313.7348484848485 215.7348484848485 313 226.5L316 237.5L322.5 246L331.5 251L341.5 254Q346.24999999999994 252.74999999999997 347.5 255L365.5 255Q378.5649122807017 251.06491228070178 386.5 242L389 246Q398.06597222222223 253.15277777777777 411.5 257L426.5 258L427.5 257L438.5 256L449.5 251L461 240.5L464 233.5L465 223.5L464 218.5Q459.3472222222222 214.65277777777777 458 207.5L454.5 204L444.5 198L434 195.5L436.5 194L477.5 194L480 196.5L480 207.5L478 218.5L472 235.5Q465.8152173913043 248.31521739130434 455.5 257L428.5 271L407.5 276L403.5 274L389.5 273L388.5 274L378.5 274L371.5 276L363.5 276L348.5 271L342.5 267L339.5 267L331.5 261L325.5 260L316 251.5L306 235.5L301 219.5L298 214.5L295 201.5L295 195L307.5 195L308.5 194L310.5 195L311.5 194L366.5 194L367.5 193Z M418.5 198L434.5 198L443.5 200Q450.8898809523811 202.1101190476191 455 207.5L461 218.5L461 228.5L458 237.5L448.5 247L432.5 254L423.5 255L422.5 254L412.5 254L398.5 249L388 240.5Q384.57142857142856 235.42857142857144 386 225.5L389 216.5L394.5 209L408.5 200L418.5 198Z M352.5 200Q372.8560606060606 199.64393939393938 382 210.5Q384.8 212.20000000000002 384 217.5L382 221.5L382 237.5L375.5 245Q367.26190476190476 251.26190476190473 353.5 252L338.5 249L326.5 244L324 241.5Q318.4825174825174 235.01748251748248 318 223.5L322 212.5L327.5 207L337.5 202L344.5 202L352.5 200Z M397.5 276L414.5 280L427 287.5L428.5 290Q430.75 289.25 430 291.5Q436 296.5 438 305.5L439 319.5L437 327.5L432.5 334L423.5 338L417.5 338Q416 334.49999999999994 414.5 337Q409.25 338.25 408 335.5L407 324.5L402 313Q394.5416666666667 308.25 379.5 310L370 316.5L366 328.5L367 332.5L362.5 340L354.5 340L342 331.5L339 326.5L338 313.5L342 294.5L347.5 288Q355.4659090909092 282.4659090909091 366.5 280L380.5 277L396.5 277L397.5 276Z M350.5 216Q362.25 216.25 367 223.5Q367.9 231.39999999999995 362.5 233L360.5 234L347.5 234L342 232L340 228.5L340 224.5L342.5 220L350.5 216Z M423.5 216Q434.25 215.25 438 221.5Q441 223.5 440 229.5Q436.40384615384625 236.90384615384622 423.5 235L417 231.5L414 224.5L419.5 217L423.5 216Z"}, {"id": "vai-meama", "nom": "vai me’ama", "trad": "eau, lune", "ile": "Ua Pou", "fig": "B, e", "w": 629, "h": 209, "d": "M388.5 4L403.5 4L405.5 5L406.5 4L416.5 4L417.5 5L448.5 5L450.5 6Q451.75000000000006 3.749999999999999 456.5 5L460.5 6L461.5 5L471.5 5L475 7.5Q477.3333333333334 10.666666666666668 476 17.5L476 19.5L473 47.5L468 60.5L462.5 66L451.5 70L444.5 70L443.5 69L384.5 69L383.5 70L374.5 70L370.5 69Q369.25 71.24999999999999 364.5 70L363.5 69L350.5 69L348 72.5L349 73.5L349 96.5L348 97.5L348 114.5L349.5 116L394.5 116L395.5 115L432.5 115L433.5 116L446.5 116L447.5 115L459.5 114L469.5 110L473.5 110Q485.80555555555554 103.80555555555556 494 93.5L502 81.5L509 62.5L509 57.5L511 50.5L511 41.5L512 40.5L512 11.5L515.5 8L532.5 7L533.5 8L542.5 8L545 10.5L544 25.5L545 30.5L544 31.5L543 43.5L537 61.5L535 72.5L528 88.5L520.5 96Q505.79761904761915 109.79761904761907 482.5 115L474.5 115L466.5 117L451.5 117L450.5 118L417.5 118L415.5 117L410.5 118L406.5 117L405.5 118L357.5 118Q356 120.5 350.5 119L344 115.5L345 68.5L342 60.5L328 41L323.5 38L306 37L289 64.5L289 102.5L290 103.5L290 113.5L286.5 117L273.5 117L272.5 118L259.5 118L258.5 119L237.5 119L236.5 120L235.5 119L226.5 119L224.5 119L221.5 120L220.5 119L180.5 119Q178.74999999999997 116.24999999999999 172.5 118L163.5 120L162.5 119L147.5 118L137.5 115L123.5 107L106 92.5L101 85.5L94 70.5L87 37.5L86 13.5L88 7L110.5 7L115 8L116 10.5L116 46.5L117 47.5L118 61.5L126 85.5L137.5 99L158.5 111Q166.33333333333337 110.16666666666671 169.5 114L183.5 115L185.5 115L235.5 116L239.5 115Q241 117.5 246.5 116L247.5 115L259.5 115L260.5 114L282.5 114L285 111.5L285 81.5L284 79.5Q286.74999999999994 77.75000000000001 285 71.5L284 69L274.5 69L273.5 70L226.5 70L225.5 71L217.5 71L216.5 70L188.5 69L178.5 67Q168.5 63.5 163 55.5Q152.41666666666666 43.58333333333333 151 22.5L152 19L155 20.5L155 28.5L159 41.5Q164.40384615384616 52.09615384615385 173.5 59L186.5 62L215.5 62L238.5 58L249 49.5L252 38.5L252 16.5L249.5 12L226.5 12L225 13.5L226 27.5L223 35L215.5 39L197.5 40L190 35.5L187 29.5L187 14.5L185.5 13L154.5 13L154 14.5L153 14.5Q152.25 10.75 154.5 10L183.5 10L184.5 9L203.5 9L204.5 8L251.5 8Q256.71323529411774 18.286764705882355 256 34.5L255 35.5L254 46.5L248 57L237 63.5Q236.16666666666669 66.12499999999999 239.5 65L240.5 64L282.5 63L289 57.5L300 39.5L302 32.5L296 22.5L296 11.5L295 9.5L297.5 8L299 9.5L299 17.5L305.5 27Q310.78333333333325 31.21666666666666 320.5 31L329.5 28L333 24.5L334 22.5L334 11.5L333 5L336 6.5L337 16.5L334 28.5L329 33.5L329 35.5L349.5 65L352.5 64L393 64L384 52.5L377 40.5L374 27.5L373 15.5L375.5 12L378 34.5L381 42.5L390.5 55L398.5 60L413.5 63Q415 60.5 420.5 62L421.5 63L440.5 63L442.5 64L458.5 60L465 54.5L471 43.5L473 24.5L474 23.5L474 11.5L471.5 8L446.5 8L445 9.5L446 18.5Q444.375 29.375 436.5 34Q430.75 37.25 420.5 36L411 29.5L407 22.5L405 14.5L405 12.5L406 9.5L404.5 8L396.5 8L395.5 9L380.5 9L376 6.5L377.5 5L387.5 5L388.5 4Z M412.5 6L414.5 7L429.5 7L432.5 8L437.5 7L441 8Q442.9999999999999 10.999999999999998 442 18.5Q440.52272727272725 27.02272727272727 434.5 31Q430.4583333333334 33.95833333333334 423.5 34L416 31L411 19.5L410 8.5L412.5 6Z M193.5 12L195.5 13L219.5 13L221 14.5L222 23.5L221 27.5L216.5 32L208.5 34L198.5 34L191 29.5L189 15.5L190 13L193.5 12Z M585 6L588 6.5L588 16.5L587 17.5L586 31L600.5 32L603 28L612.5 24L620.5 24L624 26.5L625 28.5L624 31L612.5 30L607 34.5Q605 44 610.5 46L620 50.5L619 54L613.5 54L607 51L602 43.5L601 38L586.5 37L584 40.5L578 73.5L580.5 76L590.5 78Q594.6151515151515 69.11515151515152 608.5 70L616 75.5L614.5 79L602.5 78L598 80L595 84.5L594 92.5L598.5 99L603 102.5Q604.8 108.1875 598.5 106L592 101.5L588 90.5L588 85.5L586.5 84L575.5 82L569 97.5L555 116.5L561.5 124Q562.9 126.6 567.5 126Q572.5 119 585.5 120Q589.7500000000001 120.75 589 126.5Q587.25 130.75 585.5 128Q583.1666666666666 125.33333333333333 577.5 126L570 130.5L569 135L565 137.5L565 145.5L570 152.5Q569.25 154.75 565.5 154L561 150.5L559 138.5L561 130.5Q557.3928571428571 124.10714285714286 549.5 122L532.5 136L521 142.5L527.5 153L538.5 151Q546.6249999999999 153.37499999999997 551 159.5Q551.6249999999999 164.62499999999997 548.5 166L546 166Q547.125 163.33333333333331 544.5 164Q542.1785714285713 158.82142857142856 534.5 159L529.5 160L522 164L520 167.5L520 171.5Q523.65 173.35 524 178.5L520.5 181Q514.5625 178.43749999999997 515 169.5L521 159.5L521 155.5L514.5 145L509.5 145L497.5 149L482.5 150L480 151L480 167.5L481 170Q492.6458333333333 170.08333333333331 497 178.5L499 185.5L496.5 189Q493.16666666666663 190.125 494 187.5L487.5 178L479.5 177L477.5 178Q476.75 175.25000000000003 472.5 176L469 178.5L469 182.5Q472.7499999999999 183.24999999999997 472 188.5L471 191L467.5 193L464.5 193Q459.90625 191.09375 461 183.5L468.5 173L474 170.5Q475.25 165.74999999999997 473 164.5L474 163.5L474 155.5L471.5 152L464.5 152L456.5 154Q455 151.5 449.5 153L445.5 154L440.5 153L438.5 154L435.5 153L432 155.5L433 173.5L434.5 175L442 180.5L445 190.5L441.5 196L438 193.5L437 183.5L434.5 181L427.5 179L420.5 179L416 181.5L415 187.5L416 192.5L412.5 197L410 196L408 192.5L408 185.5L414.5 177L425 172.5L425 157.5L422.5 154L391.5 154L390 155.5L389 161.5L390 162.5L390 174.5L391.5 176L401 180.5Q404.0428571428572 183.4571428571429 404 189.5L400.5 195L397 193.5L397 191.5L392.5 187Q387.0714285714285 183.4285714285714 376.5 185L373 187.5L372 198L369 196.5L368 188.5L375.5 178L383 174.5L383 157.5L382 155L375.5 154L365.5 154L364.5 155L355 155L354 160.5L354 162.5Q355.66666666666663 170.66666666666666 353 174.5L355.5 178L362 183.5L364 191.5L361.5 196L358 194.5L355.5 188L347.5 184L342 184Q339.74999999999994 187.62500000000003 341 196.5L338.5 199Q335.0625 195.43750000000003 336 187.5L341.5 180L349 176.5L349 156.5L346.5 156L344 155Q342.68750000000006 151.66666666666669 347.5 153Q349 150.5 354.5 152L356.5 153L357.5 152L393.5 152L398.5 151L402.5 152L403.5 151L453.5 151L462.5 149L484.5 148L489.5 146L500.5 145Q532.0411194496562 136.54111944965604 552 116.5L563 102.5L574 75.5L579 49.5L582 40.5Q580.7499999999999 30.25 584 24.5L584 8.5L585 6Z M48.5 10L50 13.5L48 24.5L49 25.5L50 43.5L58 70.5L76 101.5L92.5 120Q94.75 119.25 94 121.5Q112.75 139.75 142.5 147L155.5 148L156.5 149L178.5 150L179.5 151L200.5 151L201.5 152L264.5 152Q265.74999999999994 149.75 270.5 151L274.5 152L275.5 151L284.5 151L287 152L288 154.5L284 156.5L284 178.5L285.5 179L294 184.5L296 191.5L296 198.5Q294.6875 202.00000000000003 290 201L289 195.5L290 191.5L287.5 188L279.5 186L275 189.5L276 198.5L275 201L269 202L267 193.5L268 188.5L273 181L278 177.5L279 158.5L278 155L260.5 155L252 159.5L252 179.5L261 188.5L262 192.5L260 199.5L257.5 202Q253.75 202.75 253 200.5L254 190.5Q251.04999999999993 183.94999999999993 240.5 185L238 186L237 189.5L238 190.5L239 201.5L235.5 205L234.5 204Q231.16666666666666 205.12500000000003 232 202.5Q227.99999999999994 198.99999999999994 230 189.5L236.5 182L243 178.5L245 160.5L242.5 158L216.5 157L215 158.5Q216.75 171.25 213 178.5L221 183Q224.95454545454544 187.38636363636365 224 197.5L221.5 201L216.5 202L215 198.5L216 193.5L212.5 189L205.5 186L200 188.5L199 197.5L200 199.5L197.5 203Q193.5 203.5 193 200.5Q190.20000000000002 198.8 191 193.5L194 184.5L197.5 181L205 178L206 175.5Q204.70000000000002 165.2 207 158.5L206 156L171.5 154L169 158.5L168 175Q174.38125 174.37499999999997 178 177L183 184.5L184 194.5L182 199Q178.1875 200.00000000000003 177 197.5Q175.38986013986013 187.11013986013984 169.5 181L162.5 180L160 181L159 183.5Q160.24999999999997 192.37499999999997 158 196L152.5 197Q149.37500000000003 195.62500000000003 150 190.5Q151.49999999999997 181.5 157.5 177L162 174.5L164 154.5L162.5 153L148.5 152L137.5 149L131 149L129 157.5L126 162.5L126 165.5L134 170.5L139 178.5L139 186.5L136 192L131 193L132 184.5L131 180.5L124.5 172L115.5 171L110 174.5Q111.09374999999997 182.09375 106.5 184Q101.99999999999999 185 101 182.5L102 175.5L107.5 168L120 162.5L126 146.5L98.5 132L88 144.5L88 147.5Q94.72272727272727 151.27727272727276 94 162.5L87.5 173Q83.49999999999999 173.5 83 170.5L83 167.5L87 162.5L87 160.5L82.5 151Q79.83333333333333 148.16666666666666 73.5 149Q69.45 151.3 69 156Q66.9375 157.625 61.5 157L60 154.5L67.5 145L74.5 143L79.5 143L90 133.5L94 127.5L73.5 105L71.5 105L56 115.5L61 126.5L61 133.5Q59.17307692307693 141.6730769230769 53.5 146L48.5 147Q45.5 146.5 46 142.5L50.5 137L53 135.5L54 128.5L47.5 115L41.5 114L39 115L35.5 121Q28.749999999999996 122.75 27 119.5L27 117.5L31.5 113Q37.00000000000001 108.00000000000003 49.5 110L51.5 110L54.5 109L68 97.5L56 73.5L53.5 71L36 75L34 82.5L34 90.5L29.5 97L23.5 100L18.5 100Q16.000000000000007 99.00000000000001 17 94.5Q18.374999999999996 91.375 23.5 92L26 89.5L28 83.5L28 77.5L24.5 71L21.5 69L9 69L8 64.5L11.5 61L16.5 60Q25.01923076923077 61.98076923076924 29.5 68L34.5 69L37.5 67L48.5 65L51 62.5L48 52.5L46 42.5L46 34.5L45 32L30.5 32L28 34.5L24.5 41L17.5 46L8.5 47L4 43.5L5 41L12.5 40L19 36L21 23.5Q20.5 20.499999999999996 16.5 21L11.5 23L4 19.5L7.5 15L17.5 15L25 19L28.5 25L45.5 25Q46.625 24.874999999999996 46 19.5Q48.75 17.749999999999996 47 11.5L48.5 10Z"}];
+const PHOTO = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAVIAAACdCAYAAADmHPA6AAALD0lEQVR4nO2d7W7kKhBE42je/5V9FWlHN4pmxhhoqOo+R1rtj93E0B9FgzEc53meXwAA0M13/48CAABCCgAwASpSAIAIIT2OY/T3AgDUFdKniP78jaACAFzzaPg/AABpOBpm3Hc3Mz1aHvrql7ZWq+67qxSq8gw2dO+DY7wq2/wQyKuZMXu82keq3smqKCfGO56x5Nh2FcjHfbTGLW/tAQAGYY00gN7qK1vlodYfx+q4dz1PzfY97PBTr90eLh391MGZ7Xj3nBV9/fuMDMmgwm9buq7Z3mnzipyY9azjxe93889tId3VwZ/nrjD4q+e4ORVgJr/jn9yYsEaqJihq7YH37K6uHWNlt81W2fQU9c2ddn07dawa+AHAYyB7W5GSxAAAX/m2PyHuADk5zWfBVkIKXrgnB8AUIa26HQcBAIC0FWkVIQcAL6yEFLxhIISyQqo8zY1KTNWEV20XxKCce2BckRJYADkH9sO8SPiu1mE3GDzgCbmni1VF+gqCCyBX/p2GSxr2QgpeMPB54yhyskKqlgyR7SFwcqAWs5n6cQi2aTV2FWm0sBEUc2EgqmG/Y0BMXe6ZGhZSh84hgD7gq5wcHWKaJRbsKtJPwv7jlFkj46fngDf4Nc5+x78cbMnDTPmW8s6mGXfzODsVclY9SlelvLuxIrPdp1Skux3X0547I2Mlp68m6+Vsq1DLvQhO8z4+so+KPUm7u18wj0zTRzVa8++KDD6xXCONvvwO1kBV6m+70eWzUzjf7rQtxRrps8MjwaXs0MzVS+TMhmpUL//OpHn2GEkGhel967WxrT+nhkrlEUlEHGWz26xpdCSncB5Fk6IifUVlpzqKwUwxffWMjPGgVsi4MzJQDa+Rqo+S4MOM3RPEI+zgtpAyAu4jg+1nblsb/Rk3MvhfldHYSTu1B39mHxycUYiy9ms3d206ZftT9kpgF9gV/sLHDZp0CSkjIDjCwARRcTFtQz5BCjvj5Lm5+2qTd4Y4pZCZx6wdHsc54JUq20x2kHUzeUu/Zu0B/vR73O1J7mnZkJdNIDc4zBI5h03skGMgGpras/AdQ8bk31Vhfzq71hlyT6uatz+0pALu09Dd/ckqpnCfKJ8PCykjYywZRFRZsJTbdgW5N8fXM3IsrCJ1DtCdZLfbroEhw4DUSvYYUhPRaULK1GkOGd/UK90QSZzW5AgW0SVrpIyO4IBrnDI49J2/MHtQnyak2TdBR0M1uobdVXEEiOm9A2wiYmBoQ361TdARrBoxK0/pK9i9ct4dAoe4TxfS6k6tmshuQprRB9Xy7hAQ0FAhrX5/S/WAdxDRrH64yjvXfo0sE67oc5iQ3um0u3NbyR7kbkKasSrNlHfH4LuVlf0LFVLlEWQVWYI6o4g+qSymS6e/R/xL510+Cz+0pOfgCMdkrC6gP7A7Q4fRvHPiFMih8Io00mkKBhzpi0r7Z+E8AFKV+nAKxtbD7Q760TVHhVFXMRCqk+XIPfc+nKa5sa0izR4Q7xA1d+lq1L0qdcyVU9ymaQ52/mtox2CpQhbfuFSlTm+zqyBbkbbgEPQtGLsg3aetqlUp6/DayFakVbZr/H7O7mQFvapUcRsTJKtIV7MqwVxckq0aVapKK26fc8a6Is16yo6jQDm00aEqRUA9QUg3ikhr0ihO/ZWmvyv7HOkDRNQXhHQjd/e5KgqqYnvcqlIO+PGHNVJRlA84ybBnVGGtFAHNAxWpKM9kfZdsu6rTSlP6qKoUAc0H99obJPPzT8+1CjCfEXsjojlham/IrgOJHXcTRNm7p+/KyzUwBhWpIVcXDWY+9zHr4Ic9vUFITblKvui9rZUYPUWssu2qwMumxC+lZr2QQghi7EYVmgcq0iRcvZCa/Sz4DCJaC4S0iKBGHZ5dhTs2RUTrgZAmJep2AKrRzyCiNUFIi1WnvCSJoWW3BINQXthHWoSePaBV941+gvNB4RVUpEW4W5kiojF2h5wgpIVoFVNeMAHcAyEtxpWYzvocMit3bIHd6sCG/IL8PdVo17f7AFmgIi0KAontYB4IaWEQU2wHc0BIAYLgpV0dENLCkOhjtO7Fxc75QUgBFoCY5gYhLcrdq6Bh3DZUp3lh+1MxEMb9Hz2oXqsN/fCtfRFGBZSkv7Zn740F2NYfpvYFaL25kruD4lh5LQysh4o0Ob1Hu3FoyT2btlaVXMecE9ZIk0LC+t2x9eT3vzHt94CKNBmt08SrBOXwknV2YdDzByFNwiwB/fQ7q1dH0YNLhA9hDUztjbn7kmJG5UQSz7Nnz7T/77/jDw0QUkNWCejf4/Yqs9IOv/21WlSj+nkmr6KZ2huxugJ998zsSaG4zFFtQDvNYsyuIq04Yu4QUOi3/+4qNQOH2QcMkhWpYqDsMJOKgFauStX7rpgrO9jtE4mK1CEYVoyQvXbYHURQr1JVW489Np9fsK0idRDPHka2F0U+K3tlFoFrn2fkllI/D4MCY0tFquzo0bZ9eikxa/BQCnLQo2e3hXJMnZ3nFKzcrre0InUYWVpxm0ZVrtCq9bXqxv6j81wJm4r0jui4OLfl3MnZzwC4ovLnpufF7C+yQg2vSKuNjk7rntUqtex93FmROdkjwg5hQlp5ZPwh0xpVFqHJ2rfquabwQcX0g51b76XJ7thqhyRn3YWRoQqtFIetdpgdr9+7TmKvQsa+th4G7YZjNfoKbjt4T5SYThNSRsbx+89BC3URzSL8GcQ0/M6mahXoiB2cxDRbVerWbkRUS0y/I52KgH7dtotTQmcRU7f2voJc2xsDIRUpTh2zUYbEdu+DcgzvPtIvC+fEveDDQopT+8lQtbsPCO5TZKe2ZmZISBHROBxEyF1MHUVU2Z6Vq9JuIUVE56GevFX64AY2j6FHTMPf2kN/UrhVH04vnxyrUYhhht+7hJRqdB2KIuSOq025PVQ3RoYrUkbxeWSwZVRV+vz0ePZ5sS62dxV/F4avKr97aAnVaDwZpp0z+jAiHneWShxsSzW6hl59GzqP1CEAQYeW8yBnVV5UcLCSW1N7ghOipvgzpu1ZiwHyTn871HfmAHQli21bxHSXgLra2bHNFXhkHhVXXKG8ipUXea24iM0xnqCfw/iz1pbck7jXfiatCcrifb5bLTOKs2ufjot2776Hfna8dgmpYudHAk6x2utxpjKt/Rnxw/NnM9nNjeOm7bMUNE1rpMqBOWuNTbmPWbhKlFmJ1HoYDD6fxxG4x1eBq7ZZfyI62/DKjnRo3wgR1YhzhePEMTEuVWL8buw8XIOzd3N1y9qNSh9hnGxLJM5XQB+J/XD5ZZPi27bor2YU+pjlCyeVPjn42yH3ZvryMPBJqw+sp/YjRv+0jqYycqoEU2RQrupjNltm8OVpeo5tCiGdPUqTYHXA13o5eCYZ4OyENIIszlRGZZqa4dzXbJziM8NhIVUJ/ndEtsfJiQC7mLllzRmrijRS3NwdqYz6gAztVCswzsZYtRJSgBkg5HPAjv+DkAKABKfxTMVWSJ2NXhlVv1WbsvaAjRIKKQDk5xAb4N61ByEFABlO0RnLFQgplKoonMGWuiCkAACDIKQfoAIAgFRCiqgBgKWQ9l5NCnPA3lAtJg6D/r1q4+2DnXccfPzpFsrog3sdHAuwg1VacGw8bL01/x/u4qLUlmhct4aAXszPutNqVf4d4nl+KaRc1QCQD3VhSvmyiUpoP/ignn0V2wSDU/voynTnnUu9/SLQ22ykWP2otgu0D5F++/NXl99F3OQJ9eB2VsjMkJACAIDRhnwAAFUQUgCAQRBSAICvMf4DKFj2drjRUpEAAAAASUVORK5CYII=';
+const NBSP = ' ';
+const fmt = (n, d = 1) => n.toLocaleString('fr-FR', { maximumFractionDigits: d });
+const svgMotif = (m, cls = 'trace') => `<svg viewBox="0 0 ${m.w} ${m.h}" aria-hidden="true"><path class="${cls}" fill-rule="evenodd" d="${m.d}"/></svg>`;
+
+// ---- Catalogue
+const grille = document.getElementById('grille');
+function dessinerGrille(q = '') {
+  const n = (s) => s.normalize('NFD').replace(/[̀-ͯʻ’']/g, '').toLowerCase();
+  const liste = MOTIFS.filter((m) => !q || n(m.nom + ' ' + m.trad + ' ' + m.ile).includes(n(q)));
+  grille.innerHTML = liste.map((m) => `<a class="carte-motif" href="#motif" data-id="${m.id}"><div class="vignette">${svgMotif(m)}</div><div class="texte"><span class="nom">${m.nom}</span><span class="trad">${m.trad}</span><span class="aire"><span class="pastille-aire" style="background:var(--aire-marquises)"></span>Marquises · ${m.ile}</span></div></a>`).join('');
+  document.getElementById('compteur').textContent = liste.length + ' motif' + (liste.length > 1 ? 's' : '');
+  document.getElementById('vide').hidden = liste.length > 0;
+}
+document.getElementById('recherche').addEventListener('input', (e) => dessinerGrille(e.target.value));
+document.querySelectorAll('.filtres .puce').forEach((b) => b.addEventListener('click', () => {
+  document.querySelectorAll('.filtres .puce').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  document.querySelectorAll('.carte-pacifique .zone').forEach((z) => z.classList.toggle('active', z.parentNode.dataset.zone === b.dataset.aire));
+}));
+document.querySelectorAll('.carte-pacifique [data-zone]').forEach((g) => g.addEventListener('click', () => document.querySelector(`.puce[data-aire="${g.dataset.zone}"]`).click()));
+
+// ---- Fiche
+let courant = MOTIFS.find((m) => m.id === 'pakiei');
+function dessinerFiche() {
+  document.getElementById('planche-fiche').innerHTML = svgMotif(courant);
+  document.getElementById('nom-fiche').textContent = courant.nom;
+  document.getElementById('trad-fiche').textContent = courant.trad;
+  document.getElementById('releve-fiche').textContent = 'Planche XX, ' + courant.fig;
+  document.getElementById('voisins').innerHTML = MOTIFS.filter((m) => m !== courant).map((m) => `<a href="#motif" data-id="${m.id}"><span class="v">${svgMotif(m)}</span>${m.nom}</a>`).join('');
+  document.getElementById('calque-motif').outerHTML = `<svg class="motif" id="calque-motif" viewBox="0 0 ${courant.w * 0.55} ${courant.h * 0.55}"><path fill="#111" fill-rule="evenodd" d="${courant.d}"/></svg>`;
+}
+document.addEventListener('click', (e) => { const a = e.target.closest('[data-id]'); if (a) { courant = MOTIFS.find((m) => m.id === a.dataset.id); dessinerFiche(); } });
+
+// ---- Atelier : frise
+const etat = { seq: ['honu', 'pakiei'], sym: 'translation', filets: 1, forme: 'cone' };
+function choix(id, cle) {
+  document.querySelectorAll(`#${id} [data-v]`).forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll(`#${id} [data-v]`).forEach((x) => x.setAttribute('aria-checked', String(x === b)));
+    etat[cle] = isNaN(+b.dataset.v) ? b.dataset.v : +b.dataset.v; dessinerAtelier();
+  }));
+}
+choix('symetrie', 'sym'); choix('filets', 'filets'); choix('forme', 'forme');
+['hauteur', 'espacement', 'repetitions', 'negatif', 'd1', 'd2'].forEach((id) => document.getElementById(id).addEventListener('input', dessinerAtelier));
+function composer(H, n, gap, sym, filets, neg) {
+  const ep = 1.2, ecart = 2, marge = filets ? filets * ep + (filets - 1) * ecart + 3 : 0;
+  const hi = H - 2 * marge;
+  let x = gap / 2, corps = '';
+  for (let i = 0; i < n; i++) {
+    const m = MOTIFS.find((k) => k.id === etat.seq[i % etat.seq.length]);
+    const s = hi / m.h, w = m.w * s, impair = i % 2 === 1;
+    let t = `translate(${x} ${marge}) scale(${s})`;
+    if (impair && sym === 'miroir') t = `translate(${x + w} ${marge}) scale(${-s} ${s})`;
+    if (impair && sym === 'retournement') t = `translate(${x} ${marge + hi}) scale(${s} ${-s})`;
+    if (impair && sym === 'demi-tour') t = `translate(${x + w} ${marge + hi}) scale(${-s} ${-s})`;
+    corps += `<path transform="${t}" fill-rule="evenodd" d="${m.d}" fill="${neg ? '#fff' : 'var(--encre)'}"/>`;
+    x += w + gap;
+  }
+  const L = x - gap / 2;
+  let bords = '';
+  for (let f = 0; f < filets; f++) { const y = f * (ep + ecart); bords += `<rect x="0" y="${y}" width="${L}" height="${ep}" fill="${neg ? '#fff' : 'var(--encre)'}"/><rect x="0" y="${H - y - ep}" width="${L}" height="${ep}" fill="${neg ? '#fff' : 'var(--encre)'}"/>`; }
+  const fond = neg ? `<rect width="${L}" height="${H}" fill="var(--encre)"/>` : '';
+  return { L, svg: `<svg viewBox="0 0 ${L} ${H}" role="img" aria-label="Frise">${fond}${corps}${bords}</svg>`, corps: fond + corps + bords };
+}
+function dessinerAtelier() {
+  const H = +document.getElementById('hauteur').value || 40, gap = +document.getElementById('espacement').value || 0, n = +document.getElementById('repetitions').value || 1, neg = document.getElementById('negatif').checked;
+  document.getElementById('sequence').innerHTML = etat.seq.map((id) => { const m = MOTIFS.find((k) => k.id === id); return `<span class="element"><span class="mini">${svgMotif(m)}</span>${m.nom}</span>`; }).join('');
+  document.getElementById('sequence-carnet').innerHTML = document.getElementById('sequence').innerHTML;
+  const f = composer(H, n, gap, etat.sym, etat.filets, neg);
+  document.getElementById('frise').innerHTML = f.svg;
+  document.getElementById('longueur-frise').textContent = `Longueur : ${fmt(f.L)}${NBSP}mm pour ${n} répétitions, hauteur ${H}${NBSP}mm. Marquises seulement : aucun mélange d’aires.`;
+  // Enroulement
+  const d1 = +document.getElementById('d1').value || 90, d2 = Math.max(+document.getElementById('d2').value || 130, d1 + 0.1);
+  const unite = f.L / n; // longueur moyenne d’une répétition
+  let html = '', dev = '';
+  if (etat.forme === 'cylindre') {
+    const C = Math.PI * d2, k = Math.max(1, Math.round(C / unite)), ajust = (C - (f.L - n * gap)) / n;
+    html = [[fmt(C) + NBSP + 'mm', 'Circonférence'], [k + ' répétitions', 'Tombent juste'], [fmt((C / k) - (unite - gap)) + NBSP + 'mm', 'Espacement ajusté']].map(([v, l]) => `<div class="mesure"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+    dev = `<svg viewBox="0 0 ${C} ${H}">${composer(H, k, Math.max(0, C / k - (unite - gap)), etat.sym, etat.filets, neg).corps}<line x1="0" y1="-4" x2="0" y2="${H + 4}" stroke="var(--primary)" stroke-dasharray="3 2"/></svg>`;
+  } else {
+    // cône tronqué : génératrice g (hauteur de bande mesurée sur la pièce), R2 = g·d2/(d2−d1)
+    const g = H, R2 = g * d2 / (d2 - d1), R1 = R2 - g, theta = Math.PI * d2 / R2, Cm = Math.PI * (d1 + d2) / 2, k = Math.max(1, Math.round(Cm / unite));
+    html = [[fmt(R1) + ' / ' + fmt(R2) + NBSP + 'mm', 'Rayons intérieur et extérieur'], [fmt(theta * 180 / Math.PI) + NBSP + '°', 'Angle du secteur'], [k + ' répétitions', 'Tombent juste à mi-hauteur']].map(([v, l]) => `<div class="mesure"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+    const pas = theta / k; let motifs = '';
+    for (let i = 0; i < k; i++) {
+      const m = MOTIFS.find((q) => q.id === etat.seq[i % etat.seq.length]);
+      const a = -theta / 2 + pas * (i + 0.5), rm = (R1 + R2) / 2, s = (g * 0.8) / m.h, w = m.w * s;
+      const sc = Math.min(1, (pas * rm * 0.85) / w);
+      motifs += `<g transform="rotate(${a * 180 / Math.PI}) translate(0 ${-rm}) scale(${s * sc} ${s}) translate(${-m.w / 2} ${-m.h / 2})"><path fill-rule="evenodd" d="${m.d}" fill="var(--encre)"/></g>`;
+    }
+    const p = (r, a) => [r * Math.sin(a), -r * Math.cos(a)];
+    const [ax, ay] = p(R2, -theta / 2), [bx, by] = p(R2, theta / 2), [cx, cy] = p(R1, theta / 2), [dx, dy] = p(R1, -theta / 2);
+    const grand = theta > Math.PI ? 1 : 0;
+    const secteur = `<path d="M${ax} ${ay} A${R2} ${R2} 0 ${grand} 1 ${bx} ${by} L${cx} ${cy} A${R1} ${R1} 0 ${grand} 0 ${dx} ${dy} Z" fill="none" stroke="var(--encre)" stroke-width="1"/>`;
+    const minX = Math.min(ax, dx, -R2 * (theta > Math.PI ? 1 : Math.sin(Math.min(theta / 2, Math.PI / 2)))), maxX = -minX;
+    const minY = -R2 - 4, maxY = Math.max(ay, dy, theta > Math.PI ? R2 : -R1 * Math.cos(Math.min(theta / 2, Math.PI)));
+    dev = `<svg viewBox="${minX - 6} ${minY} ${maxX - minX + 12} ${maxY - minY + 8}">${secteur}${motifs}<line x1="${ax}" y1="${ay}" x2="${dx}" y2="${dy}" stroke="var(--primary)" stroke-width="1.5" stroke-dasharray="4 3"/></svg>`;
+  }
+  document.getElementById('mesures').innerHTML = html;
+  document.getElementById('developpe').innerHTML = dev;
+}
+
+// ---- Gabarit : découpage en feuilles
+['g-hauteur', 'g-format', 'g-orient', 'g-recouv'].forEach((id) => document.getElementById(id).addEventListener('input', dessinerGabarit));
+function dessinerGabarit() {
+  const m = MOTIFS.find((k) => k.id === 'pakiei');
+  const H = +document.getElementById('g-hauteur').value || 420, W = H * m.w / m.h;
+  const f = { a4: [210, 297], a3: [297, 420], lettre: [216, 279] }[document.getElementById('g-format').value];
+  const [pw, ph] = document.getElementById('g-orient').value === 'l' ? [f[1], f[0]] : f;
+  const marge = 8, r = +document.getElementById('g-recouv').value || 0, uw = pw - 2 * marge - r, uh = ph - 2 * marge - r;
+  const nx = Math.max(1, Math.ceil((W - r) / uw)), ny = Math.max(1, Math.ceil((H - r) / uh));
+  let pages = '';
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+    const x = i * uw, y = j * uh;
+    pages += `<rect x="${x}" y="${y}" width="${uw + r}" height="${uh + r}" fill="none" stroke="var(--primary)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${x + 6}" y="${y + 16}" font-size="12" fill="var(--primary)" font-family="sans-serif">${j + 1}-${i + 1}</text>`;
+  }
+  const TW = nx * uw + r, TH = ny * uh + r;
+  document.getElementById('feuilles').innerHTML = `<svg viewBox="-4 -4 ${TW + 8} ${TH + 8}"><rect x="0" y="0" width="${TW}" height="${TH}" fill="#fff"/><g transform="translate(${(TW - W) / 2} ${(TH - H) / 2}) scale(${H / m.h})"><path fill-rule="evenodd" fill="#111" d="${m.d}"/></g>${pages}</svg>`;
+  const nom = { a4: 'A4', a3: 'A3', lettre: 'Lettre' }[document.getElementById('g-format').value];
+  document.getElementById('g-resume').textContent = `${nx * ny} feuille${nx * ny > 1 ? 's' : ''} ${nom} (${nx} × ${ny}) pour ${fmt(W, 0)} × ${fmt(H, 0)}${NBSP}mm, plus le plan d’assemblage`;
+}
+
+// ---- Mes motifs
+document.getElementById('photo-import').src = PHOTO;
+document.getElementById('vecteur-import').innerHTML = svgMotif(MOTIFS.find((m) => m.id === 'honu'));
+
+// ---- Navigation, thème, marque
+function naviguer() {
+  const id = (location.hash || '#catalogue').slice(1);
+  const ecran = document.querySelector('[data-ecran="' + id + '"]') || document.querySelector('[data-ecran="catalogue"]');
+  document.querySelectorAll('.ecran').forEach((e) => e.classList.toggle('actif', e === ecran));
+  document.querySelectorAll('[data-nav]').forEach((a) => a.toggleAttribute('aria-current', a.dataset.nav === ecran.dataset.onglet) || a.removeAttribute('aria-current'));
+  document.querySelectorAll('[data-nav]').forEach((a) => { if (a.dataset.nav === ecran.dataset.onglet) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  window.scrollTo(0, 0);
+}
+addEventListener('hashchange', naviguer);
+document.querySelectorAll('[data-choix-marque]').forEach((b) => b.addEventListener('click', () => {
+  document.documentElement.dataset.marque = b.dataset.choixMarque;
+  document.querySelectorAll('[data-choix-marque]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+}));
+const params = new URLSearchParams(location.search);
+if (params.get('marque')) document.querySelector(`[data-choix-marque="${params.get('marque')}"]`)?.click();
+document.getElementById('bouton-theme').addEventListener('click', () => {
+  const ordre = [undefined, 'light', 'dark'], i = ordre.indexOf(document.documentElement.dataset.theme);
+  const t = ordre[(i + 1) % 3];
+  if (t) { document.documentElement.dataset.theme = t; localStorage.setItem('skazy-outils:theme', JSON.stringify(t)); } else { delete document.documentElement.dataset.theme; localStorage.removeItem('skazy-outils:theme'); }
+});
+dessinerGrille(); dessinerFiche(); dessinerAtelier(); dessinerGabarit(); naviguer();
+</script>
+</body>
+</html>
