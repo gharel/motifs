@@ -20,7 +20,14 @@ Bibliothèque de motifs du Pacifique pour la sculpture sur bois : Marquises, Pol
 
 ## Corpus et sources
 
-Version actuelle : **52 motifs marquisiens** relevés dans Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922, domaine public). Les autres aires viendront avec des relevés tirés d’ouvrages du domaine public. Les ouvrages encore protégés sont cités, jamais reproduits.
+Version actuelle : **116 motifs**, tous relevés dans des ouvrages du domaine public.
+
+- **Marquises (52)** : Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922).
+- **Polynésie (6)** : Hjalmar Stolpe, *Entwickelungserscheinungen in der Ornamentik der Naturvölker* (1892) ; Robert T. Aitken, *Ethnology of Tubuai* (Bishop Museum, 1930).
+- **Nouvelle-Calédonie (54)** : les 47 pétroglyphes de Marius Archambault, *Note sur l’épigraphie des monuments lithiques de la Nouvelle-Calédonie* (1909) ; le tatouage « frégate » et les flèches faîtières de Kanala de Fritz Sarasin, *La Nouvelle-Calédonie et les îles Loyalty* (1917).
+- **Vanuatu (4)** : Robert Henry Codrington, *The Melanesians* (1891) ; A. Bernard Deacon, *Notes on some islands of the New Hebrides* (1929).
+
+Quand une source ne nomme pas un motif, la fiche le dit et porte un titre descriptif ; la lecture de l’auteur (« croix de Malte », « barque »…) reste la sienne, jamais un sens. Les ouvrages encore protégés sont cités, jamais reproduits.
 
 La chaîne de relevé est dans `outils/releves/` et se rejoue à l’identique : `python -I outils/releves/rejouer.py` (voir son README).
 

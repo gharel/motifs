@@ -8,7 +8,7 @@ Les demandes explicites de l’utilisateur priment sur ce document.
 
 Cadrage du 4 décembre 2026 : nom **Motifs**, dépôt **public** `gharel/motifs` (code sous MIT), tous les motifs exportables avec avertissement (ADR 0003). Plan, specs et maquette (`maquette/index.html`) validés le même jour, avec les sept propositions 012 à 018, la couleur **bois de fer** et la licence **CC BY 4.0** des tracés.
 
-Version 1 livrée le 5 décembre 2026 sur gharel.github.io/motifs : specs 001 à 018 codées. Corpus : 52 motifs marquisiens (Handy 1922) ; Polynésie, Nouvelle-Calédonie et Vanuatu encore vides (à relever dans des ouvrages du domaine public). Aucun motif n’a encore d’ordre de tracé documenté (017 attend les dessins sur le sable du Vanuatu). Vérifié : 134 tests Vitest, axe-core sans violation et sans débordement sur 16 écrans à 320, 390, 820 et 1440 px, clair et sombre. Pas encore essayé sur un vrai téléphone ni imprimé.
+Version 1 livrée le 5 décembre 2026 sur gharel.github.io/motifs : specs 001 à 018 codées. Corpus au 5 décembre 2026 : 116 motifs, dont 52 marquisiens (Handy 1922), 6 de Polynésie (Stolpe 1892, Aitken 1930), 54 de Nouvelle-Calédonie (Archambault 1909, Sarasin 1917) et 4 du Vanuatu (Codrington 1891, Deacon 1929) ; sources retenues et écartées dans `outils/releves/README.md`. Aucun motif n’a encore d’ordre de tracé documenté (017 attend les dessins sur le sable du Vanuatu). Vérifié : 198 tests Vitest, axe-core sans violation et sans débordement sur 22 écrans à 320, 390, 820 et 1440 px, clair et sombre. Pas encore essayé sur un vrai téléphone ni imprimé.
 
 ## Le produit
 
