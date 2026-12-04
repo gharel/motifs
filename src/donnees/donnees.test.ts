@@ -30,6 +30,7 @@ describe("corpus", () => {
       it.each(liste.map((m) => [m.id, m] as const))("%s : champs, source, usage, tracé", (_id, m) => {
         expect(m.aire, "chaque motif dans le fichier de son aire").toBe(aire);
         expect(m.nom.trim()).not.toBe("");
+        if (m.sansNom) expect(m.dires.filter((d) => d.nature === "traduction"), "pas de traduction sans nom").toHaveLength(0);
         expect(TYPES).toContain(m.type);
         expect(m.supports.length).toBeGreaterThan(0);
         for (const s of m.supports) expect(SUPPORTS).toContain(s);

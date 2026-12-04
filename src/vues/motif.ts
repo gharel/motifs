@@ -55,6 +55,7 @@ function contenu(m: Motif): string {
     <a class="ui-btn ui-btn--link retour" href="#/${m.personnel ? "mes-motifs" : "catalogue"}">${icone("retour")}${m.personnel ? "Mes motifs" : "Catalogue"}</a>
     <div class="titre-fiche">
       <h1 id="t-motif">${esc(m.nom)}</h1>
+      ${m.sansNom ? `<p class="discret">La source ne donne pas de nom à ce motif${FINE}: titre descriptif.</p>` : ""}
       ${m.graphieActuelle ? `<p class="discret">Graphie actuelle${FINE}: ${esc(m.graphieActuelle)}</p>` : ""}
       ${m.autresNoms.length ? `<p class="discret">Autres noms${FINE}: ${m.autresNoms.map(esc).join(", ")}</p>` : ""}
       <div class="badges">
@@ -62,7 +63,7 @@ function contenu(m: Motif): string {
         ${m.ile ? `<span class="ui-badge ui-badge--secondary">${esc(m.ile)}</span>` : ""}
         <span class="ui-badge ui-badge--secondary">${esc(TYPES[m.type])}</span>
         ${m.supports.map((s) => `<span class="ui-badge ui-badge--secondary">${esc(SUPPORTS[s] ?? s)}</span>`).join("")}
-        ${m.langue ? `<span class="ui-badge ui-badge--outline">Nom ${esc(m.langue)}</span>` : ""}
+        ${m.langue && !m.sansNom ? `<span class="ui-badge ui-badge--outline">Nom ${esc(m.langue)}</span>` : ""}
         ${perso ? '<span class="ui-badge">Mon motif</span>' : ""}
       </div>
     </div>

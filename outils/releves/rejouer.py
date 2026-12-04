@@ -1,11 +1,13 @@
-"""Rejoue toute la chaîne de relevé et écrit src/donnees/marquises.json.
+"""Rejoue la chaîne de relevé et écrit le corpus de chaque aire (src/donnees/<aire>.json).
 
-    python -I outils/releves/rejouer.py              # tout
-    python -I outils/releves/rejouer.py --planche XX # une seule planche (le corpus n'est pas réécrit)
+    python -I outils/releves/rejouer.py                          # toutes les aires
+    python -I outils/releves/rejouer.py --aire vanuatu           # une aire
+    python -I outils/releves/rejouer.py --aire vanuatu --planche 3   # une planche (le corpus n'est pas réécrit)
 
-Étapes : téléchargement de la numérisation si absente (outils/sources/scans/, ignoré par git),
-rendu des pages, découpe, masques, binarisation, nettoyage (preparer.py), vectorisation
-(vectoriser.mjs, imagetracerjs), corpus JSON, planches de contrôle (controle/).
+Chaque aire a son fichier aires/<aire>.json (sources, champs communs, relevés). Étapes : téléchargement
+de la numérisation si absente (outils/sources/scans/, ignoré par git), rendu des pages, découpe, masques,
+binarisation, nettoyage (preparer.py), vectorisation (vectoriser.mjs, imagetracerjs), corpus JSON,
+planches de contrôle (controle/<aire>/).
 """
 from collections import OrderedDict
 from pathlib import Path
@@ -26,18 +28,10 @@ import preparer  # noqa: E402
 RACINE = ICI.parent.parent
 SCANS = RACINE / "outils" / "sources" / "scans"
 TRAVAIL = SCANS / "travail"
-SORTIE = RACINE / "src" / "donnees" / "marquises.json"
+DONNEES = RACINE / "src" / "donnees"
+AIRES = ICI / "aires"
 CONTROLE = ICI / "controle"
-
-ROMAINS = {"I": 1, "V": 5, "X": 10, "L": 50}
-
-
-def romain(n):
-    total = 0
-    for a, b in zip(n, n[1:] + " "):
-        v = ROMAINS[a]
-        total += -v if b != " " and ROMAINS[b] > v else v
-    return total
+SOURCES = json.loads((DONNEES / "sources.json").read_text(encoding="utf-8"))
 
 
 def pdf_source(cle, info):
@@ -45,7 +39,8 @@ def pdf_source(cle, info):
     if not chemin.exists():
         SCANS.mkdir(parents=True, exist_ok=True)
         print(f"Téléchargement de {cle} depuis {info['telechargement']}…")
-        with urllib.request.urlopen(info["telechargement"]) as r, open(chemin.with_suffix(".part"), "wb") as f:
+        requete = urllib.request.Request(info["telechargement"], headers={"User-Agent": "motifs-releves"})
+        with urllib.request.urlopen(requete) as r, open(chemin.with_suffix(".part"), "wb") as f:
             shutil.copyfileobj(r, f)
         chemin.with_suffix(".part").rename(chemin)
     return chemin
@@ -57,45 +52,71 @@ def vectoriser(dossier_png, dossier_svg):
     subprocess.run(["node", str(ICI / "vectoriser.mjs"), str(dossier_png), str(dossier_svg)], check=True)
 
 
-def motif(rel, communs, svg):
+TOUJOURS = {"ile"}  # champs écrits même vides (null)
+ROMAINS = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+
+
+def romain(n):
+    total = 0
+    for a, b in zip(n, n[1:] + " "):
+        v = ROMAINS[a]
+        total += -v if b != " " and ROMAINS[b] > v else v
+    return total
+
+
+def _sans_vide(paires):
+    """Garde l'ordre des champs, sans les champs optionnels absents."""
+    return OrderedDict((k, v) for k, v in paires if v is not None or k in TOUJOURS)
+
+
+def motif(rel, conf, svg):
     largeur, hauteur = map(int, re.search(r'viewBox="0 0 (\d+) (\d+)"', svg).groups())
     d = re.search(r' d="([^"]*)"', svg).group(1)
     if not d:
         raise ValueError(f"{rel['id']} : tracé vide")
-    f = {**communs, **rel["fiche"]}
+    if not rel["id"].startswith(conf["prefixe"]):
+        raise ValueError(f"{rel['id']} : l'identifiant doit commencer par {conf['prefixe']}")
+    f = {**conf["communs"], **rel["fiche"]}
     r = f["releve"]
-    attendu = f"mq-handy-{romain(r['planche'])}-"
-    if not rel["id"].startswith(attendu):
-        raise ValueError(f"{rel['id']} : identifiant incohérent avec la planche {r['planche']}")
-    return OrderedDict([
-        ("id", rel["id"]), ("nom", f["nom"]), ("autresNoms", f["autresNoms"]), ("langue", f["langue"]),
-        ("aire", f["aire"]), ("ile", f["ile"]), ("type", f["type"]), ("supports", f["supports"]),
-        ("dires", f["dires"]),
-        ("releve", OrderedDict([("source", rel["source"]), ("planche", r["planche"]), ("figure", r["figure"]),
-                                ("pagePdf", rel["pagePdf"]), ("contexte", r["contexte"])])),
-        ("objets", f["objets"]), ("usage", f["usage"]), ("licenceTrace", f["licenceTrace"]),
+    releve = _sans_vide([("source", rel["source"]), ("planche", r.get("planche")), ("figure", r.get("figure")),
+                         ("page", r.get("page")), ("pagePdf", rel["pagePdf"]), ("contexte", r.get("contexte"))])
+    return _sans_vide([
+        ("id", rel["id"]), ("nom", f["nom"]), ("sansNom", f.get("sansNom")),
+        ("graphieActuelle", f.get("graphieActuelle")), ("autresNoms", f.get("autresNoms", [])),
+        ("langue", f.get("langue")), ("aire", f["aire"]), ("ile", f.get("ile")),
+        ("type", f["type"]), ("supports", f["supports"]), ("dires", f.get("dires", [])),
+        ("releve", releve), ("objets", f.get("objets", [])), ("usage", f["usage"]), ("licenceTrace", f["licenceTrace"]),
         ("trace", OrderedDict([("viewBox", f"0 0 {largeur} {hauteur}"), ("d", d), ("remplissage", "evenodd")])),
     ])
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--planche", help="ne rejouer qu'une planche (chiffres romains) ; n'écrit pas le corpus")
-    ap.add_argument("--controle", default=str(CONTROLE), help="dossier des planches de contrôle")
-    ap.add_argument("--hauteur", type=int, default=controle.HAUTEUR_MAX, help="hauteur maximale des vignettes")
-    args = ap.parse_args()
-    sys.stdout.reconfigure(encoding="utf-8")
+def cle_planche(m):
+    r = m["releve"]
+    return r.get("planche") or (f"p{r['page']}" if r.get("page") is not None else f"pdf{r['pagePdf']}")
 
-    conf = json.loads((ICI / "releves.json").read_text(encoding="utf-8"))
+
+def nom_fichier(texte):
+    return re.sub(r"[^a-z0-9]+", "-", texte.lower()).strip("-")
+
+
+def rejouer_aire(fichier, planche, dossier_controle, hauteur):
+    conf = json.loads(fichier.read_text(encoding="utf-8"))
+    aire = conf["aire"]
     releves = conf["releves"]
     ids = [r["id"] for r in releves]
     doublons = {i for i in ids if ids.count(i) > 1}
     if doublons:
-        raise SystemExit(f"Identifiants en double : {sorted(doublons)}")
-    if args.planche:
-        releves = [r for r in releves if r["fiche"]["releve"]["planche"] == args.planche]
+        raise SystemExit(f"{aire} : identifiants en double : {sorted(doublons)}")
+    for rel in releves:
+        if rel["source"] not in SOURCES:
+            raise SystemExit(f"{rel['id']} : source {rel['source']} absente de src/donnees/sources.json")
+    if planche:
+        releves = [r for r in releves if str(r["fiche"]["releve"].get("planche") or r["fiche"]["releve"].get("page")) == planche]
+    if not releves:
+        print(f"{aire} : aucun relevé")
+        return
 
-    png, svg = TRAVAIL / "png", TRAVAIL / "svg"
+    png, svg = TRAVAIL / aire / "png", TRAVAIL / aire / "svg"
     for dossier in (png, svg):
         shutil.rmtree(dossier, ignore_errors=True)
         dossier.mkdir(parents=True)
@@ -103,38 +124,62 @@ def main():
     decoupes = {}
     for rel in releves:
         pdf = pdf_source(rel["source"], conf["sources"][rel["source"]])
-        decoupe, m = preparer.preparer(pdf, rel, cache=SCANS / "pages")
+        try:
+            decoupe, m = preparer.preparer(pdf, rel, cache=SCANS / "pages")
+        except ValueError as e:
+            raise SystemExit(f"{rel['id']} : {e}")
         preparer.enregistrer(m, png / f"{rel['id']}.png")
         noir, garde = preparer.selectionner(decoupe, rel.get("seuil", 140), rel.get("tailleMini", 350),
                                             rel.get("sansBord", False))
         decoupes[rel["id"]] = (decoupe, noir & ~garde)
     vectoriser(png, svg)
 
-    motifs = [motif(rel, conf["communs"], (svg / f"{rel['id']}.svg").read_text(encoding="utf-8")) for rel in releves]
+    motifs = [motif(rel, conf, (svg / f"{rel['id']}.svg").read_text(encoding="utf-8")) for rel in releves]
 
-    # planches de contrôle, une par planche de l'ouvrage
-    dossier_controle = Path(args.controle)
-    dossier_controle.mkdir(parents=True, exist_ok=True)
-    par_planche = OrderedDict()
+    # planches de contrôle : une par planche (ou page) de chaque ouvrage
+    sortie_controle = Path(dossier_controle) / aire
+    sortie_controle.mkdir(parents=True, exist_ok=True)
+    groupes = OrderedDict()
     for m in motifs:
-        par_planche.setdefault(m["releve"]["planche"], []).append(m)
-    for planche, liste in par_planche.items():
+        groupes.setdefault((m["releve"]["source"], cle_planche(m)), []).append(m)
+    for (source, cle), liste in groupes.items():
         elements = []
         for m in liste:
             _, _, lw, lh = map(int, m["trace"]["viewBox"].split())
-            leg = f"{m['releve']['figure']} · {m['nom']}"
+            leg = f"{m['releve'].get('figure') or ''} · {m['nom']}".strip(" ·")
             elements.append((leg, *decoupes[m["id"]], m["trace"]["d"], lw, lh))
-        titre = f"Handy 1922, planche {planche} (page PDF {liste[0]['releve']['pagePdf']}) : découpe | tracé"
-        controle.planche(titre, elements, dossier_controle / f"planche-{romain(planche):02d}.png",
-                         args.hauteur, round(args.hauteur * 1.3))
+        s = SOURCES[source]
+        court = s.get("court") or f"{s['auteur'].split(',')[0].split()[-1]} {s['annee']}"
+        quoi = f"planche {cle}" if liste[0]["releve"].get("planche") else f"page {cle.lstrip('p')}"
+        titre = f"{court}, {quoi} (page PDF {liste[0]['releve']['pagePdf']}) : découpe | tracé"
+        if re.fullmatch(r"[IVXLC]+", cle):
+            cle_fichier = f"{romain(cle):02d}"
+        else:
+            cle_fichier = cle.zfill(2) if cle.isdigit() else nom_fichier(cle)
+        controle.planche(titre, elements, sortie_controle / f"{source}-{cle_fichier}.png", hauteur, round(hauteur * 1.3))
 
-    if not args.planche:
-        SORTIE.parent.mkdir(parents=True, exist_ok=True)
-        with open(SORTIE, "w", encoding="utf-8", newline="\n") as f:
+    if not planche:
+        sortie = DONNEES / f"{aire}.json"
+        with open(sortie, "w", encoding="utf-8", newline="\n") as f:
             json.dump(motifs, f, ensure_ascii=False, indent=2)
             f.write("\n")
-        print(f"{len(motifs)} motifs écrits dans {SORTIE.relative_to(RACINE)}")
-    print(f"{len(par_planche)} planche(s) de contrôle dans {dossier_controle}")
+        print(f"{aire} : {len(motifs)} motifs écrits dans {sortie.relative_to(RACINE)}")
+    print(f"{aire} : {len(groupes)} planche(s) de contrôle dans {sortie_controle}")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--aire", help="ne rejouer qu'une aire (nom du fichier dans aires/, sans .json)")
+    ap.add_argument("--planche", help="avec --aire : ne rejouer qu'une planche ou une page ; n'écrit pas le corpus")
+    ap.add_argument("--controle", default=str(CONTROLE), help="dossier des planches de contrôle")
+    ap.add_argument("--hauteur", type=int, default=controle.HAUTEUR_MAX, help="hauteur maximale des vignettes")
+    args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    if args.planche and not args.aire:
+        ap.error("--planche demande --aire")
+    fichiers = [AIRES / f"{args.aire}.json"] if args.aire else sorted(AIRES.glob("*.json"))
+    for fichier in fichiers:
+        rejouer_aire(fichier, args.planche, args.controle, args.hauteur)
 
 
 if __name__ == "__main__":

@@ -38,6 +38,8 @@ export interface ObjetReference {
 export interface Motif {
   id: string;
   nom: string;
+  /** La source ne nomme pas ce motif : `nom` est alors un titre descriptif (« Frise de pagaie »). */
+  sansNom?: boolean;
   graphieActuelle?: string | null;
   autresNoms: string[];
   langue?: string | null;

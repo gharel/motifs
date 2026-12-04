@@ -22,7 +22,7 @@ export const FILTRES_VIDES: Filtres = { texte: "", aire: "", ile: "", type: "", 
 
 export function texteIndexe(m: Motif): string {
   const dires = m.dires.map((d) => `${d.texte} ${d.original ?? ""}`).join(" ");
-  return normaliser([m.nom, m.graphieActuelle ?? "", ...m.autresNoms, dires, m.ile ?? ""].join(" "));
+  return normaliser([m.nom, m.graphieActuelle ?? "", ...m.autresNoms, dires, m.ile ?? "", m.releve?.contexte ?? ""].join(" "));
 }
 
 export function correspond(m: Motif, f: Filtres): boolean {

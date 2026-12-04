@@ -15,7 +15,8 @@ let vues = 0;
 
 const etats = (): Record<string, EtatCarte> => reglage<Record<string, EtatCarte>>("apprendre", {});
 const aujourdhui = () => jour(new Date());
-const motifsDe = (a: Aire): Motif[] => CORPUS.filter((m) => m.aire === a);
+// Seuls les motifs nommés par leur source se prêtent à l’apprentissage des noms.
+const motifsDe = (a: Aire): Motif[] => CORPUS.filter((m) => m.aire === a && !m.sansNom);
 
 function bilan(a: Aire): string {
   const e = etats();

@@ -1,4 +1,6 @@
 {
+  "aire": "marquises",
+  "prefixe": "mq-",
   "sources": {
     "handy-1922": {
       "fichier": "handy-1922.pdf",

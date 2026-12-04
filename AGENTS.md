@@ -24,7 +24,7 @@ src/donnees/              Corpus : sources.json, un fichier par aire, usages.jso
 src/stockage.ts           IndexedDB (base motifs), sauvegarde et restauration
 src/vues/                 Un module par écran
 src/styles/               socle-shadcn.css (copie du maître perso), styles de l’appli
-outils/releves/           Chaîne de relevé (Python et Node, hors application), releves.json
+outils/releves/           Chaîne de relevé (Python et Node, hors application), un fichier par aire dans aires/
 maquette/index.html       Maquette de référence
 docs/                     PLAN.md, BENCHMARK.md, adr/, specs/, captures/
 ```

@@ -75,7 +75,7 @@ def enregistrer(motif, sortie):
 
 
 def preparer(pdf, releve, cache=None):
-    """Renvoie (découpe en gris, motif binaire) pour un objet de releves.json."""
+    """Renvoie (découpe en gris, motif binaire) pour un relevé de aires/<aire>.json."""
     gris = rendre_page(pdf, releve["pagePdf"], releve["zoom"], cache)
     decoupe = decouper(gris, releve["cadre"], releve.get("masques", []), releve.get("rotation", 0))
     motif = nettoyer(decoupe, releve.get("seuil", 140), releve.get("tailleMini", 350), releve.get("sansBord", False))
