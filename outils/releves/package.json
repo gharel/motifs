@@ -1,0 +1,11 @@
+{
+  "name": "motifs-releves",
+  "private": true,
+  "description": "Chaîne de relevé de Motifs : vectorisation des relevés (hors application)",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "imagetracerjs": "1.2.6",
+    "pngjs": "7.0.0"
+  }
+}

@@ -1,0 +1,1467 @@
+{
+  "sources": {
+    "handy-1922": {
+      "fichier": "handy-1922.pdf",
+      "telechargement": "https://archive.org/download/TattooingInTheMarquesas/TattooingInTheMarquesas.pdf"
+    }
+  },
+  "communs": {
+    "langue": "marquisien",
+    "aire": "marquises",
+    "supports": ["tatouage"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0"
+  },
+  "releves": [
+    {
+      "id": "mq-handy-4-7-e",
+      "source": "handy-1922",
+      "pagePdf": 41,
+      "zoom": 10,
+      "cadre": [2675, 2095, 2845, 2310],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 2000,
+      "fiche": {
+        "nom": "veo",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "queue",
+            "original": "tail",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "IV",
+          "figure": "7, e",
+          "contexte": "Visage d’un homme de Haka Hetau, Ua Pou : détail du motif veo (b)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-4-7-f",
+      "source": "handy-1922",
+      "pagePdf": 41,
+      "zoom": 10,
+      "cadre": [2855, 2090, 3018, 2310],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 2000,
+      "fiche": {
+        "nom": "enata",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "homme",
+            "original": "man",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "IV",
+          "figure": "7, f",
+          "contexte": "Visage d’un homme de Haka Hetau, Ua Pou : détail du motif enata (d)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-11-a-a",
+      "source": "handy-1922",
+      "pagePdf": 48,
+      "zoom": 4,
+      "cadre": [385, 2030, 822, 2472],
+      "rotation": 90,
+      "masques": [[80, 408, 130, 448]],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata putona",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "visage-yeux",
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "A, a",
+          "contexte": "Main d’une femme de Nuku Hiva, motif principal (d’après un croquis d’E. S. Handy)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-11-a-b",
+      "source": "handy-1922",
+      "pagePdf": 48,
+      "zoom": 4,
+      "cadre": [835, 2055, 985, 2448],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XI",
+          "figure": "A, b",
+          "contexte": "Main d’une femme de Nuku Hiva, motif principal (d’après un croquis d’E. S. Handy)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-11-a-c",
+      "source": "handy-1922",
+      "pagePdf": 48,
+      "zoom": 4,
+      "cadre": [1008, 2058, 1178, 2450],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata io",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "A, c",
+          "contexte": "Main d’une femme de Nuku Hiva, motif principal (d’après un croquis d’E. S. Handy)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-11-x-e",
+      "source": "handy-1922",
+      "pagePdf": 48,
+      "zoom": 4,
+      "cadre": [1395, 360, 1600, 745],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XI",
+          "figure": "E",
+          "contexte": "Dessous du poignet d’une femme de Hiva Oa, motif kea inhabituel"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-12-e-a",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 4,
+      "cadre": [1040, 595, 1312, 755],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "nihoniho",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "dents",
+            "original": "teeth",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XII",
+          "figure": "E, a",
+          "contexte": "Bras d’un homme, ancien style de Nuku Hiva (dessin de détail)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-12-c-b",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 8,
+      "cadre": [2438, 4182, 2696, 4448],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "etua pooi",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "C, b",
+          "contexte": "Poitrine et bras d’un homme, ancien style de Fatu Hiva (dessin de détail)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-14-b-a",
+      "source": "handy-1922",
+      "pagePdf": 51,
+      "zoom": 4,
+      "cadre": [488, 1685, 668, 1960],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "ipu oto",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "l’intérieur du bol",
+            "original": "inside the bowl",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XIV",
+          "figure": "B, a",
+          "contexte": "Dos et flanc d’un homme, ancien style de Fatu Hiva (d’après un dessin d’un tuhuna de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-14-b-d",
+      "source": "handy-1922",
+      "pagePdf": 51,
+      "zoom": 4,
+      "cadre": [878, 1688, 1035, 1910],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux",
+            "original": "eyes",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XIV",
+          "figure": "B, d",
+          "contexte": "Dos et flanc d’un homme, ancien style de Fatu Hiva (d’après un dessin d’un tuhuna de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-14-b-e",
+      "source": "handy-1922",
+      "pagePdf": 51,
+      "zoom": 4,
+      "cadre": [1052, 1295, 1497, 1800],
+      "rotation": 90,
+      "masques": [[248, 457, 313, 505]],
+      "seuil": 140,
+      "tailleMini": 50,
+      "fiche": {
+        "nom": "kohe tua",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "couteau du dos",
+            "original": "back knife",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XIV",
+          "figure": "B, e",
+          "contexte": "Dos et flanc d’un homme, ancien style de Fatu Hiva (d’après un dessin d’un tuhuna de Fatu Hiva) : ceinture et bande de jambe"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-h",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [885, 1465, 1085, 2095],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "fa’a mana",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "vegetal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "branches de pandanus",
+            "original": "pandanus branches",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XVI",
+          "figure": "h",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur de la cheville"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-i",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [1245, 515, 1525, 695],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata omo’e",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XVI",
+          "figure": "i",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur du genou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-j",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [1265, 715, 1555, 925],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "puha tahi",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "visage-yeux",
+        "dires": [],
+        "releve": {
+          "planche": "XVI",
+          "figure": "j",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté sous le genou, à l’intérieur de la jambe"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-k",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [1275, 935, 1515, 1285],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "eia va’u",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XVI",
+          "figure": "k",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur du mollet"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-l",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [1268, 1298, 1550, 1529],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "nutu kaha",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bouche ou museau",
+            "original": "mouth or muzzle",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XVI",
+          "figure": "l",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-m",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [1315, 1531, 1505, 2215],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "tava",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XVI",
+          "figure": "m",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur de la jambe, au-dessus de la cheville"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-a-c",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [150, 990, 910, 1395],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "makamaka",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "vegetal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "branches",
+            "original": "branches",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "A, c",
+          "contexte": "Jambe droite d’une femme, face avant, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-a-e",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [345, 1718, 695, 1885],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "honu",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "tortoise",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "A, e",
+          "contexte": "Jambe droite d’une femme, face avant, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-b-a",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [980, 360, 1755, 712],
+      "masques": [[0, 315, 115, 352], [700, 315, 775, 352]],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "B, a",
+          "contexte": "Jambe droite d’une femme, face arrière, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-b-c",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [972, 808, 1268, 966],
+      "masques": [[0, 0, 36, 56]],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "kaka’a",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "lézard",
+            "original": "lizard",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "B, c",
+          "contexte": "Jambe droite d’une femme, face arrière, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-b-d",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [980, 962, 1752, 1314],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata io",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XX",
+          "figure": "B, d",
+          "contexte": "Jambe droite d’une femme, face arrière, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-b-e",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [1030, 1365, 1675, 1598],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "vai me’ama",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "eau lune",
+            "original": "water moon",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "B, e",
+          "contexte": "Jambe droite d’une femme, face arrière, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-b-f",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [1680, 1370, 1810, 1565],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "pakiei",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "crabe",
+            "original": "crab",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "B, f",
+          "contexte": "Jambe droite d’une femme, face arrière, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-b-g",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [1452, 1578, 1860, 1893],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "pu",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "conque",
+            "original": "conch shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "B, g",
+          "contexte": "Jambe droite d’une femme, face arrière, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-21-a-a",
+      "source": "handy-1922",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [195, 1355, 360, 1890],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux",
+            "original": "eyes",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXI",
+          "figure": "A, a",
+          "contexte": "Jambe gauche d’une femme, face avant, du genou à la cheville, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-i",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [375, 1575, 805, 1765],
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, i",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-g",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1245, 1755, 1465, 2105],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, g",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-h",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1115, 2200, 1625, 2280],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "paa niho",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, h",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière, autour du pied"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-f",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [445, 1365, 975, 1450],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "tu’u po’o",
+        "autresNoms": ["vai o Kena"],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, f",
+          "contexte": "Jambe de femme, motif élaboré de « Pau Ma’u » (planche XXV), face avant ; parfois appelé vai o Kena à Fatu Hiva"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-h",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1100, 1865, 1595, 1937],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "iti’iti’i",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ligature",
+            "original": "binding",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, h",
+          "contexte": "Jambe de femme, motif élaboré de « Pau Ma’u » (planche XXV), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-27-x-c",
+      "source": "handy-1922",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [900, 1065, 1610, 1795],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 20,
+      "fiche": {
+        "nom": "nutu kaha",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bouche ou museau",
+            "original": "mouth or muzzle",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVII",
+          "figure": "C",
+          "contexte": "Jambe de femme, variante du motif de cuisse"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-27-x-f",
+      "source": "handy-1922",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [1420, 455, 1495, 865],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 15,
+      "fiche": {
+        "nom": "oniho",
+        "autresNoms": [],
+        "ile": "Ua Huka",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXVII",
+          "figure": "F",
+          "contexte": "Bande soulignant la plante du pied d’une femme de Ua Huka"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-28-x-a",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [370, 1700, 785, 2125],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Tahu Ata",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "A",
+          "contexte": "Genou d’une femme de Tahu Ata, po’i’i élaboré"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-28-x-c",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [420, 1380, 775, 1635],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "aniatiu",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "C",
+          "contexte": "Jambe de femme, variante de l’aniatiu de la planche XXIII, A"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-28-d-1",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [525, 405, 615, 760],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "pa’a’oa",
+        "autresNoms": [],
+        "ile": "Tahu Ata",
+        "type": "animal",
+        "dires": [],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "D (haut)",
+          "contexte": "Représentation sommaire du pa’a’oa (poisson) sur les genoux d’une femme de Tahu Ata"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-28-d-2",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [510, 865, 600, 1165],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "pa’a’oa",
+        "autresNoms": [],
+        "ile": "Tahu Ata",
+        "type": "animal",
+        "dires": [],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "D (bas)",
+          "contexte": "Représentation sommaire du pa’a’oa (poisson) sur les genoux d’une femme de Tahu Ata"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-28-x-e",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [736, 510, 1015, 1110],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "puhi",
+        "autresNoms": [],
+        "ile": "Tahu Ata",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "E",
+          "contexte": "Motif du haut de la cuisse d’une femme de Tahu Ata"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-29-x-c",
+      "source": "handy-1922",
+      "pagePdf": 78,
+      "zoom": 4,
+      "cadre": [735, 1945, 889, 2082],
+      "rotation": 90,
+      "masques": [[0, 0, 70, 23], [70, 0, 105, 22], [105, 0, 115, 26], [115, 0, 125, 29], [125, 0, 135, 34], [135, 0, 154, 40], [0, 120, 25, 137]],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pua hitu",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "vegetal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "fleur d’autrefois",
+            "original": "flower of olden times",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIX",
+          "figure": "c",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Nuku Hiva (d’après les dessins d’un artiste de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-29-x-e",
+      "source": "handy-1922",
+      "pagePdf": 78,
+      "zoom": 4,
+      "cadre": [735, 1495, 885, 1652],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "huetai",
+        "autresNoms": ["hue tai"],
+        "ile": "Nuku Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "boussole",
+            "original": "compass",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIX",
+          "figure": "e",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Nuku Hiva (d’après les dessins d’un artiste de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-a",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [380, 1650, 1012, 2032],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 180,
+      "tailleMini": 20,
+      "fiche": {
+        "nom": "aa fanaua",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "rangée d’esprits malfaisants (d’une certaine sorte)",
+            "original": "row of evil spirits (of a certain kind)",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXX",
+          "figure": "a",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté sur le devant du haut de la cuisse"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-d",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [1025, 1475, 1605, 1852],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 20,
+      "fiche": {
+        "nom": "papua enata",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "enclos indigène",
+            "original": "native enclosure",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXX",
+          "figure": "d",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur du mollet, juste au-dessus de la cheville"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-e",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [645, 1125, 1325, 1385],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXX",
+          "figure": "e",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté sur le haut de la cuisse, à côté de l’aa fanaua"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-h",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [955, 545, 1280, 795],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "nihoniho",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "dents",
+            "original": "teeth",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXX",
+          "figure": "h",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur du mollet"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-x-a",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [175, 2195, 1070, 2545],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "kohe ta",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épée",
+            "original": "sword",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "A",
+          "contexte": "Jambe d’homme : kohe ta de Fatu Hiva"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-x-d",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [435, 825, 1182, 1000],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "mata vaho",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "D",
+          "contexte": "Jambe d’homme : motif de l’intérieur du genou, Fatu Hiva"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-x-e",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [535, 345, 795, 645],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "auhoi",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "E",
+          "contexte": "Jambe d’homme : décoration de l’os de la cheville"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-x-f",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [873, 345, 1135, 645],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "auhoi",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "F",
+          "contexte": "Jambe d’homme : décoration de l’os de la cheville"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-g-a",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [1168, 2172, 1556, 2552],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "tapu vae",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pied sacré",
+            "original": "sacred foot",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "G, a",
+          "contexte": "Jambe d’homme : bande de cheville de Fatu Hiva"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-g-b",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [1165, 1395, 1335, 2165],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "hikuhiku atu",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "queues de bonite",
+            "original": "tails of the bonito fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "G, b",
+          "contexte": "Jambe d’homme : bande de cheville de Fatu Hiva"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-g-c",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [1365, 1425, 1555, 2152],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "G, c",
+          "contexte": "Jambe d’homme : bande de cheville de Fatu Hiva, pahito avec incrustations ka’ake, mata io et tiki"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-38-x-h",
+      "source": "handy-1922",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [1195, 240, 1570, 1305],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXXVIII",
+          "figure": "H",
+          "contexte": "Jambe d’homme : pahito élaboré de Fatu Hiva, avec incrustations ka’ake, enata et mata io"
+        }
+      }
+    }
+  ]
+}
