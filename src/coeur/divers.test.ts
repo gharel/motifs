@@ -29,7 +29,7 @@ describe("heures", () => {
 describe("Leitner", () => {
   it("monte d’une boîte si su, revient à 1 sinon", () => {
     const a = repondre(undefined, true, "2026-12-04");
-    expect(a).toEqual({ boite: 1, prochaine: "2026-12-04" });
+    expect(a).toEqual({ boite: 2, prochaine: "2026-12-05" });
     const b = repondre({ boite: 3, prochaine: "2026-12-04" }, true, "2026-12-04");
     expect(b).toEqual({ boite: 4, prochaine: "2026-12-11" });
     expect(repondre(b, false, "2026-12-11")).toEqual({ boite: 1, prochaine: "2026-12-11" });

@@ -60,7 +60,8 @@ export function ajouterJours(iso: string, n: number): string {
 }
 
 export function repondre(etat: EtatCarte | undefined, su: boolean, aujourdhui: string): EtatCarte {
-  const boite = su ? Math.min(5, (etat?.boite ?? 0) + 1) : 1;
+  // Une carte nouvelle sue d’emblée passe en boîte 2 : elle revient le lendemain.
+  const boite = su ? Math.min(5, (etat?.boite ?? 1) + 1) : 1;
   return { boite, prochaine: ajouterJours(aujourdhui, su ? INTERVALLES[boite - 1] : 0) };
 }
 

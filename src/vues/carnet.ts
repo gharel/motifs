@@ -366,19 +366,20 @@ export const vuePiece: Vue = {
   },
 };
 
-// ---------- Ajouter au carnet (depuis une fiche ou l’atelier) ----------
+// ---------- Ajouter au carnet (depuis une fiche, l’atelier ou l’aperçu) ----------
 
-export async function ajouterAuCarnet(type: "motif" | "frise", id: string): Promise<void> {
+/** Demande la pièce : une existante ou une nouvelle (créée avec `nomNouvelle`). Rend null si l’on annule. */
+async function choisirPiece(titre: string, nomNouvelle: string): Promise<Piece | null> {
   let pieces: Piece[] = [];
   try {
     pieces = (await lister("pieces")).sort((a, b) => b.modifie.localeCompare(a.modifie));
   } catch {
     annoncer("Le stockage de cet appareil n’est pas disponible.");
-    return;
+    return null;
   }
   let choix = pieces[0]?.id ?? "nouvelle";
   const r = await dialogue(
-    `<h2>Ajouter au carnet</h2>
+    `<h2>${esc(titre)}</h2>
      <fieldset class="ui-field cases" style="display:grid"><legend class="ui-label">Pièce</legend>
        ${pieces.map((p, i) => `<label class="case"><input type="radio" name="piece" value="${esc(p.id)}"${i === 0 ? " checked" : ""} />${esc(p.nom || "Pièce sans nom")} <span class="ui-note">${ETAPES[p.etape]}</span></label>`).join("")}
        <label class="case"><input type="radio" name="piece" value="nouvelle"${pieces.length ? "" : " checked"} />Nouvelle pièce</label>
@@ -386,12 +387,17 @@ export async function ajouterAuCarnet(type: "motif" | "frise", id: string): Prom
      <div class="rangee fin"><button class="ui-btn ui-btn--outline" value="">Annuler</button><button class="ui-btn" value="ok">Ajouter</button></div>`,
     (d) => d.querySelectorAll<HTMLInputElement>("input[name=piece]").forEach((r) => r.addEventListener("change", () => (choix = r.value))),
   );
-  if (r !== "ok") return;
-  let p = pieces.find((x) => x.id === choix);
-  if (!p) {
-    p = pieceVide();
-    p.nom = type === "motif" ? `Pièce avec ${motif(id)?.nom ?? "un motif"}` : "Nouvelle pièce";
-  }
+  if (r !== "ok") return null;
+  const p = pieces.find((x) => x.id === choix);
+  if (p) return p;
+  const nouvelle = pieceVide();
+  nouvelle.nom = nomNouvelle;
+  return nouvelle;
+}
+
+export async function ajouterAuCarnet(type: "motif" | "frise", id: string): Promise<void> {
+  const p = await choisirPiece("Ajouter au carnet", type === "motif" ? `Pièce avec ${motif(id)?.nom ?? "un motif"}` : "Nouvelle pièce");
+  if (!p) return;
   const liste = type === "motif" ? p.motifs : p.frises;
   if (!liste.includes(id)) liste.push(id);
   if (type === "frise") {
@@ -400,4 +406,16 @@ export async function ajouterAuCarnet(type: "motif" | "frise", id: string): Prom
   }
   await sauver(p);
   annoncer(`Ajouté à « ${p.nom} ».`);
+}
+
+/** Range une image (aperçu composé) parmi les photos d’une pièce. */
+export async function ajouterPhotoAuCarnet(image: Blob, legende: string): Promise<boolean> {
+  const p = await choisirPiece("Enregistrer dans le carnet", "Nouvelle pièce");
+  if (!p) return false;
+  const id = identifiant("photo");
+  await ecrire("photos", { id, date: new Date().toISOString(), type: image.type, donnees: image, legende });
+  p.photos.push(id);
+  await sauver(p);
+  annoncer(`Image enregistrée dans « ${p.nom} ».`);
+  return true;
 }

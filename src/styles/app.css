@@ -406,7 +406,8 @@ input[type="range"] {
   cursor: pointer;
   text-align: left;
 }
-.puce[aria-pressed="true"] {
+.puce[aria-pressed="true"],
+.puce[aria-current="page"] {
   background: var(--primary);
   border-color: var(--primary);
   color: var(--primary-foreground);
@@ -1244,6 +1245,58 @@ label.ui-btn:has(input:focus-visible) {
   }
 }
 
+/* ---------- Planches ---------- */
+.choix-planche {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 8px;
+  cursor: pointer;
+  background: var(--card);
+}
+.choix-planche.pris {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px var(--primary);
+}
+.choix-planche:has(input:disabled) {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.choix-planche:has(input:focus-visible) {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.choix-planche input {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+  z-index: 1;
+}
+.choix-planche .vignette {
+  background: var(--papier);
+  border-radius: var(--radius-md);
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+}
+.choix-planche .vignette svg {
+  width: 100%;
+  height: 100%;
+}
+.choix-planche .vignette .trace {
+  fill: var(--encre);
+}
+.choix-planche .nom {
+  font-weight: 500;
+  font-size: 14px;
+}
+
 /* ---------- Repères ---------- */
 .reperes {
   display: grid;
@@ -1305,6 +1358,36 @@ label.ui-btn:has(input:focus-visible) {
   height: 100%;
 }
 
+.apprendre {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 900px) {
+  .apprendre {
+    grid-template-columns: minmax(0, 520px) minmax(0, 320px);
+    align-items: start;
+  }
+}
+.boites {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.boites > div {
+  display: grid;
+  gap: 2px;
+  background: var(--muted);
+  border-radius: var(--radius-md);
+  padding: 8px;
+  font-variant-numeric: tabular-nums;
+}
+a.puce {
+  text-decoration: none;
+  color: inherit;
+}
+
 /* ---------- Essences ---------- */
 .essences {
   display: grid;
@@ -1325,6 +1408,31 @@ label.ui-btn:has(input:focus-visible) {
   color: var(--muted-foreground);
   margin: 0;
   padding-left: 18px;
+}
+
+.liste-essence {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+}
+.essences .pastille-aire {
+  margin-right: 6px;
+}
+.essences h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  margin: 0;
+}
+.essences details summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--muted-foreground);
+}
+.surligne {
+  background: color-mix(in oklch, var(--primary) 18%, transparent);
+  border-radius: 4px;
 }
 
 /* ---------- Aperçu sur la pièce, profondeurs ---------- */
@@ -1375,6 +1483,21 @@ label.ui-btn:has(input:focus-visible) {
   border: 1px solid var(--input);
 }
 
+.scene-apercu {
+  position: relative;
+  margin-inline: auto;
+  border-radius: var(--radius-xl);
+  overflow: visible;
+  touch-action: none;
+  background: var(--muted);
+}
+.scene-apercu > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-xl);
+}
 .scene-profondeurs {
   position: relative;
   background: var(--papier);
@@ -1407,10 +1530,25 @@ label.ui-btn:has(input:focus-visible) {
 }
 
 /* ---------- Tracé animé ---------- */
+.trace-anime {
+  background: var(--papier);
+  border-radius: var(--radius-xl);
+  padding: 16px;
+  display: grid;
+  place-items: center;
+}
+.trace-anime svg {
+  width: 100%;
+  max-height: 50vh;
+}
+.trace-anime .fond-trace {
+  fill: color-mix(in oklch, var(--encre) 12%, var(--papier));
+}
 .trace-anime path.etape {
   fill: none;
   stroke: var(--encre);
-  stroke-width: 2;
+  stroke-width: 3;
+  vector-effect: non-scaling-stroke;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
