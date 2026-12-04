@@ -60,5 +60,48 @@
     "lieu": "Bâle et Paris",
     "statut": "Domaine public (auteur mort en 1942, traducteur en 1939)",
     "lien": "https://archive.org/details/lanouvellecald00sara"
+  },
+  "vondensteinen-1925": {
+    "auteur": "Karl von den Steinen",
+    "titre": "Die Marquesaner und ihre Kunst, tome I : Tatauierung",
+    "annee": 1925,
+    "collection": "avec de nombreux dessins originaux des maîtres tatoueurs",
+    "lieu": "Berlin, Dietrich Reimer (Ernst Vohsen)",
+    "statut": "Domaine public (auteur mort en 1929)",
+    "lien": "https://sammlungen.ub.uni-frankfurt.de/kolonialbibliothek/content/titleinfo/8216765"
+  },
+  "vondensteinen-1928": {
+    "auteur": "Karl von den Steinen",
+    "titre": "Die Marquesaner und ihre Kunst, tome II : Plastik",
+    "annee": 1928,
+    "lieu": "Berlin, Dietrich Reimer (Ernst Vohsen)",
+    "statut": "Domaine public (auteur mort en 1929)",
+    "lien": "https://sammlungen.ub.uni-frankfurt.de/kolonialbibliothek/content/titleinfo/8216991"
+  },
+  "linton-1923": {
+    "auteur": "Ralph Linton",
+    "titre": "The Material Culture of the Marquesas Islands",
+    "annee": 1923,
+    "collection": "Memoirs of the Bernice P. Bishop Museum, vol. VIII, n° 5",
+    "lieu": "Honolulu",
+    "statut": "Domaine public (publié aux États-Unis en 1923, auteur mort en 1953)",
+    "lien": "https://archive.org/details/memoirsofbernice0v8n5bern"
+  },
+  "handy-1923": {
+    "auteur": "E. S. Craighill Handy",
+    "titre": "The Native Culture in the Marquesas",
+    "annee": 1923,
+    "collection": "Bernice P. Bishop Museum Bulletin 9",
+    "lieu": "Honolulu",
+    "statut": "Domaine public (publié aux États-Unis en 1923)",
+    "lien": "https://archive.org/details/nativecultureinm00hand"
+  },
+  "sarasin-1929": {
+    "auteur": "Fritz Sarasin",
+    "titre": "Ethnologie der Neu-Caledonier und Loyalty-Insulaner, Atlas",
+    "annee": 1929,
+    "lieu": "Munich, C. W. Kreidel’s Verlag",
+    "statut": "Domaine public (auteur mort en 1942 ; photographies sans auteur nommé, publiées il y a plus de 70 ans)",
+    "lien": "https://doi.org/10.3931/e-rara-142405"
   }
 }

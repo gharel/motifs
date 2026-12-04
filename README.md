@@ -20,7 +20,7 @@ Bibliothèque de motifs du Pacifique pour la sculpture sur bois : Marquises, Pol
 
 ## Corpus et sources
 
-Version actuelle : **116 motifs**, tous relevés dans des ouvrages du domaine public.
+Version actuelle : **325 motifs**, tous relevés dans des ouvrages du domaine public.
 
 - **Marquises (52)** : Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922).
 - **Polynésie (6)** : Hjalmar Stolpe, *Entwickelungserscheinungen in der Ornamentik der Naturvölker* (1892) ; Robert T. Aitken, *Ethnology of Tubuai* (Bishop Museum, 1930).

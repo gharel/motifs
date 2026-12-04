@@ -5,6 +5,22 @@
     "handy-1922": {
       "fichier": "handy-1922.pdf",
       "telechargement": "https://archive.org/download/TattooingInTheMarquesas/TattooingInTheMarquesas.pdf"
+    },
+    "vondensteinen-1925": {
+      "fichier": "vondensteinen-1925-1.pdf",
+      "telechargement": "https://sammlungen.ub.uni-frankfurt.de/download/pdf/8216765.pdf"
+    },
+    "vondensteinen-1928": {
+      "fichier": "vondensteinen-1928-2.pdf",
+      "telechargement": "https://sammlungen.ub.uni-frankfurt.de/download/pdf/8216991.pdf"
+    },
+    "linton-1923": {
+      "fichier": "linton-1923.pdf",
+      "telechargement": "https://archive.org/download/memoirsofbernice0v8n5bern/memoirsofbernice0v8n5bern.pdf"
+    },
+    "handy-1923": {
+      "fichier": "handy-1923.pdf",
+      "telechargement": "https://archive.org/download/nativecultureinm00hand/nativecultureinm00hand.pdf"
     }
   },
   "communs": {
@@ -16,6 +32,37 @@
     "licenceTrace": "CC BY 4.0"
   },
   "releves": [
+    {
+      "id": "mq-handy-3-2-a",
+      "source": "handy-1922",
+      "pagePdf": 40,
+      "zoom": 10,
+      "cadre": [1400, 2000, 1612, 2262],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 2000,
+      "fiche": {
+        "nom": "enata",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "homme",
+            "original": "man",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "III",
+          "figure": "2, a",
+          "contexte": "Visage d’homme de Haka Hetau, Ua Pou, montrant le motif enata (a)"
+        }
+      }
+    },
     {
       "id": "mq-handy-4-7-e",
       "source": "handy-1922",
@@ -75,6 +122,140 @@
           "planche": "IV",
           "figure": "7, f",
           "contexte": "Visage d’un homme de Haka Hetau, Ua Pou : détail du motif enata (d)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-6-c-2",
+      "source": "handy-1922",
+      "pagePdf": 43,
+      "zoom": 8,
+      "cadre": [2236, 3824, 2396, 4020],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 360,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "VI",
+          "figure": "C, 2",
+          "contexte": "Oreille d’une femme d’Atu Ona, Hiva Oa : le motif kea, derrière l’oreille"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-6-c-4",
+      "source": "handy-1922",
+      "pagePdf": 43,
+      "zoom": 8,
+      "cadre": [1380, 4330, 1688, 4660],
+      "masques": [[0, 0, 110, 32], [0, 32, 86, 56], [0, 56, 78, 84], [0, 84, 56, 106], [0, 106, 32, 176], [0, 176, 58, 330]],
+      "seuil": 140,
+      "tailleMini": 360,
+      "fiche": {
+        "nom": "po’opito ua puaina",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "C, 4",
+          "contexte": "Oreille d’une femme de Pua Ma’u, Hiva Oa : le motif po’opito ua puaina, derrière l’oreille (autour du lobe, le motif aniatiu, appelé anihaupeka par Dordillon)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-9-a-a",
+      "source": "handy-1922",
+      "pagePdf": 46,
+      "zoom": 4,
+      "cadre": [455, 850, 645, 965],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 1000,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "IX",
+          "figure": "A, a",
+          "contexte": "Main d’une femme de Fatu Hiva : ancien motif de Fatu Hiva appelé kohi’u (d’après un dessin d’un vieux tuhuna de Fatu Hiva), motif po’i’i (a) sur le dessus de la main"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-9-a-b",
+      "source": "handy-1922",
+      "pagePdf": 46,
+      "zoom": 4,
+      "cadre": [452, 962, 650, 1112],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 1500,
+      "fiche": {
+        "nom": "kea po’i’i",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "animal",
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "A, b",
+          "contexte": "Main d’une femme de Fatu Hiva : ancien motif de Fatu Hiva appelé kohi’u (d’après un dessin d’un vieux tuhuna de Fatu Hiva), motif kea po’i’i (b) sur le dessus de la main"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-9-a-c",
+      "source": "handy-1922",
+      "pagePdf": 46,
+      "zoom": 4,
+      "cadre": [435, 1122, 684, 1231],
+      "masques": [[0, 0, 12, 49], [0, 49, 6, 109], [223, 0, 249, 30], [226, 30, 249, 44], [234, 44, 249, 58], [239, 58, 249, 74], [243, 74, 249, 109]],
+      "seuil": 140,
+      "tailleMini": 90,
+      "fiche": {
+        "nom": "hei po’i’i",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "couronne de coquillages (d’une certaine sorte, ronds)",
+            "original": "shellfish (of a certain circular kind) wreath",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "IX",
+          "figure": "A, c",
+          "contexte": "Main d’une femme de Fatu Hiva : ancien motif de Fatu Hiva appelé kohi’u (d’après un dessin d’un vieux tuhuna de Fatu Hiva), motif hei po’i’i (c) autour du poignet"
         }
       }
     },
@@ -241,6 +422,223 @@
       }
     },
     {
+      "id": "mq-handy-12-c-a",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 4,
+      "cadre": [1040, 2085, 1218, 2226],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XII",
+          "figure": "C, a",
+          "contexte": "Poitrine et bras d’un homme, ancien style de Fatu Hiva (dessin de détail)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-12-c-c",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 4,
+      "cadre": [1350, 2085, 1490, 2226],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "poka’a",
+        "autresNoms": ["pahito"],
+        "ile": "Fatu Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épaulière de bois façonnée pour une perche de portage",
+            "original": "a shaped wooden shoulder rest for a carrying pole",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XII",
+          "figure": "C, c",
+          "contexte": "Poitrine et bras d’un homme, ancien style de Fatu Hiva (dessin de détail) ; Handy donne « poka’a ou pahito »"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-12-c-d",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 4,
+      "cadre": [1045, 1950, 1180, 2092],
+      "rotation": 90,
+      "masques": [[3, 112, 31, 134], [3, 5, 29, 32], [15, 78, 31, 86]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "fa’a mana",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "vegetal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "branches de pandanus",
+            "original": "pandanus branches",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XII",
+          "figure": "C, d",
+          "contexte": "Poitrine et bras d’un homme, ancien style de Fatu Hiva (dessin de détail) ; le motif d est aussi appelé vi’i po’i’i (d et e)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-12-c-e",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 4,
+      "cadre": [1180, 1960, 1285, 2092],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ipu ao",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "fond du bol",
+            "original": "bowl bottom",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XII",
+          "figure": "C, e",
+          "contexte": "Poitrine et bras d’un homme, ancien style de Fatu Hiva (dessin de détail) ; le motif e est aussi appelé vi’i po’i’i (d et e)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-12-e-b",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 4,
+      "cadre": [1172, 480, 1268, 578],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XII",
+          "figure": "E, b",
+          "contexte": "Bras d’un homme, ancien style de Nuku Hiva (dessin de détail)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-12-e-c",
+      "source": "handy-1922",
+      "pagePdf": 49,
+      "zoom": 4,
+      "cadre": [1315, 622, 1408, 712],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XII",
+          "figure": "E, c",
+          "contexte": "Bras d’un homme, ancien style de Nuku Hiva (dessin de détail)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-13-b-b",
+      "source": "handy-1922",
+      "pagePdf": 50,
+      "zoom": 4,
+      "cadre": [1096, 1505, 1164, 1632],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "enata",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "homme",
+            "original": "man",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XIII",
+          "figure": "B, b",
+          "contexte": "Bras de trois hommes d’Ua Pou, variante du motif d’aisselle : motif enata (b), l’un des quatre éléments de la rangée du bas"
+        }
+      }
+    },
+    {
       "id": "mq-handy-14-b-a",
       "source": "handy-1922",
       "pagePdf": 51,
@@ -330,6 +728,37 @@
           "planche": "XIV",
           "figure": "B, e",
           "contexte": "Dos et flanc d’un homme, ancien style de Fatu Hiva (d’après un dessin d’un tuhuna de Fatu Hiva) : ceinture et bande de jambe"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-15-x-c",
+      "source": "handy-1922",
+      "pagePdf": 52,
+      "zoom": 4,
+      "cadre": [1361, 2005, 1604, 2219],
+      "rotation": 90,
+      "masques": [[69, 171, 204, 214], [69, 0, 185, 57]],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "fanaua",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte d’esprit malfaisant",
+            "original": "a kind of evil spirit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XV",
+          "figure": "c",
+          "contexte": "Ceinture dans le dos d’une cheffesse de Nuku Hiva (motif de dos pour femmes)"
         }
       }
     },
@@ -478,6 +907,96 @@
           "planche": "XVI",
           "figure": "m",
           "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur de la jambe, au-dessus de la cheville"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-b",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [568, 655, 692, 1149],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 1800,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XVI",
+          "figure": "b",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), bande du côté extérieur de la cuisse"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-c",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [396, 1176, 668, 1384],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "vai ta keetu",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "lieu de bain sacré des chefs",
+            "original": "sacred bathing place of chiefs",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XVI",
+          "figure": "c",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), bande sous la cuisse"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-16-x-d",
+      "source": "handy-1922",
+      "pagePdf": 53,
+      "zoom": 4,
+      "cadre": [358, 1385, 641, 1513],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "pana’o",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "coupé en petites tranches, tracé",
+            "original": "cut in small slices, traced",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XVI",
+          "figure": "d",
+          "contexte": "Jambe de femme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), bande en losanges au-dessus du mollet"
         }
       }
     },
@@ -714,6 +1233,118 @@
       }
     },
     {
+      "id": "mq-handy-20-a-a",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [150, 263, 500, 720],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "paka",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "objet",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "écharde",
+            "original": "splinter",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "A, a",
+          "contexte": "Jambe droite d’une femme, face avant, ancien style de Ua Pou (seul exemple encore existant)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-a-b",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [150, 718, 908, 992],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "mata io",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XX",
+          "figure": "A, b",
+          "contexte": "Jambe droite d’une femme, face avant, ancien style de Ua Pou (seul exemple encore existant)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-a-d",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [190, 1404, 861, 1688],
+      "masques": [[25, 221, 60, 266]],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vai me’ama",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "eau lune",
+            "original": "water moon",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "A, d",
+          "contexte": "Jambe droite d’une femme, face avant, ancien style de Ua Pou (seul exemple encore existant)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-20-b-b",
+      "source": "handy-1922",
+      "pagePdf": 69,
+      "zoom": 4,
+      "cadre": [983, 660, 1755, 966],
+      "masques": [[0, 158, 217, 306], [217, 202, 282, 306], [512, 168, 772, 202], [495, 202, 772, 306], [77, 0, 127, 30], [127, 0, 197, 40], [197, 0, 267, 56], [267, 0, 347, 68], [332, 0, 447, 52], [577, 0, 707, 16], [417, 0, 497, 75], [497, 0, 577, 56]],
+      "seuil": 170,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XX",
+          "figure": "B, b",
+          "contexte": "Jambe droite d’une femme, face arrière, ancien style de Ua Pou (seul exemple encore existant)"
+        }
+      }
+    },
+    {
       "id": "mq-handy-21-a-a",
       "source": "handy-1922",
       "pagePdf": 70,
@@ -741,6 +1372,184 @@
           "planche": "XXI",
           "figure": "A, a",
           "contexte": "Jambe gauche d’une femme, face avant, du genou à la cheville, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-21-a-b",
+      "source": "handy-1922",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [370, 1358, 680, 1902],
+      "rotation": 90,
+      "masques": [[162, 414, 310, 544], [162, 0, 310, 120]],
+      "seuil": 140,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXI",
+          "figure": "A, b",
+          "contexte": "Jambe gauche d’une femme, face avant, du genou à la cheville, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-21-a-c",
+      "source": "handy-1922",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [534, 1774, 676, 1900],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "pakiei",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "crabe",
+            "original": "crab",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXI",
+          "figure": "A, c (élément de gauche)",
+          "contexte": "Jambe gauche d’une femme, face avant, du genou à la cheville, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-21-a-d",
+      "source": "handy-1922",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [672, 1354, 894, 1898],
+      "rotation": 90,
+      "masques": [[88, 520, 138, 544]],
+      "seuil": 140,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "vai me’ama",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "eau lune",
+            "original": "water moon",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXI",
+          "figure": "A, d",
+          "contexte": "Jambe gauche d’une femme, face avant, du genou à la cheville, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-21-b-a",
+      "source": "handy-1922",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [220, 750, 517, 1269],
+      "rotation": 90,
+      "masques": [[100, 416, 125, 519], [125, 394, 250, 519], [100, 0, 250, 124], [268, 369, 297, 519], [275, 0, 297, 84], [160, 124, 225, 140]],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXI",
+          "figure": "B, a",
+          "contexte": "Jambe gauche d’une femme, face arrière, du genou à la cheville, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-21-b-b",
+      "source": "handy-1922",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [482, 744, 696, 1314],
+      "rotation": 90,
+      "masques": [[0, 130, 38, 370]],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "mata io",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXI",
+          "figure": "B, b",
+          "contexte": "Jambe gauche d’une femme, face arrière, du genou à la cheville, ancien style de Ua Pou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-21-b-c",
+      "source": "handy-1922",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [698, 763, 860, 1259],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "vai me’ama",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "eau lune",
+            "original": "water moon",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXI",
+          "figure": "B, c",
+          "contexte": "Jambe gauche d’une femme, face arrière, du genou à la cheville, ancien style de Ua Pou"
         }
       }
     },
@@ -827,6 +1636,650 @@
       }
     },
     {
+      "id": "mq-handy-23-a-a-1",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [262, 272, 391, 455],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, a (gauche)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; ka’ake (a, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-a-2",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [392, 272, 823, 458],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, a (centre)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; mata hoata (a, au centre)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-b-1",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [304, 482, 455, 713],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "aniatiu",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, b (gauche)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; aniatiu (b, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-b-2",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [468, 462, 738, 713],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, b (centre)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; ka’ake (b, au centre)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-d-1",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [362, 722, 462, 938],
+      "masques": [[85, 68, 100, 93], [70, 93, 100, 216]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "kopiko",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "zigzag",
+            "original": "zigzag",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, d (gauche)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; kopiko (d, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-d-2",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [432, 722, 772, 1018],
+      "masques": [[0, 0, 30, 78], [290, 0, 340, 42], [308, 42, 340, 71], [336, 71, 340, 296], [63, 278, 116, 296], [216, 278, 268, 296], [324, 58, 340, 98]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, d (centre)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; po’i’i (d, au centre)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-e",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [255, 895, 412, 1072],
+      "masques": [[45, 149, 65, 169], [110, 0, 157, 23]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, e (gauche)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; ka’ake (e, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-f",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [415, 1097, 779, 1280],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, f (centre)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; mata hoata (f, au centre)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-g",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [325, 1284, 861, 1503],
+      "masques": [[10, 106, 40, 136]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, g",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-h",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [483, 1503, 702, 1580],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "etua poou",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, h",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-j-1",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [275, 1770, 432, 1955],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, j (gauche)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; pahito (j, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-j-2",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [491, 1772, 680, 1960],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, j (centre)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; ka’ake (j et k, au centre), relevé de l’élément du haut"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-k-1",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [275, 1958, 429, 2145],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, k (gauche)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; pahito (k, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-k-2",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [490, 1962, 679, 2146],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, k (centre)",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant ; ka’ake (j et k, au centre), relevé de l’élément du bas"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-l",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [466, 2160, 700, 2358],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, l",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-a-m",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [406, 2359, 748, 2496],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "A, m",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face avant"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-a",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1171, 286, 1600, 476],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, a",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-b",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1097, 490, 1667, 744],
+      "masques": [[413, 215, 443, 252]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, b",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-c",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1160, 750, 1593, 940],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, c",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-d",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1181, 1015, 1555, 1342],
+      "masques": [[289, 307, 319, 327]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, d",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-e",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1100, 1340, 1635, 1566],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, e",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-23-b-f",
+      "source": "handy-1922",
+      "pagePdf": 72,
+      "zoom": 4,
+      "cadre": [1150, 1566, 1580, 1755],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "B, f",
+          "contexte": "Jambe d’une femme de Pua Ma’u, Hiva Oa (variante), face arrière"
+        }
+      }
+    },
+    {
       "id": "mq-handy-26-a-f",
       "source": "handy-1922",
       "pagePdf": 75,
@@ -875,6 +2328,448 @@
           "planche": "XXVI",
           "figure": "B, h",
           "contexte": "Jambe de femme, motif élaboré de « Pau Ma’u » (planche XXV), face arrière"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-e",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [518, 1146, 928, 1350],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, e",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face avant du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-g",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [489, 1474, 677, 1707],
+      "masques": [[9, 109, 31, 138]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, g (gauche)",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face avant du motif élaboré de « Pau Ma’u » (planche XXV) ; ka’ake (g, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-h",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [583, 1722, 875, 1870],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, h",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face avant du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-i",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [517, 1909, 640, 2062],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, i (gauche)",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face avant du motif élaboré de « Pau Ma’u » (planche XXV) ; pahito (i et j, à gauche et à droite), relevé de l’élément de gauche de la rangée i"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-k",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [654, 2229, 824, 2350],
+      "masques": [[1, 101, 18, 121]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, k",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face avant du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-l",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [638, 2354, 841, 2466],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, l",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face avant du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-a-m",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [644, 2473, 838, 2546],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "tu’u po’o",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "A, m",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face avant du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-e",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1096, 977, 1612, 1390],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, e",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-f",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1165, 1410, 1555, 1608],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, f",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-g",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1200, 1630, 1515, 1850],
+      "masques": [[270, 185, 295, 215]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, g",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-i",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1202, 1957, 1515, 2115],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, i",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-j",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1271, 2119, 1448, 2264],
+      "masques": [[0, 77, 77, 145]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, j",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV) ; ka’ake (j et l), relevé de l’élément j"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-k",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1378, 2275, 1447, 2338],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "peke ou mei",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte d’esprit malfaisant",
+            "original": "a kind of evil spirit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, k",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV) ; peke ou mei (k), relevé de l’élément du bas"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-m-1",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1148, 2412, 1292, 2550],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, m (gauche)",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV) ; ka’ake (m, à gauche et à droite), relevé de l’élément de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-26-b-m-2",
+      "source": "handy-1922",
+      "pagePdf": 75,
+      "zoom": 4,
+      "cadre": [1290, 2440, 1431, 2548],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "po’i’i",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "une sorte de coquillage enroulé",
+            "original": "a kind of coiled shell fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "B, m (centre)",
+          "contexte": "Jambe de femme, étude détaillée des motifs de la face arrière du motif élaboré de « Pau Ma’u » (planche XXV) ; po’i’i (m, au centre)"
         }
       }
     },
@@ -929,6 +2824,68 @@
           "planche": "XXVII",
           "figure": "F",
           "contexte": "Bande soulignant la plante du pied d’une femme de Ua Huka"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-27-x-a",
+      "source": "handy-1922",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [181, 1708, 885, 2528],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "nutu kaha",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bouche ou museau",
+            "original": "mouth or muzzle",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVII",
+          "figure": "A",
+          "contexte": "Jambe de femme, variante du motif de cuisse"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-27-x-b",
+      "source": "handy-1922",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [213, 257, 850, 1073],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "nutu kaha",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bouche ou museau",
+            "original": "mouth or muzzle",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVII",
+          "figure": "B",
+          "contexte": "Jambe de femme, variante du motif de cuisse"
         }
       }
     },
@@ -1056,6 +3013,99 @@
       }
     },
     {
+      "id": "mq-handy-28-b-a",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [1258, 1842, 1514, 2002],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "vai o Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "eau de Kena, un héros légendaire",
+            "original": "water of Kena, a legendary hero",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "B, a (centre)",
+          "contexte": "Jambe de femme, motif de devant du tibia d’un arrangement et d’une combinaison inhabituels ; le vai o Kena est employé couché sur le côté (a, au centre)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-28-f-a",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [1091, 466, 1640, 1159],
+      "rotation": 90,
+      "masques": [[4, 313, 59, 363]],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "F, a",
+          "contexte": "Jambe de femme, prolongement inhabituel du ka’ake (a), variante du motif de la planche XXIII, A, h, relevé sur une femme de « Ua Huna » (graphie du texte)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-28-f-b",
+      "source": "handy-1922",
+      "pagePdf": 77,
+      "zoom": 4,
+      "cadre": [1648, 338, 1785, 1295],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "iti’iti’i",
+        "autresNoms": [],
+        "ile": "Ua Huka",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ligature",
+            "original": "binding",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXVIII",
+          "figure": "F, b",
+          "contexte": "Jambe de femme, motif de ligature (b) de Ua Huka, variante de l’iti’iti’i de la planche XXVI, B, h"
+        }
+      }
+    },
+    {
       "id": "mq-handy-29-x-c",
       "source": "handy-1922",
       "pagePdf": 78,
@@ -1113,6 +3163,100 @@
         "releve": {
           "planche": "XXIX",
           "figure": "e",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Nuku Hiva (d’après les dessins d’un artiste de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-29-x-b",
+      "source": "handy-1922",
+      "pagePdf": 78,
+      "zoom": 4,
+      "cadre": [424, 2062, 768, 2202],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "sansBord": true,
+      "fiche": {
+        "nom": "hikuhiku atu",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "queues de bonite",
+            "original": "tails of the bonito fish",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIX",
+          "figure": "b",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Nuku Hiva (d’après les dessins d’un artiste de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-29-x-g",
+      "source": "handy-1922",
+      "pagePdf": 78,
+      "zoom": 4,
+      "cadre": [388, 532, 774, 744],
+      "rotation": 90,
+      "masques": [[0, 144, 252, 212], [242, 120, 386, 152], [0, 0, 42, 37], [42, 0, 172, 12], [172, 0, 212, 4], [212, 0, 386, 2]],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIX",
+          "figure": "g",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Nuku Hiva (d’après les dessins d’un artiste de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-29-x-h",
+      "source": "handy-1922",
+      "pagePdf": 78,
+      "zoom": 4,
+      "cadre": [1028, 483, 1206, 635],
+      "rotation": 90,
+      "masques": [[0, 0, 2, 152], [2, 0, 92, 13], [92, 0, 132, 19], [132, 0, 178, 23]],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "ka’ake",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXIX",
+          "figure": "h",
           "contexte": "Jambe d’homme, motif autrefois en usage à Nuku Hiva (d’après les dessins d’un artiste de Fatu Hiva)"
         }
       }
@@ -1238,6 +3382,168 @@
           "planche": "XXX",
           "figure": "h",
           "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’intérieur du mollet"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-b",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [1017, 1864, 1276, 2233],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "mata hoata",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXX",
+          "figure": "b",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva)"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-c",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [1278, 1864, 1629, 2235],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXX",
+          "figure": "c",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’arrière de la jambe, sous le pli du genou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-f",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [358, 382, 598, 961],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "ti’i hoehoe",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXX",
+          "figure": "f",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté au pli du genou"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-g",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [604, 388, 930, 962],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "paka’a",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXX",
+          "figure": "g",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté à l’arrière du mollet"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-k",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [1626, 522, 1699, 845],
+      "rotation": 90,
+      "masques": [[0, 262, 11, 323], [0, 0, 20, 38], [0, 12, 12, 67]],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "pia’o tiu",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "plier ou mettre en paquets",
+            "original": "to fold or make into bundles",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "XXX",
+          "figure": "k",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté autour de la cheville"
+        }
+      }
+    },
+    {
+      "id": "mq-handy-30-x-l",
+      "source": "handy-1922",
+      "pagePdf": 79,
+      "zoom": 4,
+      "cadre": [1700, 576, 1812, 821],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "ti’i kakao",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "planche": "XXX",
+          "figure": "l",
+          "contexte": "Jambe d’homme, motif autrefois en usage à Fatu Hiva (d’après les dessins d’un tuhuna de Fatu Hiva), porté sur le pied"
         }
       }
     },
@@ -1462,6 +3768,3238 @@
           "planche": "XXXVIII",
           "figure": "H",
           "contexte": "Jambe d’homme : pahito élaboré de Fatu Hiva, avec incrustations ka’ake, enata et mata io"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-f4-f",
+      "source": "linton-1923",
+      "pagePdf": 33,
+      "zoom": 4,
+      "cadre": [650, 850, 976, 1012],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Lignes en zigzag parallèles, poteau de maison",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 4, f",
+          "page": 288,
+          "contexte": "Figure 4 : dessin angulaire-géométrique sculpté sur des poteaux de maison, reproduit d’après des frottages. Linton le décrit ainsi : série de lignes en zigzag parallèles courant horizontalement"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-f4-g",
+      "source": "linton-1923",
+      "pagePdf": 33,
+      "zoom": 4,
+      "cadre": [1056, 822, 1456, 972],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Bande de triangles alternés imbriqués, poteau de maison",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 4, g",
+          "page": 288,
+          "contexte": "Figure 4 : dessin angulaire-géométrique sculpté sur des poteaux de maison, reproduit d’après des frottages. Linton le décrit ainsi : bandes de triangles alternés imbriqués"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-f4-j",
+      "source": "linton-1923",
+      "pagePdf": 33,
+      "zoom": 4,
+      "cadre": [610, 1050, 924, 1385],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Quatre triangles à lignes parallèles, poteau de maison",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 4, j",
+          "page": 288,
+          "contexte": "Figure 4 : dessin angulaire-géométrique sculpté sur des poteaux de maison, reproduit d’après des frottages. Linton le décrit ainsi : groupes de quatre triangles dont les bases sont formées par les côtés de la zone, leurs intérieurs remplis de lignes parallèles à la base, de lignes parallèles à un côté ou d’une série de V dont les côtés sont parallèles à ceux du triangle"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-f4-k",
+      "source": "linton-1923",
+      "pagePdf": 33,
+      "zoom": 4,
+      "cadre": [1070, 1030, 1440, 1372],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Grand losange à lignes concentriques, poteau de maison",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 4, k",
+          "page": 288,
+          "contexte": "Figure 4 : dessin angulaire-géométrique sculpté sur des poteaux de maison, reproduit d’après des frottages. Linton le décrit ainsi : grandes figures en losange couvrant la longueur et la largeur d’une zone, en laissant quatre triangles aux angles"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-f6-a",
+      "source": "linton-1923",
+      "pagePdf": 35,
+      "zoom": 4,
+      "cadre": [184, 280, 636, 602],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Cercles concentriques superposés à des rainures verticales, poteau de maison",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 6, a",
+          "page": 290,
+          "contexte": "Figure 6 : dessin sculpté sur des poteaux de maison, reproduit d’après des frottages. Légende : a, cercles superposés à des rainures verticales droites"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-f6-b",
+      "source": "linton-1923",
+      "pagePdf": 35,
+      "zoom": 4,
+      "cadre": [690, 290, 1052, 612],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Ovales concentriques superposés à des rainures verticales, poteau de maison",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 6, b",
+          "page": 290,
+          "contexte": "Figure 6 : dessin sculpté sur des poteaux de maison, reproduit d’après des frottages. Légende : b, ovales superposés à des rainures verticales droites"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-f6-d",
+      "source": "linton-1923",
+      "pagePdf": 35,
+      "zoom": 4,
+      "cadre": [410, 670, 782, 1032],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif tissé de lignes diagonales, poteau de maison",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 6, d",
+          "page": 290,
+          "contexte": "Figure 6 : dessin sculpté sur des poteaux de maison, reproduit d’après des frottages. Légende : d, dessin tissé ; le texte y voit une combinaison irrégulière de lignes diagonales"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-62-b",
+      "source": "linton-1923",
+      "pagePdf": 239,
+      "zoom": 4,
+      "cadre": [225, 305, 627, 408],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Bande de rangées de points blancs sur fond noir, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXII",
+          "figure": "B",
+          "contexte": "Planche LXII, B : décor de bande des récipients. Selon Linton, les décors de bandes, faits d’arrangements de points, de lignes droites et d’angles, et d’un seul arrangement de spirales, servent à séparer les sections de dessin et, dans une certaine mesure, à orner les éléments de dessin ; ils semblent n’avoir que rarement, voire jamais, servi à remplir des sections. Ici : rangées droites de points, employées seules ou en parallèle"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-62-j",
+      "source": "linton-1923",
+      "pagePdf": 239,
+      "zoom": 4,
+      "cadre": [940, 62, 1352, 166],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Bande de triangles alternés séparés par des lignes obliques, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXII",
+          "figure": "J",
+          "contexte": "Planche LXII, J : décor de bande des récipients. Selon Linton, les décors de bandes, faits d’arrangements de points, de lignes droites et d’angles, et d’un seul arrangement de spirales, servent à séparer les sections de dessin et, dans une certaine mesure, à orner les éléments de dessin ; ils semblent n’avoir que rarement, voire jamais, servi à remplir des sections. Ici : triangles alternés imbriqués, séparés par des lignes diagonales parallèles"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-62-k",
+      "source": "linton-1923",
+      "pagePdf": 239,
+      "zoom": 4,
+      "cadre": [940, 307, 1344, 403],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Bande de losanges concentriques entre deux rangées de triangles, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXII",
+          "figure": "K",
+          "contexte": "Planche LXII, K : décor de bande des récipients. Selon Linton, les décors de bandes, faits d’arrangements de points, de lignes droites et d’angles, et d’un seul arrangement de spirales, servent à séparer les sections de dessin et, dans une certaine mesure, à orner les éléments de dessin ; ils semblent n’avoir que rarement, voire jamais, servi à remplir des sections. Ici : deux rangées de triangles opposés, les espaces entre eux remplis de losanges concentriques ou de volutes brisées"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-62-l",
+      "source": "linton-1923",
+      "pagePdf": 239,
+      "zoom": 4,
+      "cadre": [953, 544, 1340, 640],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Bande de rectangles posés en travers, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXII",
+          "figure": "L",
+          "contexte": "Planche LXII, L : décor de bande des récipients. Selon Linton, les décors de bandes, faits d’arrangements de points, de lignes droites et d’angles, et d’un seul arrangement de spirales, servent à séparer les sections de dessin et, dans une certaine mesure, à orner les éléments de dessin ; ils semblent n’avoir que rarement, voire jamais, servi à remplir des sections. Ici : bandes d’oblongs posés transversalement à des intervalles égaux à leur largeur"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-62-m",
+      "source": "linton-1923",
+      "pagePdf": 239,
+      "zoom": 4,
+      "cadre": [949, 764, 1349, 860],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Bande de rectangles et de triangles renversés, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXII",
+          "figure": "M",
+          "contexte": "Planche LXII, M : décor de bande des récipients. Selon Linton, les décors de bandes, faits d’arrangements de points, de lignes droites et d’angles, et d’un seul arrangement de spirales, servent à séparer les sections de dessin et, dans une certaine mesure, à orner les éléments de dessin ; ils semblent n’avoir que rarement, voire jamais, servi à remplir des sections. Ici : combinaison de L avec une rangée de triangles renversés, dont la pointe repose contre l’extrémité de chaque oblong"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-62-o",
+      "source": "linton-1923",
+      "pagePdf": 239,
+      "zoom": 4,
+      "cadre": [949, 1227, 1376, 1323],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Bande de demi-ovales pointus à spirale sur fond noir, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXII",
+          "figure": "O",
+          "contexte": "Planche LXII, O : décor de bande des récipients. Selon Linton, les décors de bandes, faits d’arrangements de points, de lignes droites et d’angles, et d’un seul arrangement de spirales, servent à séparer les sections de dessin et, dans une certaine mesure, à orner les éléments de dessin ; ils semblent n’avoir que rarement, voire jamais, servi à remplir des sections. Ici : rangées de demi-ovales pointus, chacun contenant une spirale"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-62-p",
+      "source": "linton-1923",
+      "pagePdf": 239,
+      "zoom": 4,
+      "cadre": [811, 1513, 1104, 1793],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Quatre triangles de lignes parallèles se rejoignant par la pointe, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXII",
+          "figure": "P",
+          "contexte": "Planche LXII, P : dessin angulaire-géométrique servant à remplir une section. Linton n’en connaît que deux récipients ainsi décorés : un grand bol de fête de Pua Ma’u, Hiva Oa, et une boîte grossière de provenance inconnue. Ici : quatre triangles se rejoignant à la pointe, leurs intérieurs remplis de V"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a15",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [350, 1110, 460, 1240],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pokaa",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épaulière de bois façonnée pour une perche de portage",
+            "original": "a shaped wooden shoulder rest for a carrying pole",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 15",
+          "contexte": "Planche LXIII, A, dessin n° 15 : figure de la série du pokaa. Linton donne ce nom à un petit cercle, ovale ou rectangle interrompu en un point de sa circonférence ; dans les décors de récipients, les figures pokaa se fondent insensiblement en petits cercles coupés d’une rainure ou d’une barre, puis en doubles spirales et volutes diverses. Les dessins de la planche, qui montrent l’étendue de la variation, sont pris parmi ceux employés sur des massues commerciales. Le pokaa a servi à un degré mineur sur les bols et est assez courant dans la sculpture moderne, mais semble avoir été avant tout un dessin de tatouage ; il a aussi servi sur d’anciennes massues de guerre"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a16",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [350, 980, 470, 1090],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pokaa",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épaulière de bois façonnée pour une perche de portage",
+            "original": "a shaped wooden shoulder rest for a carrying pole",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 16",
+          "contexte": "Planche LXIII, A, dessin n° 16 : figure de la série du pokaa. Linton donne ce nom à un petit cercle, ovale ou rectangle interrompu en un point de sa circonférence ; dans les décors de récipients, les figures pokaa se fondent insensiblement en petits cercles coupés d’une rainure ou d’une barre, puis en doubles spirales et volutes diverses. Les dessins de la planche, qui montrent l’étendue de la variation, sont pris parmi ceux employés sur des massues commerciales. Le pokaa a servi à un degré mineur sur les bols et est assez courant dans la sculpture moderne, mais semble avoir été avant tout un dessin de tatouage ; il a aussi servi sur d’anciennes massues de guerre"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a17",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [350, 815, 445, 925],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pokaa",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épaulière de bois façonnée pour une perche de portage",
+            "original": "a shaped wooden shoulder rest for a carrying pole",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 17",
+          "contexte": "Planche LXIII, A, dessin n° 17 : figure de la série du pokaa. Linton donne ce nom à un petit cercle, ovale ou rectangle interrompu en un point de sa circonférence ; dans les décors de récipients, les figures pokaa se fondent insensiblement en petits cercles coupés d’une rainure ou d’une barre, puis en doubles spirales et volutes diverses. Les dessins de la planche, qui montrent l’étendue de la variation, sont pris parmi ceux employés sur des massues commerciales. Le pokaa a servi à un degré mineur sur les bols et est assez courant dans la sculpture moderne, mais semble avoir été avant tout un dessin de tatouage ; il a aussi servi sur d’anciennes massues de guerre"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a18",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [345, 660, 445, 765],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pokaa",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épaulière de bois façonnée pour une perche de portage",
+            "original": "a shaped wooden shoulder rest for a carrying pole",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 18",
+          "contexte": "Planche LXIII, A, dessin n° 18 : figure de la série du pokaa. Linton donne ce nom à un petit cercle, ovale ou rectangle interrompu en un point de sa circonférence ; dans les décors de récipients, les figures pokaa se fondent insensiblement en petits cercles coupés d’une rainure ou d’une barre, puis en doubles spirales et volutes diverses. Les dessins de la planche, qui montrent l’étendue de la variation, sont pris parmi ceux employés sur des massues commerciales. Le pokaa a servi à un degré mineur sur les bols et est assez courant dans la sculpture moderne, mais semble avoir été avant tout un dessin de tatouage ; il a aussi servi sur d’anciennes massues de guerre"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a19",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [510, 965, 618, 1100],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pokaa",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épaulière de bois façonnée pour une perche de portage",
+            "original": "a shaped wooden shoulder rest for a carrying pole",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 19",
+          "contexte": "Planche LXIII, A, dessin n° 19 : figure de la série du pokaa. Linton donne ce nom à un petit cercle, ovale ou rectangle interrompu en un point de sa circonférence ; dans les décors de récipients, les figures pokaa se fondent insensiblement en petits cercles coupés d’une rainure ou d’une barre, puis en doubles spirales et volutes diverses. Les dessins de la planche, qui montrent l’étendue de la variation, sont pris parmi ceux employés sur des massues commerciales. Le pokaa a servi à un degré mineur sur les bols et est assez courant dans la sculpture moderne, mais semble avoir été avant tout un dessin de tatouage ; il a aussi servi sur d’anciennes massues de guerre"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a20",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [517, 765, 628, 870],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pokaa",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "épaulière de bois façonnée pour une perche de portage",
+            "original": "a shaped wooden shoulder rest for a carrying pole",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 20",
+          "contexte": "Planche LXIII, A, dessin n° 20 : figure de la série du pokaa. Linton donne ce nom à un petit cercle, ovale ou rectangle interrompu en un point de sa circonférence ; dans les décors de récipients, les figures pokaa se fondent insensiblement en petits cercles coupés d’une rainure ou d’une barre, puis en doubles spirales et volutes diverses. Les dessins de la planche, qui montrent l’étendue de la variation, sont pris parmi ceux employés sur des massues commerciales. Le pokaa a servi à un degré mineur sur les bols et est assez courant dans la sculpture moderne, mais semble avoir été avant tout un dessin de tatouage ; il a aussi servi sur d’anciennes massues de guerre"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a21",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [682, 1090, 790, 1200],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "eipuoto",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 21",
+          "contexte": "Planche LXIII, A, dessin n° 21 : figure de la série de l’eipuoto. Les indigènes désignent ainsi, selon Linton, une série de cercles, ovales ou rectangles concentriques interrompus par une barre ou une rainure qui va du centre au-delà du bord. Ces figures se fondent dans le pokaa et les deux motifs sont étroitement liés. Elles ont une importance mineure sur les bols, mais figurent dans le tatouage, sur les poteaux de maison et comme pétroglyphes ; d’après leur emploi dans les gravures sur roche, Linton juge probable qu’elles ont une signification particulière, peut-être une représentation conventionnelle d’un vagin et d’un phallus"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a22",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [680, 965, 785, 1070],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "eipuoto",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 22",
+          "contexte": "Planche LXIII, A, dessin n° 22 : figure de la série de l’eipuoto. Les indigènes désignent ainsi, selon Linton, une série de cercles, ovales ou rectangles concentriques interrompus par une barre ou une rainure qui va du centre au-delà du bord. Ces figures se fondent dans le pokaa et les deux motifs sont étroitement liés. Elles ont une importance mineure sur les bols, mais figurent dans le tatouage, sur les poteaux de maison et comme pétroglyphes ; d’après leur emploi dans les gravures sur roche, Linton juge probable qu’elles ont une signification particulière, peut-être une représentation conventionnelle d’un vagin et d’un phallus"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a23",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [682, 830, 785, 938],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "eipuoto",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 23",
+          "contexte": "Planche LXIII, A, dessin n° 23 : figure de la série de l’eipuoto. Les indigènes désignent ainsi, selon Linton, une série de cercles, ovales ou rectangles concentriques interrompus par une barre ou une rainure qui va du centre au-delà du bord. Ces figures se fondent dans le pokaa et les deux motifs sont étroitement liés. Elles ont une importance mineure sur les bols, mais figurent dans le tatouage, sur les poteaux de maison et comme pétroglyphes ; d’après leur emploi dans les gravures sur roche, Linton juge probable qu’elles ont une signification particulière, peut-être une représentation conventionnelle d’un vagin et d’un phallus"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a24",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [680, 685, 790, 800],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "eipuoto",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 24",
+          "contexte": "Planche LXIII, A, dessin n° 24 : figure de la série de l’eipuoto. Les indigènes désignent ainsi, selon Linton, une série de cercles, ovales ou rectangles concentriques interrompus par une barre ou une rainure qui va du centre au-delà du bord. Ces figures se fondent dans le pokaa et les deux motifs sont étroitement liés. Elles ont une importance mineure sur les bols, mais figurent dans le tatouage, sur les poteaux de maison et comme pétroglyphes ; d’après leur emploi dans les gravures sur roche, Linton juge probable qu’elles ont une signification particulière, peut-être une représentation conventionnelle d’un vagin et d’un phallus"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-a27",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [142, 478, 300, 612],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "eipuoto",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "A, 27",
+          "contexte": "Planche LXIII, A, dessin n° 27 : figure de la série de l’eipuoto. Les indigènes désignent ainsi, selon Linton, une série de cercles, ovales ou rectangles concentriques interrompus par une barre ou une rainure qui va du centre au-delà du bord. Ces figures se fondent dans le pokaa et les deux motifs sont étroitement liés. Elles ont une importance mineure sur les bols, mais figurent dans le tatouage, sur les poteaux de maison et comme pétroglyphes ; d’après leur emploi dans les gravures sur roche, Linton juge probable qu’elles ont une signification particulière, peut-être une représentation conventionnelle d’un vagin et d’un phallus"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-b1",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [1115, 1425, 1360, 1620],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Croix à bras prolongés en volutes à crochets, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "B, 1",
+          "contexte": "Planche LXIII, B, motif n° 1 : croix, simple ou décalée, dont les bras se prolongent en volutes à crochets qui remplissent les quatre quarts de la section"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-b2",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [1110, 1100, 1345, 1298],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "kaake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aisselle",
+            "original": "armpit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "B, 2",
+          "contexte": "Planche LXIII, B, motif n° 2 : kaake, figures en coude larges, aux extrémités droites, dont les extrémités et le corps sont ornés de dessins. Linton note que le motif kaake est courant dans le tatouage mais rare dans le décor des récipients"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-63-b3",
+      "source": "linton-1923",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [1140, 355, 1348, 720],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "mata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux",
+            "original": "eyes",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "planche": "LXIII",
+          "figure": "B, 3",
+          "contexte": "Planche LXIII, B, motif n° 3 : mata. Dans sa forme la plus simple, deux demi-ovales (côté convexe vers le bas), chacun rempli de crochets ou de demi-ovales concentriques, sous lesquels se trouve au centre une variante du pokaa ; l’espace de chaque côté du pokaa est le plus souvent rempli de petits dessins sans lien avec les éléments principaux. L’ensemble représente apparemment un visage très conventionnel, les demi-ovales servant d’yeux et le pokaa de nez. Les mata sont plutôt rares dans le décor des récipients, mais courants dans le tatouage"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a1-1",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [80, 215, 240, 480],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Personnage naturaliste en bois sculpté, tête pointue, sur une boîte",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 1",
+          "contexte": "Planche LXIV, A, dessin n° 1 : figure humaine naturaliste, la seule de ce genre sur les récipients examinés (une boîte). Linton la décrit comme grossièrement exécutée, comme un dessin d’enfant, les jambes écartées et les bras sur les hanches, le corps et les membres en simples lignes ou bandes, la tête démesurée aux traits grotesques"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a1-2",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [215, 470, 550, 865],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Personnage naturaliste en bois sculpté, grande tête ovale, sur une boîte",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 1",
+          "contexte": "Planche LXIV, A, dessin n° 1 : figure humaine naturaliste, la seule de ce genre sur les récipients examinés (une boîte). Linton la décrit comme grossièrement exécutée, comme un dessin d’enfant, les jambes écartées et les bras sur les hanches, le corps et les membres en simples lignes ou bandes, la tête démesurée aux traits grotesques"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a1-3",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [625, 210, 790, 515],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Personnage naturaliste en bois sculpté, tête en anneau, sur une boîte",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 1",
+          "contexte": "Planche LXIV, A, dessin n° 1 : figure humaine naturaliste, la seule de ce genre sur les récipients examinés (une boîte). Linton la décrit comme grossièrement exécutée, comme un dessin d’enfant, les jambes écartées et les bras sur les hanches, le corps et les membres en simples lignes ou bandes, la tête démesurée aux traits grotesques"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a2",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [118, 915, 428, 1012],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Bande de figures humaines angulaires, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 2",
+          "contexte": "Planche LXIV, A, dessin n° 2 : représentation angulaire-géométrique d’êtres humains, employée seulement en bandes étroites. Un triangle renversé figure la tête, au-dessous une ligne transversale pour les épaules, avec trois lignes verticales pour le corps et les bras ; aucun autre trait n’est indiqué"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a3-1",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [538, 918, 768, 1040],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Figure de style tiki en bois sculpté, deux yeux en feuilles sur une barre, décor de récipient",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 3",
+          "contexte": "Planche LXIV, A, dessin n° 3 : figure plate de style tiki, qui se rapporte au tiki vrai comme le dessin au trait au bas-relief ou à la statue. Linton note que ces figures tendent à remplacer les parties du corps par des éléments décoratifs ou à le supprimer, et que les traits du visage sont écartés un à un ; les yeux sont deux anneaux joints par leurs extrémités intérieures et prolongés à l’extérieur en barres horizontales qui finissent en doubles volutes figurant l’oreille. Dessin en haut au milieu : les yeux et le nez, sans bouche ni oreilles"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a3-2",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [120, 1085, 510, 1250],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Figure de style tiki en bois sculpté, visage à grandes volutes, décor de récipient",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 3",
+          "contexte": "Planche LXIV, A, dessin n° 3 : figure plate de style tiki, qui se rapporte au tiki vrai comme le dessin au trait au bas-relief ou à la statue. Linton note que ces figures tendent à remplacer les parties du corps par des éléments décoratifs ou à le supprimer, et que les traits du visage sont écartés un à un ; les yeux sont deux anneaux joints par leurs extrémités intérieures et prolongés à l’extérieur en barres horizontales qui finissent en doubles volutes figurant l’oreille. Dessin à gauche : visage entier, yeux, nez et bouche, avec les volutes de l’oreille de chaque côté"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a3-3",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [548, 1088, 735, 1245],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Figure de style tiki en bois sculpté, petit visage à yeux ronds, décor de récipient",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 3",
+          "contexte": "Planche LXIV, A, dessin n° 3 : figure plate de style tiki, qui se rapporte au tiki vrai comme le dessin au trait au bas-relief ou à la statue. Linton note que ces figures tendent à remplacer les parties du corps par des éléments décoratifs ou à le supprimer, et que les traits du visage sont écartés un à un ; les yeux sont deux anneaux joints par leurs extrémités intérieures et prolongés à l’extérieur en barres horizontales qui finissent en doubles volutes figurant l’oreille. Dessin à droite de la figure précédente : visage entier, yeux ronds, nez et bouche"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a3-4",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [128, 1390, 295, 1470],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Ovale à trait central entre deux volutes, élément de style tiki, décor de récipient",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 3",
+          "contexte": "Planche LXIV, A, dessin n° 3 : figure plate de style tiki, qui se rapporte au tiki vrai comme le dessin au trait au bas-relief ou à la statue. Linton note que ces figures tendent à remplacer les parties du corps par des éléments décoratifs ou à le supprimer, et que les traits du visage sont écartés un à un ; les yeux sont deux anneaux joints par leurs extrémités intérieures et prolongés à l’extérieur en barres horizontales qui finissent en doubles volutes figurant l’oreille. Dessin de la rangée du bas, à gauche : un ovale entre deux volutes"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a3-5",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [332, 1415, 497, 1470],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Deux yeux ovales liés, élément de style tiki, décor de récipient",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 3",
+          "contexte": "Planche LXIV, A, dessin n° 3 : figure plate de style tiki, qui se rapporte au tiki vrai comme le dessin au trait au bas-relief ou à la statue. Linton note que ces figures tendent à remplacer les parties du corps par des éléments décoratifs ou à le supprimer, et que les traits du visage sont écartés un à un ; les yeux sont deux anneaux joints par leurs extrémités intérieures et prolongés à l’extérieur en barres horizontales qui finissent en doubles volutes figurant l’oreille. Dessin de la rangée du bas, au milieu. Linton note que dans quelques sculptures seuls subsistent les ovales liés des yeux"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-a3-6",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [598, 1400, 740, 1515],
+      "rotation": 0,
+      "masques": [[44, 86, 80, 115]],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Œil de style tiki avec son oreille, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "A, 3",
+          "contexte": "Planche LXIV, A, dessin n° 3 : figure plate de style tiki, qui se rapporte au tiki vrai comme le dessin au trait au bas-relief ou à la statue. Linton note que ces figures tendent à remplacer les parties du corps par des éléments décoratifs ou à le supprimer, et que les traits du visage sont écartés un à un ; les yeux sont deux anneaux joints par leurs extrémités intérieures et prolongés à l’extérieur en barres horizontales qui finissent en doubles volutes figurant l’oreille. Dessin de la rangée du bas, à droite. Linton note que, dans certains décors, un œil de tiki unique, avec une oreille attachée, sert d’élément séparé"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b1-1",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [828, 240, 980, 540],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Rainure large à frange de lignes obliques, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 1",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 1, présent sur un seul récipient : une large rainure droite terminée par un cercle ou un demi-cercle, avec le long de chaque bord une frange de lignes obliques. L’ensemble évoque un mille-pattes, mais Linton ne peut pas même affirmer avec certitude qu’une représentation d’objet naturel soit voulue"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b1-2",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [1285, 275, 1435, 540],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Rainure large à frange de lignes rayonnantes, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 1",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 1, présent sur un seul récipient : une large rainure droite terminée par un cercle ou un demi-cercle, avec le long de chaque bord une frange de lignes. L’ensemble évoque un mille-pattes, mais Linton ne peut pas même affirmer avec certitude qu’une représentation d’objet naturel soit voulue"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b2",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [1015, 243, 1225, 553],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif à corps ovale pointu et pattes en croix, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 2",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 2, présent sur un seul récipient : un long corps étroit en ovale pointu, avec à une extrémité les pattes avant et une tête, à l’autre les pattes arrière et une suggestion de queue ; le corps porte une rainure longitudinale et, de chaque côté, de courtes rainures transversales qui figurent apparemment l’épine dorsale et les côtes. Chaque paire de pattes, avec la tête ou la queue, est traitée comme une unité distincte, à la manière des croix de la planche LXIII, B, 1. Linton juge probable qu’un lézard soit visé"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b3-1",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [830, 650, 972, 840],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif ovale à trois paires de volutes, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 3",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 3 : forme type d’un motif assez courant dans la production commerciale moderne de Fatu Hiva, avec de nombreuses variantes ; la forme type est un long ovale auquel sont rattachées trois paires de volutes, deux à chaque extrémité et la troisième quelque part sur les côtés, avec souvent une suggestion de tête à une extrémité ou aux deux. Dessin en haut à gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b3-2",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [1060, 655, 1250, 910],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif ovale à tête triangulaire noire et volutes, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 3",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 3 : forme type d’un motif assez courant dans la production commerciale moderne de Fatu Hiva, avec de nombreuses variantes ; la forme type est un long ovale auquel sont rattachées trois paires de volutes, deux à chaque extrémité et la troisième quelque part sur les côtés, avec souvent une suggestion de tête à une extrémité ou aux deux. Dessin en haut à droite, variante"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b3-3",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [813, 948, 1107, 1096],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif ovale hachuré entre volutes, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 3",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 3 : forme type d’un motif assez courant dans la production commerciale moderne de Fatu Hiva, avec de nombreuses variantes ; la forme type est un long ovale auquel sont rattachées trois paires de volutes, deux à chaque extrémité et la troisième quelque part sur les côtés, avec souvent une suggestion de tête à une extrémité ou aux deux. Dessin du milieu, à gauche, variante"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b3-4",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [1180, 946, 1447, 1095],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif ovale allongé entre volutes, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 3",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 3 : forme type d’un motif assez courant dans la production commerciale moderne de Fatu Hiva, avec de nombreuses variantes ; la forme type est un long ovale auquel sont rattachées trois paires de volutes, deux à chaque extrémité et la troisième quelque part sur les côtés, avec souvent une suggestion de tête à une extrémité ou aux deux. Dessin du milieu, à droite, variante"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b4-1",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [826, 1173, 1013, 1400],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif à corps ovale court et bandes courbes, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 4",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 4 : variante assez normalisée du motif précédent, qui a peut-être été à l’origine un motif séparé ; son corps ovale est plus court et plus large, avec ou sans tête, du haut duquel partent deux larges bandes courbes, tandis que deux volutes ou enroulements séparés se rattachent à l’extrémité inférieure. Cette forme se fond insensiblement dans des décors purement ornementaux sans suggestion de représentation. Dessin de gauche"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b4-2",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [1030, 1366, 1247, 1633],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif à corps ovale court et deux volutes, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 4",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 4 : variante assez normalisée du motif précédent, qui a peut-être été à l’origine un motif séparé ; son corps ovale est plus court et plus large, avec ou sans tête, du haut duquel partent deux larges bandes courbes, tandis que deux volutes ou enroulements séparés se rattachent à l’extrémité inférieure. Cette forme se fond insensiblement dans des décors purement ornementaux sans suggestion de représentation. Dessin du bas"
+        }
+      }
+    },
+    {
+      "id": "mq-linton-64-b4-3",
+      "source": "linton-1923",
+      "pagePdf": 241,
+      "zoom": 4,
+      "cadre": [1280, 1146, 1440, 1555],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Motif à corps ovale long et losanges noirs, décor de récipient en bois",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "planche": "LXIV",
+          "figure": "B, 4",
+          "contexte": "Planche LXIV, B : motifs que Linton range parmi les représentations d’animaux ou d’insectes, très conventionnelles. Dessin n° 4 : variante assez normalisée du motif précédent, qui a peut-être été à l’origine un motif séparé ; son corps ovale est plus court et plus large, avec ou sans tête, du haut duquel partent deux larges bandes courbes, tandis que deux volutes ou enroulements séparés se rattachent à l’extrémité inférieure. Cette forme se fond insensiblement dans des décors purement ornementaux sans suggestion de représentation. Dessin de droite"
+        }
+      }
+    },
+    {
+      "id": "mq-handy1923-22-b",
+      "source": "handy-1923",
+      "pagePdf": 244,
+      "zoom": 8,
+      "cadre": [1770, 1010, 2470, 1220],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "tava",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 22, b",
+          "page": 237,
+          "contexte": "Figure 22, b : dessin tava. Selon le texte de Handy (p. 233), avant l’introduction de l’écriture, un symbole composé de quatre motifs (tiki) nommés tava, qui enclosent un espace ouvert au milieu, tenait lieu de la formule « Te ani puta ia Fai » (« le trou du ciel de Fai »), inscrite ensuite à la braise d’un bâton de fau sur des pièces de bois (papa) suspendues dans la maison fa’e tukau ; il représente la grotte, le trou du ciel de Fai, d’où le dieu Fai aurait rapporté le feu"
+        }
+      }
+    },
+    {
+      "id": "mq-handy1923-22-d-1",
+      "source": "handy-1923",
+      "pagePdf": 244,
+      "zoom": 4,
+      "cadre": [715, 1895, 1015, 2262],
+      "rotation": 0,
+      "masques": [[0, 350, 58, 367], [248, 350, 300, 367]],
+      "seuil": 170,
+      "tailleMini": 25,
+      "fiche": {
+        "nom": "Tiki miniature en pierre, figure simple vue de face",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 22, d",
+          "page": 237,
+          "contexte": "Figure 22, d : image miniature en pierre (tiki). Handy note que ces images, figures humaines simples ou doubles, taillées dans une seule pièce dos à dos, étaient portées au lieu sacré et présentées en offrandes votives par ceux qui entreprenaient quelque chose, pour en assurer la réussite. Dessin de gauche : figure simple, vue de face"
+        }
+      }
+    },
+    {
+      "id": "mq-handy1923-12-a",
+      "source": "handy-1923",
+      "pagePdf": 137,
+      "zoom": 6,
+      "cadre": [335, 590, 665, 1338],
+      "rotation": 0,
+      "masques": [[185, 0, 330, 15], [230, 0, 330, 25]],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Pommeau de massue à deux visages, vue de face",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 12, a",
+          "page": 130,
+          "contexte": "Figure 12, a : massue de guerre (uu ou akau toa), pommeau et collier sculpté, d’après l’un des deux types de massues dessinés par Handy ; ce détail montre la tête vue de face avec ses deux visages et les motifs sculptés du collier"
+        }
+      }
+    },
+    {
+      "id": "mq-handy1923-23-d",
+      "source": "handy-1923",
+      "pagePdf": 292,
+      "zoom": 8,
+      "cadre": [1130, 3600, 1810, 3880],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "taiana",
+        "autresNoms": [],
+        "ile": null,
+        "type": "objet",
+        "supports": ["os"],
+        "dires": [],
+        "releve": {
+          "figure": "fig. 23, d",
+          "page": 285,
+          "contexte": "Figure 23, d : ornement d’oreille sculpté dans un os humain (taiana), dessiné parmi les ornements de tête et d’oreille ; trois petites figures de tiki ornent la partie sculptée"
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2-179-6",
+      "source": "vondensteinen-1928",
+      "pagePdf": 198,
+      "zoom": 4,
+      "cadre": [1425, 1170, 2235, 1500],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "Ornement de joue « tapu », pommeau de pagaie",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 179, 6",
+          "page": 187,
+          "contexte": "Abb. 179 : ornements de joue tapu (n° 5 à 11), d’après les légendes de von den Steinen. N° 6 : ornement d’un pommeau de pagaie (Ruderknauf) de Saint-Pétersbourg, 1804 ; au milieu (a) un Chiropodoid, à droite (b) un Dichiroid plus deux Dipodoides symétriques, soit une « Hexaform »"
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "mq-steinen2-179-7",
+      "source": "vondensteinen-1928",
+      "pagePdf": 198,
+      "zoom": 4,
+      "cadre": [260, 1730, 980, 2090],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Ornement de joue « tapu », échasse",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 179, 7",
+          "page": 187,
+          "contexte": "Abb. 179 : ornements de joue tapu (n° 5 à 11), d’après les légendes de von den Steinen. N° 7 : ornement d’une échasse (Stelze) de Washington ; à droite, à gauche un Dichiroid (avec un troisième crochet, atypique)"
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "mq-steinen2-210-a",
+      "source": "vondensteinen-1928",
+      "pagePdf": 220,
+      "zoom": 4,
+      "cadre": [1970, 690, 2362, 905],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Bandeau frontal à demi-yeux supérieurs, bambou gravé",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bambou"],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 210, a",
+          "page": 209,
+          "contexte": "Abb. 210 : ipuoto et matahoata, bambou gravé (« Fischbambus ») du Trocadéro ; la gravure, déroulée, est légendée par von den Steinen : a bandeau frontal, demi-yeux supérieurs ; b demi-yeux inférieurs, nez ; c ipuoto, divisé à droite ; d ipuoto, divisé à gauche ; e ipuoto (visage de droite) ; f matahoata (voir b) ; g segment de bouche pour f ; f et g ensemble : visage à demi-yeux. Segment a : « Stirnbd. Ob. Halbaugen »"
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2-210-g",
+      "source": "vondensteinen-1928",
+      "pagePdf": 220,
+      "zoom": 4,
+      "cadre": [1970, 2445, 2362, 2655],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Segment de bouche du visage à demi-yeux, bambou gravé",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bambou"],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 210, g",
+          "page": 209,
+          "contexte": "Abb. 210 : ipuoto et matahoata, bambou gravé (« Fischbambus ») du Trocadéro ; la gravure, déroulée, est légendée par von den Steinen : a bandeau frontal, demi-yeux supérieurs ; b demi-yeux inférieurs, nez ; c ipuoto, divisé à droite ; d ipuoto, divisé à gauche ; e ipuoto (visage de droite) ; f matahoata (voir b) ; g segment de bouche pour f ; f et g ensemble : visage à demi-yeux. Segment g : « Mundsegment zu f »"
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-maj-a",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [670, 500, 900, 712],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 15,
+      "fiche": {
+        "nom": "etua potiki",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "le bébé des dieux",
+            "original": "das „Götterbaby“",
+            "source": "vondensteinen-1925",
+            "page": 150
+          }
+        ],
+        "supports": ["pierre"],
+        "releve": {
+          "figure": "Abb. 100, A",
+          "page": 153,
+          "contexte": "Étuatafel, A : « Etua potiki » de Puamau, gravé dans la pierre (p. 150). D’après le texte (p. 150), ce motif est gravé en creux sous le bloc cubique que porte une statue de roche rouge de Puamau (une femme mourant en couches) ; on le lui désigna comme « etua potiki », le « bébé des dieux » ; on le retrouve en tatouage du menton sur deux grandes têtes de sacrifice de la même roche. Le texte renvoie à cette figure par « Nr. A der Abb. 99 » (il s’agit de la planche Abb. 100)."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-maj-k",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [1490, 1155, 1705, 1362],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 145,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "pakiei",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "crabe",
+            "original": "Krabbe",
+            "source": "vondensteinen-1925",
+            "page": 153
+          },
+          {
+            "nature": "traduction",
+            "texte": "crabe",
+            "original": "crab",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "supports": ["bois"],
+        "releve": {
+          "figure": "Abb. 100, K",
+          "page": 153,
+          "contexte": "Étuatafel, K : bois, « crabe ». Le tuhuna de K appelle cette figure pakiei, « crabe » (p. 153) ; von den Steinen précise (pp. 153-154) qu’elle n’est pas plus un crabe, du point de vue zoologique, que les tortues L–O : ce sont des figures d’étua dont les quatre membres sont alignés sur la moitié inférieure de la figure I, avec un petit trou central et seulement la place d’une petite tête."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-maj-l",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [1765, 1160, 1985, 1362],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, L",
+          "page": 153,
+          "contexte": "Étuatafel, L : dessin original et tatouage ; l’un des quatre étua « tortue-kea » L–O (p. 154). Von den Steinen (p. 154) : ces types tortue de l’etua « kea » se distinguent du pohu par leur taille et leurs membres différenciés, pas encore réduits au carré, et entre eux par l’attache variable des membres. Il précise (pp. 153-154) que ces figures ne dérivent pas d’une vraie image de tortue."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-maj-m",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [2036, 1160, 2255, 1362],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, M",
+          "page": 153,
+          "contexte": "Étuatafel, M : dessin original et tatouage ; l’un des quatre étua « tortue-kea » L–O (p. 154). Von den Steinen (p. 154) : ces types tortue de l’etua « kea » se distinguent du pohu par leur taille et leurs membres différenciés, pas encore réduits au carré, et entre eux par l’attache variable des membres. Il précise (pp. 153-154) que ces figures ne dérivent pas d’une vraie image de tortue."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-maj-n",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [662, 1425, 885, 1628],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, N",
+          "page": 153,
+          "contexte": "Étuatafel, N : dessin original et tatouage ; l’un des quatre étua « tortue-kea » L–O (p. 154). Von den Steinen (p. 154) : ces types tortue de l’etua « kea » se distinguent du pohu par leur taille et leurs membres différenciés, pas encore réduits au carré, et entre eux par l’attache variable des membres. Il précise (pp. 153-154) que ces figures ne dérivent pas d’une vraie image de tortue."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-maj-p",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [1215, 1425, 1437, 1590],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "Pohu",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Pohu, le héros de la légende",
+            "original": "Pohu, der Sagenheld",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "un personnage légendaire",
+            "original": "a legendary character",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, P",
+          "page": 153,
+          "contexte": "Étuatafel, P : dessin original et tatouage, « Pohu » (p. 154). Von den Steinen : P et Q sont deux vrais « bustes » ; P « les mains levées ». Les carrés des pieds se tiennent comme des souliers à côté de l’écu du tronc, nettement pentagonal (cf. Abb. 65 IV). Légende de Pohu, pp. 151-152."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-maj-q",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [1490, 1430, 1711, 1592],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "Pohu",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Pohu, le héros de la légende",
+            "original": "Pohu, der Sagenheld",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "un personnage légendaire",
+            "original": "a legendary character",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, Q",
+          "page": 153,
+          "contexte": "Étuatafel, Q : dessin original et tatouage, « Pohu » (p. 154). Von den Steinen : P et Q sont deux vrais « bustes » ; Q « vers l’intérieur ». Les carrés des pieds se tiennent comme des souliers à côté de l’écu du tronc, nettement pentagonal (cf. Abb. 65 IV). Légende de Pohu, pp. 151-152."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-r",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [656, 1680, 831, 1824],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "Pohu",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Pohu, le héros de la légende",
+            "original": "Pohu, der Sagenheld",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "un personnage légendaire",
+            "original": "a legendary character",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, r",
+          "page": 153,
+          "contexte": "Étuatafel, r : Pohu (légende : « r, s Pohu »), individu isolé de la troisième rangée r–t. Von den Steinen (p. 154) : un petit trait transversal marque la tête ; le carré du pied se tient à côté de la « poitrine », au-dessus (position accroupie assise). Le texte écrit « p » là où il s’agit de r (« wie p als Pohu »)."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-s",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [860, 1700, 1321, 1824],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "Pohu",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Pohu, le héros de la légende",
+            "original": "Pohu, der Sagenheld",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "un personnage légendaire",
+            "original": "a legendary character",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, s",
+          "page": 153,
+          "contexte": "Étuatafel, s : Pohu en série (légende : « r, s Pohu » ; « s in Reihung », p. 154). Von den Steinen (p. 154) : dans la série s, de petits traits transversaux marquent aussi les mains ; la suppression des carrés des pieds et la fusion des avant-bras mènent à la guirlande de nuages (t)."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-t",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [1356, 1636, 2275, 1828],
+      "rotation": 0,
+      "masques": [[199, 0, 299, 56], [499, 0, 574, 56], [749, 0, 824, 56]],
+      "seuil": 170,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "ani-ata",
+        "autresNoms": ["ani-a-Tiu", "piia-o-Tiu"],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ciel de Tiu, ciel de nuages",
+            "original": "Himmel des Tiu, Wolkenhimmel",
+            "source": "vondensteinen-1925",
+            "page": 153
+          },
+          {
+            "nature": "traduction",
+            "texte": "ciel de nuages",
+            "original": "Wolkenhimmel",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, t",
+          "page": 153,
+          "contexte": "Étuatafel, t : « ciel de Tiu, ciel de nuages » (légende). Von den Steinen (p. 154) : cette transformation d’une série de pohu s’obtient en supprimant les carrés des pieds et en fusionnant les avant-bras ; le premier individu de la chaîne t est encore visible en gras. On obtient ainsi la guirlande de nuages « ani-ata » (ani ciel, ata image, ombre, crépuscule, en tahitien nuage) à Hiva Oa, synonyme « ani-a-Tiu », ciel du vent du nord pluvieux tiu à Hiva Oa, ou encore à Fatu Hiva piia-o-Tiu, « troupe, rassemblement », les nuages amoncelés du vent du nord. La figure est dessinée en trois tronçons, le dernier suspendu à un demi-anneau, « chaîne de nuages de pluie »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-m",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [668, 965, 748, 1090],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Kena, le héros de la légende",
+            "original": "Kena, Sagenheld",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, m",
+          "page": 153,
+          "contexte": "Étuatafel, m : tatouage, « hommes-bâtons » (Strichmännchen) ; m est mis en avant comme le héros de légende Kena (légende, p. 153). Von den Steinen (p. 154) : comme a, un enata, « homme tout court », que l’on met en avant comme héros de légende Kena ; un simple trait de tronc avec deux traits transversaux coudés doublement (aux coudes vers le haut, aux genoux vers le bas) ; il apparaît aussi avec une petite tête."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-o",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [1897, 995, 1971, 1092],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Kena, le héros de la légende",
+            "original": "Kena, Sagenheld",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, o",
+          "page": 153,
+          "contexte": "Étuatafel, o : tatouage, « hommes-bâtons » ; o est mis en avant comme le héros « Kena » (légende, p. 153). Von den Steinen (p. 155) : forme très raccourcie à petit trait de tête, assez courante, qui apparaît en séries ; l’exemplaire isolé o s’appelle de nouveau « Kena », comme m."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-p",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [2005, 985, 2100, 1095],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Tefio",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, p",
+          "page": 153,
+          "contexte": "Étuatafel, p : tatouage ; p est l’épouse de Kena, Tefio (légende, p. 153). Von den Steinen (p. 155) : la masse noire des cheveux, ici une épaisse barre noire, fait de p une variante féminine, « la belle épouse de Kena, Tefio »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-q",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [2100, 995, 2255, 1098],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "fanaua",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "spectres féminins fanaua",
+            "original": "Fanaua-Gespensterweiber",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "une sorte d’esprit malfaisant",
+            "original": "a kind of evil spirit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, q",
+          "page": 153,
+          "contexte": "Étuatafel, q : « Fanaua-Weibchen » (femelle fanaua), tatouage (légende, pp. 155 et 156). Von den Steinen (p. 155) : q, dont les cheveux noirs forment un triangle étiré comme une tresse, est une variante féminine ; il faut y reconnaître des spectres fanaua, qui apparaissent presque toujours en longue file (ai fanaua), cf. Abb. 103. Deux individus sont figurés."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-100-min-a",
+      "source": "vondensteinen-1925",
+      "pagePdf": 166,
+      "zoom": 4,
+      "cadre": [671, 780, 796, 898],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "enata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "homme tout court",
+            "original": "Mann schlechthin",
+            "source": "vondensteinen-1925",
+            "page": 154
+          },
+          {
+            "nature": "traduction",
+            "texte": "homme",
+            "original": "man",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, a",
+          "page": 153,
+          "contexte": "Étuatafel, a : « Schachmännchen » (petit homme d’échiquier), tatouage (légende : a–c tatouage). Von den Steinen (p. 154) : les hommes ailés s’appellent a « enata », « homme tout court »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-99-a",
+      "source": "vondensteinen-1925",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [630, 484, 2020, 652],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "matua heé moa",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "un gaillard qui marche comme un coq",
+            "original": "ein Gesell der wie ein Hahn geht",
+            "source": "vondensteinen-1925",
+            "page": 152
+          },
+          {
+            "nature": "traduction",
+            "texte": "personne qui marche comme une poule",
+            "original": "Person, die wie ein Huhn geht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 99, a",
+          "page": 152,
+          "contexte": "Variantes de pohu, a : « Gesell mit Hahnengang » (gaillard à la démarche de coq), Fatu Hiva. Dessin original de Tauakika. Von den Steinen (p. 152) : le nom de a n’a rien à voir avec l’histoire de Pohu : « matua heé moa », « un gaillard qui marche comme un coq » ; le pied à trois doigts est levé haut par le coq qui piaffe ou par le danseur accroupi qui l’imite. Bande de motifs répétés."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-101-x",
+      "source": "vondensteinen-1925",
+      "pagePdf": 167,
+      "zoom": 8,
+      "cadre": [3536, 3920, 5344, 4108],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "piia-o-Tiu",
+        "autresNoms": ["ani-a-Tiu", "ani-ata"],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "troupe, rassemblement, les nuages amoncelés du vent du nord",
+            "original": "Schar, Ansammlung, die Haufenwolken des Nordwinds",
+            "source": "vondensteinen-1925",
+            "page": 154
+          },
+          {
+            "nature": "traduction",
+            "texte": "nuages amoncelés du vent du nord",
+            "original": "Haufenwolken des Nordwinds",
+            "source": "vondensteinen-1925",
+            "page": 198
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 101",
+          "page": 154,
+          "contexte": "« Schar des Tiu » (troupe de Tiu), dessin original de Tauakika. Von den Steinen (p. 154) : la rangée de pohu devient un véritable ruban en filet quand elle est enfermée entre deux lignes de bordure parallèles ; tous les points de contact sont renforcés en petits triangles d’angle. Noms : « ani-a-Tiu » à Hiva Oa, piia-o-Tiu à Fatu Hiva."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-102-x",
+      "source": "vondensteinen-1925",
+      "pagePdf": 168,
+      "zoom": 8,
+      "cadre": [1184, 2664, 4368, 2908],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "etua poóu",
+        "autresNoms": ["tii-vae-tahi"],
+        "ile": "Fatu Hiva",
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tiki à une jambe",
+            "original": "Einbeintiki",
+            "source": "vondensteinen-1925",
+            "page": 155
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 102",
+          "page": 155,
+          "contexte": "« Etua poóu », dessin original de Tauakika. Von den Steinen (p. 155) : à Fatu Hiva, des hommes-bâtons à deux traits, côte à côte sur le même objet, s’appelaient tii-vae-tahi, « tiki à une jambe », et etua poóu (Abb. 71 A, épaule gauche), représentés pendants ; le sens du second nom est « malheureusement obscur ». Dans Abb. 102 la base de l’etua poóu est variée par un arc intérieur et la tige est transformée en petite croix patriarcale (tête abaissée). Bande de motifs répétés."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-103-x",
+      "source": "vondensteinen-1925",
+      "pagePdf": 168,
+      "zoom": 8,
+      "cadre": [692, 5340, 2524, 5540],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "fanaua",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "spectres féminins fanaua",
+            "original": "Fanaua-Gespensterweiber",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "une sorte d’esprit malfaisant",
+            "original": "a kind of evil spirit",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 103",
+          "page": 155,
+          "contexte": "« Fanaua-Weiber » (femmes fanaua), dessin original de Tauakika. Von den Steinen (p. 155) : les fanaua sont des spectres féminins qui apparaissent presque toujours en longue file (ai fanaua) ; la tête est faite de la masse noire des cheveux, en triangle étiré comme une tresse. Bande de motifs répétés (cf. Abb. 100, q)."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-81-7",
+      "source": "vondensteinen-1925",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [1556, 774, 1662, 852],
+      "rotation": 0,
+      "masques": [[93, 0, 106, 48]],
+      "seuil": 150,
+      "tailleMini": 20,
+      "fiche": {
+        "nom": "kakafaá",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "racines de pandanus",
+            "original": "Pandanuswurzeln",
+            "source": "vondensteinen-1925",
+            "page": 139
+          }
+        ],
+        "supports": ["autre"],
+        "releve": {
+          "figure": "Abb. 81, n° 7",
+          "page": 139,
+          "contexte": "N° 7 : « Winkelsparren » (chevrons emboîtés). Nom marquisien : kakafaá, « racines de pandanus » ; selon le texte (p. 139), ces motifs emboîtés ne sont aujourd’hui plus tatoués, à cause de la difficulté technique. Tableau de la p. 139 (Abb. 81, « Sparrenmuster der Gravierung und Tatauierung », motifs en chevrons de la gravure et du tatouage), numéroté par von den Steinen ; noms marquisiens donnés dans le tableau."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-81-9",
+      "source": "vondensteinen-1925",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [415, 917, 680, 1012],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "kofati",
+        "autresNoms": ["nafapu"],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "brisé, plié",
+            "original": "gebrochen",
+            "source": "vondensteinen-1925",
+            "page": 139
+          },
+          {
+            "nature": "traduction",
+            "texte": "fissures, crevasses",
+            "original": "Risse, Sprünge",
+            "source": "vondensteinen-1925",
+            "page": 139
+          }
+        ],
+        "supports": ["tatouage", "autre"],
+        "releve": {
+          "figure": "Abb. 81, n° 9",
+          "page": 139,
+          "contexte": "N° 9 : « Parallele Zickzacke » (zigzags parallèles). Noms marquisiens des nos 2-6 et 8-10 : kofati (Hiva Oa), « brisé », et nafapu (Fatu Hiva), « fissures, crevasses » (le premier dire est celui de kofati, le second celui de nafapu). Tableau de la p. 139 (Abb. 81, « Sparrenmuster der Gravierung und Tatauierung », motifs en chevrons de la gravure et du tatouage), numéroté par von den Steinen ; noms marquisiens donnés dans le tableau."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-81-11",
+      "source": "vondensteinen-1925",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [412, 1032, 690, 1092],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "nihopeata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "dents de requin",
+            "original": "Haifischzähne",
+            "source": "vondensteinen-1925",
+            "page": 139
+          }
+        ],
+        "supports": ["tatouage", "autre"],
+        "releve": {
+          "figure": "Abb. 81, n° 11",
+          "page": 139,
+          "contexte": "N° 11 : « Dreiecksreihe (Leerdreiecke) stehend » (rangée de triangles vides, debout). Nom marquisien des nos 11-14 : nihopeata, « dents de requin ». Tableau de la p. 139 (Abb. 81, « Sparrenmuster der Gravierung und Tatauierung », motifs en chevrons de la gravure et du tatouage), numéroté par von den Steinen ; noms marquisiens donnés dans le tableau."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-81-12",
+      "source": "vondensteinen-1925",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [412, 1098, 696, 1158],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "nihopeata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "dents de requin",
+            "original": "Haifischzähne",
+            "source": "vondensteinen-1925",
+            "page": 139
+          }
+        ],
+        "supports": ["tatouage", "autre"],
+        "releve": {
+          "figure": "Abb. 81, n° 12",
+          "page": 139,
+          "contexte": "N° 12 : « hängend » (rangée de triangles vides, pendants). Nom marquisien des nos 11-14 : nihopeata, « dents de requin ». Tableau de la p. 139 (Abb. 81, « Sparrenmuster der Gravierung und Tatauierung », motifs en chevrons de la gravure et du tatouage), numéroté par von den Steinen ; noms marquisiens donnés dans le tableau."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-81-13",
+      "source": "vondensteinen-1925",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [836, 1036, 1142, 1094],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "nihopeata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "dents de requin",
+            "original": "Haifischzähne",
+            "source": "vondensteinen-1925",
+            "page": 139
+          }
+        ],
+        "supports": ["tatouage", "autre"],
+        "releve": {
+          "figure": "Abb. 81, n° 13",
+          "page": 139,
+          "contexte": "N° 13 : « Schraffendreiecke » (triangles hachurés). Nom marquisien des nos 11-14 : nihopeata, « dents de requin ». Tableau de la p. 139 (Abb. 81, « Sparrenmuster der Gravierung und Tatauierung », motifs en chevrons de la gravure et du tatouage), numéroté par von den Steinen ; noms marquisiens donnés dans le tableau."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-110-2",
+      "source": "vondensteinen-1925",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [1900, 1836, 2085, 2066],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "kake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pièce en arc",
+            "original": "Bogenstück",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 110, n° 2",
+          "page": 162,
+          "contexte": "« Kake-Formen » (formes de kake), p. 162, forme n° 2 en partant de la gauche. Von den Steinen (p. 162) : un ruban en arc, de courbure assez plate à angle droit, semblable à un morceau de bras au-dessus et au-dessous du coude ; normalement, une terminaison haute et basse faite de dérivés d’étua, de types variés mais presque toujours identiques entre eux, si bien que l’on a l’impression qu’une figure est tirée en deux moitiés symétriques ; l’arc lui-même est fait de lignes de bord renforcées et d’une ligne médiane. Un des motifs de tatouage les plus fréquents sur les bras et plus encore sur les jambes, surtout le bas de la jambe, y compris chez les femmes."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-110-3",
+      "source": "vondensteinen-1925",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [2092, 1834, 2318, 2066],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "kake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pièce en arc",
+            "original": "Bogenstück",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 110, n° 3",
+          "page": 162,
+          "contexte": "« Kake-Formen » (formes de kake), p. 162, forme n° 3 en partant de la gauche. Von den Steinen (p. 162) : un ruban en arc, de courbure assez plate à angle droit, semblable à un morceau de bras au-dessus et au-dessous du coude ; normalement, une terminaison haute et basse faite de dérivés d’étua, de types variés mais presque toujours identiques entre eux, si bien que l’on a l’impression qu’une figure est tirée en deux moitiés symétriques ; l’arc lui-même est fait de lignes de bord renforcées et d’une ligne médiane. Un des motifs de tatouage les plus fréquents sur les bras et plus encore sur les jambes, surtout le bas de la jambe, y compris chez les femmes."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-111-ii5",
+      "source": "vondensteinen-1925",
+      "pagePdf": 176,
+      "zoom": 4,
+      "cadre": [1065, 875, 1180, 1015],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "pahito",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "grossièrement battu (tapa)",
+            "original": "Grob geklopft, Tapa",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "tache ancienne",
+            "original": "ancient patch",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 111, rangée II, n° 5",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111), rangée II, n° 5 : « Pahito » (légende, p. 163). Von den Steinen (p. 163) : la forme ordinaire du pahito sur le bas de la jambe (cf. Tauakika, p. 126) s’explique par deux doubles bras fusionnés."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-112-a",
+      "source": "vondensteinen-1925",
+      "pagePdf": 176,
+      "zoom": 4,
+      "cadre": [1285, 2650, 2130, 3125],
+      "rotation": 0,
+      "masques": [[270, 22, 565, 235], [620, 10, 845, 240], [3, 165, 40, 210], [45, 250, 115, 360], [115, 300, 175, 420], [175, 348, 235, 450], [235, 395, 295, 475], [295, 420, 335, 475], [115, 435, 155, 475]],
+      "seuil": 175,
+      "tailleMini": 700,
+      "fiche": {
+        "nom": "hopevehine",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "hanche de femme",
+            "original": "Frauenhüfte",
+            "source": "vondensteinen-1925",
+            "page": 163
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 112, a",
+          "page": 163,
+          "contexte": "« Hopevehine (a, b), Bad des Kena (c-f) », dessins originaux de tuhuna ; a : hopevehine en longue rangée (ici abrégée) qui remplit un motif de fessier (p. 163). Von den Steinen : hopevehine signifie « hanche de femme » ; en a, quatre carrés se tiennent entre les croix de bras, comparables à des blocs de pierre dressés."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-112-b",
+      "source": "vondensteinen-1925",
+      "pagePdf": 176,
+      "zoom": 4,
+      "cadre": [1550, 2672, 1835, 2878],
+      "rotation": 0,
+      "masques": [[0, 178, 25, 206]],
+      "seuil": 170,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "hopevehine",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "hanche de femme",
+            "original": "Frauenhüfte",
+            "source": "vondensteinen-1925",
+            "page": 163
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 112, b",
+          "page": 163,
+          "contexte": "« Hopevehine (a, b), Bad des Kena (c-f) », dessins originaux de tuhuna ; b : paire de hopevehine où les carrés sont plus nombreux que dans a (p. 163). Von den Steinen : hopevehine = « hanche de femme »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-112-c",
+      "source": "vondensteinen-1925",
+      "pagePdf": 176,
+      "zoom": 4,
+      "cadre": [1915, 2662, 2150, 2890],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vai-o-Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bain de Kena",
+            "original": "BAD DES KENA",
+            "source": "vondensteinen-1925",
+            "page": 163
+          },
+          {
+            "nature": "traduction",
+            "texte": "eau de Kena, un héros légendaire",
+            "original": "water of Kena, a legendary hero",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 112, c",
+          "page": 163,
+          "contexte": "« Hopevehine (a, b), Bad des Kena (c-f) », dessins originaux de tuhuna ; c : motif isolé. Von den Steinen (p. 163) : « Vai-o-Kena » est le nom des motifs c-f ; dans les motifs isolés c, d, e, la figure se compose de quatre doubles arcs écartés, dont chaque écoinçon garde sa forme : il en résulte une croix d’écoinçons, et la position organique des quatre membres est respectée ; le motif en rangée f est formé un peu différemment."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-112-e",
+      "source": "vondensteinen-1925",
+      "pagePdf": 176,
+      "zoom": 4,
+      "cadre": [2165, 2840, 2360, 3058],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vai-o-Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bain de Kena",
+            "original": "BAD DES KENA",
+            "source": "vondensteinen-1925",
+            "page": 163
+          },
+          {
+            "nature": "traduction",
+            "texte": "eau de Kena, un héros légendaire",
+            "original": "water of Kena, a legendary hero",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 112, e",
+          "page": 163,
+          "contexte": "« Hopevehine (a, b), Bad des Kena (c-f) », dessins originaux de tuhuna ; e : motif isolé. Von den Steinen (p. 163) : « Vai-o-Kena » est le nom des motifs c-f ; dans les motifs isolés c, d, e, la figure se compose de quatre doubles arcs écartés, dont chaque écoinçon garde sa forme : il en résulte une croix d’écoinçons, et la position organique des quatre membres est respectée ; le motif en rangée f est formé un peu différemment."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-114-c",
+      "source": "vondensteinen-1925",
+      "pagePdf": 177,
+      "zoom": 4,
+      "cadre": [2130, 905, 2680, 1295],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "kautupa",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 114, c",
+          "page": 164,
+          "contexte": "« Bad des Kena (b). a kake ; c kautupa ; (l’un des ipu à canal non fermé) », dessin original de tuhuna, Fatu Hiva. Von den Steinen (p. 164) : dessin de tuhuna de Fatu Hiva (Hanavave), « bain et kake », deuxième exemple très semblable à Abb. 113. Ici c : kautupa (« l’un des ipu à canal non fermé ») ; dessin ombré à la manière d’un relief."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-115-b",
+      "source": "vondensteinen-1925",
+      "pagePdf": 177,
+      "zoom": 4,
+      "cadre": [1455, 1758, 1700, 1914],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Kena, le héros de la légende",
+            "original": "Kena, Sagenheld",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 115, b",
+          "page": 164,
+          "contexte": "« Kena et Tefio au bain. […] b Kena, c Tefio. Dessin original de tuhuna. » Von den Steinen (p. 164) : Kofiutete dessina ensuite les bustes du couple au bain : b Kena, dans un cadre vide."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-115-c",
+      "source": "vondensteinen-1925",
+      "pagePdf": 177,
+      "zoom": 4,
+      "cadre": [1455, 1978, 1700, 2130],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Tefio",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 115, c",
+          "page": 164,
+          "contexte": "« Kena et Tefio au bain. […] b Kena, c Tefio. Dessin original de tuhuna. » Von den Steinen (p. 164) : Kofiutete dessina ensuite les bustes du couple au bain : c la Tefio aux boucles foncées, sa cousine et épouse, dans un cadre composé de carrés de mains."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-1",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [415, 1655, 690, 1805],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "matahoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux en quartier de lune, visage en demi-lune",
+            "original": "Mondviertel-Augen, Halbmondgesicht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 1",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 1, matahoata."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-2",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [764, 1696, 1072, 1810],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "matahoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux en quartier de lune, visage en demi-lune",
+            "original": "Mondviertel-Augen, Halbmondgesicht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 2",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 2, matahoata."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-3",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [1136, 1702, 1448, 1816],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "matahoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux en quartier de lune, visage en demi-lune",
+            "original": "Mondviertel-Augen, Halbmondgesicht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 3",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 3, matahoata."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-4",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [1514, 1684, 1822, 1832],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "matahoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux en quartier de lune, visage en demi-lune",
+            "original": "Mondviertel-Augen, Halbmondgesicht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 4",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 4, matahoata."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-5",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [1922, 1699, 2206, 1836],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "matahoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux en quartier de lune, visage en demi-lune",
+            "original": "Mondviertel-Augen, Halbmondgesicht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 5",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 5, matahoata."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-6",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [412, 1847, 672, 1966],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "matahoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux en quartier de lune, visage en demi-lune",
+            "original": "Mondviertel-Augen, Halbmondgesicht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 6",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 6, matahoata."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-7",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [770, 1835, 1052, 1987],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "matahoata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "yeux en quartier de lune, visage en demi-lune",
+            "original": "Mondviertel-Augen, Halbmondgesicht",
+            "source": "vondensteinen-1925",
+            "page": 198
+          },
+          {
+            "nature": "traduction",
+            "texte": "œil brillant",
+            "original": "brilliant eye",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 7",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 7, matahoata."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-9",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [1566, 1868, 1822, 2002],
+      "rotation": 0,
+      "masques": [[248, 0, 256, 17]],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vau",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "le vau serait la raie blanche",
+            "original": "vau sei der weiße Rochen",
+            "source": "vondensteinen-1925",
+            "page": 169
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 9",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 9, raie. Von den Steinen (p. 169) : le poisson vau « e ía vau » orne la moitié supérieure du corps ; Uitete, à Ouia (Fatu Hiva), lui a expliqué que le vau est la raie blanche."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-125-10",
+      "source": "vondensteinen-1925",
+      "pagePdf": 182,
+      "zoom": 4,
+      "cadre": [1892, 1872, 2166, 2000],
+      "rotation": 0,
+      "masques": [[0, 0, 73, 13], [0, 83, 40, 128], [258, 83, 274, 128]],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vau",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "le vau serait la raie blanche",
+            "original": "vau sei der weiße Rochen",
+            "source": "vondensteinen-1925",
+            "page": 169
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 125, n° 10",
+          "page": 169,
+          "contexte": "« Abb. 125. MATAHOATA UND SEKUNDÄRER ROCHEN (VAU). Matahoata nos 1-7, 12. Rochen nos 9, 10, 12. Spiralhände nos 8, 11. Dessins originaux de tuhuna. » Les figures sont numérotées en deux rangées (en haut 1-5 et 11, en bas 6-12) ; identification par la place dans la rangée. Figure n° 10, raie. Von den Steinen (p. 169) : le poisson vau « e ía vau » orne la moitié supérieure du corps ; Uitete, à Ouia (Fatu Hiva), lui a expliqué que le vau est la raie blanche."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-118a-x",
+      "source": "vondensteinen-1925",
+      "pagePdf": 179,
+      "zoom": 6,
+      "cadre": [968, 2235, 1324, 2568],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": ["kea io he tai"],
+        "ile": "Fatu Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "tortue dans la mer",
+            "original": "Schildkröte im Meer",
+            "source": "vondensteinen-1925",
+            "page": 166
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 118a",
+          "page": 166,
+          "contexte": "« Abb. 118a. Kea. Dessin original de Vaikau, Hanavave, Fatu Hiva. » Von den Steinen (p. 166) : Vaikau dessina (Abb. 118a) « kea io he tai », « tortue dans la mer »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-119-a",
+      "source": "vondensteinen-1925",
+      "pagePdf": 179,
+      "zoom": 6,
+      "cadre": [922, 3424, 1218, 4740],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 119, a",
+          "page": 166,
+          "contexte": "« Abb. 119. KEA, sekundäre Schildkröte » (kea, tortue secondaire), p. 166. Légende : a 5, d 4 pièces tournées vers et contre l’autre ; b formation de carapace, 2 têtes terminales ; f (soupière), g (rame) à 8 membres en méandres ; e, f formation de l’anus. Von den Steinen (p. 167) : en a, on reconnaît 5 pièces des étua complets typiques de la colonne vertébrale du plan de situation de la p. 119, têtes et arrière-trains formant bande tournés alternativement l’un vers l’autre ; a et e viennent du même dessin de tuhuna, où 6 femelles fanaua ont remplacé les anciennes pattes arrière. Colonne de 5 figures."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-119-f",
+      "source": "vondensteinen-1925",
+      "pagePdf": 179,
+      "zoom": 4,
+      "cadre": [1385, 2252, 1598, 2541],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "supports": ["bois"],
+        "releve": {
+          "figure": "Abb. 119, f",
+          "page": 166,
+          "contexte": "« Abb. 119. KEA, sekundäre Schildkröte » (kea, tortue secondaire), p. 166. Légende : a 5, d 4 pièces tournées vers et contre l’autre ; b formation de carapace, 2 têtes terminales ; f (soupière), g (rame) à 8 membres en méandres ; e, f formation de l’anus. Von den Steinen (p. 167) : f et g sont deux frottages (Abreibungen) d’exemplaires sculptés ; en f, un centre en fuseau est inséré entre les deux individus, les 8 membres sont en place et le caractère en méandres est visible ; f est une soupière."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-119-g",
+      "source": "vondensteinen-1925",
+      "pagePdf": 179,
+      "zoom": 4,
+      "cadre": [1385, 2541, 1598, 2872],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "supports": ["bois"],
+        "releve": {
+          "figure": "Abb. 119, g",
+          "page": 166,
+          "contexte": "« Abb. 119. KEA, sekundäre Schildkröte » (kea, tortue secondaire), p. 166. Légende : a 5, d 4 pièces tournées vers et contre l’autre ; b formation de carapace, 2 têtes terminales ; f (soupière), g (rame) à 8 membres en méandres ; e, f formation de l’anus. Von den Steinen (p. 167) : f et g sont deux frottages (Abreibungen) d’exemplaires sculptés ; g est une rame, à 8 membres en méandres."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-119-e",
+      "source": "vondensteinen-1925",
+      "pagePdf": 179,
+      "zoom": 4,
+      "cadre": [1385, 2872, 1598, 3190],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "kea-nui",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "grande kea",
+            "original": "Große Kea",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "la grande tortue",
+            "original": "Großschildkröte",
+            "source": "vondensteinen-1925",
+            "page": 167
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 119, e",
+          "page": 166,
+          "contexte": "« Abb. 119. KEA, sekundäre Schildkröte » (kea, tortue secondaire), p. 166. Légende : a 5, d 4 pièces tournées vers et contre l’autre ; b formation de carapace, 2 têtes terminales ; f (soupière), g (rame) à 8 membres en méandres ; e, f formation de l’anus. Von den Steinen (p. 167) : e est le kea-nui, « la grande tortue », où l’ouverture de l’anus remplace la seconde tête terminale (il suffit pour cela de prolonger la ligne de bord) ; a et e viennent du même dessin de tuhuna, où 6 femelles fanaua ont remplacé les anciennes pattes arrière."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-126-1",
+      "source": "vondensteinen-1925",
+      "pagePdf": 183,
+      "zoom": 4,
+      "cadre": [603, 546, 1064, 677],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vau",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "le vau serait la raie blanche",
+            "original": "vau sei der weiße Rochen",
+            "source": "vondensteinen-1925",
+            "page": 169
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 126, I",
+          "page": 170,
+          "contexte": "« Abb. 126. ROCHEN. I, II piquant tourné vers l’avant. Ouia, Fatu Hiva. III Puamau, Hiva Oa. Motif de fessier. Dessins originaux de tuhuna. » Von den Steinen (p. 169) : Uitete, à Ouia (Fatu Hiva), lui a expliqué que le vau est la raie blanche ; il lui montra la fente de la gueule (Abb. 126, I à gauche, II à droite) et la queue à un piquant à l’autre bout."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-126-2",
+      "source": "vondensteinen-1925",
+      "pagePdf": 183,
+      "zoom": 4,
+      "cadre": [1073, 529, 1572, 677],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vau",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "le vau serait la raie blanche",
+            "original": "vau sei der weiße Rochen",
+            "source": "vondensteinen-1925",
+            "page": 169
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 126, II",
+          "page": 170,
+          "contexte": "« Abb. 126. ROCHEN. I, II piquant tourné vers l’avant. Ouia, Fatu Hiva. III Puamau, Hiva Oa. Motif de fessier. Dessins originaux de tuhuna. » Von den Steinen (p. 169) : Uitete, à Ouia (Fatu Hiva), lui a expliqué que le vau est la raie blanche ; il lui montra la fente de la gueule (Abb. 126, I à gauche, II à droite) et la queue à un piquant à l’autre bout."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1-126-3",
+      "source": "vondensteinen-1925",
+      "pagePdf": 183,
+      "zoom": 4,
+      "cadre": [1572, 490, 2039, 659],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "vau",
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "animal",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "le vau serait la raie blanche",
+            "original": "vau sei der weiße Rochen",
+            "source": "vondensteinen-1925",
+            "page": 169
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 126, III",
+          "page": 170,
+          "contexte": "« Abb. 126. ROCHEN. I, II piquant tourné vers l’avant. Ouia, Fatu Hiva. III Puamau, Hiva Oa. Motif de fessier. Dessins originaux de tuhuna. » Von den Steinen (p. 170) : la raie du no 10 de l’Abb. 125 et celle de l’Abb. 126 III ont trois disques de pied, comme le matahoata 7 ; le vau est la raie blanche (p. 169)."
         }
       }
     }

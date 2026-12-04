@@ -14,6 +14,15 @@
     "sarasin-1917": {
       "fichier": "sarasin-1917.pdf",
       "telechargement": "https://archive.org/download/lanouvellecald00sara/lanouvellecald00sara.pdf"
+    },
+    "sarasin-1929": {
+      "fichier": "sarasin-1929-atlas-taf41-43.pdf",
+      "images": {
+        "modele": "https://www.e-rara.ch/i3f/v20/{page}/full/full/0/default.jpg",
+        "debut": 31162251,
+        "fin": 31162259,
+        "ppp": 288
+      }
     }
   },
   "communs": {
@@ -1308,6 +1317,648 @@
           "figure": "35",
           "page": 62,
           "contexte": "Tatouage des femmes. Les rangées « commencent, en général, de chaque côté sur un des doigts de la main et se continuent sur le bras jusqu’à l’épaule, pour redescendre ensuite sur la poitrine » (p. 63). Sarasin donne le nom en français, sans le mot kanak."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-172-gauche",
+      "source": "sarasin-1917",
+      "pagePdf": 319,
+      "zoom": 5.5,
+      "cadre": [600, 1262, 765, 1786],
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 25,
+      "fiche": {
+        "nom": "Panneau de porte gravé, Nathalo (panneau de gauche)",
+        "sansNom": true,
+        "ile": "Lifou",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "kanak",
+        "dires": [],
+        "releve": {
+          "figure": "172",
+          "page": 278,
+          "contexte": "Entrée d’une case à Nathalo (Lifou), « d’après une esquisse que j’ai faite sur place » (fig. 172). « La double entrée de la case est, parfois aussi, pourvue d’ornements ; […] la porte est flanquée, de chaque côté, d’un panneau de bois portant des gravures géométriques, en général des losanges » (p. 278). Panneau de gauche, motif gravé seul."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-172-droite",
+      "source": "sarasin-1917",
+      "pagePdf": 319,
+      "zoom": 5.5,
+      "cadre": [1497, 1262, 1662, 1786],
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 25,
+      "fiche": {
+        "nom": "Panneau de porte gravé, Nathalo (panneau de droite)",
+        "sansNom": true,
+        "ile": "Lifou",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "kanak",
+        "dires": [],
+        "releve": {
+          "figure": "172",
+          "page": 278,
+          "contexte": "Entrée d’une case à Nathalo (Lifou), « d’après une esquisse que j’ai faite sur place » (fig. 172). « La double entrée de la case est, parfois aussi, pourvue d’ornements ; […] la porte est flanquée, de chaque côté, d’un panneau de bois portant des gravures géométriques, en général des losanges » (p. 278). Panneau de droite, motif gravé seul."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-2",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [549, 398, 755, 1443],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à porteur de masque, Bopope",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "2",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 2 : ronde-bosse représentant un porteur de masque, en flèche faîtière, hauteur 45 cm, Bopope (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-3",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [827, 333, 1065, 1469],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à porteur de masque, vallée de la Tiouaka",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "3",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 3 : ronde-bosse représentant un porteur de masque, en flèche faîtière, hauteur 62 cm, bas de la vallée de la Tiouaka (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-4",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [1164, 337, 1458, 1467],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 3000
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à porteur de masque",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "4",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 4 : ronde-bosse représentant un porteur de masque, en flèche faîtière, hauteur 70 cm, Nouvelle-Calédonie, sans provenance précise (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-5",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [1499, 359, 1733, 1415],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 600
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à figure d’homme, Hienghène",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "5",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 5 : ronde-bosse, figure masculine, flèche faîtière, hauteur 43 cm, Hienghène (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-7",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [2137, 377, 2364, 1626],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à figure d’homme, Tchambouenne",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "7",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 7 : figure masculine, flèche faîtière, hauteur 1 m 10, Tchambouenne (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-8",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [297, 1990, 490, 3186],
+      "masques": [],
+      "seuil": 218,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 3000
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à tête, vallée de la Houaïlou",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "8",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 8 : flèche faîtière, tête sans corps, moyenne vallée de la Houaïlou (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-9",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [511, 1785, 749, 3173],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à tête et buste, Yambé",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "9",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 9 : flèche faîtière, tête et haut du corps seulement, hauteur 1 m 28, Yambé près d’Oubatche (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-11",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [1214, 1523, 1510, 3209],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière de Poté",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "11",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 11 : flèche faîtière, longueur 2 m 20, Poté près de Bourail (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-12",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [1621, 1676, 1988, 3172],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière de Gondé",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "12",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 12 : flèche faîtière fichée en terre devant la ruine d’une case de chef à Gondé, vallée de la Houaïlou, longueur non mesurée (photographiée sur place). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-41-13",
+      "source": "sarasin-1929",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [2082, 1813, 2333, 3143],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière de Tchambouenne",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "41",
+          "figure": "13",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 13 : flèche faîtière, longueur 1 m 70, Tchambouenne près d’Oubatche (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-1",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [290, 308, 525, 2190],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à conques, Palo",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "1",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 1 : flèche faîtière, longueur 3 m 35, Palo, au sud d’Oubatche (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-2",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [555, 306, 804, 2240],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à conques, Tchambouenne",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "2",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 2 : flèche faîtière, longueur 2 m 50, Tchambouenne près d’Oubatche (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-3",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [826, 288, 1156, 2212],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à conques, Koindé",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "3",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 3 : flèche faîtière, longueur 3 m 50, Koindé (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-4",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1166, 308, 1468, 2019],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à conques, Ouarai",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "4",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 4 : flèche faîtière photographiée à Ouarai près de Houaïlou. Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-5",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1498, 381, 1688, 1700],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à conques, Méoué",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "5",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 5 : flèche faîtière photographiée à Méoué près de Kanala. Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-6",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1811, 252, 2004, 1726],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière de Ouarai",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "6",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 6 : flèche faîtière, longueur 1 m 80, Ouarai (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-10",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1491, 2105, 1741, 3208],
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière de Kanala (partie)",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "10",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 10 : partie d’une flèche faîtière longue en tout de 2 m 70, Kanala (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-42-11",
+      "source": "sarasin-1929",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1823, 1749, 2132, 3263],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière de Kanala",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "42",
+          "figure": "11",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases, fig. 11 : flèche faîtière, longueur 1 m 95, Kanala (musée de Bâle). Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-43-1",
+      "source": "sarasin-1929",
+      "pagePdf": 8,
+      "zoom": 4,
+      "cadre": [258, 241, 528, 2080],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière géométrique, Nakéty",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "43",
+          "figure": "1",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases et poteaux de cérémonie (tous au musée de Bâle), fig. 1 : flèche faîtière à stylisation géométrique, longueur 3 m 25, Nakéty ; les noms de ses parties sont donnés par le schéma de la fig. 8 de la même planche : Bennon, Sindja, Puëschembe, Sindja, Bennon. Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-43-2",
+      "source": "sarasin-1929",
+      "pagePdf": 8,
+      "zoom": 4,
+      "cadre": [628, 239, 899, 2074],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière géométrique, Maringou",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "43",
+          "figure": "2",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases et poteaux de cérémonie (tous au musée de Bâle), fig. 2 : flèche faîtière à stylisation géométrique, longueur 2 m 25, Maringou près de Kanala ; les noms de ses parties sont donnés par le schéma de la fig. 9 de la même planche : Menekio, Sindja, Puëschembe, Sindja, Menekio. Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-43-3",
+      "source": "sarasin-1929",
+      "pagePdf": 8,
+      "zoom": 4,
+      "cadre": [987, 408, 1196, 1823],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à conques de bois, Mia",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "43",
+          "figure": "3",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases et poteaux de cérémonie (tous au musée de Bâle), fig. 3 : flèche faîtière du même genre, avec des conques de triton taillées dans le bois, longueur 1 m 80, Mia près de Kanala. Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-43-4",
+      "source": "sarasin-1929",
+      "pagePdf": 8,
+      "zoom": 4,
+      "cadre": [1361, 293, 1567, 2025],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 0
+      },
+      "fiche": {
+        "nom": "Flèche faîtière à ornement de conques, Ouarai",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "43",
+          "figure": "4",
+          "contexte": "Sculptures néo-calédoniennes de toits de cases et poteaux de cérémonie (tous au musée de Bâle), fig. 4 : flèche faîtière dont la partie ornementale dérive des conques de triton, longueur 2 m 20, Ouarai près de Houaïlou. Silhouette relevée sur la photographie de l’atlas : le contour seul, sans le détail sculpté."
         }
       }
     }
