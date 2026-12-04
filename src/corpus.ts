@@ -1,0 +1,151 @@
+// Corpus de Motifs : un fichier par aire dans src/donnees/, les sources, les motifs personnels.
+// Les fichiers d’aire absents (aire pas encore relevée) sont simplement ignorés.
+
+import type { Aire, AireOuAutre, Motif, MonMotif, Source, Support, TypeMotif, Usage } from "./types";
+import usagesJson from "./donnees/usages.json";
+
+const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu}.json", { eager: true, import: "default" });
+const sourcesJson = import.meta.glob<Record<string, Source>>("./donnees/sources.json", { eager: true, import: "default" });
+
+export const CORPUS: Motif[] = Object.values(aires).flat();
+export const SOURCES: Record<string, Source> = Object.values(sourcesJson)[0] ?? {};
+
+const parId = new Map(CORPUS.map((m) => [m.id, m]));
+let personnels: MonMotif[] = [];
+
+export function definirPersonnels(liste: MonMotif[]): void {
+  for (const m of personnels) parId.delete(m.id);
+  personnels = liste;
+  for (const m of liste) parId.set(m.id, m);
+}
+
+export function mesMotifs(): MonMotif[] {
+  return personnels;
+}
+
+export function tous(): Motif[] {
+  return [...CORPUS, ...personnels];
+}
+
+export function motif(id: string): Motif | undefined {
+  return parId.get(id);
+}
+
+export function estDuCorpus(id: string): boolean {
+  const m = parId.get(id);
+  return !!m && !m.personnel;
+}
+
+export const AIRES: Record<AireOuAutre, { nom: string; adjectif: string; lieu: string; couleur: string }> = {
+  marquises: { nom: "Marquises", adjectif: "marquisiens", lieu: "aux Marquises", couleur: "var(--aire-marquises)" },
+  polynesie: { nom: "Polynésie", adjectif: "polynésiens", lieu: "en Polynésie", couleur: "var(--aire-polynesie)" },
+  "nouvelle-caledonie": { nom: "Nouvelle-Calédonie", adjectif: "kanak", lieu: "en Nouvelle-Calédonie", couleur: "var(--aire-nouvelle-caledonie)" },
+  vanuatu: { nom: "Vanuatu", adjectif: "du Vanuatu", lieu: "au Vanuatu", couleur: "var(--aire-vanuatu)" },
+  autre: { nom: "Autre", adjectif: "d’une autre aire", lieu: "ailleurs", couleur: "var(--muted-foreground)" },
+};
+
+export const ORDRE_AIRES: Aire[] = ["marquises", "polynesie", "nouvelle-caledonie", "vanuatu"];
+
+export const TYPES: Record<TypeMotif, string> = {
+  "figure-humaine": "Figure humaine",
+  "visage-yeux": "Visage et yeux",
+  animal: "Animal",
+  vegetal: "Végétal",
+  objet: "Objet",
+  geometrique: "Géométrique",
+};
+
+export const SUPPORTS: Record<Support, string> = {
+  tatouage: "Tatouage",
+  bois: "Bois",
+  pierre: "Pierre",
+  bambou: "Bambou",
+  tapa: "Tapa",
+  sable: "Sable",
+  os: "Os",
+  autre: "Autre",
+};
+
+interface TexteUsage {
+  badge: string;
+  ton: string;
+  titres: Record<string, string>;
+  textes: Record<string, string>;
+  avantExport?: string;
+  explication: string;
+}
+export const USAGES = usagesJson as Record<Usage, TexteUsage>;
+
+/** Titre et texte de l’alerte d’usage pour un motif (null pour un motif personnel). */
+export function alerteUsage(m: Motif): { titre: string; texte: string; ton: string } | null {
+  const u = USAGES[m.usage];
+  if (!u || m.usage === "personnel") return null;
+  const titre = u.titres[m.aire] ?? Object.values(u.titres)[0];
+  const texte = u.textes[m.aire] ?? Object.values(u.textes)[0];
+  return titre && texte ? { titre, texte, ton: u.ton } : null;
+}
+
+export function source(id: string): Source | undefined {
+  return SOURCES[id];
+}
+
+/** « Handy 1922 » : nom de famille du premier auteur et année. */
+export function citationCourte(idSource: string): string {
+  const s = SOURCES[idSource];
+  if (!s) return idSource;
+  if (s.court) return s.court;
+  const nom = s.auteur.split(/[,;]| et /)[0].trim().split(/\s+/).pop() ?? s.auteur;
+  return `${nom} ${s.annee}`;
+}
+
+/** « Handy 1922, pl. XX, B, f » (ou la source libre d’un motif personnel). */
+export function referenceReleve(m: Motif): string {
+  if (m.personnel) return (m as MonMotif).sourceLibre || "relevé personnel";
+  const r = m.releve;
+  const morceaux = [citationCourte(r.source)];
+  if (r.planche) morceaux.push(`pl.${" "}${r.planche}`);
+  if (r.figure) morceaux.push(r.figure);
+  else if (r.page) morceaux.push(`p.${" "}${r.page}`);
+  return morceaux.join(", ");
+}
+
+/** Lien vers la page numérisée : Internet Archive sait ouvrir une page précise. */
+export function lienReleve(m: Motif): string | null {
+  const s = SOURCES[m.releve.source];
+  if (!s?.lien) return null;
+  if (m.releve.pagePdf != null && s.lien.includes("archive.org/details/")) return `${s.lien}/page/n${m.releve.pagePdf}/mode/1up`;
+  return s.lien;
+}
+
+/** Première traduction sourcée du nom, pour les cartes du catalogue. */
+export function traduction(m: Motif): string | null {
+  return m.dires.find((d) => d.nature === "traduction")?.texte ?? null;
+}
+
+/** Aires présentes dans une liste de motifs (pour signaler un mélange). */
+export function airesDe(ids: string[]): AireOuAutre[] {
+  const vues = new Set<AireOuAutre>();
+  for (const id of ids) {
+    const m = motif(id);
+    if (m) vues.add(m.aire);
+  }
+  return [...vues];
+}
+
+export function phraseMelange(aires: AireOuAutre[]): string | null {
+  const vraies = aires.filter((a) => a !== "autre");
+  if (vraies.length < 2) return null;
+  const adj = vraies.map((a) => AIRES[a].adjectif);
+  const liste = adj.length === 2 ? `${adj[0]} et ${adj[1]}` : `${adj.slice(0, -1).join(", ")} et ${adj[adj.length - 1]}`;
+  return `Cette frise mélange des motifs ${liste}.`;
+}
+
+export function vbDe(m: Motif): { x: number; y: number; l: number; h: number } {
+  const [x, y, l, h] = m.trace.viewBox.trim().split(/[\s,]+/).map(Number);
+  return { x, y, l, h };
+}
+
+/** Le tracé en SVG, mis à l’échelle de son conteneur. */
+export function svgMotif(m: Motif, attributs = 'aria-hidden="true"'): string {
+  return `<svg viewBox="${m.trace.viewBox}" ${attributs} preserveAspectRatio="xMidYMid meet"><path class="trace" fill-rule="${m.trace.remplissage}" d="${m.trace.d}"/></svg>`;
+}

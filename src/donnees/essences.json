@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "casuarina-equisetifolia",
+    "nomLatin": "Casuarina equisetifolia",
+    "famille": "Casuarinaceae",
+    "noms": [
+      {
+        "nom": "filao",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "bois de fer du bord de mer",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "jemoo",
+        "langue": "xârâcùù",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "âria",
+        "langue": "ajië",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "etreteij",
+        "langue": "drehu",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "toro",
+        "langue": "drubéa",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "toa",
+        "aire": "marquises",
+        "source": 2
+      },
+      {
+        "nom": "‘aito",
+        "aire": "polynesie",
+        "source": 2
+      }
+    ],
+    "aires": [
+      "marquises",
+      "polynesie",
+      "nouvelle-caledonie",
+      "vanuatu"
+    ],
+    "densite": {
+      "valeur": "900 à 1 000 kg/m³ (bois sec à l’air)",
+      "source": 3
+    },
+    "durete": {
+      "texte": "Bois très dur et lourd, difficile à scier et à travailler à l’outil une fois sec.",
+      "source": 2
+    },
+    "usages": [
+      {
+        "texte": "Bois dur et rouge traditionnellement choisi pour les maisons, poteaux, massues de guerre, manches d’outils, sagaies, battoirs à tapa, bâtons à fouir, disques de jet, grands hameçons et pièces de pirogue, mais difficile à travailler.",
+        "aire": "polynesie",
+        "source": 2
+      },
+      {
+        "texte": "À Tahiti, l’arbre était l’emblème des guerriers et du dieu guerrier Oro, dont les images étaient faites de son bois dur.",
+        "aire": "polynesie",
+        "source": 2
+      },
+      {
+        "texte": "Armes en « bois de fer ou bois de rose d’Océanie » portant des matatiki ; enclume à tapa en bois très dur « comme le bois de fer » ; sculptures actuelles sur bois de fer (légende : « Sculpture sur bois de fer, ébauche de matatiki »).",
+        "aire": "marquises",
+        "source": 4,
+        "reserve": "La fiche ne nomme pas l’espèce du « bois de fer » ; le rapprochement avec Casuarina equisetifolia (toa aux Marquises) vient du profil Pacific Island Agroforestry et n’est pas confirmé par la fiche."
+      }
+    ],
+    "uicn": {
+      "texte": "Préoccupation mineure (LC)",
+      "source": 1
+    },
+    "remarques": [
+      {
+        "texte": "Le profil Pacific Island Agroforestry estime que ce bois, dur et lourd, n’est pas favorisé pour la sculpture ni pour le bois d’œuvre, parce qu’il se travaille difficilement.",
+        "source": 2
+      },
+      {
+        "texte": "« Bois de fer » désigne aussi, en Nouvelle-Calédonie, d’autres espèces (voir Casuarina collina) ; Endemia réserve « bois de fer du bord de mer » à cette espèce.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Casuarina equisetifolia »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche2422"
+      },
+      {
+        "n": 2,
+        "titre": "Casuarina equisetifolia (beach she-oak), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "W. Arthur Whistler et Craig R. Elevitch",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Casuarina-she-oak.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      },
+      {
+        "n": 3,
+        "titre": "Casuarina equisetifolia (PROSEA)",
+        "auteur": "PROSEA, Plant Resources of South-East Asia, via Pl@ntUse",
+        "url": "https://plantuse.plantnet.org/en/Casuarina_equisetifolia_(PROSEA)"
+      },
+      {
+        "n": 4,
+        "titre": "Le matatiki, art graphique marquisien. Fiche d'inventaire du patrimoine culturel immatériel",
+        "auteur": "Ministère de la Culture (France)",
+        "url": "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf"
+      }
+    ]
+  },
+  {
+    "id": "casuarina-collina",
+    "nomLatin": "Casuarina collina",
+    "famille": "Casuarinaceae",
+    "noms": [
+      {
+        "nom": "bois de fer",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "toro",
+        "langue": "drubéa",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-caledonie"
+    ],
+    "remarques": [
+      {
+        "texte": "Endemia donne « bois de fer » comme nom de cette espèce, sans indiquer d’usage ni de propriété du bois.",
+        "source": 1
+      },
+      {
+        "texte": "La fiche ressource du gouvernement de la Nouvelle-Calédonie sur le masque kanak dit que la figure est « sculptée dans un bois de fer » sans nommer l’espèce : aucun lien établi avec Casuarina collina.",
+        "source": 2
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Casuarina collina »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche2423"
+      },
+      {
+        "n": 2,
+        "titre": "Histoire des arts, fiches ressources Nouvelle-Calédonie, 1",
+        "auteur": "Direction de l'enseignement de la Nouvelle-Calédonie (DENC), gouvernement de la Nouvelle-Calédonie",
+        "url": "https://denc.gouv.nc/sites/default/files/documents/histoire_des_arts_-_fiches_ressources_nouvelle-caledonie_-_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "thespesia-populnea",
+    "nomLatin": "Thespesia populnea",
+    "famille": "Malvaceae",
+    "noms": [
+      {
+        "nom": "bois de rose d’Océanie",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "pekârû",
+        "langue": "xârâcùù",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "bois de rose",
+        "langue": "français",
+        "aire": "polynesie",
+        "source": 6
+      },
+      {
+        "nom": "mi‘o",
+        "langue": "marquisien",
+        "aire": "marquises",
+        "source": 2
+      },
+      {
+        "nom": "miro",
+        "aire": "polynesie",
+        "source": 2
+      },
+      {
+        "nom": "‘amae",
+        "aire": "polynesie",
+        "source": 2
+      }
+    ],
+    "aires": [
+      "marquises",
+      "polynesie",
+      "nouvelle-caledonie",
+      "vanuatu"
+    ],
+    "densite": {
+      "valeur": "0,44 à 0,89 (densité relative, bois séché à l’air ; moyenne autour de 0,6)",
+      "source": 2
+    },
+    "durete": {
+      "texte": "Bois à grain fin, décrit par PROSEA comme fort, dur et durable (« strong, hard and durable »).",
+      "source": 3
+    },
+    "usages": [
+      {
+        "texte": "Bois de cœur brun-rouge à noir, qualifié de bois de sculpture de premier ordre : dense mais capable de fins détails ; bols, ustensiles, bijoux, mobilier et figurines sculptées depuis l’Antiquité.",
+        "source": 2
+      },
+      {
+        "texte": "Dans la religion traditionnelle de Tahiti, l’arbre était associé au dieu de la prière et du chant et planté autour des temples.",
+        "aire": "polynesie",
+        "source": 2
+      },
+      {
+        "texte": "Armes en « bois de fer ou bois de rose d’Océanie » portant des matatiki ; maillet de « bois résistant (bois de rose, etc.) » pour frapper les peignes de tatouage.",
+        "aire": "marquises",
+        "source": 5,
+        "reserve": "La fiche écrit « bois de rose » ; l’identification avec Thespesia populnea passe par le nom « bois de rose d’Océanie » d’Endemia."
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Le guide du Service de l’artisanat traditionnel signale que, pour le tou, le miro et le tamanu, il y a très peu de plantations et que ces essences se régénèrent difficilement ; avant de couper un arbre, il faut demander l’autorisation des autorités compétentes et replanter.",
+        "aire": "polynesie",
+        "source": 4
+      }
+    ],
+    "uicn": {
+      "texte": "Préoccupation mineure (LC)",
+      "source": 1
+    },
+    "remarques": [
+      {
+        "texte": "Le guide ne donne pas de noms latins pour tou, miro et tamanu ; « miro » est rapproché de Thespesia populnea par les noms vernaculaires de TAXREF et du profil Pacific Island Agroforestry.",
+        "source": 6
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Thespesia populnea »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche2064"
+      },
+      {
+        "n": 2,
+        "titre": "Thespesia populnea (milo), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "J. B. Friday et Dana Okano",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116112216/http://www.agroforestry.net/tti/Thespesia-milo.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      },
+      {
+        "n": 3,
+        "titre": "Thespesia populnea (PROSEA)",
+        "auteur": "PROSEA, Plant Resources of South-East Asia, via Pl@ntUse",
+        "url": "https://plantuse.plantnet.org/en/Thespesia_populnea_(PROSEA)"
+      },
+      {
+        "n": 4,
+        "titre": "Guide des espèces protégées en Polynésie française à l'usage des artisans traditionnels",
+        "auteur": "Service de l'artisanat traditionnel de la Polynésie française",
+        "annee": 2024,
+        "url": "https://service-public.pf/art/wp-content/uploads/sites/55/2025/01/WEB-GUIDE-DES-ESPECES-PROTEGEES-PF-VF.pdf"
+      },
+      {
+        "n": 5,
+        "titre": "Le matatiki, art graphique marquisien. Fiche d'inventaire du patrimoine culturel immatériel",
+        "auteur": "Ministère de la Culture (France)",
+        "url": "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf"
+      },
+      {
+        "n": 6,
+        "titre": "GBIF, Thespesia populnea (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
+        "auteur": "GBIF, relayant TAXREF (MNHN)",
+        "url": "https://www.gbif.org/species/3152795"
+      }
+    ]
+  },
+  {
+    "id": "cordia-subcordata",
+    "nomLatin": "Cordia subcordata",
+    "famille": "Boraginaceae",
+    "noms": [
+      {
+        "nom": "trompette de mer",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "ingha-inga",
+        "langue": "nengone",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "tou",
+        "aire": "marquises",
+        "source": 2
+      },
+      {
+        "nom": "tou",
+        "aire": "polynesie",
+        "source": 2
+      },
+      {
+        "nom": "noyer d’Océanie",
+        "langue": "français",
+        "aire": "polynesie",
+        "source": 5
+      },
+      {
+        "nom": "faux-ébène",
+        "langue": "français",
+        "aire": "polynesie",
+        "source": 5
+      }
+    ],
+    "aires": [
+      "marquises",
+      "polynesie",
+      "nouvelle-caledonie"
+    ],
+    "densite": {
+      "valeur": "470 à 650 kg/m³ (à 15 % d’humidité)",
+      "source": 3
+    },
+    "durete": {
+      "texte": "Bois léger, tendre et facile à travailler, qui rétrécit peu et prend un beau poli.",
+      "source": 2
+    },
+    "usages": [
+      {
+        "texte": "Autrefois : coupes, bols, ustensiles, pagaies, boîtes, petit mobilier et figures sculptées ; parfois des pirogues.",
+        "source": 2
+      },
+      {
+        "texte": "Aujourd’hui apprécié des artisans pour la sculpture de figures traditionnelles, de la Papouasie-Nouvelle-Guinée aux îles Cook.",
+        "source": 2
+      },
+      {
+        "texte": "PROSEA cite « carvings, and fancy articles » (sculptures et objets de fantaisie) parmi les emplois du bois.",
+        "source": 3
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Le guide du Service de l’artisanat traditionnel signale que, pour le tou, le miro et le tamanu, il y a très peu de plantations et que ces essences se régénèrent difficilement ; avant de couper un arbre, il faut demander l’autorisation des autorités compétentes et replanter.",
+        "aire": "polynesie",
+        "source": 4
+      }
+    ],
+    "uicn": {
+      "texte": "Préoccupation mineure (LC)",
+      "source": 1
+    },
+    "remarques": [
+      {
+        "texte": "Le guide ne donne pas de nom latin pour « tou » ; le rapprochement avec Cordia subcordata repose sur TAXREF et le profil Pacific Island Agroforestry.",
+        "source": 5
+      },
+      {
+        "texte": "Le profil Pacific Island Agroforestry note que l’arbre est devenu plus rare, en partie par surexploitation pour la sculpture.",
+        "source": 2
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Cordia subcordata »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche284"
+      },
+      {
+        "n": 2,
+        "titre": "Cordia subcordata (kou), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "J. B. Friday et Dana Okano",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Cordia-kou.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      },
+      {
+        "n": 3,
+        "titre": "Cordia subcordata (PROSEA)",
+        "auteur": "PROSEA, Plant Resources of South-East Asia, via Pl@ntUse",
+        "url": "https://plantuse.plantnet.org/en/Cordia_subcordata_(PROSEA)"
+      },
+      {
+        "n": 4,
+        "titre": "Guide des espèces protégées en Polynésie française à l'usage des artisans traditionnels",
+        "auteur": "Service de l'artisanat traditionnel de la Polynésie française",
+        "annee": 2024,
+        "url": "https://service-public.pf/art/wp-content/uploads/sites/55/2025/01/WEB-GUIDE-DES-ESPECES-PROTEGEES-PF-VF.pdf"
+      },
+      {
+        "n": 5,
+        "titre": "GBIF, Cordia subcordata (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
+        "auteur": "GBIF, relayant TAXREF (MNHN)",
+        "url": "https://www.gbif.org/species/5341267"
+      }
+    ]
+  },
+  {
+    "id": "calophyllum-inophyllum",
+    "nomLatin": "Calophyllum inophyllum",
+    "famille": "Calophyllaceae",
+    "noms": [
+      {
+        "nom": "tamanou de bord de mer",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "tamanou",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 6
+      },
+      {
+        "nom": "fä",
+        "langue": "xârâcùù",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "fic",
+        "langue": "nemi (est)",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "véa",
+        "langue": "drubéa (Yaté)",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "vééa",
+        "langue": "kunié",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "temanu",
+        "aire": "marquises",
+        "source": 4
+      },
+      {
+        "nom": "tamanu",
+        "aire": "polynesie",
+        "source": 2
+      }
+    ],
+    "aires": [
+      "marquises",
+      "polynesie",
+      "nouvelle-caledonie",
+      "vanuatu"
+    ],
+    "densite": {
+      "valeur": "560 à 800 kg/m³ (à 15 % d’humidité)",
+      "source": 3
+    },
+    "durete": {
+      "texte": "Bois moyennement dense, assez difficile à travailler à cause de son grain entrecroisé.",
+      "source": 2
+    },
+    "usages": [
+      {
+        "texte": "Le décor de matatiki couvrant se perpétue sur des récipients et des noix gravées de coco et de temanu (Calophyllum inophyllum).",
+        "aire": "marquises",
+        "source": 4,
+        "reserve": "Il s’agit des noix (fruits) du temanu ; la fiche ne parle pas du bois pour cet arbre."
+      },
+      {
+        "texte": "Bois recherché pour la sculpture, l’ébénisterie et la construction de bateaux, employé traditionnellement pour les bateaux ; plateaux et calebasses sans goût pour les aliments.",
+        "source": 2
+      },
+      {
+        "texte": "PROSEA cite la construction, le mobilier, la vaisselle, les instruments de musique et les pirogues.",
+        "source": 3
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Non protégée par la réglementation de la Nouvelle-Calédonie, selon Endemia.",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "texte": "Le guide du Service de l’artisanat traditionnel signale que, pour le tou, le miro et le tamanu, il y a très peu de plantations et que ces essences se régénèrent difficilement ; avant de couper un arbre, il faut demander l’autorisation des autorités compétentes et replanter.",
+        "aire": "polynesie",
+        "source": 5
+      }
+    ],
+    "uicn": {
+      "texte": "Préoccupation mineure (LC)",
+      "source": 1
+    },
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Calophyllum inophyllum »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche2023"
+      },
+      {
+        "n": 2,
+        "titre": "Calophyllum inophyllum (kamani), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "J. B. Friday et Dana Okano",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Calophyllum-kamani.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      },
+      {
+        "n": 3,
+        "titre": "Calophyllum inophyllum (PROSEA)",
+        "auteur": "PROSEA, Plant Resources of South-East Asia, via Pl@ntUse",
+        "url": "https://plantuse.plantnet.org/en/Calophyllum_inophyllum_(PROSEA)"
+      },
+      {
+        "n": 4,
+        "titre": "Le matatiki, art graphique marquisien. Fiche d'inventaire du patrimoine culturel immatériel",
+        "auteur": "Ministère de la Culture (France)",
+        "url": "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf"
+      },
+      {
+        "n": 5,
+        "titre": "Guide des espèces protégées en Polynésie française à l'usage des artisans traditionnels",
+        "auteur": "Service de l'artisanat traditionnel de la Polynésie française",
+        "annee": 2024,
+        "url": "https://service-public.pf/art/wp-content/uploads/sites/55/2025/01/WEB-GUIDE-DES-ESPECES-PROTEGEES-PF-VF.pdf"
+      },
+      {
+        "n": 6,
+        "titre": "GBIF, Calophyllum inophyllum (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
+        "auteur": "GBIF, relayant TAXREF (MNHN)",
+        "url": "https://www.gbif.org/species/9531830"
+      }
+    ]
+  },
+  {
+    "id": "intsia-bijuga",
+    "nomLatin": "Intsia bijuga",
+    "famille": "Fabaceae",
+    "noms": [
+      {
+        "nom": "kohu",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "weik",
+        "langue": "nemi (est)",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "küü",
+        "langue": "kunié",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "kwüü",
+        "langue": "kunié",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "natora",
+        "langue": "bislama",
+        "aire": "vanuatu",
+        "source": 2
+      },
+      {
+        "nom": "tora",
+        "aire": "vanuatu",
+        "source": 2
+      },
+      {
+        "nom": "nator",
+        "aire": "vanuatu",
+        "source": 2
+      },
+      {
+        "nom": "atora",
+        "aire": "vanuatu",
+        "source": 2
+      }
+    ],
+    "aires": [
+      "nouvelle-caledonie",
+      "vanuatu"
+    ],
+    "densite": {
+      "valeur": "630 à 1 040 kg/m³ (à 15 % d’humidité)",
+      "source": 3
+    },
+    "durete": {
+      "texte": "Bois dur et résistant, qui se taille pourtant facilement pour la sculpture.",
+      "source": 2
+    },
+    "usages": [
+      {
+        "texte": "Bois sculpté en objets culturels de valeur, tels que bols à kava et armes.",
+        "source": 2
+      },
+      {
+        "texte": "Au Vanuatu : poteaux enterrés, grosses pièces de charpente, construction de bateaux et mobilier ; sa résistance, son poids et son faible retrait le rendent très adapté à la sculpture.",
+        "aire": "vanuatu",
+        "source": 2
+      },
+      {
+        "texte": "Traditionnellement employé pour les pirogues dans le Pacifique Sud.",
+        "source": 2
+      }
+    ],
+    "uicn": {
+      "texte": "Quasi menacée (NT)",
+      "source": 1
+    },
+    "remarques": [
+      {
+        "texte": "Le profil Pacific Island Agroforestry donne 641 à 961 kg/m³ pour le bois de cœur, et décrit une espèce très demandée et en raréfaction par surexploitation (poteaux, pirogues, sculpture).",
+        "source": 2
+      },
+      {
+        "texte": "La fiche d’Endemia ne donne ni usage ni mesure du bois, et aucune règle de coupe n’y figure.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Intsia bijuga »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche950"
+      },
+      {
+        "n": 2,
+        "titre": "Intsia bijuga (vesi), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Randolph R. Thaman, Lex A. J. Thomson, Robin DeMeo, Francis Areki et Craig R. Elevitch",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Intsia-vesi.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      },
+      {
+        "n": 3,
+        "titre": "Intsia bijuga (PROSEA)",
+        "auteur": "PROSEA, Plant Resources of South-East Asia, via Pl@ntUse",
+        "url": "https://plantuse.plantnet.org/en/Intsia_bijuga_(PROSEA)"
+      }
+    ]
+  },
+  {
+    "id": "montrouziera-cauliflora",
+    "nomLatin": "Montrouziera cauliflora",
+    "famille": "Clusiaceae",
+    "noms": [
+      {
+        "nom": "houp",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "xu",
+        "langue": "xârâcùù",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-caledonie"
+    ],
+    "usages": [
+      {
+        "texte": "La flèche faîtière est sculptée dans du bois de houp.",
+        "aire": "nouvelle-caledonie",
+        "source": 3
+      },
+      {
+        "texte": "Pièces en bois de houp citées : flèches faîtières (Gondé à Houaïlou, Tchamba à Ponérihouen, XIXe siècle), chambranles de cases de Canala, chambranle tale de Houaïlou (1930).",
+        "aire": "nouvelle-caledonie",
+        "source": 4
+      },
+      {
+        "texte": "Le houp symbolise le corps du chef et l’ancienneté de ses origines ; il est abattu après des rituels, au feu, travaillé à l’herminette, taillé avec des éclats de quartz et poli au sable.",
+        "aire": "nouvelle-caledonie",
+        "source": 2
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Espèce protégée en province Nord selon Endemia ; le texte réglementaire provincial n’a pas été consulté, à vérifier avant toute coupe.",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "uicn": {
+      "texte": "Vulnérable (VU)",
+      "source": 1
+    },
+    "remarques": [
+      {
+        "texte": "Endemia : « Grand arbre au bois jaune, imputrescible ».",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Montrouziera cauliflora »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche902"
+      },
+      {
+        "n": 2,
+        "titre": "Flèche faîtière nommée pwamabaï (Arts de l'espace)",
+        "auteur": "Direction de l'enseignement de la Nouvelle-Calédonie (DENC), gouvernement de la Nouvelle-Calédonie",
+        "url": "https://denc.gouv.nc/sites/default/files/documents/arts_de_lespace-fleche.pdf"
+      },
+      {
+        "n": 3,
+        "titre": "Histoire des arts, fiches ressources Nouvelle-Calédonie, 1",
+        "auteur": "Direction de l'enseignement de la Nouvelle-Calédonie (DENC), gouvernement de la Nouvelle-Calédonie",
+        "url": "https://denc.gouv.nc/sites/default/files/documents/histoire_des_arts_-_fiches_ressources_nouvelle-caledonie_-_1.pdf"
+      },
+      {
+        "n": 4,
+        "titre": "Arts de l'espace, tableau général (Les arts kanak, cycles 1-2-3)",
+        "auteur": "Direction de l'enseignement de la Nouvelle-Calédonie (DENC), gouvernement de la Nouvelle-Calédonie",
+        "url": "https://denc.gouv.nc/sites/default/files/documents/arts_de_lespace-tableau_general_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "santalum-austrocaledonicum",
+    "nomLatin": "Santalum austrocaledonicum",
+    "famille": "Santalaceae",
+    "noms": [
+      {
+        "nom": "santal",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "tépeuka",
+        "langue": "drubéa",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "sandalwud",
+        "langue": "bislama",
+        "aire": "vanuatu",
+        "source": 5
+      }
+    ],
+    "aires": [
+      "nouvelle-caledonie",
+      "vanuatu"
+    ],
+    "usages": [
+      {
+        "texte": "Bois utilisé traditionnellement dans le Pacifique Sud pour les sculptures, les usages culturels, la médecine et, brûlé, comme répulsif d’insectes.",
+        "source": 5
+      },
+      {
+        "texte": "Le santal de plus haute valeur sert à sculpter (statues et objets religieux, artisanat, mobilier décoratif) ; on préfère les grosses pièces de base et les racines.",
+        "source": 5
+      },
+      {
+        "texte": "Bois de cœur exploité pour la cosmétique et la parfumerie aux îles Loyauté.",
+        "aire": "nouvelle-caledonie",
+        "source": 4
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Espèce non protégée par la législation, selon la fiche d’Endemia sur l’espèce.",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "texte": "Variété pilosulum (région de Nouméa) : « protégée en province Sud ».",
+        "aire": "nouvelle-caledonie",
+        "source": 2
+      },
+      {
+        "texte": "Variété minutum (nord-ouest) : classée protégée en province Sud sur la fiche, qui dit aussi, dans une autre rubrique, qu’elle « n’est pas protégée règlementairement » ; à vérifier.",
+        "aire": "nouvelle-caledonie",
+        "source": 3
+      },
+      {
+        "texte": "Variété glabrum (îles Loyauté) : exploitation encadrée par la province des îles Loyauté (critères d’exploitabilité, quotas annuels, obligation de replantation), par une délibération publiée au Journal officiel en août 2010.",
+        "aire": "nouvelle-caledonie",
+        "source": 4
+      },
+      {
+        "texte": "Vanuatu : récolte et exportation des grumes de santal sous licence en vertu du Forestry Act n° 31 de 2019 ; l’arrêté de novembre 2020 fixait une période de récolte (novembre 2020 à juillet 2021), un quota de 80 tonnes et un permis d’exportation. Arrêté daté : vérifier le texte en vigueur.",
+        "aire": "vanuatu",
+        "source": 6
+      }
+    ],
+    "uicn": {
+      "texte": "Espèce : préoccupation mineure (LC) ; variétés pilosulum et minutum : en danger (EN) ; variété glabrum : vulnérable (VU)",
+      "source": 1
+    },
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Santalum austrocaledonicum »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche557"
+      },
+      {
+        "n": 2,
+        "titre": "Endemia.nc, fiche « Santalum austrocaledonicum var. pilosulum »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche4810"
+      },
+      {
+        "n": 3,
+        "titre": "Endemia.nc, fiche « Santalum austrocaledonicum var. minutum »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche4809"
+      },
+      {
+        "n": 4,
+        "titre": "Endemia.nc, fiche « Santalum austrocaledonicum var. glabrum »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche8182"
+      },
+      {
+        "n": 5,
+        "titre": "Santalum austrocaledonicum et S. yasi (sandalwood), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Lex A. J. Thomson",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Santalum-a-y-sandalwood.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      },
+      {
+        "n": 6,
+        "titre": "Forestry Act n° 31 de 2019, Harvesting and Exporting of Sandalwood Logs, Order no. of 2020",
+        "auteur": "République de Vanuatu, ministère de l'Agriculture, de l'Élevage, des Forêts, de la Pêche et de la Biosécurité",
+        "annee": 2020,
+        "url": "https://forestry.gov.vu/images/News-feed/Forestry_Act_Order_of_2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "santalum-insulare-marquises",
+    "nomLatin": "Santalum insulare var. deckeri et var. marchionense",
+    "famille": "Santalaceae",
+    "noms": [
+      {
+        "nom": "puahi",
+        "langue": "marquisien",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "ahi",
+        "langue": "tahitien",
+        "aire": "polynesie",
+        "source": 3
+      }
+    ],
+    "aires": [
+      "marquises"
+    ],
+    "usages": [
+      {
+        "texte": "Figure parmi les espèces végétales utilisées en sculpture et en gravure dont le guide rappelle la réglementation.",
+        "aire": "marquises",
+        "source": 1
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Interdit de couper, détenir, transporter et commercialiser le bois de santal des Marquises. Le prélèvement de bois sec exige une autorisation d’abattage délivrée par la commune après avis technique de la Direction de l’agriculture ; restent autorisés le transport, la vente ou l’achat, la récolte des semences, la production de plants, de marcottes et de boutures.",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "texte": "Espèce de catégorie B (rare ou d’intérêt public), inscrite par l’arrêté n° 471 CM du 10 avril 2003 ; loi du Pays n° 2008-3 du 6 février 2008 (code de l’environnement).",
+        "aire": "marquises",
+        "source": 2
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "La famille et le nom d’espèce (Santalum insulare Bertero ex A.DC.) viennent du référentiel TAXREF relayé par GBIF ; les deux variétés viennent du guide.",
+        "source": 3
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Guide des espèces protégées en Polynésie française à l'usage des artisans traditionnels",
+        "auteur": "Service de l'artisanat traditionnel de la Polynésie française",
+        "annee": 2024,
+        "url": "https://service-public.pf/art/wp-content/uploads/sites/55/2025/01/WEB-GUIDE-DES-ESPECES-PROTEGEES-PF-VF.pdf"
+      },
+      {
+        "n": 2,
+        "titre": "Espèces protégées et réglementées utilisées dans l'artisanat en Polynésie française (dépliant)",
+        "auteur": "Direction de l'environnement, Service de l'artisanat traditionnel et Direction des ressources marines de la Polynésie française",
+        "annee": 2013,
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/06/esp%C3%A8ces-prot%C3%A9g%C3%A9es-et-r%C3%A9glement%C3%A9es-artisanat.pdf"
+      },
+      {
+        "n": 3,
+        "titre": "GBIF, Santalum insulare (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
+        "auteur": "GBIF, relayant TAXREF (MNHN)",
+        "url": "https://www.gbif.org/species/7265256"
+      }
+    ]
+  },
+  {
+    "id": "artocarpus-altilis",
+    "nomLatin": "Artocarpus altilis",
+    "famille": "Moraceae",
+    "noms": [
+      {
+        "nom": "mei",
+        "langue": "marquisien",
+        "aire": "marquises",
+        "source": 2
+      },
+      {
+        "nom": "‘uru",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "arbre à pain",
+        "langue": "français",
+        "aire": "polynesie",
+        "source": 2
+      },
+      {
+        "nom": "beta",
+        "aire": "vanuatu",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "marquises",
+      "polynesie",
+      "vanuatu"
+    ],
+    "usages": [
+      {
+        "texte": "Bois léger et facile à travailler, sculpté en statues, bols et autres objets.",
+        "source": 1
+      },
+      {
+        "texte": "Bois léger servant à faire de petites pirogues d’une ou deux personnes dans tout le Pacifique.",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Arbre cultivé surtout pour son fruit ; le profil ne décrit pas le bois comme un bois de sculpture traditionnel propre aux Marquises ou au Vanuatu.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Artocarpus altilis (breadfruit), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Diane Ragone",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/A.altilis-breadfruit.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      },
+      {
+        "n": 2,
+        "titre": "GBIF, Artocarpus altilis (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
+        "auteur": "GBIF, relayant TAXREF (MNHN)",
+        "url": "https://www.gbif.org/species/2984573"
+      }
+    ]
+  },
+  {
+    "id": "agathis-macrophylla",
+    "nomLatin": "Agathis macrophylla",
+    "famille": "Araucariaceae",
+    "noms": [
+      {
+        "nom": "kauri",
+        "langue": "bislama",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "hoe",
+        "langue": "Espiritu Santo",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "khoe",
+        "langue": "Espiritu Santo",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "nejev",
+        "langue": "Aneityum",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "nendu",
+        "langue": "Erromango",
+        "aire": "vanuatu",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "vanuatu"
+    ],
+    "densite": {
+      "valeur": "540 kg/m³ (bois sec à l’air)",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Bois traditionnellement utilisé pour la sculpture au Vanuatu.",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "texte": "Bois traditionnellement utilisé pour les pirogues au Vanuatu : tout le tronc est évidé.",
+        "aire": "vanuatu",
+        "source": 1
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Espèce protégée à Erromango (Vanuatu) dans une réserve de kauris ; classée « quasi menacée » (LR/nt) à la date du profil.",
+        "aire": "vanuatu",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Agathis macrophylla (Pacific kauri), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Lex A. J. Thomson",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Agathis-Pacific-kauri.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      }
+    ]
+  },
+  {
+    "id": "pterocarpus-indicus",
+    "nomLatin": "Pterocarpus indicus",
+    "famille": "Fabaceae",
+    "noms": [
+      {
+        "nom": "bluwota",
+        "aire": "vanuatu",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "vanuatu"
+    ],
+    "densite": {
+      "valeur": "550 à 900 kg/m³ (à 15 % d’humidité)",
+      "source": 1
+    },
+    "durete": {
+      "texte": "Bois modérément dur et lourd, facile à scier et à travailler.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Au Vanuatu et aux îles Salomon, les grands contreforts en planches sont débités en portes et en sièges et les loupes servent à faire des bols ornés.",
+        "aire": "vanuatu",
+        "source": 1,
+        "reserve": "Le profil parle d’artisanat du bois ; il ne décrit pas de sculpture traditionnelle au Vanuatu."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Pterocarpus indicus (narra), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Lex A. J. Thomson",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Pterocarpus-narra.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      }
+    ]
+  },
+  {
+    "id": "cyclophyllum-barbatum",
+    "nomLatin": "Cyclophyllum barbatum",
+    "famille": "Rubiaceae",
+    "noms": [
+      {
+        "nom": "ike",
+        "langue": "marquisien",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "kofenua",
+        "langue": "marquisien (code TAXREF mqm)",
+        "aire": "marquises",
+        "source": 2
+      },
+      {
+        "nom": "toauta",
+        "langue": "marquisien (code TAXREF mqm)",
+        "aire": "marquises",
+        "source": 2
+      },
+      {
+        "nom": "puuko",
+        "langue": "marquisien (code TAXREF mqm)",
+        "aire": "marquises",
+        "source": 2
+      }
+    ],
+    "aires": [
+      "marquises"
+    ],
+    "usages": [
+      {
+        "texte": "Maillet à tapa, de section carrée et rainuré sur ses quatre faces, généralement en ike ; l’objet a pris le nom du bois.",
+        "aire": "marquises",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "La fiche écrit « Canthium barbatum » ; GBIF classe ce nom en synonyme de Cyclophyllum barbatum (G.Forst.) N.Hallé et J.Florence, de la famille des Rubiaceae. Le nom « ike » n’apparaît pas dans TAXREF : le lien entre « ike » et cette espèce repose sur la seule fiche.",
+        "source": 2
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Le matatiki, art graphique marquisien. Fiche d'inventaire du patrimoine culturel immatériel",
+        "auteur": "Ministère de la Culture (France)",
+        "url": "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf"
+      },
+      {
+        "n": 2,
+        "titre": "GBIF, Cyclophyllum barbatum (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
+        "auteur": "GBIF, relayant TAXREF (MNHN)",
+        "url": "https://www.gbif.org/species/8249547"
+      }
+    ]
+  }
+]

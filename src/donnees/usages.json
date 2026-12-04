@@ -1,0 +1,47 @@
+{
+  "patrimoine-vivant": {
+    "badge": "Patrimoine vivant",
+    "ton": "warning",
+    "titres": {
+      "marquises": "Patrimoine vivant des Marquises",
+      "polynesie": "Patrimoine vivant de Polynésie"
+    },
+    "textes": {
+      "marquises": "Ce motif appartient au matatiki, l’art graphique marquisien décrit par la fiche d’inventaire du patrimoine culturel immatériel de 2020. Citez son origine : le gabarit l’imprime en pied de page.",
+      "polynesie": "Ce motif appartient au patrimoine vivant d’un peuple de Polynésie. Citez son origine : le gabarit l’imprime en pied de page."
+    },
+    "explication": "Marquises et Polynésie : motifs relevés dans un ouvrage du domaine public, mais toujours portés par un peuple. Citer l’origine, ne pas leur prêter de sens."
+  },
+  "accord-coutumier": {
+    "badge": "Accord coutumier",
+    "ton": "destructive",
+    "titres": {
+      "vanuatu": "Accord des détenteurs coutumiers",
+      "nouvelle-caledonie": "Motif lié à un clan ou à une chefferie"
+    },
+    "textes": {
+      "vanuatu": "Au Vanuatu, reproduire ce dessin demande l’accord de ses détenteurs coutumiers (Copyright and Related Rights Act de 2000, partie 7), même sans le vendre. Pour une œuvre montrée ou vendue, demandez cet accord ; le Vanuatu Kaljoral Senta peut orienter.",
+      "nouvelle-caledonie": "La source rattache ce motif à un clan ou à une chefferie kanak. Avant de le reproduire sur une œuvre montrée ou vendue, demandez l’accord de ses détenteurs ; le Sénat coutumier et l’ADCK peuvent orienter."
+    },
+    "avantExport": "Avant d’exporter ce motif : reproduire un dessin traditionnel sans l’accord de ses détenteurs coutumiers peut engager votre responsabilité au Vanuatu, même sans but lucratif. Le gabarit reste pour votre étude personnelle tant que cet accord n’est pas obtenu.",
+    "explication": "Vanuatu (loi de 2000, partie 7) et motifs kanak qu’une source rattache à un clan : avertissement avant le premier export de la session."
+  },
+  "kanak": {
+    "badge": "Kanak",
+    "ton": "secondary",
+    "titres": {
+      "nouvelle-caledonie": "Savoirs traditionnels kanak"
+    },
+    "textes": {
+      "nouvelle-caledonie": "Ce motif fait partie des savoirs traditionnels kanak. Un projet de loi du pays sur leur protection est en cours (avril 2026). Citez son origine : le gabarit l’imprime en pied de page."
+    },
+    "explication": "Autres motifs kanak : projet de loi du pays sur les savoirs traditionnels en Nouvelle-Calédonie (communiqué du 29 avril 2026)."
+  },
+  "personnel": {
+    "badge": "Personnel",
+    "ton": "outline",
+    "titres": {},
+    "textes": {},
+    "explication": "Vos relevés : rien n’est envoyé ; pensez à noter leur source."
+  }
+}

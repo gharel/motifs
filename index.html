@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="darkreader-lock" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Motifs du Pacifique pour la sculpture sur bois : Marquises, Polynésie, Nouvelle-Calédonie, Vanuatu. Chaque motif avec sa source ; frises, enroulement sur la pièce, gabarits à l’échelle et calque. Tout reste sur votre appareil." />
+    <title>Motifs</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icones/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icones/apple-touch-icon.png" />
+    <script>
+      // Thème avant l'affichage : seulement pour un choix explicite (sinon, celui du système).
+      (function () {
+        try {
+          var t = JSON.parse(localStorage.getItem("skazy-outils:theme"));
+          if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-catalogue" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /></symbol>
+        <symbol id="i-atelier" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /><path d="m14.5 12.5 2-2" /><path d="m11.5 9.5 2-2" /><path d="m8.5 6.5 2-2" /><path d="m17.5 15.5 2-2" /></symbol>
+        <symbol id="i-carnet" viewBox="0 0 24 24"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></symbol>
+        <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></symbol>
+        <symbol id="i-livre" viewBox="0 0 24 24"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></symbol>
+        <symbol id="i-reglages" viewBox="0 0 24 24"><path d="M21 4h-7" /><path d="M10 4H3" /><path d="M21 12h-9" /><path d="M8 12H3" /><path d="M21 20h-5" /><path d="M12 20H3" /><path d="M14 2v4" /><path d="M8 10v4" /><path d="M16 18v4" /></symbol>
+        <symbol id="i-soleil" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></symbol>
+        <symbol id="i-lune" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></symbol>
+        <symbol id="i-systeme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 18a6 6 0 0 0 0-12v12z" /></symbol>
+        <symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="M12 5v14" /></symbol>
+        <symbol id="i-telecharger" viewBox="0 0 24 24"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></symbol>
+        <symbol id="i-envoyer" viewBox="0 0 24 24"><path d="M12 3v12" /><path d="m17 8-5-5-5 5" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /></symbol>
+        <symbol id="i-externe" viewBox="0 0 24 24"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></symbol>
+        <symbol id="i-croix" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+        <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></symbol>
+        <symbol id="i-alerte" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></symbol>
+        <symbol id="i-retour" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></symbol>
+        <symbol id="i-gauche" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol>
+        <symbol id="i-droite" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+        <symbol id="i-poubelle" viewBox="0 0 24 24"><path d="M3 6h18" /><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" /><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" /><path d="M10 11v6" /><path d="M14 11v6" /></symbol>
+        <symbol id="i-crayon" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></symbol>
+        <symbol id="i-photo" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" /><circle cx="12" cy="13" r="3" /></symbol>
+        <symbol id="i-cadenas" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+        <symbol id="i-tourner" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></symbol>
+        <symbol id="i-lien" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /></symbol>
+        <symbol id="i-lecture" viewBox="0 0 24 24"><path d="M6 3 20 12 6 21Z" /></symbol>
+        <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1" /><rect x="6" y="4" width="4" height="16" rx="1" /></symbol>
+        <symbol id="i-pas" viewBox="0 0 24 24"><path d="M6 4v16" /><path d="M10 4 20 12 10 20Z" /></symbol>
+        <symbol id="i-copier" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+        <symbol id="i-coche" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+        <symbol id="i-couches" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol>
+        <symbol id="i-arbre" viewBox="0 0 24 24"><path d="M8 19a4 4 0 0 1-2.24-7.32A3.5 3.5 0 0 1 9 6.03V6a3 3 0 1 1 6 0v.04a3.5 3.5 0 0 1 3.24 5.65A4 4 0 0 1 16 19Z" /><path d="M12 19v3" /></symbol>
+        <symbol id="i-apprendre" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol>
+        <symbol id="i-planche" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol>
+        <symbol id="i-gomme" viewBox="0 0 24 24"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21" /><path d="M22 21H7" /><path d="m5 11 9 9" /></symbol>
+        <symbol id="i-pinceau" viewBox="0 0 24 24"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08" /><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z" /></symbol>
+        <symbol id="i-seau" viewBox="0 0 24 24"><path d="m19 11-8-8-8.6 8.6a2 2 0 0 0 0 2.8l5.2 5.2c.8.8 2 .8 2.8 0L19 11Z" /><path d="m5 2 5 5" /><path d="M2 13h15" /><path d="M22 20a2 2 0 1 1-4 0c0-1.6 1.7-2.4 2-4 .3 1.6 2 2.4 2 4Z" /></symbol>
+        <symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></symbol>
+        <symbol id="i-drapeau" viewBox="0 0 24 24"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></symbol>
+        <symbol id="i-pleinecran" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3" /><path d="M21 8V5a2 2 0 0 0-2-2h-3" /><path d="M3 16v3a2 2 0 0 0 2 2h3" /><path d="M16 21h3a2 2 0 0 0 2-2v-3" /></symbol>
+        <symbol id="i-zoomplus" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" /><path d="M11 8v6" /><path d="M8 11h6" /></symbol>
+        <symbol id="i-zoommoins" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" /><path d="M8 11h6" /></symbol>
+        <symbol id="i-enregistrer" viewBox="0 0 24 24"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" /><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7" /><path d="M7 3v4a1 1 0 0 0 1 1h8" /></symbol>
+        <symbol id="i-oeil" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></symbol>
+        <symbol id="i-cube" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="3" /><path d="M5 5v14a7 3 0 0 0 14 0V5" /></symbol>
+      </defs>
+    </svg>
+
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+    <header class="entete">
+      <div class="ui-appbar">
+        <a class="ui-appbar__brand" href="#/catalogue">
+          <svg class="ui-appbar__icon" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="var(--primary)" /><path d="M10 19H54M10 45H54" stroke="var(--primary-foreground)" stroke-width="4" stroke-linecap="round" /><path d="M12 40L18 26L24 40ZM26 40L32 26L38 40ZM40 40L46 26L52 40Z" fill="var(--primary-foreground)" /></svg>
+          Motifs
+        </a>
+        <div class="ui-appbar__actions">
+          <button id="bouton-installer" class="ui-btn ui-btn--outline ui-btn--sm" type="button" hidden>Installer</button>
+          <a class="ui-btn ui-btn--ghost ui-btn--icon" href="#/reglages" data-nav="reglages" aria-label="Réglages" title="Réglages"><svg class="icone" aria-hidden="true"><use href="#i-reglages" /></svg></a>
+          <button id="bouton-theme" class="ui-btn ui-btn--ghost ui-btn--icon" type="button" aria-label="Thème : celui du système. Changer de thème" title="Thème : celui du système. Changer de thème"><svg class="icone" aria-hidden="true"><use href="#i-systeme" /></svg></button>
+          <a class="ui-btn ui-btn--ghost ui-btn--icon ui-gh" href="https://gharel.github.io/perso/" aria-label="Projets perso de Guillaume Harel" title="Projets perso de Guillaume Harel">
+            <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+              <rect class="ui-gh__tuile" width="100" height="100" rx="24" />
+              <path class="ui-gh__lettres" d="M29.88 55.24Q25.46 55.24 22.6 54.51Q19.74 53.78 18.37 52.3Q17 50.82 17 48.58Q17 46.5 18.34 44.96Q19.68 43.42 22.52 42.55Q25.37 41.68 29.88 41.68Q30.78 41.68 31.71 41.68Q32.65 41.68 33.55 41.68H45.43V45.6Q43.41 45.69 41.34 45.4Q39.27 45.1 37.53 44.6L37.19 44.14Q38.59 44.57 39.85 45.26Q41.11 45.94 41.89 46.9Q42.66 47.87 42.66 49.21Q42.66 51.14 41.34 52.49Q40.02 53.84 37.21 54.54Q34.39 55.24 29.88 55.24ZM36.51 64.08V63.24Q36.51 62.3 35.68 62.13Q34.86 61.96 33.08 61.96H24.4Q22.2 61.96 20.84 61.65Q19.49 61.34 18.79 60.81Q18.09 60.28 17.86 59.64Q17.62 59.01 17.62 58.38Q17.62 57.05 18.62 56.28Q19.61 55.52 21.67 55.21Q23.72 54.9 26.89 54.9L29.88 55.24Q27.27 55.24 26.24 55.51Q25.21 55.77 25.21 56.55Q25.21 56.98 25.62 57.19Q26.02 57.39 26.71 57.39H35.88Q38.96 57.39 40.74 57.84Q42.51 58.29 43.24 59.36Q43.97 60.44 43.97 62.3V64.08ZM29.88 51.17Q31.93 51.17 33.19 50.84Q34.45 50.51 35.01 49.95Q35.57 49.39 35.57 48.71Q35.57 47.93 35.01 47.37Q34.45 46.81 33.21 46.5Q31.96 46.19 29.88 46.19Q27.83 46.19 26.55 46.5Q25.27 46.81 24.68 47.37Q24.09 47.93 24.09 48.71Q24.09 49.39 24.67 49.95Q25.24 50.51 26.52 50.84Q27.79 51.17 29.88 51.17ZM67.3 57.39V51.73Q67.3 50.33 66.74 49.36Q66.18 48.4 64.77 47.92Q63.35 47.43 60.77 47.43Q59.31 47.43 57.92 47.7Q56.54 47.96 55.43 48.34Q54.33 48.71 53.68 49.08L53.61 47.59Q53.74 47.12 54.47 46.17Q55.2 45.22 56.6 44.18Q58 43.14 60.13 42.41Q62.26 41.68 65.19 41.68Q67.02 41.68 68.73 42.02Q70.44 42.36 71.8 43.16Q73.15 43.95 73.96 45.29Q74.77 46.62 74.77 48.62V57.39ZM46.52 57.39V35.92H53.99V57.39Z" />
+              <circle class="ui-gh__point" cx="79.65" cy="54.03" r="3.35" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="bandeau-maj" id="maj" role="status" hidden>
+      <span>Une nouvelle version de Motifs est prête.</span>
+      <button class="ui-btn ui-btn--sm" type="button" id="maj-recharger">Mettre à jour</button>
+    </div>
+
+    <div class="coque">
+      <nav class="laterale" aria-label="Navigation principale">
+        <a href="#/catalogue" data-nav="catalogue"><svg class="icone" aria-hidden="true"><use href="#i-catalogue" /></svg>Catalogue</a>
+        <a class="sous" href="#/apprendre" data-nav="apprendre"><svg class="icone" aria-hidden="true"><use href="#i-apprendre" /></svg>Apprendre les noms</a>
+        <a class="sous" href="#/planches" data-nav="planches"><svg class="icone" aria-hidden="true"><use href="#i-planche" /></svg>Planches d’atelier</a>
+        <a href="#/atelier" data-nav="atelier"><svg class="icone" aria-hidden="true"><use href="#i-atelier" /></svg>Atelier</a>
+        <a href="#/carnet" data-nav="carnet"><svg class="icone" aria-hidden="true"><use href="#i-carnet" /></svg>Carnet</a>
+        <a class="sous" href="#/essences" data-nav="essences"><svg class="icone" aria-hidden="true"><use href="#i-arbre" /></svg>Essences</a>
+        <a href="#/mes-motifs" data-nav="mes-motifs"><svg class="icone" aria-hidden="true"><use href="#i-image" /></svg>Mes motifs</a>
+        <a href="#/reperes" data-nav="reperes"><svg class="icone" aria-hidden="true"><use href="#i-livre" /></svg>Repères</a>
+        <p class="pied">Vos données restent sur cet appareil.</p>
+      </nav>
+
+      <main id="contenu" tabindex="-1">
+        <section class="vue" data-vue="catalogue" aria-labelledby="t-catalogue"></section>
+        <section class="vue" data-vue="motif" aria-labelledby="t-motif" hidden></section>
+        <section class="vue" data-vue="apprendre" aria-labelledby="t-apprendre" hidden></section>
+        <section class="vue" data-vue="planches" aria-labelledby="t-planches" hidden></section>
+        <section class="vue" data-vue="atelier" aria-labelledby="t-atelier" hidden></section>
+        <section class="vue" data-vue="gabarit" aria-labelledby="t-gabarit" hidden></section>
+        <section class="vue" data-vue="calque" aria-labelledby="t-calque" hidden></section>
+        <section class="vue" data-vue="apercu" aria-labelledby="t-apercu" hidden></section>
+        <section class="vue" data-vue="profondeurs" aria-labelledby="t-profondeurs" hidden></section>
+        <section class="vue" data-vue="carnet" aria-labelledby="t-carnet" hidden></section>
+        <section class="vue" data-vue="piece" aria-labelledby="t-piece" hidden></section>
+        <section class="vue" data-vue="essences" aria-labelledby="t-essences" hidden></section>
+        <section class="vue" data-vue="mes-motifs" aria-labelledby="t-mes-motifs" hidden></section>
+        <section class="vue" data-vue="import" aria-labelledby="t-import" hidden></section>
+        <section class="vue" data-vue="reperes" aria-labelledby="t-reperes" hidden></section>
+        <section class="vue" data-vue="reglages" aria-labelledby="t-reglages" hidden></section>
+        <p class="pied-app">Vos données restent sur cet appareil.</p>
+      </main>
+    </div>
+
+    <nav class="onglets-bas" aria-label="Navigation principale (téléphone)">
+      <a href="#/catalogue" data-nav="catalogue"><svg class="icone" aria-hidden="true"><use href="#i-catalogue" /></svg>Catalogue</a>
+      <a href="#/atelier" data-nav="atelier"><svg class="icone" aria-hidden="true"><use href="#i-atelier" /></svg>Atelier</a>
+      <a href="#/carnet" data-nav="carnet"><svg class="icone" aria-hidden="true"><use href="#i-carnet" /></svg>Carnet</a>
+      <a href="#/mes-motifs" data-nav="mes-motifs"><svg class="icone" aria-hidden="true"><use href="#i-image" /></svg>Mes motifs</a>
+      <a href="#/reperes" data-nav="reperes"><svg class="icone" aria-hidden="true"><use href="#i-livre" /></svg>Repères</a>
+    </nav>
+
+    <div class="annonce" id="annonce" role="status" aria-live="polite" hidden></div>
+    <dialog id="dialogue" class="ui-dialogue"></dialog>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+// Repères (spec 011) : respecter les cultures, statuts d’usage et lois, sources, organisations,
+// glossaire, signaler une erreur.
+
+import organisationsJson from "../donnees/organisations.json";
+import { AIRES, ORDRE_AIRES, SOURCES, USAGES } from "../corpus";
+import { esc, FINE, icone } from "../outils";
+import type { Aire, Usage } from "../types";
+import { citationComplete, DEPOT } from "./motif";
+import type { Vue } from "./vue";
+
+interface Organisation {
+  id: string;
+  nom: string;
+  aire: Aire;
+  role: string;
+  url: string | null;
+  note?: string;
+  verifie: string;
+}
+const ORGANISATIONS = organisationsJson as Organisation[];
+
+const MATATIKI = "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf";
+
+/** Termes du glossaire, chacun avec sa source. */
+export const GLOSSAIRE: { terme: string; definition: string; source: string; lien: string }[] = [
+  { terme: "matatiki", definition: "L’art graphique marquisien : tous les motifs et symboles inscrits sur la matière, de la peau au bois et à la pierre. « Mata » dit le visage, « Tiki » le premier des Hommes.", source: "Fiche d’inventaire du matatiki, 2020", lien: MATATIKI },
+  { terme: "patutiki", definition: "Le tatouage marquisien, forme la plus connue du matatiki ; littéralement « marteler (des) Tiki ».", source: "Fiche d’inventaire du matatiki, 2020", lien: MATATIKI },
+  { terme: "haatiki, ketutiki", definition: "L’art du matatiki sur la matière : sculptures, gravures, pétroglyphes, bambous pyrogravés, tapa ornés.", source: "Fiche d’inventaire du matatiki, 2020", lien: MATATIKI },
+  { terme: "tiki", definition: "Le premier des Hommes ; par filiation, l’image, la représentation. Les motifs du matatiki naissent de la déstructuration de son corps.", source: "Fiche d’inventaire du matatiki, 2020", lien: MATATIKI },
+  { terme: "tapa", definition: "Étoffe d’écorce interne battue, ornée de motifs.", source: "Fiche d’inventaire du matatiki, 2020", lien: MATATIKI },
+  { terme: "tuhuna, tuhuka", definition: "Spécialistes, maîtres d’un art ; le tuhuna patutiki est le maître tatoueur.", source: "Fiche d’inventaire du matatiki, 2020", lien: MATATIKI },
+];
+
+const PROTEGES = [
+  "Ottino-Garanger (1998 et 2008) : ouvrages sur le tatouage et l’art marquisiens.",
+  "Huukena (2011-2016) : dictionnaire iconographique du patutiki.",
+  "Von den Steinen : la traduction de 2005 reste protégée ; l’édition allemande de 1925-1928 est du domaine public.",
+];
+
+function ton(u: Usage): string {
+  return { warning: "ui-badge--warning", destructive: "ui-badge--destructive", secondary: "ui-badge--secondary", outline: "ui-badge--outline" }[USAGES[u].ton] ?? "ui-badge--outline";
+}
+
+function contenu(): string {
+  const sources = Object.entries(SOURCES);
+  return `
+    <div class="tete-vue"><div><h1 id="t-reperes">Repères</h1><p class="ui-note">Utiliser ces motifs avec respect, savoir d’où ils viennent et vers qui se tourner.</p></div></div>
+    <div class="reperes">
+      <div class="ui-card pile"><h2>Respecter les cultures</h2>
+        <ul>
+          <li>Chaque motif appartient à un peuple et à une aire : Motifs ne les mélange pas et signale une frise qui le fait. Un motif marquisien n’est pas « polynésien », et aucun n’est « tribal ».</li>
+          <li>Un sens ne s’affiche qu’avec sa source et sa nature (traduction du nom, sens rapporté). Les sens qui circulent sur les sites de tatouage n’y figurent pas.</li>
+          <li>Les noms gardent l’orthographe de la source ; la graphie actuelle est donnée à côté quand une source la connaît.</li>
+          <li>Le relevé d’origine est cité sur chaque fiche et imprimé au pied de chaque gabarit : citez-le à votre tour.</li>
+          <li>Un motif retiré à la demande d’une communauté ne revient pas.</li>
+        </ul>
+        <p>La <a href="${MATATIKI}" target="_blank" rel="noopener">fiche d’inventaire du matatiki</a> (ministère de la Culture, 2020) nomme deux menaces : l’appropriation «${FINE}anonyme et esthétique${FINE}» de motifs séculaires sans reconnaître leur origine, et l’amalgame de tout ce qui est «${FINE}polynésien${FINE}» avec des sens réinventés. Elle rappelle que les noms et les sens relient les Marquisiens à leurs ancêtres.</p>
+      </div>
+      <div class="ui-card pile"><h2>Statuts d’usage</h2>
+        <div>${(Object.keys(USAGES) as Usage[]).map((u) => `<div class="statut"><span class="ui-badge ${ton(u)}">${esc(USAGES[u].badge)}</span><span>${esc(USAGES[u].explication)}</span></div>`).join("")}</div>
+        <h3>Ce que disent les lois</h3>
+        <ul>
+          <li><strong>Vanuatu</strong> : <a href="https://www.wipo.int/wipolex/en/text/475492" target="_blank" rel="noopener">Copyright and Related Rights Act n°${" "}42 de 2000</a>, en vigueur depuis le 8 février 2011, partie 7 (<a href="https://wipo.int/tk/en/databases/tklaws/articles/article_0113.html" target="_blank" rel="noopener">article 41</a>) : reproduire une expression de la culture autochtone, dessins compris, sans l’accord des détenteurs coutumiers engage la responsabilité, même sans but lucratif. Une loi de 2019 sur les savoirs traditionnels et les expressions culturelles s’y ajoute.</li>
+          <li><strong>Nouvelle-Calédonie</strong> : projet de loi du pays sur la reconnaissance et la protection des savoirs traditionnels (<a href="https://gouv.nc/sites/default/files/atoms/files/2026.04.29_cp_reconnaitre_proteger_et_valoriser_les_savoirs_traditionnels.pdf" target="_blank" rel="noopener">communiqué du 29 avril 2026</a>, <a href="https://cese.nc/sites/default/files/avis-et-voeux/2026/4%20-%20AVIS%20N%C2%B011_2026%20-%20SAVOIRS%20TRADITIONNELS.pdf" target="_blank" rel="noopener">avis du CESE n°${" "}11/2026</a>) : droit collectif et perpétuel sur les savoirs inscrits à un registre. Statut au 4 décembre 2026 : projet.</li>
+          <li><strong>Polynésie française</strong> : rien d’équivalent trouvé pour les expressions culturelles.</li>
+        </ul>
+        <p class="cite">Repères informe, ne conseille pas : pour une œuvre vendue ou montrée, renseignez-vous auprès des organisations ci-dessous.</p>
+      </div>
+      <div class="ui-card pile"><h2>Sources</h2>
+        <h3>Relevés reproduits</h3>
+        <ul>${sources.length ? sources.map(([, s]) => `<li>${citationComplete(s)}. ${esc(s.statut)}.${s.lien ? ` <a href="${esc(s.lien)}" target="_blank" rel="noopener">Numérisation</a>` : ""}</li>`).join("") : "<li>Sources en cours de chargement.</li>"}</ul>
+        <h3>Cités, jamais reproduits (encore protégés)</h3>
+        <ul>${PROTEGES.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+        <h3>Cadre</h3>
+        <ul><li><a href="${MATATIKI}" target="_blank" rel="noopener">Fiche d’inventaire du patrimoine culturel immatériel «${FINE}Le matatiki, art graphique marquisien${FINE}»</a>, ministère de la Culture, 2020.</li></ul>
+      </div>
+      <div class="ui-card pile"><h2>Organisations</h2>
+        ${ORDRE_AIRES.map((a) => {
+          const liste = ORGANISATIONS.filter((o) => o.aire === a);
+          if (!liste.length) return "";
+          return `<div class="pile-serree"><h3>${esc(AIRES[a].nom)}</h3><ul>${liste
+            .map((o) => `<li>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.nom)}</a>` : `<strong>${esc(o.nom)}</strong>`} : ${esc(o.role)}${o.url ? "" : ` <span class="cite">(pas d’adresse web officielle trouvée)</span>`}</li>`)
+            .join("")}</ul></div>`;
+        }).join("")}
+        <p class="cite">Adresses vérifiées le 4 décembre 2026.</p>
+      </div>
+      <div class="ui-card pile"><h2>Glossaire</h2>
+        <dl class="glossaire">${GLOSSAIRE.map((g) => `<div><dt>${esc(g.terme)}</dt><dd>${esc(g.definition)} <span class="cite">(<a href="${esc(g.lien)}" target="_blank" rel="noopener">${esc(g.source)}</a>)</span></dd></div>`).join("")}</dl>
+      </div>
+      <div class="ui-card pile"><h2>Signaler une erreur</h2>
+        <p>Un nom mal orthographié, une traduction douteuse, un tracé abîmé, un motif qui ne devrait pas être là ? Chaque fiche a son lien «${FINE}Signaler une erreur${FINE}», qui prépare le message.</p>
+        <p><a class="ui-btn ui-btn--outline ui-btn--sm" href="${DEPOT}/issues/new?title=${encodeURIComponent("Remarque sur Motifs")}" target="_blank" rel="noopener">${icone("drapeau")}Écrire une remarque</a></p>
+        <h3>À propos</h3>
+        <p class="ui-note">Code sous licence MIT, tracés et fiches sous licence CC BY 4.0. <a href="${DEPOT}" target="_blank" rel="noopener">Code source sur GitHub</a>.</p>
+      </div>
+    </div>`;
+}
+
+export const vueReperes: Vue = {
+  afficher(section) {
+    section.innerHTML = contenu();
+  },
+};

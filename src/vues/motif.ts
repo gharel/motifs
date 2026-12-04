@@ -1,0 +1,161 @@
+// Fiche motif (spec 003) : tracé en grand, ce que disent les sources, relevé, statut d’usage,
+// actions vers l’atelier, le gabarit et le calque, voisins de la même aire.
+
+import { AIRES, alerteUsage, citationCourte, lienReleve, motif, referenceReleve, source, SUPPORTS, svgMotif, tous, TYPES } from "../corpus";
+import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
+import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
+import type { Dire, Motif, MonMotif, Source } from "../types";
+import { zoomable } from "../zoom";
+import { ajouterAuCarnet } from "./carnet";
+import type { Vue } from "./vue";
+
+export const DEPOT = "https://github.com/gharel/motifs";
+
+export function citationComplete(s: Source): string {
+  const morceaux = [esc(s.auteur), `<em>${esc(s.titre)}</em>`];
+  if (s.collection) morceaux.push(esc(s.collection));
+  if (s.lieu) morceaux.push(esc(s.lieu));
+  morceaux.push(esc(String(s.annee)));
+  return morceaux.join(", ");
+}
+
+function dire(d: Dire): string {
+  const nature = d.nature === "traduction" ? "Traduction du nom" : "Sens rapporté";
+  const ref = `${citationCourte(d.source)}${d.page ? `, p.${NBSP}${d.page}` : ""}`;
+  return `<div><dt>${nature}</dt><dd><strong>${esc(d.texte)}</strong>${d.original ? ` <span class="cite">(«${FINE}${esc(d.original)}${FINE}»)</span>` : ""}</dd><dd class="cite">${esc(ref)}</dd></div>`;
+}
+
+function voisins(m: Motif): Motif[] {
+  const memeAire = tous().filter((v) => v.id !== m.id && v.aire === m.aire && !v.personnel);
+  const planche = memeAire.filter((v) => v.releve.source === m.releve.source && v.releve.planche && v.releve.planche === m.releve.planche);
+  const type = memeAire.filter((v) => v.type === m.type && !planche.includes(v));
+  return [...planche, ...type].slice(0, 8);
+}
+
+export function lienSignalement(m: Motif, champ = ""): string {
+  const titre = `Erreur sur le motif ${m.nom} (${m.id})`;
+  const corps = `Motif : ${m.nom} (${m.id})\nRelevé : ${referenceReleve(m)}\nChamp concerné : ${champ}\n\nCe qui ne va pas :\n\nSource proposée (ouvrage, page, lien) :\n`;
+  return `${DEPOT}/issues/new?title=${encodeURIComponent(titre)}&body=${encodeURIComponent(corps)}`;
+}
+
+function contenu(m: Motif): string {
+  const aire = AIRES[m.aire];
+  const src = source(m.releve.source);
+  const alerte = alerteUsage(m);
+  const lien = lienReleve(m);
+  const perso = m.personnel ? (m as MonMotif) : null;
+  const r = m.releve;
+  const emplacement = [r.planche ? `planche ${r.planche}` : "", r.figure ? `figure ${r.figure}` : "", r.page ? `p.${NBSP}${r.page}` : "", r.pagePdf != null ? `page ${r.pagePdf + 1} du PDF` : ""].filter(Boolean).join(", ");
+  const sansSens =
+    m.releve.source === "handy-1922"
+      ? `<div><dt>Sens</dt><dd>Non documenté. Handy note qu’à la fin de la pratique, la seule chose sûre était que les motifs passaient pour décoratifs ; elle ne traduit les noms que lorsque la traduction paraît fiable.</dd><dd class="cite">Handy 1922, p.${NBSP}24</dd></div>`
+      : `<div><dt>Sens</dt><dd>Non documenté.</dd></div>`;
+  const v = voisins(m);
+  return `
+    <a class="ui-btn ui-btn--link retour" href="#/${m.personnel ? "mes-motifs" : "catalogue"}">${icone("retour")}${m.personnel ? "Mes motifs" : "Catalogue"}</a>
+    <div class="titre-fiche">
+      <h1 id="t-motif">${esc(m.nom)}</h1>
+      ${m.graphieActuelle ? `<p class="discret">Graphie actuelle${FINE}: ${esc(m.graphieActuelle)}</p>` : ""}
+      ${m.autresNoms.length ? `<p class="discret">Autres noms${FINE}: ${m.autresNoms.map(esc).join(", ")}</p>` : ""}
+      <div class="badges">
+        <span class="ui-badge ui-badge--outline"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}</span>
+        ${m.ile ? `<span class="ui-badge ui-badge--secondary">${esc(m.ile)}</span>` : ""}
+        <span class="ui-badge ui-badge--secondary">${esc(TYPES[m.type])}</span>
+        ${m.supports.map((s) => `<span class="ui-badge ui-badge--secondary">${esc(SUPPORTS[s] ?? s)}</span>`).join("")}
+        ${m.langue ? `<span class="ui-badge ui-badge--outline">Nom ${esc(m.langue)}</span>` : ""}
+        ${perso ? '<span class="ui-badge">Mon motif</span>' : ""}
+      </div>
+    </div>
+    <div class="fiche">
+      <div class="pile">
+        <div class="planche" id="planche" role="img" aria-label="Tracé du motif ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
+          ${svgMotif(m)}
+          <div class="commandes">
+            <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="plus" aria-label="Zoomer" title="Zoomer">${icone("zoomplus")}</button>
+            <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="moins" aria-label="Dézoomer" title="Dézoomer">${icone("zoommoins")}</button>
+            <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="zero" aria-label="Vue d’ensemble" title="Vue d’ensemble">${icone("pleinecran")}</button>
+          </div>
+        </div>
+        <div class="rangee">
+          <button class="ui-btn" type="button" id="vers-frise">${icone("plus")}Ajouter à une frise</button>
+          <a class="ui-btn ui-btn--outline" href="#/gabarit/motif/${encodeURIComponent(m.id)}">Gabarit à l’échelle</a>
+          <a class="ui-btn ui-btn--outline" href="#/calque/motif/${encodeURIComponent(m.id)}">Calque</a>
+          <button class="ui-btn ui-btn--ghost" type="button" id="vers-carnet">Ajouter au carnet</button>
+        </div>
+        <div class="rangee">
+          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/${encodeURIComponent(m.id)}">${icone("couches")}Niveaux de profondeur</a>
+          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/apercu/motif/${encodeURIComponent(m.id)}">${icone("oeil")}Aperçu sur la pièce</a>
+          ${m.ordreTrace ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/motif/${encodeURIComponent(m.id)}?trace=1">${icone("lecture")}Tracé animé</a>` : ""}
+          ${perso ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/import/${encodeURIComponent(m.id)}">${icone("crayon")}Modifier</a>` : ""}
+        </div>
+      </div>
+      <div class="pile">
+        ${
+          perso
+            ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Mon relevé</h2></div>
+                <dl class="dl"><div><dt>Source</dt><dd>${perso.sourceLibre ? esc(perso.sourceLibre) : "Non renseignée : pensez à noter d’où vient ce motif."}</dd></div>
+                ${perso.note ? `<div><dt>Note</dt><dd>${esc(perso.note)}</dd></div>` : ""}</dl></div>`
+            : `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Ce que disent les sources</h2></div>
+                <dl class="dl">${m.dires.map(dire).join("")}${m.dires.some((d) => d.nature === "rapporte") ? "" : sansSens}</dl></div>
+              <div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Relevé</h2></div>
+                <dl class="dl">
+                  <div><dt>Source</dt><dd>${src ? citationComplete(src) : esc(r.source)}</dd></div>
+                  ${emplacement ? `<div><dt>Emplacement</dt><dd>${esc(emplacement)}</dd></div>` : ""}
+                  ${r.contexte ? `<div><dt>Contexte</dt><dd>${esc(r.contexte)}</dd></div>` : ""}
+                  <div><dt>Statut</dt><dd>${esc(src?.statut ?? "")} · tracé sous licence ${esc(m.licenceTrace)}</dd></div>
+                  <div><dt>Citer</dt><dd class="cite">${esc(m.nom)}, ${esc(aire.nom)}, d’après ${esc(referenceReleve(m))}. Tracé Motifs, ${esc(m.licenceTrace)}.</dd></div>
+                </dl>
+                ${lien ? `<p style="margin-top:12px"><a class="ui-btn ui-btn--outline ui-btn--sm" href="${esc(lien)}" target="_blank" rel="noopener">Voir la page numérisée${icone("externe")}</a></p>` : ""}
+              </div>`
+        }
+        ${
+          m.objets.length
+            ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Objets de référence</h2></div><ul class="liste">${m.objets
+                .map((o) => `<li><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.titre)}</a> <span class="cite">${esc(o.musee)}</span></li>`)
+                .join("")}</ul></div>`
+            : ""
+        }
+        ${
+          alerte
+            ? `<div class="ui-alert alerte-usage" role="note">${icone("info")}<div class="ui-alert__title">${esc(alerte.titre)}</div><div class="ui-alert__description">${esc(alerte.texte)} <a href="#/reperes">Repères</a></div></div>`
+            : ""
+        }
+        ${
+          v.length
+            ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Voisins ${esc(aire.lieu)}</h2><p class="ui-card__description">Même planche ou même type, dans la même aire.</p></div>
+              <div class="voisins">${v.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"><span class="v">${svgMotif(x)}</span>${esc(x.nom)}</a>`).join("")}</div></div>`
+            : ""
+        }
+        ${perso ? "" : `<p class="petit"><a href="${esc(lienSignalement(m))}" target="_blank" rel="noopener">${icone("drapeau")} Signaler une erreur sur ce motif</a></p>`}
+      </div>
+    </div>`;
+}
+
+let courant: Motif | null = null;
+
+export const vueMotif: Vue = {
+  async afficher(section, params, requete) {
+    const m = motif(params[0] ?? "");
+    courant = m ?? null;
+    if (!m) {
+      section.innerHTML = `<a class="ui-btn ui-btn--link retour" href="#/catalogue">${icone("retour")}Catalogue</a><h1 id="t-motif">Motif introuvable</h1><p class="ui-note" style="margin-top:8px">Ce motif n’existe pas ou plus dans Motifs (un motif retiré à la demande d’une communauté ne revient pas).</p>`;
+      return;
+    }
+    section.innerHTML = contenu(m);
+    const planche = section.querySelector<HTMLElement>("#planche")!;
+    const z = zoomable(planche, planche.querySelector("svg")!);
+    planche.querySelectorAll<HTMLButtonElement>("[data-zoom]").forEach((b) =>
+      b.addEventListener("click", () => (b.dataset.zoom === "plus" ? z.zoomer(1.4) : b.dataset.zoom === "moins" ? z.zoomer(1 / 1.4) : z.reinitialiser())),
+    );
+    section.querySelector("#vers-frise")!.addEventListener("click", () => {
+      if (!courant) return;
+      if (ajouterALaFrise(courant.id)) naviguer("#/atelier");
+      else annoncer(`La frise compte déjà ${MAX_SEQUENCE} motifs : retirez-en un dans l’atelier.`);
+    });
+    section.querySelector("#vers-carnet")!.addEventListener("click", () => courant && void ajouterAuCarnet("motif", courant.id));
+    if (requete.get("trace") === "1" && m.ordreTrace) {
+      const { animerTrace } = await import("./trace-anime");
+      animerTrace(section, m);
+    }
+  },
+};

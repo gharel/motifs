@@ -1,0 +1,210 @@
+// Point d’entrée : thème, navigation par adresse (#/vue/paramètres?requête), service worker.
+
+import "@fontsource-variable/inter";
+import "./styles/socle-shadcn.css";
+import "./styles/app.css";
+import { definirPersonnels } from "./corpus";
+import { lister } from "./stockage";
+import { $, $$, FINE } from "./outils";
+import type { Vue } from "./vues/vue";
+import { vueCatalogue } from "./vues/catalogue";
+import { vueMotif } from "./vues/motif";
+import { vueReperes } from "./vues/reperes";
+import { vueReglages } from "./vues/reglages";
+import { vueAtelier } from "./vues/atelier";
+import { vueGabarit } from "./vues/gabarit";
+import { vueCalque } from "./vues/calque";
+import { vueMesMotifs, vueImport } from "./vues/mes-motifs";
+import { vueCarnet, vuePiece } from "./vues/carnet";
+import { vueEssences } from "./vues/essences";
+import { vueApprendre } from "./vues/apprendre";
+import { vuePlanches } from "./vues/planches";
+import { vueApercu } from "./vues/apercu";
+import { vueProfondeurs } from "./vues/profondeurs";
+
+const VUES: Record<string, Vue> = {
+  catalogue: vueCatalogue,
+  motif: vueMotif,
+  apprendre: vueApprendre,
+  planches: vuePlanches,
+  atelier: vueAtelier,
+  gabarit: vueGabarit,
+  calque: vueCalque,
+  apercu: vueApercu,
+  profondeurs: vueProfondeurs,
+  carnet: vueCarnet,
+  piece: vuePiece,
+  essences: vueEssences,
+  "mes-motifs": vueMesMotifs,
+  import: vueImport,
+  reperes: vueReperes,
+  reglages: vueReglages,
+};
+
+// ---------- Thème commun aux outils : système, clair, sombre ----------
+
+const CLE_THEME = "skazy-outils:theme";
+const racine = document.documentElement;
+const boutonTheme = $("#bouton-theme");
+const NOMS_THEME = {
+  systeme: `Thème${FINE}: celui du système. Changer de thème`,
+  light: `Thème${FINE}: clair. Changer de thème`,
+  dark: `Thème${FINE}: sombre. Changer de thème`,
+};
+const ICONES_THEME = { systeme: "#i-systeme", light: "#i-soleil", dark: "#i-lune" };
+const metas = $$<HTMLMetaElement>('meta[name="theme-color"]');
+const couleursInitiales = metas.map((m) => m.content);
+type Theme = "light" | "dark" | null;
+const lireTheme = (): Theme => {
+  try {
+    const t = JSON.parse(localStorage.getItem(CLE_THEME) ?? "null");
+    return t === "light" || t === "dark" ? t : null;
+  } catch {
+    return null;
+  }
+};
+let theme = lireTheme();
+function appliquerTheme(t: Theme) {
+  theme = t;
+  if (t) racine.dataset.theme = t;
+  else delete racine.dataset.theme;
+  const etat = t ?? "systeme";
+  boutonTheme.setAttribute("aria-label", NOMS_THEME[etat]);
+  boutonTheme.title = NOMS_THEME[etat];
+  $("use", boutonTheme).setAttribute("href", ICONES_THEME[etat]);
+  const fond = getComputedStyle(racine).getPropertyValue("--theme-color").trim();
+  metas.forEach((m, i) => (m.content = t ? fond : couleursInitiales[i]));
+}
+boutonTheme.addEventListener("click", () => {
+  const suivant: Theme = theme === null ? "light" : theme === "light" ? "dark" : null;
+  try {
+    if (suivant) localStorage.setItem(CLE_THEME, JSON.stringify(suivant));
+    else localStorage.removeItem(CLE_THEME);
+  } catch {
+    // Stockage interdit : le thème vaut pour cette visite.
+  }
+  appliquerTheme(suivant);
+});
+addEventListener("storage", (e) => {
+  if (e.key === CLE_THEME || e.key === null) appliquerTheme(lireTheme());
+});
+appliquerTheme(theme);
+
+// ---------- Navigation ----------
+
+/** Onglet principal allumé pour chaque écran. */
+const ONGLET: Record<string, string> = {
+  catalogue: "catalogue",
+  motif: "catalogue",
+  apprendre: "catalogue",
+  planches: "catalogue",
+  atelier: "atelier",
+  gabarit: "atelier",
+  calque: "atelier",
+  apercu: "atelier",
+  profondeurs: "atelier",
+  carnet: "carnet",
+  piece: "carnet",
+  essences: "carnet",
+  "mes-motifs": "mes-motifs",
+  import: "mes-motifs",
+  reperes: "reperes",
+  reglages: "reglages",
+};
+
+let vueCourante: string | null = null;
+let premiere = true;
+
+async function afficher(): Promise<void> {
+  const brut = location.hash.replace(/^#\/?/, "");
+  const [chemin, requete = ""] = brut.split("?");
+  const [id, ...params] = chemin.split("/").map((p) => decodeURIComponent(p));
+  const nom = id && id in VUES ? id : "catalogue";
+  if (vueCourante && vueCourante !== nom) VUES[vueCourante].quitter?.();
+  const changement = vueCourante !== nom;
+  vueCourante = nom;
+  $$<HTMLElement>(".vue").forEach((s) => (s.hidden = s.dataset.vue !== nom));
+  const onglet = ONGLET[nom];
+  $$("[data-nav]").forEach((a) => {
+    const actif = a.dataset.nav === nom || (a.dataset.nav === onglet && !$$(`.laterale [data-nav="${nom}"]`).length) || (a.closest(".onglets-bas") && a.dataset.nav === onglet);
+    if (actif) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  const section = $<HTMLElement>(`.vue[data-vue="${nom}"]`);
+  await VUES[nom].afficher(section, params, new URLSearchParams(requete));
+  const titre = section.querySelector("h1");
+  document.title = titre && nom !== "catalogue" ? `${titre.textContent} · Motifs` : "Motifs";
+  if (!premiere && changement) {
+    window.scrollTo(0, 0);
+    if (titre) {
+      titre.setAttribute("tabindex", "-1");
+      titre.focus({ preventScroll: true });
+    }
+  }
+  premiere = false;
+}
+
+addEventListener("hashchange", () => void afficher());
+
+// ---------- Installation ----------
+
+interface EvenementInstallation extends Event {
+  prompt(): Promise<void>;
+}
+let invite: EvenementInstallation | null = null;
+const boutonInstaller = $<HTMLButtonElement>("#bouton-installer");
+addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault();
+  invite = e as EvenementInstallation;
+  boutonInstaller.hidden = false;
+});
+boutonInstaller.addEventListener("click", async () => {
+  if (!invite) return;
+  await invite.prompt();
+  invite = null;
+  boutonInstaller.hidden = true;
+});
+addEventListener("appinstalled", () => (boutonInstaller.hidden = true));
+
+// ---------- Service worker : hors ligne et mise à jour annoncée ----------
+
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  navigator.serviceWorker.register("./sw.js").then((enregistrement) => {
+    const proposer = (sw: ServiceWorker | null) => {
+      if (!sw) return;
+      $("#maj").hidden = false;
+      $("#maj-recharger").onclick = () => sw.postMessage("activer");
+    };
+    if (enregistrement.waiting && navigator.serviceWorker.controller) proposer(enregistrement.waiting);
+    enregistrement.addEventListener("updatefound", () => {
+      const nouveau = enregistrement.installing;
+      nouveau?.addEventListener("statechange", () => {
+        if (nouveau.state === "installed" && navigator.serviceWorker.controller) proposer(nouveau);
+      });
+    });
+  });
+  let rechargement = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (rechargement || $("#maj").hidden) return;
+    rechargement = true;
+    location.reload();
+  });
+}
+
+// ---------- Démarrage ----------
+
+async function demarrer() {
+  try {
+    definirPersonnels(await lister("mesMotifs"));
+  } catch {
+    // IndexedDB indisponible (navigation privée stricte) : le corpus reste consultable.
+  }
+  if (!location.hash) history.replaceState(null, "", "#/catalogue");
+  await afficher();
+}
+void demarrer();
+
+/** Après une modification de Mes motifs ou une restauration : relire les motifs personnels. */
+export async function rechargerPersonnels(): Promise<void> {
+  definirPersonnels(await lister("mesMotifs"));
+}

@@ -1,0 +1,136 @@
+// Types partagés : corpus (ADR 0002) et données de l’utilisateur (IndexedDB).
+
+export type Aire = "marquises" | "polynesie" | "nouvelle-caledonie" | "vanuatu";
+export type AireOuAutre = Aire | "autre";
+export type TypeMotif = "figure-humaine" | "visage-yeux" | "animal" | "vegetal" | "objet" | "geometrique";
+export type Support = "tatouage" | "bois" | "pierre" | "bambou" | "tapa" | "sable" | "os" | "autre";
+export type Usage = "patrimoine-vivant" | "accord-coutumier" | "kanak" | "personnel";
+
+export interface Dire {
+  nature: "traduction" | "rapporte";
+  texte: string;
+  original?: string;
+  source: string;
+  page?: number | string;
+}
+
+export interface Releve {
+  source: string;
+  planche?: string | null;
+  figure?: string | null;
+  pagePdf?: number | null;
+  page?: number | string | null;
+  contexte?: string | null;
+}
+
+export interface Trace {
+  viewBox: string;
+  d: string;
+  remplissage: "evenodd" | "nonzero";
+}
+
+export interface ObjetReference {
+  titre: string;
+  musee: string;
+  url: string;
+}
+
+export interface Motif {
+  id: string;
+  nom: string;
+  graphieActuelle?: string | null;
+  autresNoms: string[];
+  langue?: string | null;
+  aire: AireOuAutre;
+  ile?: string | null;
+  type: TypeMotif;
+  supports: Support[];
+  dires: Dire[];
+  releve: Releve;
+  objets: ObjetReference[];
+  usage: Usage;
+  licenceTrace: string;
+  trace: Trace;
+  /** Ordre du tracé documenté (017) : sous-chemins dans l’ordre, avec leur source. */
+  ordreTrace?: { etapes: string[]; source: string; page?: number | string } | null;
+  /** Motif personnel (Mes motifs) : jamais publié ni partagé. */
+  personnel?: boolean;
+}
+
+export interface Source {
+  auteur: string;
+  titre: string;
+  annee: number | string;
+  collection?: string;
+  lieu?: string;
+  statut: string;
+  lien?: string;
+  /** Citation courte : « Handy 1922 ». Calculée si absente. */
+  court?: string;
+}
+
+/** Motif personnel tel qu’il est rangé dans IndexedDB. */
+export interface MonMotif extends Motif {
+  personnel: true;
+  sourceLibre: string;
+  note: string;
+  cree: string;
+  modifie: string;
+}
+
+export interface Frise {
+  id: string;
+  nom: string;
+  sequence: string[];
+  hauteur: number;
+  espacement: number;
+  mode: "repetitions" | "longueur";
+  repetitions: number;
+  longueur: number;
+  symetrie: Symetrie;
+  filets: 0 | 1 | 2;
+  epaisseurFilet: number;
+  ecartFilet: number;
+  negatif: boolean;
+  piece?: string | null;
+  modifie: string;
+}
+
+export type Symetrie = "translation" | "miroir" | "retournement" | "demi-tour";
+
+export type Etape = "idee" | "degrossi" | "taille" | "finition" | "terminee";
+
+export interface Seance {
+  id: string;
+  date: string;
+  minutes: number;
+}
+
+export interface Piece {
+  id: string;
+  nom: string;
+  essence: string;
+  provenance: string;
+  hauteur: number | null;
+  diametreHaut: number | null;
+  diametreBas: number | null;
+  largeur: number | null;
+  epaisseur: number | null;
+  etape: Etape;
+  destination: "moi" | "cadeau" | "commande";
+  notes: string;
+  motifs: string[];
+  frises: string[];
+  photos: string[];
+  seances: Seance[];
+  cree: string;
+  modifie: string;
+}
+
+export interface Photo {
+  id: string;
+  date: string;
+  type: string;
+  donnees: Blob;
+  legende?: string;
+}

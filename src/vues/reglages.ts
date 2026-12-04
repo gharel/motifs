@@ -1,0 +1,119 @@
+// Réglages : calibrage de l’écran (008), sauvegarde et restauration (001).
+
+import { CARTE, pxParMm } from "../coeur/divers";
+import { lireTexte, nomFichier } from "../coeur/sauvegarde";
+import { definirPersonnels } from "../corpus";
+import { annoncer, confirmer, esc, FINE, icone, nombre, telecharger } from "../outils";
+import { ecrireReglage, exporter, lister, reglage, restaurer } from "../stockage";
+import type { Vue } from "./vue";
+
+export interface Calibrage {
+  largeurPx: number;
+  date: string;
+  ecran: string;
+}
+
+export function signatureEcran(): string {
+  return `${screen.width}×${screen.height}@${Math.round(devicePixelRatio * 100) / 100}`;
+}
+
+export function calibrage(): Calibrage | null {
+  const c = reglage<Calibrage | null>("calibrage", null);
+  return c && c.largeurPx > 0 ? c : null;
+}
+
+function contenu(): string {
+  const c = calibrage();
+  const largeur = c?.largeurPx ?? Math.round((CARTE.l * 96) / 25.4);
+  return `
+    <div class="tete-vue"><div><h1 id="t-reglages">Réglages</h1></div></div>
+    <div class="reperes">
+      <div class="ui-card pile" id="calibrer">
+        <h2>Calibrer l’écran</h2>
+        <p class="ui-note">Pour le calque à l’échelle : posez une carte bancaire (ou toute carte au format ISO, 85,60${FINE}×${FINE}53,98${" "}mm) sur le cadre, puis ajustez-le à ses bords. Le réglage vaut pour cet appareil.</p>
+        <div class="carte-calibrage" id="cadre" style="width:${largeur}px;height:${(largeur * CARTE.h) / CARTE.l}px">85,60${FINE}×${FINE}53,98${" "}mm</div>
+        <div class="rangee">
+          <button class="ui-btn ui-btn--outline ui-btn--icon" type="button" data-pas="-1" aria-label="Rétrécir le cadre">−</button>
+          <input type="range" id="curseur" min="120" max="900" step="0.5" value="${largeur}" aria-label="Largeur du cadre" style="flex:1 1 160px;width:auto" />
+          <button class="ui-btn ui-btn--outline ui-btn--icon" type="button" data-pas="1" aria-label="Agrandir le cadre">+</button>
+        </div>
+        <p class="ui-note" id="etat-calibrage">${c ? `Calibré le ${esc(new Date(c.date).toLocaleDateString("fr-FR"))} : ${nombre(pxParMm(c.largeurPx), 2)} points par millimètre.${c.ecran !== signatureEcran() ? " L’écran a changé depuis : vérifiez le cadre." : ""}` : "Pas encore calibré."}</p>
+        <div class="rangee"><button class="ui-btn" type="button" id="valider-calibrage">${icone("coche")}Enregistrer le calibrage</button></div>
+      </div>
+      <div class="ui-card pile">
+        <h2>Sauvegarde</h2>
+        <p class="ui-note">Mes motifs, frises, carnet (photos comprises) et profondeurs, dans un seul fichier à garder où vous voulez. Rien n’est envoyé.</p>
+        <div class="rangee">
+          <button class="ui-btn" type="button" id="sauvegarder">${icone("telecharger")}Sauvegarder</button>
+          <label class="ui-btn ui-btn--outline">${icone("envoyer")}Restaurer<input type="file" id="restaurer" accept=".json,application/json" class="sr-only" /></label>
+        </div>
+        <p class="ui-note" id="etat-sauvegarde"></p>
+      </div>
+    </div>`;
+}
+
+export const vueReglages: Vue = {
+  afficher(section, params) {
+    section.innerHTML = contenu();
+    const cadre = section.querySelector<HTMLElement>("#cadre")!;
+    const curseur = section.querySelector<HTMLInputElement>("#curseur")!;
+    const regler = (l: number) => {
+      const v = Math.min(900, Math.max(120, l));
+      curseur.value = String(v);
+      cadre.style.width = `${v}px`;
+      cadre.style.height = `${(v * CARTE.h) / CARTE.l}px`;
+    };
+    curseur.addEventListener("input", () => regler(Number(curseur.value)));
+    section.querySelectorAll<HTMLButtonElement>("[data-pas]").forEach((b) => b.addEventListener("click", () => regler(Number(curseur.value) + Number(b.dataset.pas) * 0.5)));
+    section.querySelector("#valider-calibrage")!.addEventListener("click", () => {
+      const c: Calibrage = { largeurPx: Number(curseur.value), date: new Date().toISOString(), ecran: signatureEcran() };
+      ecrireReglage("calibrage", c);
+      section.querySelector("#etat-calibrage")!.textContent = `Calibré : ${nombre(pxParMm(c.largeurPx), 2)} points par millimètre.`;
+      annoncer("Calibrage enregistré.");
+      const retour = sessionStorage.getItem("motifs:apres-calibrage");
+      if (retour) {
+        sessionStorage.removeItem("motifs:apres-calibrage");
+        location.hash = retour;
+      }
+    });
+    section.querySelector("#sauvegarder")!.addEventListener("click", async () => {
+      const etat = section.querySelector("#etat-sauvegarde")!;
+      try {
+        const f = await exporter();
+        telecharger(new Blob([JSON.stringify(f)], { type: "application/json" }), nomFichier());
+        etat.textContent = `Fichier préparé : ${f.mesMotifs.length} motif(s), ${f.frises.length} frise(s), ${f.pieces.length} pièce(s), ${f.photos.length} photo(s).`;
+      } catch (e) {
+        etat.textContent = `La sauvegarde a échoué : ${(e as Error).message}`;
+      }
+    });
+    section.querySelector<HTMLInputElement>("#restaurer")!.addEventListener("change", async (e) => {
+      const champ = e.target as HTMLInputElement;
+      const fichier = champ.files?.[0];
+      champ.value = "";
+      if (!fichier) return;
+      const etat = section.querySelector("#etat-sauvegarde")!;
+      const v = lireTexte(await fichier.text());
+      if (!v.ok) {
+        etat.textContent = `Fichier refusé, rien n’a été modifié : ${v.raison}`;
+        return;
+      }
+      const f = v.fichier;
+      const ok = await confirmer(
+        "Restaurer cette sauvegarde ?",
+        `Elle remplace toutes vos données actuelles par celles du ${f.date ? new Date(f.date).toLocaleDateString("fr-FR") : "fichier"} : ${f.mesMotifs.length} motif(s), ${f.frises.length} frise(s), ${f.pieces.length} pièce(s), ${f.photos.length} photo(s).`,
+        "Restaurer",
+        true,
+      );
+      if (!ok) return;
+      try {
+        await restaurer(f);
+        definirPersonnels(await lister("mesMotifs"));
+        etat.textContent = "Sauvegarde restaurée.";
+        annoncer("Sauvegarde restaurée.");
+      } catch (err) {
+        etat.textContent = `La restauration a échoué, vos données n’ont pas changé : ${(err as Error).message}`;
+      }
+    });
+    if (params[0] === "calibrer") section.querySelector<HTMLElement>("#calibrer")?.scrollIntoView();
+  },
+};

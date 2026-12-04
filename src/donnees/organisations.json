@@ -1,0 +1,152 @@
+[
+  {
+    "id": "te-motu-haka",
+    "nom": "Fédération culturelle des îles Marquises, Te Motu Haka o te Henua Enana",
+    "nomLocal": "Te Motu Haka o te Henua Enana",
+    "aire": "marquises",
+    "role": "Fédération culturelle et environnementale des Marquises, créée en 1978, qui œuvre à la sauvegarde du patrimoine culturel marquisien et a créé le festival Matavaa.",
+    "url": null,
+    "note": "Aucune adresse web officielle de la fédération n’a été trouvée : la page de la Direction de la culture et du patrimoine qui la présente ne donne aucun lien. Le site du festival Matavaa (matavaa.org, avec une page Facebook et une chaîne YouTube du même nom) répond, mais il ne nomme pas la fédération (seule la mention « COMOTHE » figure au pied de page) : il n’est donc pas retenu comme adresse officielle de la fédération. Contacter la fédération via la Direction de la culture et du patrimoine ou l’Académie marquisienne.",
+    "sourcesRole": [
+      "https://www.service-public.pf/dcp/?p=12475",
+      "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "patutiki",
+    "nom": "Association Patutiki",
+    "aire": "marquises",
+    "role": "Association créée en décembre 2016 pour promouvoir et protéger le patutiki, l’art du tatouage des îles Marquises.",
+    "url": null,
+    "note": "Aucun site ni page officielle vérifiable trouvé : la page gouvernementale qui la cite ne donne aucun contact propre. Une page Facebook n’a pas pu être vérifiée (Facebook ne se laisse pas lire sans compte).",
+    "sourcesRole": [
+      "https://www.service-public.pf/dgen/avant-premiere-du-documentaire-patutiki-a-la-presidence/",
+      "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "te-tuhuka",
+    "nom": "Fédération des artisans marquisiens, Te Tuhuka o te Henua Enana",
+    "nomLocal": "Te Tuhuka o te Henua Enana",
+    "aire": "marquises",
+    "role": "Fédération qui regroupe les sculpteurs et autres artisans d’art de l’archipel, délivre un label et organise les salons d’exposition-vente de Papeete (Salon des Marquises).",
+    "url": null,
+    "note": "Aucun site propre trouvé. Les informations et contacts du Salon des Marquises passent par le Service de l’artisanat traditionnel (voir « sat-polynesie »).",
+    "sourcesRole": [
+      "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf",
+      "https://www.service-public.pf/art/le-60e-salon-des-marquises-se-tient-du-22-octobre-au-1er-novembre-2026-au-parc-expo-mamao/"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "academie-marquisienne",
+    "nom": "Académie marquisienne",
+    "nomLocal": "Tuhuna Èo Ènata",
+    "aire": "marquises",
+    "role": "Institution créée en janvier 2000 par l’Assemblée de la Polynésie française, qui a pour mission de sauvegarder et d’enrichir la langue marquisienne.",
+    "url": "https://academiemarquisienne.com/",
+    "note": "Le site répond et se présente comme celui de l’Académie (« a pour vocation la protection, l’enrichissement et la promotion de la langue marquisienne »), avec une adresse postale à Taiohae ; il est lié depuis la page de la Direction de la culture et du patrimoine. Quelques rubriques sont inachevées.",
+    "sourcesRole": [
+      "https://www.service-public.pf/dcp/?p=12475"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "musee-tahiti",
+    "nom": "Musée de Tahiti et des îles, Te Fare Iamanaha",
+    "nomLocal": "Te Fare Iamanaha",
+    "aire": "polynesie",
+    "role": "Principale institution de Polynésie française à réunir les richesses naturelles et culturelles polynésiennes, avec des collections surtout ethnographiques.",
+    "url": "https://www.museetahiti.pf/",
+    "sourcesRole": [
+      "https://www.museetahiti.pf/le-musee-de-tahiti-et-des-iles/"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "dcp-polynesie",
+    "nom": "Direction de la culture et du patrimoine de la Polynésie française",
+    "nomLocal": "Te papa hīro‘a ‘e Faufa‘a tumu",
+    "aire": "polynesie",
+    "role": "Direction chargée, selon l’arrêté n° 1984 CM du 4 octobre 2018 modifié, d’une compétence générale sur le patrimoine culturel matériel et immatériel, la promotion des langues polynésiennes et la propriété littéraire et artistique.",
+    "url": "https://www.service-public.pf/dcp/",
+    "sourcesRole": [
+      "https://www.service-public.pf/dcp/mission/"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "sat-polynesie",
+    "nom": "Service de l’artisanat traditionnel de la Polynésie française",
+    "nomLocal": "Te Pū ‘ohipa rima‘ī",
+    "aire": "polynesie",
+    "role": "Service qui édite pour les artisans traditionnels le rappel de la réglementation sur les espèces protégées et publie le programme du Salon des Marquises.",
+    "url": "https://www.service-public.pf/art/",
+    "note": "Ajouté à la liste de départ : c’est lui qui édite le guide des espèces protégées à l’usage des artisans et qui relaie les informations de la fédération Te Tuhuka o te Henua Enana. La page d’accueil du site ne contient pas de phrase de mission.",
+    "sourcesRole": [
+      "https://service-public.pf/art/wp-content/uploads/sites/55/2025/01/WEB-GUIDE-DES-ESPECES-PROTEGEES-PF-VF.pdf"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "adck",
+    "nom": "Agence de développement de la culture kanak (ADCK), Centre culturel Tjibaou",
+    "aire": "nouvelle-caledonie",
+    "role": "Créée par décret de l’État en 1989, elle a pour missions de valoriser le patrimoine kanak et d’encourager les formes d’expression contemporaines de cette culture ; elle gère le Centre culturel Tjibaou.",
+    "url": "https://www.centretjibaou.nc/",
+    "note": "L’ancienne adresse adck.nc redirige vers centretjibaou.nc.",
+    "sourcesRole": [
+      "https://centretjibaou.nc/histoire"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "musee-nouvelle-caledonie",
+    "nom": "Musée de Nouvelle-Calédonie",
+    "aire": "nouvelle-caledonie",
+    "role": "Musée du patrimoine matériel et immatériel de la Nouvelle-Calédonie, qui présente l’une des plus belles collections d’art kanak ; géré par le Service des musées et du patrimoine.",
+    "url": "https://museenouvellecaledonie.gouv.nc/",
+    "note": "Le site indique que le musée est fermé pour travaux d’extension et de rénovation.",
+    "sourcesRole": [
+      "https://museenouvellecaledonie.gouv.nc/node/522"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "senat-coutumier",
+    "nom": "Sénat coutumier de la Nouvelle-Calédonie",
+    "aire": "nouvelle-caledonie",
+    "role": "Institution créée par l’Accord de Nouméa en 1998 et la loi organique de 1999, composée de seize sénateurs (deux par aire coutumière) ; son site présente la transmission de la culture kanak par l’éducation et la formation.",
+    "url": "https://www.senat-coutumier.nc/",
+    "sourcesRole": [
+      "https://www.senat-coutumier.nc/"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "vanuatu-kaljoral-senta",
+    "nom": "Vanuatu Kaljoral Senta (Vanuatu Cultural Centre)",
+    "aire": "vanuatu",
+    "role": "Organisme statutaire dont l’objectif premier est d’assurer que le patrimoine culturel du Vanuatu est préservé et protégé (« primary objective is to ensure that Vanuatu’s cultural heritage is preserved and protected »).",
+    "url": "https://vanuatuculturalcentre.gov.vu/",
+    "note": "Attention : l’ancienne adresse vanuatuculture.org, citée par d’anciennes références, affichait le 2026-12-04 une page de jeux d’argent en ligne sans rapport avec l’organisme ; ne pas l’utiliser.",
+    "sourcesRole": [
+      "https://vanuatuculturalcentre.gov.vu/"
+    ],
+    "verifie": "2026-12-04"
+  },
+  {
+    "id": "vanuatu-conseil-national-culture",
+    "nom": "Conseil national de la culture du Vanuatu (National Cultural Council)",
+    "aire": "vanuatu",
+    "role": "Organe national de la culture du Vanuatu ; en mars 2024, le ministre de la Culture demandait de recentrer son rôle sur l’appui au Malvatumauri, le Conseil des chefs, pour la préservation de la culture et de la langue ni-Vanuatu.",
+    "url": null,
+    "note": "Aucune page propre au Conseil n’a été trouvée ; le site du Vanuatu Cultural Centre ne le mentionne pas. Le rôle est cité d’après un communiqué du ministère (mjcs.gov.vu) daté du 25 mars 2024.",
+    "sourcesRole": [
+      "https://mjcs.gov.vu/index.php/news/174-national-cultural-council-urged-to-restructure-its-role-for-better-alignment"
+    ],
+    "verifie": "2026-12-04"
+  }
+]
