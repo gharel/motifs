@@ -1,0 +1,113 @@
+{
+  "aire": "vanuatu",
+  "prefixe": "va-",
+  "sources": {
+    "codrington-1891": {
+      "fichier": "codrington-1891.pdf",
+      "telechargement": "https://archive.org/download/melanesiansstudi00codruoft/melanesiansstudi00codruoft.pdf"
+    },
+    "deacon-1929": {
+      "fichier": "deacon-1929.pdf",
+      "telechargement": "https://archive.org/download/dli.ministry.15597/19246.16831.pdf"
+    }
+  },
+  "communs": {
+    "aire": "vanuatu",
+    "objets": [],
+    "usage": "accord-coutumier",
+    "licenceTrace": "CC BY 4.0"
+  },
+  "releves": [
+    {
+      "id": "va-codrington-30-1",
+      "source": "codrington-1891",
+      "pagePdf": 350,
+      "zoom": 7,
+      "cadre": [1405, 693, 1696, 3515],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "Décor d’ornement d’oreille, îles Banks (1)",
+        "sansNom": true,
+        "ile": "Îles Banks",
+        "type": "geometrique",
+        "supports": ["autre"],
+        "dires": [],
+        "releve": {
+          "figure": "30, à gauche",
+          "page": 329,
+          "contexte": "« Incised patterns of two Banks’ Islands ear-ornaments » : décor incisé d’un ornement d’oreille, déroulé. Codrington range les îles Banks avec le nord du Vanuatu et note que chaque île ou voisinage a son style : « in a handful of ear-ornaments, natives can pick out each one and determine with certainty where it was made »."
+        }
+      }
+    },
+    {
+      "id": "va-codrington-30-2",
+      "source": "codrington-1891",
+      "pagePdf": 350,
+      "zoom": 7,
+      "cadre": [1772, 776, 2185, 3514],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "fiche": {
+        "nom": "Décor d’ornement d’oreille, îles Banks (2)",
+        "sansNom": true,
+        "ile": "Îles Banks",
+        "type": "geometrique",
+        "supports": ["autre"],
+        "dires": [],
+        "releve": {
+          "figure": "30, à droite",
+          "page": 329,
+          "contexte": "Décor incisé du second ornement d’oreille de la figure, déroulé. Codrington range les îles Banks avec le nord du Vanuatu et note que chaque île ou voisinage a son style : « in a handful of ear-ornaments, natives can pick out each one and determine with certainty where it was made »."
+        }
+      }
+    },
+    {
+      "id": "va-codrington-31",
+      "source": "codrington-1891",
+      "pagePdf": 351,
+      "zoom": 7,
+      "cadre": [791, 1071, 1907, 1802],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 20,
+      "fiche": {
+        "nom": "Feuillages et lézard d’une canne",
+        "sansNom": true,
+        "ile": "Maewo (Aurora)",
+        "type": "vegetal",
+        "supports": ["bois"],
+        "dires": [],
+        "releve": {
+          "figure": "31",
+          "page": 330,
+          "contexte": "« Incised ornament cut by A. Arudulewari of Aurora Island », dessiné par le Rev. H. H. Minchin : décor d’une canne taillé au couteau à Norfolk Island par un homme d’Aurora (Maewo), déroulé. Le fût de la canne, dessiné en volume à gauche de la figure, n’est pas relevé."
+        }
+      }
+    },
+    {
+      "id": "va-deacon1929-3",
+      "source": "deacon-1929",
+      "pagePdf": 587,
+      "zoom": 4,
+      "cadre": [605, 1213, 1185, 1646],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "et-sa",
+        "ile": "Espiritu Santo",
+        "type": "figure-humaine",
+        "supports": ["autre"],
+        "dires": [],
+        "releve": {
+          "figure": "3",
+          "page": 479,
+          "contexte": "Peinture corporelle du grade Wutai, dans le sud-ouest de Santo : « a blue stripe running in a curve from the right shoulder down the right side of the chest to the side of the body just below the ribs. This painting is known as et-sa »."
+        }
+      }
+    }
+  ]
+}

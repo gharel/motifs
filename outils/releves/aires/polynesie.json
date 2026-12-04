@@ -1,0 +1,163 @@
+{
+  "aire": "polynesie",
+  "prefixe": "po-",
+  "sources": {
+    "stolpe-1892": {
+      "fichier": "stolpe-1892-volume.pdf",
+      "telechargement": "https://archive.org/download/mitteilungender00prgoog/mitteilungender00prgoog.pdf"
+    },
+    "aitken-1930": {
+      "fichier": "aitken-1930.pdf",
+      "telechargement": "https://archive.org/download/aitken/aitken.pdf"
+    }
+  },
+  "communs": {
+    "aire": "polynesie",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0"
+  },
+  "releves": [
+    {
+      "id": "po-stolpe-30",
+      "source": "stolpe-1892",
+      "pagePdf": 160,
+      "zoom": 4,
+      "cadre": [383, 1870, 935, 2274],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Pommeau de pagaie à figures",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "figure-humaine",
+        "dires": [],
+        "releve": {
+          "figure": "30",
+          "page": 37,
+          "contexte": "Pommeau d’un objet en forme de pagaie, collection Pitt Rivers n° 551, « Raivavai » : figures accroupies, bras levés."
+        }
+      }
+    },
+    {
+      "id": "po-stolpe-53",
+      "source": "stolpe-1892",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [1593, 1700, 1972, 2145],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Décor de manche d’herminette",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "figure": "53",
+          "page": 42,
+          "contexte": "Décor d’un manche d’herminette, musée de Chambéry n° 521, grandeur nature. Stolpe donne cette herminette pour tahitienne sous réserve (« angeblich von Tahiti »)."
+        }
+      }
+    },
+    {
+      "id": "po-stolpe-56",
+      "source": "stolpe-1892",
+      "pagePdf": 167,
+      "zoom": 4,
+      "cadre": [348, 1156, 836, 1704],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Pommeau ATOPA, face",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "figure-humaine",
+        "dires": [],
+        "releve": {
+          "figure": "56",
+          "page": 44,
+          "contexte": "Face d’un pommeau d’objet en forme de pagaie, musée de Copenhague I. e. 116, demi-grandeur : quatre femmes en vêtements modernes. L’objet aurait été acheté au roi de Raivavai ; il porte le nom ATOPA, une syllabe par figure, et la date 1846 sur la quatrième."
+        }
+      }
+    },
+    {
+      "id": "po-stolpe-57",
+      "source": "stolpe-1892",
+      "pagePdf": 167,
+      "zoom": 4,
+      "cadre": [958, 1240, 1255, 1703],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Pommeau ATOPA, revers",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "figure-humaine",
+        "dires": [],
+        "releve": {
+          "figure": "57",
+          "page": 44,
+          "contexte": "Revers du même pommeau (Copenhague I. e. 116) : une figure masculine « en costume européen » (chemise sur le pantalon), selon Stolpe."
+        }
+      }
+    },
+    {
+      "id": "po-aitken-fig2",
+      "source": "aitken-1930",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [433, 901, 1493, 1679],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "Rosaces d’un poteau de maison",
+        "sansNom": true,
+        "ile": "Tubuai",
+        "type": "geometrique",
+        "dires": [],
+        "releve": {
+          "figure": "2",
+          "page": 67,
+          "contexte": "« Reproduction of a design on a house post » : décor d’un ancien poteau de maison de Mataura, Tubuai. Relevé limité aux trois premières colonnes de rosaces : la quatrième est coupée par la partie abîmée du poteau, hachurée dans la source."
+        }
+      }
+    },
+    {
+      "id": "po-aitken-fig1-c",
+      "source": "aitken-1930",
+      "pagePdf": 74,
+      "zoom": 6,
+      "cadre": [2366, 2918, 2679, 3156],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Bout de battoir à tapa",
+        "sansNom": true,
+        "ile": "Tubuai",
+        "type": "geometrique",
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "peut-être une marque de propriétaire",
+            "original": "This may be an ownership mark",
+            "source": "aitken-1930",
+            "page": 65
+          }
+        ],
+        "releve": {
+          "figure": "1, c",
+          "page": 65,
+          "contexte": "Bout du corps d’un battoir à tapa de Tubuai (Bishop Museum B. 4669a) : quadrants dont le haut et le bas sont taillés 2 mm plus bas que les autres."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1315 @@
+{
+  "aire": "nouvelle-caledonie",
+  "prefixe": "nc-",
+  "sources": {
+    "archambault-1909": {
+      "fichier": "archambault-1909.pdf",
+      "images": {
+        "modele": "https://www.persee.fr/renderPage/crai_0065-0536_1909_num_53_2_72425/crai_0065-0536_1909_num_53_2_T1_{page:04d}_0000_1200.jpg",
+        "debut": 134,
+        "fin": 144,
+        "ppp": 200
+      }
+    },
+    "sarasin-1917": {
+      "fichier": "sarasin-1917.pdf",
+      "telechargement": "https://archive.org/download/lanouvellecald00sara/lanouvellecald00sara.pdf"
+    }
+  },
+  "communs": {
+    "aire": "nouvelle-caledonie",
+    "supports": ["pierre"],
+    "objets": [],
+    "usage": "kanak",
+    "licenceTrace": "CC BY 4.0"
+  },
+  "releves": [
+    {
+      "id": "nc-archambault-01",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [320, 370, 436, 477],
+      "masques": [[82, 94, 98, 107]],
+      "seuil": 170,
+      "tailleMini": 1203,
+      "fiche": {
+        "nom": "Croix simple",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "1",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « la simple croix (fig. 1) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-02",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [283, 544, 472, 736],
+      "masques": [[134, 149, 160, 180]],
+      "seuil": 170,
+      "tailleMini": 8,
+      "fiche": {
+        "nom": "Croix à contours concentriques",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "2",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « la forme la plus caractéristique est bien, sans doute, cette croix à anneaux concentriques si souvent figurée (fig. 2) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-03",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [512, 375, 817, 688],
+      "masques": [[236, 247, 264, 281]],
+      "seuil": 170,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Croix aux branches fourchues",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "3",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « la croix de Malte ou croix bifurquée (fig. 3 et 6) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-04",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [908, 358, 1098, 706],
+      "masques": [[163, 286, 190, 318]],
+      "seuil": 170,
+      "tailleMini": 6101,
+      "fiche": {
+        "nom": "Axe à traverses et crochets",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "4",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « la croix scaliforme ou croix de Lorraine (fig. 4) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-05",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1161, 413, 1355, 610],
+      "masques": [[152, 126, 159, 133], [141, 141, 169, 179]],
+      "seuil": 170,
+      "tailleMini": 45,
+      "fiche": {
+        "nom": "Croix aux bras élargis",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "5",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « la croix potencée (fig. 5) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-06",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1145, 654, 1357, 860],
+      "masques": [[178, 155, 202, 182]],
+      "seuil": 170,
+      "tailleMini": 312,
+      "fiche": {
+        "nom": "Croix lobée à contours doubles",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "6",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « la croix de Malte ou croix bifurquée (fig. 3 et 6) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-07",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [343, 797, 467, 920],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 1585,
+      "fiche": {
+        "nom": "Croix en X",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "7",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « A partir de la simple croix (fig. 1) et de l’X (fig. 7), on peut trouver toutes les réalisations possibles » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-08",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [553, 743, 755, 957],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 14,
+      "fiche": {
+        "nom": "Étoile à six branches",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "8",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « les étoiles à six (fig. 8) ou huit branches (fig. 11) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-09",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [814, 728, 1100, 1030],
+      "masques": [[270, 234, 286, 268]],
+      "seuil": 170,
+      "tailleMini": 8,
+      "fiche": {
+        "nom": "Rosace à six rayons dans un anneau de cupules",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "9",
+          "page": 138,
+          "contexte": "Pétroglyphe de la Grande Terre ; figure non commentée dans le texte d’Archambault."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-10",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1187, 936, 1314, 1126],
+      "masques": [[0, 168, 3, 179], [110, 120, 127, 146]],
+      "seuil": 170,
+      "tailleMini": 2481,
+      "fiche": {
+        "nom": "Croix à tête double",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "10",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « Il y a même une croix-hache à forme bipenne très probable (fig. 10) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-11",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [358, 1002, 463, 1100],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 951,
+      "fiche": {
+        "nom": "Étoile à huit branches",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "11",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « les étoiles à six (fig. 8) ou huit branches (fig. 11) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-12",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [480, 975, 741, 1222],
+      "masques": [[248, 171, 261, 195]],
+      "seuil": 170,
+      "tailleMini": 10,
+      "fiche": {
+        "nom": "Roue à huit rayons",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "12",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « la rouelle (fig. 12) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-13",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [805, 1088, 1037, 1347],
+      "masques": [[170, 158, 190, 182], [190, 160, 212, 186]],
+      "seuil": 170,
+      "tailleMini": 71,
+      "fiche": {
+        "nom": "Croix à tête et lame",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "13",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « La hache est également rendue, comme je l’ai dit, par le dispositif en croix (fig. 13) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-14",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1048, 1045, 1196, 1322],
+      "masques": [[92, 137, 108, 163], [108, 139, 131, 167]],
+      "seuil": 170,
+      "tailleMini": 2834,
+      "fiche": {
+        "nom": "Croix à lame courbe",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "14",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « J’ai déjà parlé d’une croix-épée (fig. 14). La lame courbe, graduellement apointie, complète la ressemblance » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-15",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1207, 1225, 1328, 1345],
+      "masques": [[107, 83, 121, 106]],
+      "seuil": 170,
+      "tailleMini": 1126,
+      "fiche": {
+        "nom": "Upsilon à branches inégales",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "15",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « l’upsilon à branches inégales très semblable au signe jugiforme des dolmens de Locmariaker (fig. 15) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-16",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [301, 1158, 414, 1274],
+      "masques": [[110, 92, 113, 102], [99, 85, 109, 108]],
+      "seuil": 170,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Cercles concentriques à point central",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "16",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « Toutefois, on peut constater l’anneau unique (fig. 16) » (p. 138)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-17",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [281, 1320, 480, 1522],
+      "masques": [[176, 167, 195, 202], [163, 168, 178, 197]],
+      "seuil": 170,
+      "tailleMini": 26,
+      "fiche": {
+        "nom": "Cercles concentriques",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "17",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « Après viennent les cercles (fig. 17) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-18",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [519, 1287, 794, 1568],
+      "masques": [[234, 25, 256, 37], [229, 35, 242, 45], [267, 201, 275, 218], [0, 275, 8, 281]],
+      "seuil": 170,
+      "tailleMini": 11,
+      "fiche": {
+        "nom": "Cercles rayonnants à trois cupules",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "18",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « Des gravures cupuliformes, disposées comme les yeux et la bouche dans le visage humain, anthropomorphisent quelques-uns de ces cercles concentriques radiés (fig. 18) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-19",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [863, 1409, 967, 1488],
+      "masques": [[100, 70, 104, 79]],
+      "seuil": 170,
+      "tailleMini": 243,
+      "fiche": {
+        "nom": "Croissant et cercle",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "19",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « le croissant simplement figuré (fig. 19) » (p. 138)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-20",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1082, 1398, 1332, 1565],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 1012,
+      "fiche": {
+        "nom": "Croissants concentriques affrontés",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "20",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « les croissants concentriques (fig. 20) » (p. 137-138)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-21",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [357, 1549, 608, 1801],
+      "masques": [[248, 0, 251, 7], [203, 207, 225, 239], [223, 210, 238, 237]],
+      "seuil": 170,
+      "tailleMini": 3298,
+      "fiche": {
+        "nom": "Spirale dans une couronne dentée",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "21",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « La spirale est également l’un des signes les plus fréquents. Ce symbole impose parfois par l’ampleur et la perfection de la sculpture, le cachet des ornements secondaires (fig. 21) » (p. 137)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-22",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [651, 1677, 789, 1824],
+      "masques": [[134, 107, 138, 129]],
+      "seuil": 170,
+      "tailleMini": 6,
+      "fiche": {
+        "nom": "Deux cercles sur cinq traits",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "22",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « Les yeux (fig. 22) paraissent former parfois le principe d’agencements de lignes compliqués, mais reconnaissables au double cercle central » (p. 142)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-23",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [833, 1589, 1154, 1817],
+      "masques": [[270, 211, 292, 228], [295, 214, 312, 228]],
+      "seuil": 170,
+      "tailleMini": 22,
+      "fiche": {
+        "nom": "Croissants concentriques frangés",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "23",
+          "page": 138,
+          "contexte": "Pétroglyphe de la Grande Terre ; figure non commentée dans le texte d’Archambault."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-24",
+      "source": "archambault-1909",
+      "pagePdf": 4,
+      "zoom": 4,
+      "cadre": [1188, 1685, 1342, 1911],
+      "masques": [[148, 123, 154, 146]],
+      "seuil": 170,
+      "tailleMini": 676,
+      "fiche": {
+        "nom": "Ovales concentriques à quatre traits",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "I",
+          "figure": "24",
+          "page": 138,
+          "contexte": "Lecture d’Archambault : « Ce qui semble la main (fig. 24) montre bien l’outrance caractéristique de cette stylisation. Des anneaux ou ovales concentriques figurent la paume » (p. 142)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-25",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [146, 301, 355, 552],
+      "masques": [[193, 197, 209, 225], [195, 202, 203, 210]],
+      "seuil": 170,
+      "tailleMini": 113,
+      "fiche": {
+        "nom": "Visage rayonnant",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "25",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « des dispositions rappelant singulièrement certaines des images héliaques qui nous sont familières (fig. 25) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-26",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [448, 362, 544, 506],
+      "masques": [[74, 104, 94, 136], [93, 121, 96, 130]],
+      "seuil": 170,
+      "tailleMini": 712,
+      "fiche": {
+        "nom": "Ovale double en goutte",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "26",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « L’ovale est encore l’un des signes traités avec prédilection. Il apparaît parfois à l’état d’anneau unique (fig. 26) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-27",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [656, 347, 913, 567],
+      "masques": [[223, 133, 249, 170], [205, 135, 225, 164], [184, 211, 243, 220]],
+      "seuil": 170,
+      "tailleMini": 269,
+      "fiche": {
+        "nom": "Ovale concentrique à quatre pointes",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "27",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « On le retrouve encore sur la roche-Chambeyron marié avec la croix ou bien offrant tout à la fois le dispositif concentrique et la projection cruciforme (fig. 27) » (p. 140). Roche Chambeyron (P. I. de Bogota)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-28",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [1011, 345, 1240, 680],
+      "masques": [[198, 140, 225, 171], [223, 158, 229, 173], [0, 187, 117, 335], [0, 297, 29, 327], [0, 314, 17, 335]],
+      "seuil": 170,
+      "tailleMini": 10,
+      "fiche": {
+        "nom": "Pic recourbé",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "28",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « l’instrument en forme de pic très recourbé de la pierre des Mineurs (Kouenthio) (fig. 28) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-29",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [142, 567, 413, 780],
+      "masques": [[170, 118, 192, 148], [189, 121, 212, 163], [211, 170, 271, 213]],
+      "seuil": 170,
+      "tailleMini": 9096,
+      "fiche": {
+        "nom": "Double spirale en S",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "29",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « l’esse (fig. 29) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-30",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [347, 707, 466, 790],
+      "masques": [[74, 60, 80, 66], [80, 60, 86, 66], [86, 60, 91, 66], [74, 66, 80, 72], [80, 66, 86, 72], [86, 66, 91, 72], [74, 72, 80, 78], [80, 72, 86, 78], [68, 78, 74, 83], [80, 78, 86, 83], [86, 78, 91, 83], [91, 66, 108, 83]],
+      "seuil": 170,
+      "tailleMini": 944,
+      "fiche": {
+        "nom": "Forme en corne",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "30",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « la corne (fig. 30) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-31",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [522, 535, 721, 991],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 162,
+      "fiche": {
+        "nom": "Ovale allongé à traverses et cupules",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "31",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « Il y a une figure caractéristique sur la roche Badimoin (Canala), où un ovale très allongé, sectionné par un trait longitudinal et de nombreuses lignes transverses, rappelle tout à fait le contour et la membrure d’une barque (fig. 31) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-32",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [748, 841, 921, 1050],
+      "masques": [[123, 125, 146, 155], [150, 129, 168, 157]],
+      "seuil": 170,
+      "tailleMini": 1293,
+      "fiche": {
+        "nom": "Deux ovales et crochet",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "32",
+          "page": 139,
+          "contexte": "Pétroglyphe de la Grande Terre ; figure non commentée dans le texte d’Archambault."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-33",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [799, 519, 1135, 854],
+      "masques": [[0, 0, 13, 37], [305, 290, 336, 335], [253, 236, 276, 269], [276, 240, 294, 270], [0, 328, 78, 335]],
+      "seuil": 170,
+      "tailleMini": 135,
+      "fiche": {
+        "nom": "Composition d’ovales concentriques",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "33",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « Enfin au groupe Feillet (fig. 33) […] l’ovale ou plutôt un schéma naviforme semble le principe de représentations plus compliquées » (p. 140). Groupe Feillet (Ponérihouen)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-34",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [1067, 700, 1251, 901],
+      "masques": [[0, 0, 60, 40], [0, 0, 28, 8], [0, 55, 8, 85], [8, 59, 26, 89], [131, 104, 137, 110], [137, 104, 143, 110], [143, 104, 149, 110], [131, 110, 137, 116], [137, 110, 143, 116], [143, 110, 149, 116], [131, 116, 137, 122], [137, 116, 143, 122], [143, 116, 149, 122], [125, 122, 131, 128], [131, 122, 137, 128], [125, 128, 131, 134], [131, 128, 137, 134], [137, 128, 143, 134], [119, 134, 125, 140], [125, 134, 131, 140], [131, 134, 137, 140], [137, 134, 143, 140], [119, 140, 125, 146], [125, 140, 131, 146], [131, 140, 137, 146], [144, 114, 171, 149]],
+      "seuil": 170,
+      "tailleMini": 2244,
+      "fiche": {
+        "nom": "Forme de rame",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "34",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « La rame (fig. 34) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-35",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [121, 830, 453, 1071],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 462,
+      "fiche": {
+        "nom": "Arcs concentriques",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "35",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « les portiques courbes (fig. 35) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-36",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [939, 921, 1133, 1191],
+      "masques": [[167, 111, 189, 144]],
+      "seuil": 170,
+      "tailleMini": 94,
+      "fiche": {
+        "nom": "Figure à visage triangulaire",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "36",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « L’homme (fig. 36 et 41) ou ses principaux attributs : les yeux, la main et même le pied, ont fréquemment inspiré les sculpteurs de la serpentine » (p. 142)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-37",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [180, 1135, 368, 1366],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 72,
+      "fiche": {
+        "nom": "Arcs concentriques à échelons",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "37",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « les portiques courbes (fig. 35) ou rectangulaires également concentriques (fig. 37) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-38",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [539, 1062, 821, 1378],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 3870,
+      "fiche": {
+        "nom": "Tige à volutes et triangles",
+        "sansNom": true,
+        "type": "vegetal",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "38",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « A l’un des blocs du groupe des Cent-pierres, il y a une plante mystique à port de fougère (fig. 38). Entre les folioles sont distribués des ornements géométriques : triangle, carré ou rectangle et sphère » (p. 141). Groupe des Cent-Pierres (Poro)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-39",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [179, 1441, 360, 1648],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 940,
+      "fiche": {
+        "nom": "Rectangles concentriques",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "39",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « les carrés ou rectangles concentriques (fig. 39) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-40",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [470, 1457, 868, 1585],
+      "masques": [[359, 58, 384, 90], [385, 65, 398, 87]],
+      "seuil": 170,
+      "tailleMini": 18,
+      "fiche": {
+        "nom": "Tracé sinueux à tête",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "40",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « Bien plus net est le serpent replié en W, figuré sur un bloc du groupe Feillet (fig. 40). Ce reptile est représenté affronté à une simple croix et la dominant » (p. 141). Groupe Feillet (Ponérihouen)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-41",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [843, 1218, 1206, 1624],
+      "masques": [[0, 1, 8, 30], [5, 4, 28, 35], [292, 236, 319, 266], [323, 238, 339, 264], [0, 255, 19, 290], [0, 272, 10, 279], [0, 297, 11, 327], [12, 304, 32, 326]],
+      "seuil": 170,
+      "tailleMini": 1139,
+      "fiche": {
+        "nom": "Figure à bras tendus",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "41",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « L’homme (fig. 36 et 41) ou ses principaux attributs » (p. 142)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-42",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [120, 1702, 450, 2043],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 459,
+      "fiche": {
+        "nom": "Cartouche hachuré",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "42",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « une brève mention est due aux cartouches ou écussons (fig. 42). Ces derniers suggèrent parfois l’idée d’une commémoration funéraire » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-43",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [504, 1596, 658, 1757],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 2667,
+      "fiche": {
+        "nom": "Trident à branches courbes",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "43",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « deux tridents, l’un à branches courbes, roche de Karagreu (haute-Houailou) (fig. 43) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-44",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [521, 1808, 728, 1903],
+      "masques": [[196, 36, 207, 63]],
+      "seuil": 170,
+      "tailleMini": 2119,
+      "fiche": {
+        "nom": "Double triangle",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "44",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « les triangles, simple ou double (fig. 44) » (p. 140)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-45",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [781, 1623, 970, 1813],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 3955,
+      "fiche": {
+        "nom": "Trident à branches droites",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "45",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « l’autre à branches rectilignes (groupe du Cher, Nepoui) (fig. 45) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-46",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [1007, 1827, 1099, 2016],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 1395,
+      "fiche": {
+        "nom": "Trait en crosse",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "46",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « la crosse (fig. 46) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault-47",
+      "source": "archambault-1909",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [1095, 1643, 1175, 1798],
+      "masques": [[72, 66, 80, 77]],
+      "seuil": 170,
+      "tailleMini": 998,
+      "fiche": {
+        "nom": "Trait en croc",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "planche": "II",
+          "figure": "47",
+          "page": 139,
+          "contexte": "Lecture d’Archambault : « le croc (fig. 47) » (p. 141)."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-98a",
+      "source": "sarasin-1917",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [146, 566, 625, 1598],
+      "masques": [[0, 234, 166, 634]],
+      "seuil": 185,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Flèche faîtière de Kanala (a)",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "« Bennon = intestin de poisson, Sindja = bracelet de Conus, Pouéschembé = ventre ou estomac de poisson, et, encore une fois, Sindja et Bennon » : noms des éléments, de haut en bas.",
+            "source": "sarasin-1917",
+            "page": 175
+          }
+        ],
+        "releve": {
+          "figure": "98 a",
+          "page": 175,
+          "contexte": "Flèche faîtière de case, région de Kanala (fig. 98 a, hauteur de la partie médiane 37 cm). Selon une indication recueillie à Nakéty, « certaines familles ne doivent arborer sur leurs cases que l’une ou l’autre forme de flèche » (p. 176)."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-98b",
+      "source": "sarasin-1917",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [764, 607, 1271, 1477],
+      "masques": [[0, 193, 189, 593]],
+      "seuil": 185,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Flèche faîtière de Kanala (b)",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "« Dans le système b, les désignations sont les mêmes que précédemment pour les trois parties du milieu, tandis que les parties terminales recourbées sont appelées : Ménékio = aile d’oiseau de proie. »",
+            "source": "sarasin-1917",
+            "page": "175-176"
+          }
+        ],
+        "releve": {
+          "figure": "98 b",
+          "page": 175,
+          "contexte": "Flèche faîtière de case, région de Kanala (fig. 98 b, hauteur de la partie médiane 31 cm). Selon une indication recueillie à Nakéty, « certaines familles ne doivent arborer sur leurs cases que l’une ou l’autre forme de flèche » (p. 176)."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-98a-bennon",
+      "source": "sarasin-1917",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [312, 841, 623, 929],
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Bennon",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "intestin de poisson",
+            "source": "sarasin-1917",
+            "page": 175
+          }
+        ],
+        "releve": {
+          "figure": "98 a, en haut",
+          "page": 175,
+          "contexte": "Élément de la flèche faîtière de la fig. 98 a (région de Kanala), nommé sur le dessin. Sarasin note que ces termes « n’ont rien à faire avec les parties du corps humain » et qualifie les réponses de ses informateurs d’« énigmatiques » (p. 175)."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-98a-sindja",
+      "source": "sarasin-1917",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [312, 929, 623, 976],
+      "masques": [[105, 0, 125, 4], [175, 0, 205, 4]],
+      "seuil": 170,
+      "tailleMini": 10,
+      "fiche": {
+        "nom": "Sindja",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bracelet de Conus",
+            "source": "sarasin-1917",
+            "page": 175
+          }
+        ],
+        "releve": {
+          "figure": "98 a, deuxième élément",
+          "page": 175,
+          "contexte": "Élément de la flèche faîtière de la fig. 98 a (région de Kanala), nommé sur le dessin. Sarasin note que ces termes « n’ont rien à faire avec les parties du corps humain » et qualifie les réponses de ses informateurs d’« énigmatiques » (p. 175)."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-98a-pueschembe",
+      "source": "sarasin-1917",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [313, 974, 625, 1068],
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 8,
+      "fiche": {
+        "nom": "Püëschembe",
+        "autresNoms": ["Pouéschembé"],
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ventre ou estomac de poisson",
+            "source": "sarasin-1917",
+            "page": 175
+          }
+        ],
+        "releve": {
+          "figure": "98 a, au milieu",
+          "page": 175,
+          "contexte": "Élément de la flèche faîtière de la fig. 98 a (région de Kanala), nommé sur le dessin. Sarasin note que ces termes « n’ont rien à faire avec les parties du corps humain » et qualifie les réponses de ses informateurs d’« énigmatiques » (p. 175). Le dessin écrit « Püëschembe », le texte « Pouéschembé »."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-98b-menekio",
+      "source": "sarasin-1917",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [953, 832, 1264, 928],
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 30,
+      "fiche": {
+        "nom": "Menekio",
+        "autresNoms": ["Ménékio"],
+        "type": "geometrique",
+        "supports": ["bois"],
+        "usage": "accord-coutumier",
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "aile d’oiseau de proie",
+            "source": "sarasin-1917",
+            "page": 176
+          }
+        ],
+        "releve": {
+          "figure": "98 b, en haut",
+          "page": 175,
+          "contexte": "Élément de la flèche faîtière de la fig. 98 b (région de Kanala), nommé sur le dessin. Sarasin note que ces termes « n’ont rien à faire avec les parties du corps humain » et qualifie les réponses de ses informateurs d’« énigmatiques » (p. 175). Le dessin écrit « Menekio », le texte « Ménékio » (p. 176)."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin-35",
+      "source": "sarasin-1917",
+      "pagePdf": 83,
+      "zoom": 4,
+      "cadre": [1042, 310, 1382, 582],
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 15,
+      "fiche": {
+        "nom": "frégate",
+        "type": "animal",
+        "supports": ["tatouage"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "« un modèle de tatouage encore très répandu est celui qu’elles appellent, du nom d’un oiseau marin, la “frégate” (fig. 35). Il consiste en rangées parallèles de deux lignes, légèrement courbées, représentant les ailes, et reliées entre elles par une courte partie centrale, figurant le corps de l’oiseau. »",
+            "source": "sarasin-1917",
+            "page": "62-63"
+          }
+        ],
+        "releve": {
+          "figure": "35",
+          "page": 62,
+          "contexte": "Tatouage des femmes. Les rangées « commencent, en général, de chaque côté sur un des doigts de la main et se continuent sur le bras jusqu’à l’épaule, pour redescendre ensuite sur la poitrine » (p. 63). Sarasin donne le nom en français, sans le mot kanak."
+        }
+      }
+    }
+  ]
+}

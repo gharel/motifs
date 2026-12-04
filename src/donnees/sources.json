@@ -7,5 +7,58 @@
     "lieu": "Honolulu",
     "statut": "Domaine public",
     "lien": "https://archive.org/details/TattooingInTheMarquesas"
+  },
+  "stolpe-1892": {
+    "auteur": "Hjalmar Stolpe",
+    "titre": "Entwickelungserscheinungen in der Ornamentik der Naturvölker",
+    "annee": 1892,
+    "collection": "Mittheilungen der Anthropologischen Gesellschaft in Wien, vol. 22, p. 19-62 (traduction de Johanna Mestorf)",
+    "lieu": "Vienne",
+    "statut": "Domaine public (auteur mort en 1905, traductrice en 1909)",
+    "lien": "https://archive.org/details/mitteilungender00prgoog"
+  },
+  "aitken-1930": {
+    "auteur": "Robert T. Aitken",
+    "titre": "Ethnology of Tubuai",
+    "annee": 1930,
+    "collection": "Bernice P. Bishop Museum Bulletin 70",
+    "lieu": "Honolulu",
+    "statut": "Domaine public (publié aux États-Unis en 1930)",
+    "lien": "https://archive.org/details/aitken"
+  },
+  "codrington-1891": {
+    "auteur": "Robert Henry Codrington",
+    "titre": "The Melanesians: studies in their anthropology and folk-lore",
+    "annee": 1891,
+    "lieu": "Oxford, Clarendon Press",
+    "statut": "Domaine public (auteur mort en 1922)",
+    "lien": "https://archive.org/details/melanesiansstudi00codruoft"
+  },
+  "deacon-1929": {
+    "auteur": "A. Bernard Deacon",
+    "titre": "Notes on some islands of the New Hebrides",
+    "annee": 1929,
+    "collection": "Journal of the Royal Anthropological Institute, vol. 59, p. 461-515 (édité par Camilla H. Wedgwood)",
+    "lieu": "Londres",
+    "statut": "Domaine public (auteur mort en 1927, éditrice en 1955)",
+    "lien": "https://archive.org/details/dli.ministry.15597"
+  },
+  "archambault-1909": {
+    "auteur": "Marius Archambault",
+    "titre": "Note sur l’épigraphie des monuments lithiques de la Nouvelle-Calédonie",
+    "annee": 1909,
+    "collection": "Comptes rendus des séances de l’Académie des inscriptions et belles-lettres, 53e année, n° 2, p. 134-144",
+    "lieu": "Paris",
+    "statut": "Domaine public (auteur mort en 1920)",
+    "lien": "https://www.persee.fr/doc/crai_0065-0536_1909_num_53_2_72425"
+  },
+  "sarasin-1917": {
+    "auteur": "Fritz Sarasin",
+    "titre": "La Nouvelle-Calédonie et les îles Loyalty : souvenirs de voyage d’un naturaliste",
+    "annee": 1917,
+    "collection": "traduit de l’allemand par Jean Roux",
+    "lieu": "Bâle et Paris",
+    "statut": "Domaine public (auteur mort en 1942, traducteur en 1939)",
+    "lien": "https://archive.org/details/lanouvellecald00sara"
   }
 }
