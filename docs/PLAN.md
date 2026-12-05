@@ -98,6 +98,20 @@ Vite et TypeScript sans framework, comme Horizon (ADR 0001) ; PWA avec service w
 
 Comptes, synchronisation entre appareils, vente de gabarits, génération de motifs par IA, motifs inventés ou « inspirés », autres régions (Māori, Samoa, Hawaï…) tant que la version 1 n’est pas livrée, traduction de l’interface.
 
+## 11 bis. Idées retenues pour la version 2 (5 décembre 2026)
+
+Gardées pour plus tard à la demande de l’utilisateur ; chacune passera par une spec validée avant le code.
+
+- **Données à compléter**, le code est déjà là : les **objets de référence** de la fiche (objets de musée portant le motif, d’après Linton 1923 et Handy 1923, qui donnent les numéros d’inventaire du Bishop Museum) ; l’**ordre du tracé** (017) des dessins sur le sable du Vanuatu, d’après Deacon 1934 (il faut le PDF de l’utilisateur, JSTOR).
+- **Remplissage de surfaces** : paver une zone libre en deux dimensions (pale de pagaie, corps de tiki), et plus seulement une frise.
+- **Recherche par dessin** : retrouver un motif en le dessinant du doigt.
+- **Surfaces à double courbure** (sphère, selle) : mise à plat approchée, avec la déformation affichée.
+- **Traceur et découpe numérique** : sortie pilotée, au-delà du SVG en millimètres.
+- **Projection sur la pièce** au vidéoprojecteur, avec le mode calque.
+- **Synchronisation entre appareils** (aujourd’hui : sauvegarde et restauration à la main).
+- **Proposer un motif personnel au corpus public**, relu avant d’entrer.
+- **Corpus** : reprendre les figures de von den Steinen écartées avec les scans plus fins de la Bodleian ; chambranles et tiki polynésiens si une source libre se présente.
+
 ## 12. Décisions du 4 décembre 2026
 
 1. **Couleur de marque : bois de fer**, `oklch(0.5 0.06 55)` en clair et `oklch(0.8 0.06 55)` en sombre : brun peu saturé, exception au nuancier des applis perso (comme le bleu nuit de Hometastic), choisie sur la planche `docs/captures/planche-4-couleurs.png`.
