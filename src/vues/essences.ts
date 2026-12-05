@@ -23,9 +23,42 @@ interface Essence {
   uicn?: (Ref & { texte: string }) | null;
   remarques?: (Ref & { texte: string })[] | null;
   sources: { n: number; titre: string; auteur?: string; annee?: number | string; url?: string; note?: string }[];
+  images?: ImageEssence[];
+}
+// Spec 024 : arbre, feuille, écorce et bois de l’espèce, sous licence libre, auteur et page d’origine affichés.
+interface ImageEssence {
+  vue: "arbre" | "feuille" | "ecorce" | "bois";
+  fichier: string;
+  auteur: string;
+  licence: string;
+  lienLicence?: string;
+  source: string;
+  largeur?: number;
+  hauteur?: number;
+}
+const VUES = [
+  ["arbre", "Arbre"],
+  ["feuille", "Feuille"],
+  ["ecorce", "Écorce"],
+  ["bois", "Bois"],
+] as const;
+
+function vues(e: Essence): string {
+  const cases = VUES.map(([v, titre]) => {
+    const i = e.images?.find((x) => x.vue === v);
+    if (!i) return `<figure class="vue-essence vue-essence--vide"><div class="vue-essence__cadre"><span class="ui-note">Pas d’image libre trouvée</span></div><figcaption><strong>${titre}</strong></figcaption></figure>`;
+    const src = `./essences/${esc(i.fichier)}`;
+    const dims = i.largeur && i.hauteur ? ` width="${i.largeur}" height="${i.hauteur}"` : "";
+    const licence = i.lienLicence ? `<a href="${esc(i.lienLicence)}" target="_blank" rel="noopener">${esc(i.licence)}</a>` : esc(i.licence);
+    return `<figure class="vue-essence"><a class="vue-essence__cadre" href="${src}" target="_blank" rel="noopener" aria-label="${titre} de ${esc(e.nomLatin)}, ouvrir en grand"><img src="${src}" alt="${titre} de ${esc(e.nomLatin)}" loading="lazy" decoding="async"${dims}></a>
+      <figcaption><strong>${titre}</strong><span>${esc(i.auteur)}, ${licence}, <a href="${esc(i.source)}" target="_blank" rel="noopener">source</a></span></figcaption></figure>`;
+  });
+  return `<div class="pile-serree"><h3>En images</h3><div class="vues-essence">${cases.join("")}</div></div>`;
 }
 
 const ESSENCES = essencesJson as unknown as Essence[];
+// Seules les aires où une essence est nommée ou poussent ont leur bouton de filtre.
+const AIRES_ESSENCES = ORDRE_AIRES.filter((a) => ESSENCES.some((e) => e.aires.includes(a) || e.noms.some((n) => n.aire === a)));
 
 const ref = (e: Essence, r: Ref) => `<sup><a href="#/essences?e=${encodeURIComponent(e.id)}#src-${e.id}-${r.source}" data-src="src-${e.id}-${r.source}" aria-label="référence ${r.source}">[${r.source}]</a></sup>`;
 const pastille = (a: Aire) => `<span class="pastille-aire" style="background:${AIRES[a].couleur}" aria-hidden="true"></span>`;
@@ -39,6 +72,7 @@ function fiche(e: Essence): string {
       : "";
   return `<article class="ui-card pile" id="essence-${e.id}">
     <div><h2><i>${esc(e.nomLatin)}</i></h2>${e.famille ? `<p class="ui-note">${esc(e.famille)}</p>` : ""}</div>
+    ${vues(e)}
     <div class="pile-serree"><h3>Noms</h3>
       ${parAire.map(([a, l]) => `<p>${pastille(a)}<strong>${AIRES[a].nom}</strong> : ${l.map((n) => `${esc(n.nom)}${n.langue && n.langue !== "français" ? ` <span class="ui-note">(${esc(n.langue)})</span>` : ""}${ref(e, n)}`).join(", ")}</p>`).join("")}
       ${sansAire.length ? `<p>${sansAire.map((n) => `${esc(n.nom)}${ref(e, n)}`).join(", ")}</p>` : ""}
@@ -70,7 +104,7 @@ export const vueEssences: Vue = {
       <div class="tete-vue"><div><h1 id="t-essences">Essences du Pacifique</h1><p class="ui-note">Bois sculptés aux Marquises, en Polynésie, en Nouvelle-Calédonie et au Vanuatu. Chaque donnée renvoie à sa référence ; ce qu’aucune source ne donne n’est pas écrit.</p></div></div>
       <div class="filtres defilant" role="group" aria-label="Aire">
         <button class="puce" type="button" data-aire="">Toutes les aires</button>
-        ${ORDRE_AIRES.map((a) => `<button class="puce" type="button" data-aire="${a}">${pastille(a)}${AIRES[a].nom}</button>`).join("")}
+        ${AIRES_ESSENCES.map((a) => `<button class="puce" type="button" data-aire="${a}">${pastille(a)}${AIRES[a].nom}</button>`).join("")}
       </div>
       <p class="ui-note" id="compte-essences" role="status" style="margin:8px 0 12px"></p>
       <div class="essences"></div>`;

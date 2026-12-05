@@ -124,6 +124,47 @@
         "auteur": "Ministère de la Culture (France)",
         "url": "https://www.culture.gouv.fr/Media/Medias-creation-rapide/Le-matatiki-art-graphique-marquisien.pdf"
       }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "casuarina-equisetifolia-arbre.webp",
+        "auteur": "Ethel Aardvark",
+        "licence": "CC BY 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Casuarina_equesitifolia_tree.jpg",
+        "largeur": 1000,
+        "hauteur": 751
+      },
+      {
+        "vue": "feuille",
+        "fichier": "casuarina-equisetifolia-feuille.webp",
+        "auteur": "Eric Guinther",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Casuarina_equisetifolia_leaves.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "casuarina-equisetifolia-ecorce.webp",
+        "auteur": "Krzysztof Ziarnek, Kenraiz",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Casuarina_equis_kz1.JPG",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "casuarina-equisetifolia-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_Polyn%C3%A9sie._Casuarina_equisetifolia_(Syn._Casuarina_litorea)_-_bois_de_fer_-_Famille_des_Casuarinac%C3%A9es_(Polyn%C3%A9sie_fran%C3%A7aise)_-_btv1b10110314k_(1_of_2).jpg",
+        "largeur": 520,
+        "hauteur": 1000
+      }
     ]
   },
   {
@@ -169,6 +210,37 @@
         "titre": "Histoire des arts, fiches ressources Nouvelle-Calédonie, 1",
         "auteur": "Direction de l'enseignement de la Nouvelle-Calédonie (DENC), gouvernement de la Nouvelle-Calédonie",
         "url": "https://denc.gouv.nc/sites/default/files/documents/histoire_des_arts_-_fiches_ressources_nouvelle-caledonie_-_1.pdf"
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "casuarina-collina-arbre.webp",
+        "auteur": "Denis.prévôt",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bois_de_fer_mine_de_rouvray.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "casuarina-collina-feuille.webp",
+        "auteur": "Salix",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Casuarina_collina_01.JPG",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "bois",
+        "fichier": "casuarina-collina-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_Nouvelle-Cal%C3%A9donie._Casuarina_collina_(Syn._Gymnostoma_nodiflorum,_Casuarina_nodiflora,_Gymnostoma_deplancheanum,_Casuarina_deplancheana)_-_Bois_de_fer_-..._-_btv1b10113168q.jpg",
+        "largeur": 491,
+        "hauteur": 1000
       }
     ]
   },
@@ -300,6 +372,47 @@
         "auteur": "GBIF, relayant TAXREF (MNHN)",
         "url": "https://www.gbif.org/species/3152795"
       }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "thespesia-populnea-arbre.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Thespesia_populnea_(5188560264).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "feuille",
+        "fichier": "thespesia-populnea-feuille.webp",
+        "auteur": "Filo gèn'",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Thespesia_populnea_(Leaves).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "thespesia-populnea-ecorce.webp",
+        "auteur": "Zai.lll",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bark_Dots.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "bois",
+        "fichier": "thespesia-populnea-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_Polyn%C3%A9sie._Thespesia_populnea_(Syn._Hibiscus_populneus,_Hibiscus_bacciferus)_-_bois_de_rose_d%27Oc%C3%A9anie_-_Famille_des_Malvac%C3%A9es_(Polyn%C3%A9sie_fran%C3%A7aise)_-_btv1b10110328s_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
+      }
     ]
   },
   {
@@ -423,6 +536,47 @@
         "titre": "GBIF, Cordia subcordata (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
         "auteur": "GBIF, relayant TAXREF (MNHN)",
         "url": "https://www.gbif.org/species/5341267"
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "cordia-subcordata-arbre.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cordia_subcordata_(4822717192).jpg",
+        "largeur": 1000,
+        "hauteur": 791
+      },
+      {
+        "vue": "feuille",
+        "fichier": "cordia-subcordata-feuille.webp",
+        "auteur": "John Tann",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cordia_subcordata_leaves_(5731739024).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "cordia-subcordata-ecorce.webp",
+        "auteur": "Dinesh Valke",
+        "licence": "CC BY-SA 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kerosene_tree_(3524990231).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "bois",
+        "fichier": "cordia-subcordata-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_Polyn%C3%A9sie._Cordia_subcordata_(Syn._Cordia_orientalis,_Cordia_sebestena,_Mussaenda_frondosa)_-_Famille_des_Boraginac%C3%A9es_(Polyn%C3%A9sie_fran%C3%A7aise)_-_btv1b101103117_(1_of_2).jpg",
+        "largeur": 520,
+        "hauteur": 1000
       }
     ]
   },
@@ -564,6 +718,47 @@
         "auteur": "GBIF, relayant TAXREF (MNHN)",
         "url": "https://www.gbif.org/species/9531830"
       }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "calophyllum-inophyllum-arbre.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-091104-0804-Calophyllum_inophyllum-habit-Kahanu_Gardens_NTBG_Kaeleku_Hana-Maui_(24357029784).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "feuille",
+        "fichier": "calophyllum-inophyllum-feuille.webp",
+        "auteur": "Vinayaraj",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Calophyllum_inophyllum_leaves_01.JPG",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "calophyllum-inophyllum-ecorce.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Calophyllum_inophyllum_(5737393471).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "calophyllum-inophyllum-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_Polyn%C3%A9sie._Calophyllum_inophyllum_-_Famille_des_Clusiac%C3%A9es_(anciennement_Guttif%C3%A8res)_(Polyn%C3%A9sie_fran%C3%A7aise)_-_btv1b10110310s_(1_of_2).jpg",
+        "largeur": 500,
+        "hauteur": 1000
+      }
     ]
   },
   {
@@ -678,6 +873,48 @@
         "auteur": "PROSEA, Plant Resources of South-East Asia, via Pl@ntUse",
         "url": "https://plantuse.plantnet.org/en/Intsia_bijuga_(PROSEA)"
       }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "intsia-bijuga-arbre.webp",
+        "auteur": "Steve Fitzgerald",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Intsia-bijuga-SF24292-02.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "feuille",
+        "fichier": "intsia-bijuga-feuille.webp",
+        "auteur": "Steve Fitzgerald",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Intsia-bijuga-SF24292-03.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "intsia-bijuga-ecorce.webp",
+        "auteur": "Steve Fitzgerald",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Intsia-bijuga-SF24290-03.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "intsia-bijuga-bois.webp",
+        "auteur": "Denis.prévôt",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Intsia_bijuga_grumes_2.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      }
     ]
   },
   {
@@ -758,6 +995,28 @@
         "titre": "Arts de l'espace, tableau général (Les arts kanak, cycles 1-2-3)",
         "auteur": "Direction de l'enseignement de la Nouvelle-Calédonie (DENC), gouvernement de la Nouvelle-Calédonie",
         "url": "https://denc.gouv.nc/sites/default/files/documents/arts_de_lespace-tableau_general_1.pdf"
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "montrouziera-cauliflora-arbre.webp",
+        "auteur": "Missori patrick",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Houp_(montrouziera_cauliflora).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "montrouziera-cauliflora-bois.webp",
+        "auteur": "Jean-Pierre Chéreau & Roger Culos",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Montrouzeria_cauliflora_MHNT.BOT.2010.6.62.jpg",
+        "largeur": 1000,
+        "hauteur": 495
       }
     ]
   },
@@ -875,6 +1134,18 @@
         "annee": 2020,
         "url": "https://forestry.gov.vu/images/News-feed/Forestry_Act_Order_of_2020.pdf"
       }
+    ],
+    "images": [
+      {
+        "vue": "bois",
+        "fichier": "santalum-austrocaledonicum-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation BnF Gallica",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Nouvelle-Calédonie._Santalum_austrocaledonicum_-_Santal_-_Famille_des_Santalacêes_(Nouvelle-Calédonie)_-_btv1b10113118n.jpg",
+        "largeur": 509,
+        "hauteur": 1000
+      }
     ]
   },
   {
@@ -944,6 +1215,18 @@
         "auteur": "GBIF, relayant TAXREF (MNHN)",
         "url": "https://www.gbif.org/species/7265256"
       }
+    ],
+    "images": [
+      {
+        "vue": "bois",
+        "fichier": "santalum-insulare-marquises-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation BnF Gallica",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Santalum_insulare_-_ahi,_puahi,_santal_-_Famille_des_Santalacées_(Polynésie_française)_-_btv1b101131945.jpg",
+        "largeur": 650,
+        "hauteur": 1000
+      }
     ]
   },
   {
@@ -1009,6 +1292,48 @@
         "titre": "GBIF, Artocarpus altilis (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
         "auteur": "GBIF, relayant TAXREF (MNHN)",
         "url": "https://www.gbif.org/species/2984573"
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "artocarpus-altilis-arbre.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-091104-0773-Artocarpus_altilis-habit-Kahanu_Gardens_NTBG_Kaeleku_Hana-Maui_(24360710593).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "artocarpus-altilis-feuille.webp",
+        "auteur": "Pseudopanax (Wikipédia en anglais)",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Breadfruit_leaves_(Niue).jpg",
+        "largeur": 1000,
+        "hauteur": 666
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "artocarpus-altilis-ecorce.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-161009-0973-Artocarpus_altilis-trunk_bark-Ohialani_Haiku-Maui_(30421111014).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "artocarpus-altilis-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation BnF Gallica",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Artocarpus_altilis_(Syn._Artocarpus_communis,_Artocarpus_incisus)_-_arbre_à_pain_-_Famille_des_Moracées_(Polynésie_française)_-_btv1b10110317x_(1_of_2).jpg",
+        "largeur": 500,
+        "hauteur": 1000
       }
     ]
   },
@@ -1083,6 +1408,28 @@
         "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Agathis-Pacific-kauri.pdf",
         "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
       }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "agathis-macrophylla-arbre.webp",
+        "auteur": "Kahuroa",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:AgathisMacroTrees.jpg",
+        "largeur": 667,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "agathis-macrophylla-feuille.webp",
+        "auteur": "Kahuroa",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:AgathisMacroLeaves.jpg",
+        "largeur": 1000,
+        "hauteur": 666
+      }
     ]
   },
   {
@@ -1123,6 +1470,48 @@
         "annee": 2006,
         "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Pterocarpus-narra.pdf",
         "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "pterocarpus-indicus-arbre.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-090818-4467-Pterocarpus_indicus-habit-Kihei-Maui_(24972519165).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "pterocarpus-indicus-feuille.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-110330-4153-Pterocarpus_indicus-leaves-Garden_of_Eden_Keanae-Maui_(24450642604).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "pterocarpus-indicus-ecorce.webp",
+        "auteur": "Geographer",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bark_of_Pterocarpus_indicus.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "pterocarpus-indicus-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation BnF Gallica",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Pterocarpus_indicus_-_sandragon_-_Famille_des_Fabacées_(Papilionacées)_(Polynésie_française)_-_btv1b10110252z_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
       }
     ]
   },
@@ -1184,6 +1573,28 @@
         "titre": "GBIF, Cyclophyllum barbatum (noms vernaculaires et classement repris de TAXREF, référentiel du Muséum national d'histoire naturelle)",
         "auteur": "GBIF, relayant TAXREF (MNHN)",
         "url": "https://www.gbif.org/species/8249547"
+      }
+    ],
+    "images": [
+      {
+        "vue": "feuille",
+        "fichier": "cyclophyllum-barbatum-feuille.webp",
+        "auteur": "Auckland Museum (récolte P. J. de Lange)",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Cyclophyllum_barbatum_(G.Forst.)_N.Hallé_and_J.Florence_(AM_AK319802).jpg",
+        "largeur": 627,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "cyclophyllum-barbatum-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation BnF Gallica",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Cyclophyllum_barbatum_-_btv1b10113197h.jpg",
+        "largeur": 494,
+        "hauteur": 1000
       }
     ]
   }
