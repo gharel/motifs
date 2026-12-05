@@ -5076,6 +5076,454 @@
     }
   },
   {
+    "id": "mq-linton-53-1",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "1, première vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 1 de la planche (en partant du haut), première vue (colonne de gauche de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 248 442",
+      "d": "M123 4L130 4L144 9L163 28L169 41Q168 46 170 48L170 75L169 76L169 92L164 121L164 152L166 159L166 181L167 182L169 212L173 228L173 234L180 260L193 291L203 308L215 333L219 337L225 349L244 370L244 412L225 421L218 422L212 426L187 433L182 433L170 436L163 436L162 437L115 438L114 437L101 437L100 436L83 435L60 430L29 419L15 412L8 406Q4 401 4 392L8 381L19 369L21 364L26 359L47 327Q50 317 56 311L61 298L65 293Q66 284 70 280L80 248Q80 236 84 229L84 221L85 220L85 214L87 207L87 198L88 197L89 167L90 166L90 139L91 134L90 133L90 116Q87 110 88 101L83 76L82 44L84 36L91 22L97 16L112 7L123 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-1.webp"
+  },
+  {
+    "id": "mq-linton-53-2",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "2, première vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 2 de la planche (en partant du haut), première vue (colonne de gauche de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 288 462",
+      "d": "M147 4L162 6Q174 11 183 19L185 24L191 29L196 45L196 68L193 77L193 83L191 90L189 143L190 144L190 173L191 174L191 188L192 189L192 209L193 210L193 218L195 224L195 230L197 236L197 242L199 248L200 260L202 265L206 287L213 306L216 319L222 327L232 347L234 349L235 356L241 363L244 366L250 375L258 381L272 397L280 405L283 411L284 420Q282 427 277 431L267 436L264 439Q253 441 246 446L215 454L195 456L194 457L182 457L181 458L139 458L138 457L125 457L108 454L100 454L74 448L67 445L63 445L33 433L16 423L6 415Q3 411 4 403L7 395L18 384L31 373L54 346L57 338L63 330L80 297L92 260L95 241L97 236L97 231L100 222L100 216L102 209L102 200L103 199L105 180L106 179L106 171L107 170L107 155L108 154L108 143L109 142L109 90L107 84L104 49L108 29L117 18L123 14Q122 11 125 12L134 7L147 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-2.webp"
+  },
+  {
+    "id": "mq-linton-53-4",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "4, première vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 4 de la planche (en partant du haut), première vue (colonne de gauche de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 297 445",
+      "d": "M152 4Q161 2 163 8L166 11L173 17L180 27L194 42L196 50L196 62Q192 66 192 75Q195 78 194 86L187 101L187 121L186 122L186 132L185 133L185 162L186 163L186 181L189 197L189 204L199 244L202 249L213 279L228 307L230 314Q242 334 259 350L263 354L278 371Q286 374 291 381L293 387L293 393L289 400L254 420L246 422L232 429L215 435L199 439L181 440L180 441L141 441L140 440L130 440L106 434L101 434L60 421L36 409L22 399L11 395L6 391Q3 387 4 380L16 371L21 364L28 363L31 361L33 356L39 353L39 347L47 337L52 333Q52 328 56 327Q59 327 60 325L61 320L72 307L78 297L86 278L91 270L102 240L112 196L112 188L113 187L115 161L116 160L116 126L113 110L113 100L108 86L108 78L109 74L106 61L106 45Q108 36 114 32L121 28L126 21L139 11L143 6L152 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-4.webp"
+  },
+  {
+    "id": "mq-linton-53-5",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "5, première vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 5 de la planche (en partant du haut), première vue (colonne de gauche de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 294 485",
+      "d": "M163 4L175 4L186 6L212 28L218 35L224 52L225 56L225 78L211 136L211 140L204 162L203 177L201 186L201 236L202 237L202 245L203 246L206 277L211 291L213 305L217 315L232 348Q238 353 240 362L246 371L253 378L261 392L277 412Q279 411 278 414L288 428L290 436L290 443L288 448L279 457Q268 459 262 465L245 471L216 478L202 479L201 480L185 480L184 481L147 481L146 480L136 480L135 479L124 479L123 478L108 477L67 468L31 454L13 443L7 438L4 431L4 422L10 414L13 412L18 406L29 396L41 383L42 380L67 349L87 314L96 292L105 264L112 229L112 219L113 218L113 168L112 167L110 131L106 114L106 96L103 86L103 62Q106 60 104 54L111 35L132 12L149 5L162 5L163 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-5.webp"
+  },
+  {
+    "id": "mq-linton-53-6",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "1, seconde vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 1 de la planche (en partant du haut), seconde vue (colonne de droite de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 257 433",
+      "d": "M141 4L150 4L166 15L171 17L180 31L184 42L185 57L186 58L186 93L182 106L174 124L174 131L171 148L171 172L170 177L171 178L171 201L172 202L175 233L186 275L194 291L195 296L211 327Q229 357 251 385Q254 390 253 400L246 410L231 419L206 427L204 429L57 429L54 426L46 424L33 417L28 416L24 412Q15 410 11 405L4 394L4 388L19 365L35 346L50 322L64 294L73 271L79 255Q81 241 85 230L87 212L88 211L88 204L89 203L89 195L90 194L91 164L90 163L90 148L89 147L89 138L87 131L87 125L84 114L79 106L74 87L74 56L79 34L87 21L96 12L107 7L120 5L121 6L136 6L141 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-6.webp"
+  },
+  {
+    "id": "mq-linton-53-7",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "2, seconde vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 2 de la planche (en partant du haut), seconde vue (colonne de droite de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 285 447",
+      "d": "M152 4Q164 5 172 10L190 28L197 46L198 69L197 70L196 82L191 91L191 95L187 108L187 114L184 123L184 133L183 134L183 181L184 182L184 194L185 195L187 226L192 239L192 243L200 271L207 289L218 312L231 334L245 354L270 381L274 385L281 399L281 409L278 414L267 422L249 431L236 436L217 441L215 443L75 443L48 433L24 421L11 413L6 409Q3 405 4 398L7 390L33 361L51 335L72 293L79 270L84 245L86 241L86 231L90 209L92 148L91 147L90 114L88 103L85 95L85 90L77 73L77 52Q82 26 99 13L112 6L125 5L134 9L139 9L152 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-7.webp"
+  },
+  {
+    "id": "mq-linton-53-9",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "4, seconde vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 4 de la planche (en partant du haut), seconde vue (colonne de droite de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 295 438",
+      "d": "M169 4L174 4L188 9L199 21L209 39L212 49L213 71L209 80L209 85L210 90L204 103L204 109Q199 112 198 120L195 139L193 144L192 171L193 175L192 177L193 178L193 200L195 207L194 210Q197 211 195 217L197 220L198 231L202 249L209 266L210 273L215 280L218 290L228 307L229 312L251 340L252 348L254 349L258 353L262 358L275 367Q277 374 283 379L289 384L291 393L290 397L287 401Q274 411 258 418L251 420L235 428L222 431L216 434L87 434L85 432L66 427L43 417L26 407L20 401L6 393L4 386L8 379Q15 378 18 373L23 364L36 349L37 345L48 332L62 310L66 306L70 297L77 288L89 264L92 252L99 236L100 227L103 221L104 206L106 204L106 180L107 179L107 164L108 163L108 140L105 126L105 116L98 105L97 92L92 84Q95 82 93 76L90 70L90 52L97 32L109 17Q117 9 129 5L142 5Q146 9 154 10L169 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-9.webp"
+  },
+  {
+    "id": "mq-linton-53-10",
+    "nom": "Pilon à popoi à tête de tiki",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LIII",
+      "figure": "5, seconde vue",
+      "pagePdf": 230,
+      "contexte": "Planche LIII : « Tiki headed popoi pounders of normal type, front and side views » (pilons à popoi à tête de tiki, de type normal, de face et de côté) ; la planche présente cinq pilons en deux vues sans désigner la colonne de face ni celle de côté. Texte (p. 340) : ces pilons « représentent le plus haut développement de la taille de la pierre aux Marquises » ; le décor se compose de deux têtes, un visage sculpté sur chacun des lobes d’un pilon phallique de type angulaire normal ; « tous les informateurs s’accordent à dire que les sculptures sont purement décoratives et sans signification religieuse » ; malgré leur belle facture, ces pilons servaient d’ustensiles de ménage ordinaires. Ici : pilon n° 5 de la planche (en partant du haut), seconde vue (colonne de droite de la planche). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 298 480",
+      "d": "M132 4L144 6L159 14L163 14Q172 6 191 7Q203 9 212 15L218 22L225 32L228 41L234 52L238 66L238 78L233 98L231 101L224 125L218 137L206 175L206 180L203 191L202 208L201 209L200 235L201 236L201 251L202 252L202 261L203 262L205 283L209 302L212 308L215 320L243 373L268 405L273 410L274 413L284 423Q286 422 285 425L290 430L292 432L294 441L292 447L285 455L255 470L250 471L242 476L85 476L83 474L77 473L44 461L26 449L13 443L9 440L5 431L4 423L5 420L22 402L30 395L43 380L45 379L50 372L52 371L79 331L92 305Q94 294 99 287L100 279L105 264L106 252L107 251L107 242L110 226L111 186L110 185L108 164L104 152L102 139L90 103L90 95L86 84Q88 78 85 77L85 66Q92 32 114 13L116 12L118 9L132 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-53-10.webp"
+  },
+  {
+    "id": "mq-linton-55-a-face",
+    "nom": "Statuette de pierre trapue",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LV",
+      "figure": "A, vue de face",
+      "pagePdf": 232,
+      "contexte": "Planche LV : « Stone carvings: A, B, stone figures, front, side and rear views; C, double figure, front and side views » (sculptures de pierre : A, B, figures de pierre, vues de face, de côté et de dos ; C, figure double, vues de face et de côté). Texte (p. 345) : les petites figures humaines étaient de deux sortes, simples et doubles ; elles servaient à soigner les malades et comme véritables offrandes votives (Handy, correspondance personnelle). Figure A (p. 345) : figure courte et trapue, à grosse tête et mâchoire saillante ; les traits sont ceux des têtes de pilons à tête de tiki de type normal, mais les oreilles ne sont que des boutons ; le dos est concave ; hauteur 7 pouces (18 cm), largeur maximale 4 pouces (10 cm). Linton en conclut que le sculpteur ne cherchait pas à représenter un être humain réel mais à reproduire une convention établie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 269 474",
+      "d": "M138 4L166 11L180 21L183 24Q191 28 197 36L204 46L211 60L216 77L221 86L222 100Q220 108 214 112L211 114L204 135L204 150L208 152L232 160L242 168L249 178L254 194L254 201L256 209L256 222L259 234L259 289L258 290L258 299L265 309L265 423L263 427L261 442L258 451L251 462L244 465L229 466L218 469L182 470L173 468L167 464L161 454L145 395L139 385Q134 384 133 388L125 418L124 427L122 431L118 456L113 463L109 465L86 465L71 462L39 460L35 458L21 446L17 438L15 429L15 410L13 403L12 389L10 385L8 372L6 367L6 353L4 343L5 342L6 318L15 296L9 289L8 275L12 255L12 245L18 223L23 178Q27 167 36 161L45 158L58 156L68 151L69 149Q65 142 67 130L62 122L58 110L53 104L52 94L57 83Q60 66 66 54L82 32L103 16L125 6L137 5L138 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-55-a-face.webp"
+  },
+  {
+    "id": "mq-linton-55-a-profil",
+    "nom": "Statuette de pierre trapue",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LV",
+      "figure": "A, vue de côté",
+      "pagePdf": 232,
+      "contexte": "Planche LV : « Stone carvings: A, B, stone figures, front, side and rear views; C, double figure, front and side views » (sculptures de pierre : A, B, figures de pierre, vues de face, de côté et de dos ; C, figure double, vues de face et de côté). Texte (p. 345) : les petites figures humaines étaient de deux sortes, simples et doubles ; elles servaient à soigner les malades et comme véritables offrandes votives (Handy, correspondance personnelle). Figure A (p. 345) : figure courte et trapue, à grosse tête et mâchoire saillante ; les traits sont ceux des têtes de pilons à tête de tiki de type normal, mais les oreilles ne sont que des boutons ; le dos est concave ; hauteur 7 pouces (18 cm), largeur maximale 4 pouces (10 cm). Linton en conclut que le sculpteur ne cherchait pas à représenter un être humain réel mais à reproduire une convention établie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 256 531",
+      "d": "M111 4L131 4L141 6L152 11Q163 12 171 17L185 29Q184 31 187 30L199 36L215 52L224 64L235 86Q236 95 241 101L242 108L241 113L246 124L246 134L249 143L251 159L250 164Q253 166 252 172L250 182Q253 183 251 189L248 200L243 205L236 208L203 210L193 216Q190 219 191 226L204 251L214 262L234 272L236 275L240 289L240 332L239 333L237 351L231 362L239 385L239 394L235 406L234 414L228 426L227 442L226 443L226 456Q230 462 228 474L223 485L223 490L224 491L224 502Q221 514 212 521L206 524L197 526L171 527L164 525L122 523L114 521L100 520L94 518L88 518Q74 515 67 507L60 496L59 487L60 486L60 472L45 441L40 428L40 423L48 409L48 406L47 403Q28 396 15 383L6 368Q3 361 4 351L5 350L5 341L9 329Q15 323 17 315L23 308L30 303Q38 293 43 280L50 256L52 245L52 208L50 202L41 192L38 184L38 178L36 174L36 167L34 159L33 131L34 130L35 103L37 98L37 90L39 84L40 69L44 53L44 48L53 32L62 23L78 12L88 10L98 6L110 5L111 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-55-a-profil.webp"
+  },
+  {
+    "id": "mq-linton-55-b-face",
+    "nom": "Statuette de pierre élancée",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LV",
+      "figure": "B, vue de face",
+      "pagePdf": 232,
+      "contexte": "Planche LV : « Stone carvings: A, B, stone figures, front, side and rear views; C, double figure, front and side views » (sculptures de pierre : A, B, figures de pierre, vues de face, de côté et de dos ; C, figure double, vues de face et de côté). Texte (p. 345) : les petites figures humaines étaient de deux sortes, simples et doubles ; elles servaient à soigner les malades et comme véritables offrandes votives (Handy, correspondance personnelle). Figure B (p. 346) : de hauteur presque égale à celle de A, mais plus élancée, aux proportions plus proches du corps humain et d’aspect moins grotesque ; l’arrière de la tête est percé de deux trous pour la suspension ; le sexe, masculin, est indiqué par un petit bouton conique. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 254 499",
+      "d": "M140 4L153 4Q157 7 165 6Q169 10 178 11L190 18L200 34L205 54L212 68L213 78L211 83L202 92L197 96L193 106L192 113L194 118L203 124L214 128L218 128Q223 132 232 132L240 139Q245 146 243 161L242 162L242 197L241 198L241 207L242 208L243 226L244 227L244 253L240 268L236 275L217 298L229 311L233 319L238 335L238 347L236 357L229 375L229 380L244 394Q246 398 245 407L244 408L242 428Q245 433 244 442Q242 443 243 449L249 459L250 473Q248 483 241 488L228 493L213 494L212 495L168 495L161 493L157 490L156 488L156 467L154 458L155 456L150 436L149 420L143 402L143 394Q139 388 139 380L134 371Q130 371 129 374L124 388L122 406L117 422L115 441L111 456L109 472L103 487L99 491L88 495L25 495L15 493L7 489L4 482L4 477Q10 464 20 456Q23 452 22 444Q19 442 21 436L26 417L27 398L33 389L35 388L39 380L33 363L33 355L34 354L35 341L39 326L42 320L56 302Q59 299 58 292L51 283L42 267L37 253L36 246L40 227L41 194L42 193L42 179L43 178L43 160Q40 155 41 147L48 136L53 133L80 124L85 121L85 112L80 100L77 95Q66 94 61 87L58 78L58 69L68 51L71 41L76 35L80 23L88 14L95 10L103 8L121 7L122 6L134 6L140 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-55-b-face.webp"
+  },
+  {
+    "id": "mq-linton-55-b-profil",
+    "nom": "Statuette de pierre élancée",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LV",
+      "figure": "B, vue de côté",
+      "pagePdf": 232,
+      "contexte": "Planche LV : « Stone carvings: A, B, stone figures, front, side and rear views; C, double figure, front and side views » (sculptures de pierre : A, B, figures de pierre, vues de face, de côté et de dos ; C, figure double, vues de face et de côté). Texte (p. 345) : les petites figures humaines étaient de deux sortes, simples et doubles ; elles servaient à soigner les malades et comme véritables offrandes votives (Handy, correspondance personnelle). Figure B (p. 346) : de hauteur presque égale à celle de A, mais plus élancée, aux proportions plus proches du corps humain et d’aspect moins grotesque ; l’arrière de la tête est percé de deux trous pour la suspension ; le sexe, masculin, est indiqué par un petit bouton conique. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 194 560",
+      "d": "M88 4L107 4L119 7L138 15L145 21L169 49L178 64L184 94L184 99L187 104L187 111L180 119L180 121L182 127Q177 134 179 149Q183 152 181 162L177 168L172 170Q160 169 153 171L144 178L143 185L155 205L157 218L165 229L168 237L169 248L175 267L177 287L184 301L184 319L179 331L175 335L167 342L161 352L157 366L162 376L181 398L185 405L189 415L189 424L180 449L175 459L166 471L165 478L170 483L181 492L187 499L189 501L190 507Q185 520 174 528L169 540L166 543L145 553L98 556L97 555L80 554L64 550L57 550L49 547L31 544L18 539L12 535L8 528L8 521Q10 512 16 507L17 500L5 466L5 460L8 452L12 448L18 445L28 436L31 429L31 425L26 416L10 398L7 391L4 375L5 374L5 360L7 354Q6 345 8 341Q15 327 26 318L34 295L35 273L37 267L37 253L38 252L38 221L37 220L34 187L28 169L28 155L32 141L32 137L41 119L41 113L28 83L28 58L34 39L46 22L68 10L88 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-55-b-profil.webp"
+  },
+  {
+    "id": "mq-linton-55-c-face",
+    "nom": "Figure double de pierre, dos à dos",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LV",
+      "figure": "C, vue de face",
+      "pagePdf": 232,
+      "contexte": "Planche LV : « Stone carvings: A, B, stone figures, front, side and rear views; C, double figure, front and side views » (sculptures de pierre : A, B, figures de pierre, vues de face, de côté et de dos ; C, figure double, vues de face et de côté). Texte (p. 345) : les petites figures humaines étaient de deux sortes, simples et doubles ; elles servaient à soigner les malades et comme véritables offrandes votives (Handy, correspondance personnelle). Figure C (p. 346) : figure double, deux figures dos à dos, jointes aux fesses et aux épaules ou à l’arrière de la tête ; l’une porte la main à la bouche, attitude « fréquente dans l’art marquisien ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 254 547",
+      "d": "M116 4L134 4Q140 8 153 6L168 16L182 32L198 38Q204 44 214 47L228 59Q233 64 233 74L230 87L226 94L224 107L219 118L218 134L208 152L207 169L206 170L206 194Q208 201 214 205L227 212L238 236L238 259L239 260L239 270L241 277L241 294L231 314L230 326L242 336L249 355L249 360Q246 361 247 367L249 370L250 378L249 379L248 393L246 399L246 423L244 430L243 445L240 455L240 464L242 474Q240 475 241 480L235 495L234 507L236 516Q234 525 228 530L219 534L215 534L195 540L175 541L174 542L162 543L154 538L149 528Q148 517 144 511L143 503L137 482L137 476L134 462Q130 457 130 450L127 445L123 447Q121 459 115 467L113 479L105 495L97 522Q94 531 87 537L77 540L47 540L34 537L21 536L12 532L6 528Q3 522 4 513L5 512L6 485L7 484L7 449L6 445L8 436L8 426L9 425L9 407L8 406L7 381L8 380L8 368L11 357L22 338L10 320Q8 314 9 306Q11 295 18 289L18 284L17 280L19 275Q18 265 21 260L22 236L27 228L44 214L48 209Q53 209 55 205L56 198L55 197L55 180L56 177L51 159L46 153L39 135L39 127L36 120L34 105L30 95L30 86L27 73L27 67L33 54L40 50L42 47L56 38Q59 28 67 24L78 16Q90 14 97 7L105 6L107 7L116 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-55-c-face.webp"
+  },
+  {
+    "id": "mq-linton-55-c-profil",
+    "nom": "Figure double de pierre, dos à dos",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LV",
+      "figure": "C, vue de côté",
+      "pagePdf": 232,
+      "contexte": "Planche LV : « Stone carvings: A, B, stone figures, front, side and rear views; C, double figure, front and side views » (sculptures de pierre : A, B, figures de pierre, vues de face, de côté et de dos ; C, figure double, vues de face et de côté). Texte (p. 345) : les petites figures humaines étaient de deux sortes, simples et doubles ; elles servaient à soigner les malades et comme véritables offrandes votives (Handy, correspondance personnelle). Figure C (p. 346) : figure double, deux figures dos à dos, jointes aux fesses et aux épaules ou à l’arrière de la tête ; l’une porte la main à la bouche, attitude « fréquente dans l’art marquisien ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 342 539",
+      "d": "M81 4L98 4L114 10L121 11Q133 17 143 26L149 32L158 40L168 50L175 51L202 30L225 18L234 16L240 13L272 13L307 20L328 29L336 37Q340 41 338 51L332 63L332 69L334 78L334 92L331 100L331 105Q334 110 333 119L327 137L320 147L320 155L323 163L319 173L319 188L315 200L315 214Q311 218 311 226L315 235Q326 242 332 256L333 260L333 290L332 291L332 303L333 304L333 317Q325 334 310 346L307 355L308 356L308 365Q305 367 306 374Q311 377 312 385L316 388L322 394L324 399L325 412L323 420L324 421L324 431L322 438L322 444L320 448L320 460Q326 468 324 485L319 492L319 495Q323 498 321 507L314 515L301 520L296 520L275 526L270 526L263 528L254 528L253 529L233 529Q223 526 219 519L213 506L212 497L205 477L204 464L201 458L199 444L195 439L179 429Q172 426 162 428L147 435L138 437L133 441L132 447L135 463L130 482L129 491L121 505L117 524L111 531L106 533L92 533L91 534L70 535L69 534L51 533L28 529Q19 527 15 521L12 505L14 499L14 489L16 482L16 476L13 463L9 454L9 450L6 441L6 434Q10 428 11 420L23 397L23 391L22 390L22 376Q26 371 25 362L20 352L9 337Q4 327 4 312Q7 306 6 297Q10 288 17 283L19 278L21 268L26 256L27 246L29 242L29 236Q27 229 22 226L11 219Q6 213 6 202Q9 198 8 192L5 182L7 176L7 170L4 160L8 154L10 140L5 127L4 109L5 108Q4 99 6 95L5 94L4 81L5 80L6 65L11 57L11 48Q7 43 9 34Q11 27 16 24Q27 16 43 11L53 10L58 8L81 4ZM165 153Q170 152 171 156L180 173Q180 179 183 184L183 194L182 198L183 199L183 215L180 232L178 265L175 279L171 285L163 286L157 281L154 271L154 226L153 225L153 212Q155 210 154 206L152 197L152 176L154 167L165 153Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-55-c-profil.webp"
+  },
+  {
     "id": "mq-linton-62-b",
     "nom": "Bande de rangées de points blancs sur fond noir, décor de récipient en bois",
     "sansNom": true,
@@ -6437,6 +6885,272 @@
       "d": "M23 4L56 5L57 8L57 30L55 38L55 55L56 55L72 32L73 28Q77 27 76 30L89 51L93 55L93 57L90 60L90 63L82 77L80 84L74 93L80 93L82 92L83 93L95 93L95 10L99 6L103 7L129 7L130 9L128 14L128 21L129 22L129 34L128 36L129 38L128 39L128 84L126 87L108 86Q106 78 107 65L107 63Q106 57 108 56L108 29L107 26L108 23Q114 21 112 29L113 30L113 44L112 45L112 81L113 83L122 82Q124 75 123 63L124 62L125 15L123 11L101 11L100 12L100 96L99 97L86 98L96 109L135 109L140 110L139 114L139 195L138 196Q131 197 130 194L129 181L127 176L125 160L118 141L118 136L114 126L114 122L117 120L121 123L124 137L126 140L127 151L131 165L131 171L135 181L135 144L134 141L135 139Q132 137 134 131L134 129L134 113L98 113L98 115L102 125L105 128L111 145L112 154L116 164L116 172L119 183L120 198L123 205L123 212L124 213L124 220L126 227L127 239L126 240L126 248L123 255L119 276L107 304L107 308L104 317L109 321L119 323L127 323L128 322L135 322L136 313L136 311L136 280Q139 278 137 273L136 272L136 237L137 234L135 235L135 242L132 257L130 303L125 312L116 312L114 311L113 300L125 268L130 237L135 226L140 224Q144 227 142 238L140 242L140 274L141 275L141 288L140 291L141 292L141 330L115 330L114 331L104 331L105 346L104 348L105 349L105 366L104 367L104 380L105 381L105 399L104 403L133 402L137 403L138 397L137 394L138 393L138 345L136 346L123 346L120 347L120 392L121 392L126 392L126 370L127 367L126 366L126 355Q130 354 131 357L131 394L129 396L118 396L116 395L115 344L117 342L141 340L142 342L142 406L141 407L102 407L100 406L100 333L99 331L97 332L84 332L96 354L96 361L93 366L93 370L89 380L83 391L79 390L65 365Q69 360 69 353L79 333L61 332L61 334L61 371L59 373L61 378L59 386L59 407L57 409Q50 411 49 408L9 408L7 407L7 352L8 351L15 351L21 349L49 348L50 350Q48 356 51 358L51 369L50 370L50 384L49 386Q51 387 50 392L49 393L25 393L23 392L23 363L26 359L36 358L41 361L40 377L41 380L39 385L37 383L37 364L38 362Q36 358 30 360L28 362Q30 368 27 370L27 390L32 389L34 389L43 388L45 389L46 385L45 381L46 380L46 370L45 366L46 363L45 362L45 351L40 352L16 353L13 354L12 360L13 365L12 366L12 381L13 384L12 385L12 402L14 403L43 403L48 404Q49 402 54 403Q55 405 56 403L56 387L57 385L57 383L57 349L56 348L57 347L57 333L56 333L34 331L33 332L8 332L5 331L6 325L5 324L5 281Q3 279 4 275L5 270L4 269L4 256L5 253L4 252L4 237L6 235Q10 236 12 234L15 235L17 235L20 236L21 244L24 251L25 260L28 265L36 292L44 301L46 303L49 309L49 312L44 316Q35 314 31 309L23 295L21 285L18 280L18 273Q15 271 17 265L15 261L14 247L11 241L9 243L9 258L10 260L10 262L10 270L14 281L15 292L20 308L33 322L43 326L55 327L60 326L61 327L68 327L67 324L60 317L49 301L45 288L40 280L29 241Q30 232 27 228L27 211L22 215Q20 225 13 230Q10 234 4 233L6 230Q9 231 8 229L12 226Q11 223 14 224Q20 219 18 205L14 196L11 192L9 191L8 216L7 217L5 214Q8 212 6 207Q4 205 5 200Q8 198 6 193L5 187L9 186L14 190Q22 195 24 207Q27 206 26 201L25 200L25 189L26 188L26 180L30 170L30 161L37 138L53 106L60 97L45 95L41 96L38 95L34 96L33 95L13 95L11 97L11 105L10 106L10 145L12 153L12 163L14 164L15 164L15 156Q17 154 16 150L15 145Q18 143 16 137L15 133Q19 124 17 110L16 107L19 104L41 104L43 105L43 108L40 111L35 121L35 124L32 130L32 134L27 150L27 155L25 159L25 166Q28 165 27 168L9 168L7 167L7 124L6 123Q8 121 7 117L6 116L6 93L5 91Q7 87 14 89Q15 92 21 90L23 90L38 90L48 92L49 91L49 82L48 79L49 78L49 57L50 56L51 39L50 38L50 21L51 18L50 17L50 10L48 9L26 9L26 19L25 20L25 71L24 73L36 73L36 71L34 64L34 58L35 57L35 24L36 21L39 20L40 22L40 57Q38 58 39 64L39 66L40 74L39 77Q36 79 28 78Q26 76 22 77L20 77Q16 78 18 73L20 62L21 39Q19 37 20 32L21 31L21 6L23 4ZM55 58L64 74L65 78L68 81L68 84L72 93L69 93L68 92L54 92L55 69L54 68L55 58ZM67 96L81 97L83 100Q97 120 106 147L106 152L110 162L111 174L113 179L114 195L118 211L118 221L120 232L119 233L119 247L113 275L100 305L100 308L90 327L77 328L72 326L71 321L59 306L55 299L54 293L45 278L39 256L35 247L34 236L32 230L31 185L32 184L32 174L34 170L34 168L35 158L40 146L40 143L43 138L44 132L50 124L52 116L64 98L67 96ZM73 97L78 101L89 119L90 124L94 131L97 143Q102 148 104 158L105 169L109 182L109 190L111 194L111 202L112 203L113 243L112 244L111 258L108 264L106 274L101 284L100 289L97 293L90 314L87 319Q84 318 85 321Q83 325 76 323L60 299L45 266L40 247L38 228L35 215L34 190L35 188L34 186L35 185L35 177L38 164L40 161L40 157L49 134L60 115L61 111L73 97ZM72 111Q73 117 77 121L82 133L83 139L90 153Q89 159 92 163L92 170L95 181L96 200L99 209L99 237L98 238L98 248L96 252L96 259L94 262L90 283L88 285L86 295L79 311L73 298L67 289L66 284L61 274L58 260L55 253L55 249L52 241L52 234L50 230L50 221L48 213L48 199L47 197Q50 195 48 189L47 184L48 183L48 177L50 169L50 159L52 149L63 123L72 111Z",
       "remplissage": "evenodd"
     }
+  },
+  {
+    "id": "mq-linton-68-b1-face",
+    "nom": "Repose-pied d’échasse à deux figures superposées",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXVIII",
+      "figure": "B, 1, vue de face",
+      "pagePdf": 245,
+      "contexte": "Planche LXVIII : « Stilts: A, modern stilts; B, decorated stilt steps, front and side views » (échasses : A, échasses modernes ; B, repose-pieds d’échasses décorés, vues de face et de côté). Texte (p. 386) : les échasses marquisiennes se font en deux parties, une perche et un repose-pied ; le repose-pied a une partie basse contre la perche et une partie haute en crochet. Figure B, 1 : « deux figures placées l’une au-dessus de l’autre, la plus basse en haut-relief, tandis que le corps de la figure supérieure est en ronde-bosse » ; la figure supérieure est souvent représentée agenouillée ; l’espace derrière les figures est ajouré. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 156 787",
+      "d": "M69 4L87 4L92 5L114 15L120 22L129 31Q132 41 138 48L141 60L143 63L145 72L145 80L146 81L149 113L151 118L150 119L150 128L151 129L152 147L151 148L150 167L147 181L139 202L128 217L128 221L133 225L135 231L136 248L133 261L133 273L131 282L131 292L128 303L127 318Q126 324 120 327Q120 336 115 342L113 353L113 363L117 380L128 395L128 407L125 419L115 433L113 444L111 447L111 454L112 455L112 470L117 478L117 493L115 504L111 513L111 523L108 533L107 555L105 559L105 568L102 585L103 589L99 605L99 632L97 635L97 650L96 651L96 682L94 689L94 707L92 712L92 731L91 736Q93 737 92 742L90 751L86 756L80 761L71 778L67 782L60 783L48 774L40 756L38 746L38 730L36 727L36 694L35 693L34 658L36 650L34 639L34 610L33 609L33 598L32 597L32 576L31 572L31 570L31 541Q34 538 33 533L32 532L30 506L29 505L29 478L30 477L30 469L31 468L32 457Q30 455 31 451L33 440L33 426Q27 420 24 411L23 393L28 379Q34 374 37 367L37 333L38 329Q37 321 32 317L28 315L27 304L26 303L26 267L24 257L24 241L27 224L33 215L33 211L21 198L16 190L9 172L6 156L5 136L4 135L4 109L5 108L5 94L7 86L7 79L13 58L27 31L36 22L40 19L44 14L58 7L69 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-68-b1-face.webp"
+  },
+  {
+    "id": "mq-linton-68-b2-face",
+    "nom": "Repose-pied d’échasse à figure d’atlante",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXVIII",
+      "figure": "B, 2, vue de face",
+      "pagePdf": 245,
+      "contexte": "Planche LXVIII : « Stilts: A, modern stilts; B, decorated stilt steps, front and side views » (échasses : A, échasses modernes ; B, repose-pieds d’échasses décorés, vues de face et de côté). Texte (p. 386) : les échasses marquisiennes se font en deux parties, une perche et un repose-pied ; le repose-pied a une partie basse contre la perche et une partie haute en crochet. Figure B, 2 : type le plus courant des anciens repose-pieds, où l’espace entre la partie basse et le crochet est comblé par une petite figure humaine, fesses et jambes sculptées en haut-relief sur la partie basse, tête appuyée contre le crochet ; « l’effet d’ensemble est celui d’un atlante ou d’une cariatide » ; l’espace derrière le corps est ajouré et sert au passage des liens ; le corps et le repose-pied sont couverts de fines rainures. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 153 678",
+      "d": "M68 4L80 4L89 6L96 10L103 11L110 18L117 23L119 25L123 29L126 35L130 38L142 65L145 77L146 90L149 104L149 148L147 155L147 162L141 182L138 189L126 203L115 210L115 220L111 229L111 237L112 240Q110 241 111 246L112 250Q106 252 108 262L109 267L108 268L107 286L108 288Q105 289 107 296L108 301L107 304L109 310L112 312L118 314L120 317L123 329L122 330L122 338Q125 339 123 345Q120 346 122 353L123 356L122 357L122 367L118 374L118 381L119 382L119 396L115 401L112 403L111 406L114 413Q113 420 116 423L117 462L116 463L116 473L110 491L110 493Q111 501 106 505L114 509L115 514L111 519Q106 519 104 523L102 536Q105 538 104 545L102 550L101 582L99 589L98 611L97 612L96 627L94 632L94 639L87 659L87 664L83 669L74 674L64 674Q55 671 51 665L46 652L40 621L37 576L35 568L34 548L33 547L33 533L32 532L31 520L26 512L26 504L27 503L27 490L23 473L23 468L20 460L20 451L21 450L21 440L20 439L20 423L23 415L23 410Q28 406 29 398Q23 393 24 381L26 376L24 371L24 352L25 351L25 330L26 329L27 312L26 311L26 256L25 255L25 235L23 225L23 216L21 209Q13 201 9 190L5 167L4 148L5 147L5 127L6 126L7 101L9 92L9 85L12 73L22 45Q30 29 42 18L55 9L68 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-68-b2-face.webp"
+  },
+  {
+    "id": "mq-linton-68-b1-profil",
+    "nom": "Repose-pied d’échasse à deux figures superposées",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXVIII",
+      "figure": "B, 1, vue de côté",
+      "pagePdf": 245,
+      "contexte": "Planche LXVIII : « Stilts: A, modern stilts; B, decorated stilt steps, front and side views » (échasses : A, échasses modernes ; B, repose-pieds d’échasses décorés, vues de face et de côté). Texte (p. 386) : les échasses marquisiennes se font en deux parties, une perche et un repose-pied ; le repose-pied a une partie basse contre la perche et une partie haute en crochet. Figure B, 1 : « deux figures placées l’une au-dessus de l’autre, la plus basse en haut-relief, tandis que le corps de la figure supérieure est en ronde-bosse » ; la figure supérieure est souvent représentée agenouillée ; l’espace derrière les figures est ajouré. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 236 765",
+      "d": "M164 4L175 5Q188 11 198 21L215 41L225 60L231 84Q229 90 232 92L232 115L229 129L212 167Q205 180 194 190L190 198L185 211L184 221L178 236L177 242L165 270L160 276L143 282L138 286L133 295Q133 301 130 305L129 314L127 317L127 325L135 355L145 374L146 389L145 390L144 405L140 411L130 413L127 416L122 438L119 459L116 469L110 473L112 489L115 496L115 506L113 514L108 522L108 526Q111 529 110 538L107 548L102 558L99 571L100 576L87 598L81 620L76 632L76 636L72 645L66 670L60 686L59 694L56 700L52 720Q46 731 44 747L36 761Q28 762 26 757L20 748L20 739L16 729L15 715L13 707L12 672L11 671L11 598L10 595L11 594L11 571L10 570L10 539L9 538L9 509L8 508L7 450L6 449L6 429L5 428L4 380L5 379L5 323Q8 321 6 316L5 315L5 286L6 285L6 264L5 263L4 216L5 215L5 186L8 179L16 176Q24 176 30 173L41 173L63 165L68 165Q76 161 88 160L101 154L113 152L121 146L127 144L139 133L147 122L153 109L159 84L160 66L157 54L157 45Q160 43 158 38L157 37L157 26L156 25L156 9L157 6L164 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-68-b1-profil.webp"
+  },
+  {
+    "id": "mq-linton-68-b2-profil",
+    "nom": "Repose-pied d’échasse à figure d’atlante",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXVIII",
+      "figure": "B, 2, vue de côté",
+      "pagePdf": 245,
+      "contexte": "Planche LXVIII : « Stilts: A, modern stilts; B, decorated stilt steps, front and side views » (échasses : A, échasses modernes ; B, repose-pieds d’échasses décorés, vues de face et de côté). Texte (p. 386) : les échasses marquisiennes se font en deux parties, une perche et un repose-pied ; le repose-pied a une partie basse contre la perche et une partie haute en crochet. Figure B, 2 : type le plus courant des anciens repose-pieds, où l’espace entre la partie basse et le crochet est comblé par une petite figure humaine, fesses et jambes sculptées en haut-relief sur la partie basse, tête appuyée contre le crochet ; « l’effet d’ensemble est celui d’un atlante ou d’une cariatide » ; l’espace derrière le corps est ajouré et sert au passage des liens ; le corps et le repose-pied sont couverts de fines rainures. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 229 652",
+      "d": "M168 4Q174 3 178 5L195 21L205 33Q206 40 211 43L219 63L225 88L225 120L221 142Q216 148 215 159L205 181L196 192L196 201L189 215L188 240L181 262L181 267L169 298L164 305L152 307L149 310L148 316L149 317L149 351L148 352L148 362L146 371L134 389L130 392L123 402L123 407L131 424L132 434L119 468L119 475Q122 478 121 485L113 495L106 497L96 497L86 501L84 507L83 517Q77 530 74 546L53 604L39 627L31 644L28 647L20 648L13 644L10 639L8 629L7 591L6 590L6 542L7 541L7 515L6 514L6 495L5 494L5 459L6 458L6 446L5 445L5 366L6 364L5 363L5 296Q8 294 6 289L5 288L4 230L5 229L5 219L4 218L4 201L5 200L5 184L8 174L14 167Q19 163 28 162Q29 164 34 163L46 160L73 159L108 149L113 147L132 132L144 117L149 105L150 97L155 87L157 68L159 62L159 48L160 47L162 25L163 24L163 10L168 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-68-b2-profil.webp"
+  },
+  {
+    "id": "mq-linton-69-a",
+    "nom": "uu",
+    "autresNoms": [],
+    "langue": "marquisien",
+    "aire": "marquises",
+    "ile": null,
+    "type": "visage-yeux",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXIX",
+      "figure": "A, tête d’un ancien uu",
+      "pagePdf": 246,
+      "contexte": "Planche LXIX : « Clubs and staffs: A, head of old uu; B, head of modern uu; C, top of chief’s staff; D, uu, front view; E, parahu, front view; F, chief’s staff; G, scepter of chief’s son (kouvai) » (massues et bâtons : A, tête d’un ancien uu ; D, uu, vue de face ; E, parahu, vue de face ; G, sceptre de fils de chef (kouvai)). Texte (p. 392) : la tête des anciens uu est richement sculptée selon une convention fixe ; sur chaque face, une large bande transversale, au-dessus une face de tiki sans bouche, puis une bande étroite, sur la ligne des boutons latéraux un petit visage de tiki en haut-relief, et dans la partie haute deux grands cercles ou ovales ayant en leur centre une tête en haut-relief dont partent des lignes rayonnantes, avec une face de tiki plate à l’extrémité. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 363 763",
+      "d": "M78 4L281 4L282 6L291 22L299 31L310 49L331 98L335 116L339 125L340 136L345 155L349 193L346 210L330 231L320 253L320 256L311 279L311 289L317 298L321 300L348 301L355 307L358 331L359 332L359 353L358 354L355 383L350 397L349 405Q346 416 338 422L336 423L325 423L324 422L314 422L306 424L292 438L286 453L283 457Q280 470 274 481L273 489L270 496L270 501L266 509L266 517L261 532L261 540L257 551L256 563L252 576Q252 589 248 599L248 607L246 612L244 627L242 631L242 637L240 640L238 658L236 662L235 681L232 697L231 719L229 729L229 751L228 756L226 758L217 759L206 754L210 749L210 740L208 734Q195 736 191 730L193 726L207 725L210 723L210 720L201 720L190 722L184 725L179 725Q177 727 178 733L181 740L181 745L175 755Q164 762 145 759Q137 756 133 751L126 729L126 720L123 708L122 688L121 686L122 684L119 673L118 652L116 648L115 629L111 614L111 608L112 605L109 598L109 592L106 580L106 570L102 560L101 543L99 540L96 526L94 509L93 508L93 500L91 496L91 486L88 479L87 470L83 462L79 448L69 431L59 423Q53 418 43 418L42 419L22 420L18 416L17 411L11 399L9 389L6 384L4 367Q6 365 5 361L4 360L4 332L5 331L6 319L12 307Q15 304 24 306L25 307L36 307L48 303L52 299Q57 295 55 286L52 279L52 275L42 252L30 238L10 207L9 204L9 182L11 174L11 165L15 154L22 121L32 95L33 89L36 85L38 75L42 65L55 44L61 29L71 16L76 12L78 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-69-a.webp"
+  },
+  {
+    "id": "mq-linton-69-d",
+    "nom": "uu",
+    "autresNoms": [],
+    "langue": "marquisien",
+    "aire": "marquises",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXIX",
+      "figure": "D, uu, vue de face",
+      "pagePdf": 246,
+      "contexte": "Planche LXIX : « Clubs and staffs: A, head of old uu; B, head of modern uu; C, top of chief’s staff; D, uu, front view; E, parahu, front view; F, chief’s staff; G, scepter of chief’s son (kouvai) » (massues et bâtons : A, tête d’un ancien uu ; D, uu, vue de face ; E, parahu, vue de face ; G, sceptre de fils de chef (kouvai)). Texte (p. 391) : deux sortes de massues étaient en usage aux Marquises, dont le uu, objet assez courant dans les collections ; un exemplaire moyen mesure 4 pieds 6 pouces (137 cm), avec une tête de 18 pouces (46 cm) ; le manche, rond ou ovale, s’aplatit à son extrémité haute pour former une tête en deux parties, avec deux boutons latéraux. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 113 873",
+      "d": "M44 4Q56 3 64 6L85 23L90 36L96 45L98 53L102 59L103 69L105 74L105 81L104 85L99 91L96 98L96 103L100 107Q105 107 107 111L109 118L109 127L106 134L106 138L103 143L97 144L92 148Q91 155 85 159L82 168L82 175L78 187L78 195L75 207L75 218L73 226L72 262L70 272L69 377L68 378L68 394L69 395L69 416L68 417L68 437Q70 438 69 443Q67 444 68 449L68 451L68 500L67 501L67 517L68 518L68 532Q66 533 67 539Q70 540 68 547L67 548L66 787L65 789L66 790L66 799L66 801L66 846L67 851L66 853L67 856L66 860L63 863Q59 862 58 865L57 868L52 869Q46 868 43 864L41 856L41 848L43 840L43 825Q40 823 42 817L43 813L42 812L42 767L43 766L43 723L44 722L44 652Q41 650 43 644L44 643L44 598L45 597L45 362L44 361L44 335L43 334L42 292L43 287L42 286Q44 278 41 275L42 274L42 265L41 264L41 252L39 242L38 216L37 215L34 180L30 163L25 148L18 144L11 143L7 140L5 134L6 133L6 125L4 117L5 113L8 110L17 108L18 107L18 99L8 84L7 73L9 66L9 59L12 54L13 49L14 37L18 33Q21 23 28 16Q33 15 36 11L40 6L44 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-69-d.webp"
+  },
+  {
+    "id": "mq-linton-69-e",
+    "nom": "parahu",
+    "autresNoms": [
+      "parahua"
+    ],
+    "langue": "marquisien",
+    "aire": "marquises",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXIX",
+      "figure": "E, parahu, vue de face",
+      "pagePdf": 246,
+      "contexte": "Planche LXIX : « Clubs and staffs: A, head of old uu; B, head of modern uu; C, top of chief’s staff; D, uu, front view; E, parahu, front view; F, chief’s staff; G, scepter of chief’s son (kouvai) » (massues et bâtons : A, tête d’un ancien uu ; D, uu, vue de face ; E, parahu, vue de face ; G, sceptre de fils de chef (kouvai)). Texte (p. 392) : le parahua (Dordillon, 17) a un manche identique à celui du uu, mais la tête sculptée est remplacée par une lame à bords tranchants proche de celle d’une pagaie de canoë américain moderne ; ces armes ne semblent jamais avoir été sculptées ni noircies et sont en général plus longues que le uu. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 81 975",
+      "d": "M41 4L52 6L64 16L71 25L76 37L77 41L77 66L75 74L75 83L76 84L76 92L75 93L74 112L73 113L73 129L71 138L70 165L69 166L69 174L67 184L66 204L63 220L63 237L60 254L59 270L57 277L55 307L54 308L54 320L53 321L53 332L52 333L52 352L50 363L50 391L49 392L49 400L49 402L49 457L48 458L48 473L47 474L47 491L48 492L48 561L49 565L48 566L48 680L49 683L48 684L47 746L48 747L48 761Q46 762 47 767L48 769Q46 770 47 775Q50 776 48 782L47 783L46 849Q49 850 47 856Q45 857 46 863L46 865L47 896L46 897L46 947L49 954L49 963L45 970Q39 972 28 971L22 964L22 958L26 944L26 927L27 926L31 729Q28 727 30 721L31 720L31 692L32 688L31 687L31 627L32 626L32 609L31 608L31 569L30 568L30 431L29 430L29 397L28 396L28 379L27 378L27 349L26 348L26 329L25 328L24 309L23 308L22 281L21 280L20 261L19 260L18 244L17 243L17 228L16 227L16 217L15 216L15 206L13 198L13 185L12 184L10 151L9 150L9 126L8 125L8 114L6 103L6 78L5 77L5 67L4 66L4 47L9 25L14 19Q18 14 27 12L30 9L32 6L41 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-69-e.webp"
+  },
+  {
+    "id": "mq-linton-69-g",
+    "nom": "kouvai",
+    "autresNoms": [],
+    "langue": "marquisien",
+    "aire": "marquises",
+    "ile": "Hiva Oa",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [
+      {
+        "nature": "traduction",
+        "texte": "sceptre de fils de chef",
+        "original": "a chief’s son’s scepter (kouvai)",
+        "source": "linton-1923",
+        "page": 393
+      }
+    ],
+    "releve": {
+      "source": "linton-1923",
+      "planche": "LXIX",
+      "figure": "G, sceptre de fils de chef",
+      "pagePdf": 246,
+      "contexte": "Planche LXIX : « Clubs and staffs: A, head of old uu; B, head of modern uu; C, top of chief’s staff; D, uu, front view; E, parahu, front view; F, chief’s staff; G, scepter of chief’s son (kouvai) » (massues et bâtons : A, tête d’un ancien uu ; D, uu, vue de face ; E, parahu, vue de face ; G, sceptre de fils de chef (kouvai)). Texte (p. 393) : un exemplaire de sceptre de fils de chef (kouvai) provient d’une grotte funéraire de la vallée d’Atu Ona, à Hiva Oa ; selon les informateurs, un kouvai était fait pour le fils d’un chef lorsqu’on lui construisait une maison neuve ; il était enfoncé dans le chaume et y restait, sans jamais être porté ni utilisé. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 127 792",
+      "d": "M54 4L64 4L65 6L66 21Q63 23 64 30Q66 33 68 29L69 7L71 5L78 4L81 6L88 7L92 11Q99 12 102 17L118 41L121 54L123 87L121 95L120 131L117 136L116 152L114 156L113 166L111 170L108 188L106 192L106 202L103 206Q103 214 99 219L99 231L94 245L93 257Q88 260 88 268L89 271L86 281L85 304L81 320L81 331Q77 338 77 350L73 361L72 377L65 409L63 444L61 455L61 491L60 492L60 501L59 502L58 513L59 514L59 522L58 523L58 563L57 564L58 565L58 574L57 575L57 584L58 587L57 588L57 611L55 620L54 672L52 683L52 725L51 726L50 775L47 783L44 786L35 788L29 784L27 774L27 725L28 724L29 710L28 709L28 700L29 699L29 667L30 666L30 651L31 650L32 603L31 602L31 590Q35 583 33 572L32 571L31 497L30 496L30 483L27 468L28 467L28 441L27 440L27 428L25 423L25 408L23 401L23 386L21 377L21 367L19 361L18 344L16 339L15 327Q17 325 16 321L11 296L10 250L9 249L9 196L8 195L8 178L7 177L7 164L6 163L5 128L6 127L6 118L5 117L5 107L4 106L4 95Q6 93 5 89L4 85L7 79L9 69Q6 67 8 61L9 59Q7 57 8 53L11 43L16 35L16 30L19 21Q21 19 27 20L29 23L30 28L27 37L27 46L29 55L28 56L28 70L29 72Q33 73 34 70L35 54L38 48Q36 41 39 40L39 12L41 10L44 9L47 10L54 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-linton-69-g.webp"
   },
   {
     "id": "mq-handy1923-22-b",
@@ -8894,5 +9608,342 @@
       "d": "M175 4L193 4L193 7L199 7L199 10L202 10Q201 15 205 13L205 19L208 19L208 25L211 26L211 34L214 34L214 40L217 40L217 45L220 46L220 51L223 51L223 60L226 60L226 69L229 69Q228 74 232 72L232 75Q235 74 234 78L237 78L237 81L240 81L240 84L243 84L243 87Q248 86 246 90L252 90L252 93L258 93L258 96L264 96L264 99L273 99L273 102L282 102L282 105L291 105L292 108L311 108L311 105L320 105L320 102L326 102L326 99L329 99L329 96L332 96L332 93L335 93Q334 89 338 90L338 84L341 84L341 54L338 54L338 45L335 45Q336 42 332 43L332 37L329 37L329 34L326 34L326 31Q322 33 323 28L317 28L317 25L311 25L311 22L294 22L294 25L289 25L288 28L282 28Q284 33 279 31L279 37Q275 36 276 40L279 40L279 48L282 48L282 51Q287 50 285 54L294 54L294 57L302 57L302 54L305 54Q304 50 308 51L308 43L305 43L305 37L294 37L294 40L291 41L291 48L297 48L297 43L299 43L299 51L291 51L291 48L288 48L288 37L291 37L292 34L305 34L305 37L308 37L308 40L311 41L311 54Q307 53 308 57L302 57L302 60L291 60L291 57L285 57L285 54L282 54L282 51L279 51Q281 47 276 48L276 43L273 43L273 37L276 37L276 28Q281 30 279 25L285 25L285 22L291 22L291 19L314 19L314 22L323 22L323 25Q328 24 326 28L332 28L332 31Q337 30 335 34L341 34L341 37Q346 36 344 40L350 40L350 43L356 43Q355 46 359 45L359 48L362 48L362 51L367 51L367 54L370 54L370 57Q375 56 373 60L379 60L379 63L382 63L382 66Q387 65 385 69L391 69L391 72L394 72L394 75L397 75L397 78Q402 77 400 81L406 81L406 84L409 84Q408 89 412 87L412 93L418 93Q417 98 421 96L421 102L424 102L424 105Q427 104 426 108L429 108Q428 111 432 110L432 113L435 113L435 119L438 119L438 125L441 125L441 131L444 131L444 137Q449 136 447 140L441 140L441 135L438 134L438 128L435 128L435 125L432 125L432 122L429 122Q431 118 426 119L426 116Q423 117 424 113L421 113L421 110L418 110Q419 107 415 108L415 105L409 105L409 102L403 102Q405 98 400 99L400 102L385 102L385 105L380 105L379 108L373 108Q374 111 370 110L370 113L364 113L364 116Q361 115 362 119L359 119Q361 124 356 122L356 128L353 128Q355 133 350 131L350 140L356 140L357 137L364 137L364 131L367 131L367 128Q372 130 370 125L376 125L376 122L400 122L400 125L403 125L403 128L406 128Q405 133 409 131L409 137L412 137L412 140Q417 139 415 143L412 143L412 146L342 146L341 149L226 149L226 137L229 137L229 131L232 131L232 128Q235 129 234 125L261 125L261 128L267 128L267 131L270 131L270 134Q275 133 273 137L279 137L279 140L285 140L286 143L297 143L297 132L294 131L294 125L291 125L291 119L288 119L288 116Q284 118 285 113L279 113L279 108L273 108L273 105L267 105L267 102L250 102L249 99L240 99L240 102L223 102L223 105L217 105L217 108L214 108Q215 111 211 110L211 113L208 113L208 119L205 120L205 143L205 143L191 143L190 146L97 146L96 149L66 149L66 146L34 146L34 134L37 134L37 131Q40 132 39 128L42 128L42 125L45 125L45 122Q50 124 48 119L69 119L69 122L75 122L75 125L78 125L78 128L81 128Q80 133 84 131L84 137L102 137L102 126L99 125L99 116L96 116L96 110L93 110Q94 107 90 108L90 102L87 102L87 99Q83 101 84 96L78 96L78 93L75 93L75 90L42 90L42 93L37 93L37 96L34 96L34 99L31 99L31 102Q27 101 28 105L22 105Q24 110 19 108L19 113L16 113L16 116L13 116Q15 121 10 119L10 125L7 125L7 131L4 131L4 123L7 122L7 116L10 116L10 110L13 110Q12 107 16 108L16 105L19 105L19 99L22 99L22 96L25 96Q24 92 28 93L28 87L31 87L31 84Q36 86 34 81L37 81L37 76Q40 76 39 72L42 72L42 69L45 69Q44 65 48 66L48 60L51 60L51 57L54 57L54 54L57 54L57 51L60 51L60 48Q65 50 63 45Q67 46 67 43L72 43L72 40Q77 42 75 37L81 37L81 34L84 34L84 31Q89 33 87 28L93 28L93 25L99 25L99 22L104 22L104 19L134 19L134 22L140 22Q139 27 143 25L143 31L146 31Q145 36 149 34L149 54Q145 53 146 57L140 57L140 60L125 60L125 57L119 57L119 52L116 51L116 45L119 45Q118 42 122 43L122 40Q127 42 125 37L134 37L134 40L137 40Q136 45 140 43L140 51L129 51L128 48L137 48L137 43Q133 45 134 40L128 40L128 43L122 43L122 54L125 54L126 57L140 57Q139 53 143 54L143 48L146 48L146 40L143 40L143 35L140 34L140 28Q136 30 137 25L131 25L131 22L110 22L110 25L104 25L104 28Q101 27 102 31L99 31L99 37L96 37L96 45L93 46L93 60L96 60L96 69L99 69Q98 74 102 72L102 78Q105 77 104 81L110 81L110 84Q115 83 113 87L122 87L122 90L131 90L132 93L158 93L158 90L167 90L167 87L172 87L172 84Q177 86 175 81L181 81L181 78L184 78Q183 74 187 75L187 69L190 69L190 64L193 63L193 57L196 57L196 48L199 48L199 13L196 13L196 10L193 10L193 7L178 7L178 10L172 10Q174 15 169 13L169 19L167 20L167 28L169 28L169 22L172 22Q171 18 175 19L175 22L178 23L178 34L175 34L175 40L172 40Q174 45 169 43L169 40L164 40L164 34L161 34L161 22L164 22L164 13L167 13L167 10Q170 11 169 7L175 7L175 4ZM164 28Q169 27 167 31Q163 33 164 28ZM167 34L172 34L172 40L169 40L169 37Q166 38 167 34Z",
       "remplissage": "evenodd"
     }
+  },
+  {
+    "id": "mq-edge-41-1",
+    "nom": "Massue de bois noir poli",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "edge-partington-1890",
+      "planche": "41",
+      "figure": "1",
+      "pagePdf": 110,
+      "contexte": "Planche « Marquesas Islands » (collection Heape) : « N° 1. Club made of hard and highly polished black wood » (massue de bois dur noir très poli). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 1609 1075",
+      "d": "M1500 4L1509 5L1513 9L1515 12L1519 12Q1519 7 1527 8L1544 14L1557 25L1558 31Q1559 28 1564 29L1567 32L1570 36L1576 39L1584 48L1589 52L1595 64L1590 71L1594 76L1601 81L1603 85L1605 96L1605 115L1601 131L1593 153Q1584 161 1578 174L1570 182Q1554 188 1542 197L1533 199L1519 206L1510 208Q1506 205 1499 206L1484 210L1463 220L1465 229L1476 241L1476 245L1468 255L1457 262L1441 269L1435 265L1429 252L1424 245L1411 241L1389 240L1380 242L1367 242L1363 244L1352 245L1339 249L1329 255L1316 259L1305 266L1298 267L1283 276L1275 279L1239 304L1218 317L1205 323L1161 357L1137 370L1103 394L1084 404L1053 427L1052 429L1045 433L1036 435L1023 442L1013 451L999 458L965 481L948 489L933 503L918 512L910 515L899 523L893 525L849 554L838 559L801 585L785 592L776 600L766 604L762 608L737 624L722 631L707 643L696 647L683 657L676 660L664 669L655 673Q647 681 636 685L609 704Q563 729 523 759Q509 764 500 773L490 777L476 789L466 794L450 806L444 808L430 818L422 821L408 831L400 834L389 843Q374 849 364 859L351 865L332 879L309 891L298 900Q281 908 268 919L254 926L225 946L215 950L200 961L186 968L165 982L163 982L140 998L124 1007L116 1014L105 1018L89 1031L81 1034L75 1039L43 1058L39 1062L36 1066Q31 1073 19 1071L11 1069L7 1066L6 1058L4 1054L4 1048L12 1038L24 1034L47 1017L78 998L87 990L96 986L103 980L128 966Q140 959 150 949L207 912L231 894L241 890L254 880L263 876Q274 866 289 860L327 831L338 827L369 805L392 793L415 777L422 774L429 768L482 734L500 719L508 714L518 712L537 698L545 694L553 687L581 669L586 668Q596 657 611 650L621 640Q637 632 651 621L664 615L676 603L710 584L734 567L739 565L757 551L762 549L772 541L784 535L823 508L828 506L855 486L871 477L878 470L886 467L894 460L946 427L951 422L958 419L975 407L984 403L999 391L1008 388L1017 381L1021 381L1024 383L1023 378L1042 364L1051 360L1060 352L1080 340L1105 321L1129 307L1138 299L1163 284L1179 270L1195 262L1217 246L1231 239L1252 224L1265 218L1299 189L1309 176L1319 168L1328 154L1336 135L1342 127L1342 116L1332 104L1332 98L1338 91L1371 72L1375 75L1377 82L1384 92Q1390 93 1392 91Q1394 85 1400 81L1406 76L1415 64L1414 59L1423 49Q1428 49 1430 45L1431 39L1442 28L1463 13L1474 10L1479 7L1483 7L1486 10Q1485 13 1488 12L1490 12L1496 12L1496 7L1500 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-edge-41-1.webp",
+    "image": "dessin"
+  },
+  {
+    "id": "mq-edge-42-3",
+    "nom": "Repose-pied d’échasse sculpté",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "edge-partington-1890",
+      "planche": "42",
+      "figure": "3",
+      "pagePdf": 112,
+      "contexte": "Planche « Marquesas Islands » (British Museum) : « N° 3, 4, 5. Footrests from stilts » (repose-pieds d’échasses). Le n° 1 de la même planche est dit « Dancing stilt », l’appui-pied de bois dur sombre et la perche de bois clair, avec un décor gravé. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 274 1037",
+      "d": "M62 4Q74 2 77 10L78 21L79 22L80 64L84 84L93 111L117 139L138 155L150 162L158 164L188 165L190 166L192 165L193 166L210 166L211 165L238 165Q242 168 251 167L257 172Q260 174 260 181L264 186L267 189Q272 193 270 205L269 206L267 227L265 231L264 252L263 253L261 275L260 276L259 302L256 317L255 347L254 348L253 364L254 365L254 375L251 382L251 398Q254 399 252 405L252 407L251 435L250 436L250 457L249 458L249 473L248 478L249 479L249 487L246 504L246 517Q248 518 247 523L246 524L246 553L243 565L243 597L241 606L240 633L241 634L241 656L239 664L239 688L238 689L238 700L236 710L235 739L233 750L233 775L233 777L233 785L231 792L230 817L229 818L227 862L225 869L224 887L223 888L222 904L221 905L221 927L219 935L219 968L217 972L217 988L215 996L214 1024L211 1031L204 1033L196 1028L190 1016L189 1007L182 986L178 965L171 948L168 931L163 919L150 868L143 849L143 839L140 827L140 819L135 804L131 781L123 753L123 748L120 739L117 718L113 706L112 690Q115 688 113 682L110 674L108 671L103 668L97 650L98 646L96 638L99 634Q103 635 103 632Q104 628 99 630Q93 625 92 617L89 583L87 580L85 565L83 561L83 550L88 541L88 533L87 532L84 508L78 488Q83 484 81 474L80 472L82 465L92 449L92 445L82 414L76 406L75 401L76 400L76 378L78 371L82 367Q79 365 80 360Q86 355 84 343L90 336L92 335L98 327L98 322L93 320L74 318L63 314L57 310L54 305L49 288L48 271L47 270L47 259L48 255L47 254L47 244L49 233L48 232L48 218Q44 214 45 205L46 202L41 195L33 190Q20 178 14 160L14 156L9 143L6 128L6 121L4 113L4 99L5 98L7 79L17 47Q26 25 43 12L49 8L62 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-edge-42-3.webp",
+    "image": "dessin"
+  },
+  {
+    "id": "mq-edge-47-2",
+    "nom": "Tikihe Atua",
+    "autresNoms": [
+      "Tihiki-atua"
+    ],
+    "langue": "marquisien",
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [
+      {
+        "nature": "traduction",
+        "texte": "un dieu",
+        "original": "“A god” (Tikihe Atua)",
+        "source": "edge-partington-1890",
+        "page": 47
+      }
+    ],
+    "releve": {
+      "source": "edge-partington-1890",
+      "planche": "47",
+      "figure": "2",
+      "pagePdf": 122,
+      "contexte": "Planche « Marquesas Islands » (British Museum) : « N° 2. “A god” (Tikihe Atua) probably from a canoe » (« un dieu », probablement d’une pirogue). Note au bas de la planche : « N° 2 Tihiki-atua. Sacred ornament from a canoe. L.M.S. Cat. » (ornement sacré d’une pirogue ; catalogue de la London Missionary Society). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 782 580",
+      "d": "M48 4Q57 2 61 6L68 13L80 21L93 47L97 61L99 76L104 90L105 101L101 111L103 116L116 130L128 138L149 147L154 152Q157 154 156 160L153 164L143 170L145 171L156 171L163 177L167 186L167 192L164 196L158 201L157 203L157 214L158 215Q156 225 159 231L158 236L159 238L164 239L171 237L185 237L191 235L196 235L197 236L210 237L218 241L231 251L258 268Q271 272 282 279L286 279L295 272L301 247L310 233L318 230L323 230Q332 233 338 241L348 262L349 277L348 278L348 289L343 297L338 301L342 314L352 328L354 336L351 347L352 348L352 365Q354 372 360 376L368 383L369 389L366 394L338 409L325 414L321 418L320 421Q323 429 331 433Q337 440 349 442L364 445L386 452L391 452Q398 455 408 456L428 463L454 466L468 471L481 472L487 474L500 475L507 477L532 477L533 476L553 475L574 465L580 465Q581 471 576 473L559 479L548 485L532 488L531 487L515 487L514 486L494 485L453 476L441 475L425 471L412 466L380 460L342 447L325 445L319 441L313 434L309 423L307 422L291 436Q286 446 277 453L265 459L254 468L254 473L261 479Q266 482 275 481L279 478L286 464L291 459L297 456L296 461L285 478L285 481Q287 484 294 482L304 488L318 489L328 492L335 486L346 473L347 474L342 487Q344 489 349 488L347 501L353 501L363 506L369 506L373 504L392 504L399 501Q403 508 416 508L425 503L429 503Q435 507 447 506L449 509Q456 521 467 530L472 532L487 533L488 532L497 532L500 533Q505 532 508 527L511 527L519 532L523 532Q528 526 537 524L539 528Q543 531 552 530Q562 526 569 519L572 511L583 499L592 486L595 479L602 471Q605 468 604 463Q603 458 597 459L588 465L584 465Q581 464 582 461L609 428L617 410L623 402L633 382L635 375L647 361L653 358L660 358L668 362L692 369Q700 376 712 380L739 399L742 402Q753 406 759 416L776 440L778 448L776 453L768 462L758 469L740 476L729 478L708 478L691 474L675 478L665 483L655 485Q644 484 638 486L631 492L615 516L603 539L597 555L587 570L575 576L565 576L551 572L543 572L507 565L481 556L451 550L415 547L386 540L366 538L356 535L338 534L327 532L323 530L315 530L302 526L296 526L284 523L277 523L271 521L255 519L227 511L219 510L213 507L192 503L167 496Q158 494 154 489L145 489L137 482L134 482L129 493L113 501L106 502L86 511L80 512L71 507L64 506L60 503Q58 491 53 483L51 469L44 455L43 446L48 438L54 433L55 428Q60 423 62 415L73 404Q75 405 74 403L83 392Q86 389 85 383L81 377L60 363Q45 346 45 314L47 303L46 302L46 290L54 273L55 266L53 255L42 223L36 210L20 187L15 176Q13 170 14 161L29 131L31 122L28 115L27 104L16 84L10 65Q5 60 4 52L7 42L7 36Q4 31 4 24L11 15L18 11L26 9L37 9L48 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-edge-47-2.webp",
+    "image": "dessin"
+  },
+  {
+    "id": "mq-edge-47-6",
+    "nom": "Éventail de feuille tressée à manche de bois sculpté",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "edge-partington-1890",
+      "planche": "47",
+      "figure": "6",
+      "pagePdf": 122,
+      "contexte": "Planche « Marquesas Islands » (British Museum) : « N° 6. Fan of plaited leaf, with carved wood handle » (éventail de feuille tressée, à manche de bois sculpté). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 911 1163",
+      "d": "M689 4Q697 4 699 11L704 19L706 27L716 48L721 54L731 85L737 99L746 114Q747 123 752 129L756 144Q762 153 765 166L771 176L778 197L788 215Q788 225 793 231L793 240L796 247L802 275L807 288L808 304L810 309L812 324L815 332L815 343L816 344L816 350L819 365L819 377L820 378L820 399L822 404L823 458L822 459L822 484L821 487L822 491Q819 492 821 499L822 500L822 508L819 518L819 526L815 546L815 553L813 561L813 573L810 590L802 604L793 629L781 643L771 667L763 676L760 678L750 695L736 711L724 731L720 735Q708 740 701 750L697 755L688 762L686 767L696 776Q700 778 699 786L698 791L711 802L714 817L719 824L719 828L723 831L730 837L737 851L742 855Q748 855 751 860L758 872L758 879L765 889L773 905L776 917L776 924Q781 929 782 939L781 944L783 945L795 945L801 951L803 954L805 963L804 965L809 968L818 971L823 977L833 989L836 1002L836 1009L840 1016L846 1021L855 1044L857 1054L863 1062Q870 1063 871 1059L871 1049Q869 1047 870 1042L867 1035L867 1029L870 1025L876 1024L882 1030L893 1049L894 1059L898 1062L905 1068Q909 1075 907 1089L905 1098L901 1105L892 1112Q892 1116 895 1116L898 1119L900 1124Q897 1132 892 1137L884 1143L878 1150L871 1152L860 1159L854 1159L844 1154L840 1151L837 1143L835 1143L822 1153L811 1153Q803 1151 798 1147L792 1137Q794 1126 790 1122L777 1105L772 1102L771 1099L776 1091Q779 1089 787 1090L793 1091Q793 1083 787 1079L783 1077L774 1060L774 1052L773 1050Q762 1044 755 1035L753 1031L752 1021L746 1008L746 1004L747 1003L744 999L741 998L733 983L732 977L736 971L736 968L734 968L714 953Q699 938 695 914L691 913L684 901L683 890Q685 888 684 884L678 873L678 866Q682 861 682 852L681 849L674 846L671 841L664 838L657 826L654 814L644 803L643 796L644 792Q640 788 632 789L616 792L612 794L598 795L591 799L574 800Q572 803 567 801L563 803L549 804L548 805L531 805L530 804L516 804L515 803Q513 806 508 804L507 803L494 803L489 801L476 801L467 797L457 797Q453 793 445 794L442 795L437 794L430 789L418 786L415 784L414 781L404 778L385 768L370 758L362 755L354 748Q339 742 328 733L324 732L313 723Q301 720 294 713L289 706Q281 704 276 698L272 691L270 691L263 685L242 662L235 657L231 650Q224 648 221 643L218 637L209 631L207 625L205 622L195 616L189 607L182 602L181 599L173 591L170 584L164 577Q161 578 162 576Q145 551 124 531L121 524Q114 518 111 509L100 496L95 493L89 481L84 478Q82 469 75 466L72 459L66 453L63 445L57 439L46 420L28 398Q26 389 20 385L18 377L4 354L4 347L10 340L21 332L25 327L49 310L58 305L62 300Q85 286 105 268L128 255L132 251L140 248L147 241L172 225L183 220L215 197L219 196L241 183L278 158L346 124L421 96L430 91L437 90L457 81L463 80L477 73L490 70L499 66L503 66L514 60L526 58L543 52L571 39L612 28L631 18Q643 17 652 12L663 11L676 6Q684 7 689 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-edge-47-6.webp",
+    "image": "dessin"
+  },
+  {
+    "id": "mq-edge-48-1",
+    "nom": "Écope à manche en forme de tête humaine",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "edge-partington-1890",
+      "planche": "48",
+      "figure": "1",
+      "pagePdf": 124,
+      "contexte": "Planche « The Marquesas Is. » (British Museum, collection de prêt de la London Missionary Society) : « N° 1. Scoop with handle in form of a conventional human head » (écope dont le manche a la forme d’une tête humaine conventionnelle). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 914 338",
+      "d": "M109 4L144 4Q153 9 160 18L168 34L170 58L161 72L157 86L157 97L161 102L164 100L175 100L188 105L236 112L247 115L254 115L263 117L294 118L300 120L310 120L311 121L326 121L337 124L352 124L361 126L366 125L367 126L378 126L379 127L404 127L413 129L424 129L425 130L440 131L441 130L450 130L461 133L476 133L477 134L489 134L490 135L510 135L511 136L534 136L535 137L546 137L547 138L566 138L567 139L579 139L580 140L606 141L611 140L627 143L697 143L698 142L720 141L728 139L740 139L741 138L765 137L766 136L783 136L793 134L815 133L821 131L833 131L834 130L848 130L857 128L866 128L870 133Q871 140 876 144L881 145L896 141Q902 142 904 148L908 160L910 172L909 173L909 183L902 192Q887 198 876 208L865 213L849 225L838 230L821 244L800 253L781 267L761 279L744 287L738 292L687 317L639 334L371 334L365 331L358 330L330 321L315 313L309 312L255 288L244 280L225 270L219 264L210 259L193 246L178 233L147 197L137 189L131 177L102 143L83 130L55 123L31 112L11 111L4 107Q3 101 7 100L19 92L41 72L51 70L57 65L58 61L57 56L58 52L62 48Q74 44 81 35L95 15L102 8L109 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-edge-48-1.webp",
+    "image": "dessin"
+  },
+  {
+    "id": "mq-bm1910-129-7",
+    "nom": "Pilon à poi",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "british-museum-1910",
+      "figure": "129, n° 7",
+      "page": 148,
+      "pagePdf": 181,
+      "contexte": "Fig. 129 : « Poi pounders from Polynesia. […] 7, 8. Marquesas Islands » (pilons à poi de Polynésie ; n° 7 et 8, îles Marquises). Le texte (p. 147) explique que la racine de taro était pilée (fig. 129) en une sorte de farine, délayée dans l’eau puis laissée fermenter ; la pâte obtenue, le poi, se faisait dans toutes les îles. La matière n’est pas dite ; la pierre est déduite de l’image. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 219 416",
+      "d": "M106 4L113 6L121 6L132 9Q149 19 161 35L169 52L172 67L172 79L163 96L161 120L162 121L162 130L164 137L164 144L165 145L165 152L166 153L166 160L167 161L169 179L173 190L175 203L183 230L186 246L190 256L190 260L200 296L200 301L203 309L204 318L210 343L213 370L215 376L215 383L214 388L210 394L193 401L189 401L171 406L139 408L138 409L130 409L122 411L113 411L112 412L99 412L98 411L78 411L77 410L67 410L66 409L42 408L37 406Q24 406 15 402L7 396Q2 390 4 378L5 377L5 369L8 362L10 344L13 337L13 328L15 322L17 303L22 283L22 278L26 265L26 259L28 254L30 239L35 223L36 206L40 192L41 182L44 172L48 149L51 140L54 116L55 115L55 99L52 91L40 76L40 64L46 45L50 41L51 37L60 25L69 17L83 9L106 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-bm1910-129-7.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "mq-bm1910-129-8",
+    "nom": "Pilon à poi à tête sculptée de visages",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "visage-yeux",
+    "supports": [
+      "pierre"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "british-museum-1910",
+      "figure": "129, n° 8",
+      "page": 148,
+      "pagePdf": 181,
+      "contexte": "Fig. 129 : « Poi pounders from Polynesia. […] 7, 8. Marquesas Islands » (pilons à poi de Polynésie ; n° 7 et 8, îles Marquises). Le texte (p. 147) explique que la racine de taro était pilée (fig. 129) en une sorte de farine, délayée dans l’eau puis laissée fermenter ; la pâte obtenue, le poi, se faisait dans toutes les îles. La matière n’est pas dite ; la pierre est déduite de l’image. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 322 500",
+      "d": "M180 4L200 7Q207 10 211 16L222 38L224 51L228 59L229 71L224 79L224 85L225 90L220 98L219 105L210 126L207 141L205 145Q206 149 204 151L204 177L205 178L205 196L208 213L208 224L210 233L212 260L221 296L239 337Q245 342 248 352L257 362L269 382L272 384L280 392L288 400Q287 402 290 401L317 424Q319 427 318 434L314 439L303 447L293 452L262 464L241 470L228 472L224 474L182 480L178 479L167 481Q169 485 168 494Q167 497 161 496Q157 494 157 490L158 488L158 486Q159 481 157 482L156 481L134 481L129 480L127 480L108 479L107 478L95 477L51 466L19 453L7 445Q3 441 4 433L7 427L30 404L36 399L57 374L70 354L79 333L83 329L89 306L93 297L93 293L97 282L97 277L101 263L103 242L104 241L104 229L106 221L107 153L103 145L103 133L101 130L100 121Q97 118 97 112L92 105L92 96Q95 94 93 89L85 82L85 74L83 63Q86 59 85 52L91 36L100 19L108 11Q114 6 126 6L137 9L145 18L154 30L158 31Q161 21 168 15L169 11L174 6L180 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-bm1910-129-8.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "mq-bm1910-138-face",
+    "nom": "Repose-pied d’échasse de bois",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "british-museum-1910",
+      "figure": "138, vue de face",
+      "page": 157,
+      "pagePdf": 190,
+      "contexte": "Fig. 138 : « Wooden foot-rest for stilts used in certain ceremonies. Marquesas Islands » (repose-pied de bois pour des échasses utilisées dans certaines cérémonies, îles Marquises). La figure montre la pièce de face et de profil ; ici, la vue de face. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 304 1526",
+      "d": "M147 4L158 4L159 5L171 6L186 11L207 22L226 35L241 50L264 81Q277 105 286 134L293 160L293 166L296 179L296 186L298 195L298 208L299 209L299 226L300 228L299 229L299 269L298 270L298 284L296 294L295 316L292 329L291 341L282 368Q275 384 264 396L259 400Q251 415 240 428L238 435L238 443Q239 450 246 453Q248 452 247 455Q255 460 258 472L258 504L257 505L257 520L253 526L249 529L248 535Q253 539 251 552Q248 561 241 566Q238 568 239 574L244 588L242 598L237 606L237 611Q240 613 239 619L231 640L230 715L229 717L230 718L230 729Q228 730 229 736L230 741L229 742L229 754L228 755L228 768L231 776L231 787L232 788L232 797L233 798L234 810L231 823L227 832L225 856L224 857L223 891L222 892L222 920L221 921L221 937L220 938L219 960L218 961L217 982L216 983L216 996L217 997L217 1007L216 1008L216 1035L215 1036L214 1051L215 1052L215 1088L214 1089L214 1105L213 1106L213 1118L212 1119L211 1152L210 1153L210 1162L208 1170L208 1184L206 1193L206 1213L205 1214L205 1225L204 1226L203 1266L199 1287L198 1318L197 1319L196 1346L195 1347L195 1364L194 1365L194 1375L192 1385L193 1389L192 1390L192 1402L191 1403L190 1419L189 1420L189 1433L187 1440L187 1452L181 1478L181 1488L179 1496L172 1511L165 1519L158 1522L147 1522L137 1516L127 1490L121 1458L120 1440L118 1436L118 1392L119 1391L120 1378L118 1368L119 1364L116 1352L116 1338L115 1337L115 1301Q118 1299 116 1294L115 1293L115 1278L113 1267L113 1257Q115 1255 114 1251L113 1250L112 1206L106 1183L105 1150L104 1149L103 1134L101 1128L99 1106L98 1105L98 1090L97 1089L97 1076L96 1075L95 1026L94 1025L94 1015L93 1014L92 998L90 989L87 939L85 928L84 887L83 886L83 858L82 854L83 852L82 851L82 839L75 818Q76 809 73 805L73 787L76 772L81 765L81 748L80 747L80 710L81 709L81 651L80 650L80 641L77 635L73 634L68 620L68 611L65 596L65 586Q69 580 67 570L62 560L62 555L64 551L58 542L58 532L60 526L56 521L53 509L53 496L50 479L50 469Q53 460 60 456L66 452L67 450L66 449Q68 436 65 429Q61 419 53 413L49 411L32 387Q30 378 24 373L14 345L9 320L8 303L6 294L6 285L4 275L4 229L6 220L6 210L7 209L7 199L8 198L9 185L12 175L12 169L17 147L18 136L21 129L25 112L40 79L61 49L72 38Q87 24 108 16L147 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-bm1910-138-face.webp"
+  },
+  {
+    "id": "mq-bm1910-138-profil",
+    "nom": "Repose-pied d’échasse de bois",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "figure-humaine",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "british-museum-1910",
+      "figure": "138, vue de profil",
+      "page": 157,
+      "pagePdf": 190,
+      "contexte": "Fig. 138 : « Wooden foot-rest for stilts used in certain ceremonies. Marquesas Islands » (repose-pied de bois pour des échasses utilisées dans certaines cérémonies, îles Marquises). La figure montre la pièce de face et de profil ; ici, la vue de profil. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 388 1519",
+      "d": "M74 4L84 5L91 11L98 22L103 50L103 60L104 61L104 139L105 140L105 153L106 154L106 171L108 177L110 198L112 203L112 211Q115 215 115 222L118 226L123 241L129 250L131 258L136 263L141 272L150 283L154 286L161 294L181 311L185 315Q189 319 197 319L206 325L215 327L248 341L278 347L288 352L302 353L316 357L332 358L349 362L356 365L367 367L377 376L384 390L384 499L383 504L384 508L383 509L383 537L382 538L382 585L383 586L383 607L382 608L382 653L383 654L383 773L384 777L383 778L382 811L383 812L383 842L384 847L383 848L383 859Q386 860 384 867L383 868L383 921L382 922L382 952Q380 953 381 958L382 959L383 1005L382 1006L382 1022L381 1023L381 1165L380 1166L380 1224L379 1225L379 1330L378 1331L377 1355L376 1356L376 1440L377 1441L377 1476L376 1477L376 1491Q379 1492 377 1498L375 1507L371 1512Q367 1516 358 1515Q351 1513 347 1508L338 1496L334 1487L322 1433L319 1402L316 1390L316 1383L314 1378L309 1333L305 1315L303 1287L300 1274L299 1256L294 1228L294 1219L291 1205L291 1198L289 1192L289 1186L285 1168L285 1161L282 1150L282 1144L280 1138L280 1133L273 1096L273 1080L270 1072L268 1053L265 1040L265 1033L261 1017L255 975L250 957L246 951L229 950L228 949L210 947L206 944L203 931L196 911L196 906L190 875L190 857L196 843L193 840L179 837L169 833L163 813L162 799L161 798L161 786Q165 771 175 762L178 760L180 755L182 732L180 725L179 708L177 699L177 685L178 684L178 665L179 664L179 640L180 639L180 626L181 625L181 596L178 591L168 590L167 591L152 591L151 590L123 590L122 589L112 589L111 588L95 588L82 585L78 582L65 551L61 530L51 499L49 484L43 459L43 449L38 426L37 413L34 409L33 397L26 375L25 359L21 346L20 336L18 331L18 325L15 314L15 308L12 293L11 275L9 268L9 259L7 251L7 237L6 236L5 214L4 213L4 183L5 182L6 152L8 145L9 132L14 106L18 95L18 91L36 44Q43 27 55 16L74 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-bm1910-138-profil.webp"
+  },
+  {
+    "id": "mq-bm1910-146",
+    "nom": "Tête de massue de bois",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "marquises",
+    "ile": null,
+    "type": "visage-yeux",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "british-museum-1910",
+      "figure": "146",
+      "page": 166,
+      "pagePdf": 201,
+      "contexte": "Fig. 146 : « Head of wooden club. Marquesas Islands » (tête de massue de bois, îles Marquises). L’image s’estompe vers le bas, là où le manche se poursuit. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 626 1295",
+      "d": "M310 4L333 6L334 7L343 7L348 9L368 12L386 17L403 24L412 25L426 32L438 41L453 48L471 61L473 64Q494 80 511 100L533 127L543 143L551 160L555 165L572 197L582 222Q584 233 589 242L594 264L607 306L609 323L611 329L611 334L614 345L614 350L620 381L621 401L622 402L622 416L619 433L607 445L594 457Q582 470 574 488L566 514L564 529L570 540L575 540L584 537L604 537L613 539L616 543L620 551L620 576L619 577L619 591L618 592L618 602L616 610L616 621L614 629L614 641L613 642L612 659L611 660L607 691L600 717L600 721L596 730L593 733L561 748L544 759L529 773Q517 785 509 802L496 829Q493 841 487 850L485 858L479 870L476 885L469 902L468 909L463 922L446 981L443 1000L433 1044L431 1060L429 1065L429 1070L425 1088L424 1102L419 1126L419 1138L418 1139L418 1148L417 1149L416 1166L414 1176L414 1190L413 1191L413 1206L411 1217L410 1246L409 1247L409 1256L407 1264L407 1285L406 1288L401 1287L397 1290L381 1291L376 1288L375 1285L370 1286L361 1280Q360 1284 355 1283L352 1282L349 1274L346 1275L343 1274L341 1268L338 1267Q338 1257 334 1252L329 1254L327 1253L326 1241L327 1240L327 1232L325 1229L328 1225L328 1221Q325 1219 326 1213L323 1208L321 1207L318 1208L317 1206L320 1202Q323 1203 322 1200Q325 1197 324 1192Q321 1190 323 1184L325 1182L326 1167L317 1160Q308 1162 306 1158L293 1158L292 1157L251 1157L250 1158L236 1159L227 1165L220 1166L217 1165L211 1169Q210 1173 214 1173L221 1178Q223 1181 222 1188L225 1190L227 1192L226 1195L221 1198L220 1206Q221 1209 226 1208L228 1202Q230 1203 230 1207L225 1211L223 1219L220 1218Q216 1219 217 1226L220 1231Q219 1235 221 1237L221 1254Q225 1255 223 1262Q218 1263 219 1269L215 1269L208 1273L208 1276L206 1268Q202 1266 203 1272L201 1277Q198 1278 199 1276Q195 1272 197 1263L198 1257Q194 1255 195 1261Q192 1264 193 1273L190 1279L179 1283L176 1281L175 1164L174 1163L174 1133L172 1122L172 1100L171 1098L172 1093L171 1092L171 1080L170 1079L170 1069L169 1068L168 1040L166 1032L166 1022L163 1006L163 998L157 972L157 967L155 963L154 953L149 938L147 923L143 911L139 890L134 876L133 867L124 840L119 819L100 767L85 736Q80 726 72 719L54 710L34 706L28 706L23 703L15 683L14 670L13 669L12 643L10 637L9 619L7 609L7 584L5 577L5 559L4 558L4 530L9 524L13 522L36 522L43 524L58 525L59 524L59 507L50 469L41 446L33 432L19 416L9 409Q6 406 7 400L9 391L10 370L16 342L16 335L18 331L20 311L27 285L28 272L38 235L45 217L48 203L52 197Q62 168 76 145L106 105L134 76L147 65L160 58L182 42L216 26L255 12L282 7L309 5L310 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/mq-bm1910-146.webp"
   }
 ]

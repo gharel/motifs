@@ -16,13 +16,22 @@
       "telechargement": "https://archive.org/download/lanouvellecald00sara/lanouvellecald00sara.pdf"
     },
     "sarasin-1929": {
-      "fichier": "sarasin-1929-atlas-taf41-43.pdf",
+      "fichier": "sarasin-1929-atlas-planches.pdf",
       "images": {
         "modele": "https://www.e-rara.ch/i3f/v20/{page}/full/full/0/default.jpg",
         "debut": 31162251,
         "fin": 31162259,
-        "ppp": 288
+        "ppp": 288,
+        "autres": [31162163, 31162195, 31162239, 31162243, 31162247, 31162291, 31162295, 31162299, 31162303, 31162307, 31162335, 31162343, 31162347, 31162351, 31162363, 31162367]
       }
+    },
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
     }
   },
   "communs": {
@@ -1379,6 +1388,383 @@
       }
     },
     {
+      "id": "nc-sarasin1929-27-1",
+      "source": "sarasin-1929",
+      "pagePdf": 10,
+      "zoom": 4,
+      "cadre": [271, 224, 910, 2101],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Hache à disque du chef de Tchambouenne",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "27",
+          "figure": "1",
+          "contexte": "Planche 27 de l’atlas, « Scheibenbeile und Steinmeißel » (haches à disque et ciseaux de pierre), fig. 1 (musée de Bâle) : hache à disque du chef de village de Tchambouenne, près d’Oubatche, longueur 63 cm et demi (texte, p. 124). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-27-2",
+      "source": "sarasin-1929",
+      "pagePdf": 10,
+      "zoom": 4,
+      "cadre": [1012, 237, 1544, 1671],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Hache à disque à lame ovale, Kanala",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "27",
+          "figure": "2",
+          "contexte": "Planche 27 de l’atlas, « Scheibenbeile und Steinmeißel » (haches à disque et ciseaux de pierre), fig. 2 (musée de Bâle) : hache à disque à lame ovale, longueur 51 cm, Kanala (texte, p. 124). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-27-3",
+      "source": "sarasin-1929",
+      "pagePdf": 10,
+      "zoom": 4,
+      "cadre": [1688, 270, 1886, 1743],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Hache à disque à visages sculptés, Houailou",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "27",
+          "figure": "3",
+          "contexte": "Planche 27 de l’atlas, « Scheibenbeile und Steinmeißel » (haches à disque et ciseaux de pierre), fig. 3 (musée de Bâle) : hache à disque avec des visages sculptés à la fourche du manche, longueur 60 cm et demi, vallée de la Houailou (texte, p. 125). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-38-1",
+      "source": "sarasin-1929",
+      "pagePdf": 11,
+      "zoom": 4,
+      "cadre": [284, 368, 1134, 1890],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Chambranle sculpté de case, Yambé",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "38",
+          "figure": "1",
+          "contexte": "Planche 38 de l’atlas, « Skulptierte Türseitenstücke neucaledonischer Hütten » (montants sculptés des côtés de porte de cases néo-calédoniennes), fig. 1 (musée de Bâle) : montant de porte (chambranle) de la case en ruine du chef défunt du village de Yambé, près d’Oubatche, hauteur 1 m 93 cm (texte, p. 140). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-38-2",
+      "source": "sarasin-1929",
+      "pagePdf": 11,
+      "zoom": 4,
+      "cadre": [1186, 510, 1751, 1859],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Chambranle sculpté de case, Ouébia",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "38",
+          "figure": "2",
+          "contexte": "Planche 38 de l’atlas, « Skulptierte Türseitenstücke neucaledonischer Hütten » (montants sculptés des côtés de porte de cases néo-calédoniennes), fig. 2 (musée de Bâle) : montant de porte d’un village ouébia près du cap Colnett, hauteur 1 m 65 cm (texte, p. 140). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-38-5",
+      "source": "sarasin-1929",
+      "pagePdf": 11,
+      "zoom": 4,
+      "cadre": [1516, 2107, 1902, 3232],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Chambranle sculpté de case, région de Kanala",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "38",
+          "figure": "5",
+          "contexte": "Planche 38 de l’atlas, « Skulptierte Türseitenstücke neucaledonischer Hütten » (montants sculptés des côtés de porte de cases néo-calédoniennes), fig. 5 (musée de Bâle) : montant de porte de la région de Kanala, hauteur 1 m 7 cm (texte, p. 141). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-39-2",
+      "source": "sarasin-1929",
+      "pagePdf": 12,
+      "zoom": 4,
+      "cadre": [1578, 246, 1925, 1420],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Chambranle sculpté de case, Nakéty",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "39",
+          "figure": "2",
+          "contexte": "Planche 39 de l’atlas, « Skulptierte Türseitenstücke neucaledonischer Hütten » (montants sculptés des côtés de porte de cases néo-calédoniennes), fig. 2 (musée de Bâle) : montant de porte de Nakéty, hauteur 99 cm (texte, p. 142). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-39-9",
+      "source": "sarasin-1929",
+      "pagePdf": 12,
+      "zoom": 4,
+      "cadre": [1919, 1627, 2149, 2943],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Chambranle sculpté de case, région d’Oubatche",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "39",
+          "figure": "9",
+          "contexte": "Planche 39 de l’atlas, « Skulptierte Türseitenstücke neucaledonischer Hütten » (montants sculptés des côtés de porte de cases néo-calédoniennes), fig. 9 (musée de Bâle) : montant de porte de la région d’Oubatche, hauteur 1 m 26 cm, comme la fig. 10 (texte, p. 142). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-40-1",
+      "source": "sarasin-1929",
+      "pagePdf": 13,
+      "zoom": 4,
+      "cadre": [346, 347, 678, 2035],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Sommet du poteau central d’une case ronde, Ouarai",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "40",
+          "figure": "1",
+          "contexte": "Planche 40 de l’atlas, « Neucaledonische Hüttenskulpturen » (sculptures de cases néo-calédoniennes), fig. 1 (musée de Bâle) : sommet du poteau central d’une case ronde à Ouarai, près de Houailou ; hauteur de la figure humaine, 1 m (texte, p. 146). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-40-3",
+      "source": "sarasin-1929",
+      "pagePdf": 13,
+      "zoom": 4,
+      "cadre": [830, 340, 1356, 1896],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 214,
+      "tailleMini": 6000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Pilier de paroi de case à visage humain",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "40",
+          "figure": "3",
+          "contexte": "Planche 40 de l’atlas, « Neucaledonische Hüttenskulpturen » (sculptures de cases néo-calédoniennes), fig. 3 (musée de Bâle) : un des deux piliers de la paroi d’une case, avec des visages humains, hauteur 1 m 55 cm ; les sculptures regardent vers l’intérieur de la case (texte, p. 146). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-40-4",
+      "source": "sarasin-1929",
+      "pagePdf": 13,
+      "zoom": 4,
+      "cadre": [1484, 370, 1898, 1887],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Pilier de paroi de case à visage humain",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "40",
+          "figure": "4",
+          "contexte": "Planche 40 de l’atlas, « Neucaledonische Hüttenskulpturen » (sculptures de cases néo-calédoniennes), fig. 4 (musée de Bâle) : un des deux piliers de la paroi d’une case, avec des visages humains, hauteur 1 m 55 cm ; les sculptures regardent vers l’intérieur de la case (texte, p. 146). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-40-5",
+      "source": "sarasin-1929",
+      "pagePdf": 13,
+      "zoom": 4,
+      "cadre": [1991, 343, 2373, 1882],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Planche sculptée de l’intérieur d’une case, Ouarai",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "40",
+          "figure": "5",
+          "contexte": "Planche 40 de l’atlas, « Neucaledonische Hüttenskulpturen » (sculptures de cases néo-calédoniennes), fig. 5 (musée de Bâle) : partie sculptée d’une planche fixée à l’horizontale à l’intérieur d’une case, longueur 2 m 10 cm (la planche entière, non sciée, mesurait 5 m 70 cm), Ouarai, près de Houailou (texte, p. 132 et 146). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-40-6",
+      "source": "sarasin-1929",
+      "pagePdf": 13,
+      "zoom": 4,
+      "cadre": [2009, 1924, 2389, 3190],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Planche sculptée de l’intérieur d’une case, Ouarai",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "40",
+          "figure": "6",
+          "contexte": "Planche 40 de l’atlas, « Neucaledonische Hüttenskulpturen » (sculptures de cases néo-calédoniennes), fig. 6 (musée de Bâle) : partie sculptée d’une autre planche, longueur 1 m 35 cm, de la même case de Ouarai (texte, p. 146). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
       "id": "nc-sarasin1929-41-2",
       "source": "sarasin-1929",
       "pagePdf": 0,
@@ -1991,6 +2377,1017 @@
           "planche": "43",
           "figure": "4",
           "contexte": "Sculptures néo-calédoniennes de toits de cases et poteaux de cérémonie (tous au musée de Bâle), fig. 4 : flèche faîtière dont la partie ornementale dérive des conques de triton, longueur 2 m 20, Ouarai près de Houaïlou. Photographie de l’atlas, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-52-1",
+      "source": "sarasin-1929",
+      "pagePdf": 15,
+      "zoom": 4,
+      "cadre": [256, 257, 429, 2301],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à racine, région d’Oubatche",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "52",
+          "figure": "1",
+          "contexte": "Planche 52 de l’atlas, « Neucaledonische Wurzelstock- und Kopfkeulen » (massues néo-calédoniennes à souche et à tête), fig. 1 (musée de Bâle) : massue à souche (Wurzelstockkeule), longueur 1 m 3 cm, région d’Oubatche (texte, p. 185). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-52-7",
+      "source": "sarasin-1929",
+      "pagePdf": 15,
+      "zoom": 4,
+      "cadre": [1726, 404, 1974, 1750],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête lobée, Ouébia",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "52",
+          "figure": "7",
+          "contexte": "Planche 52 de l’atlas, « Neucaledonische Wurzelstock- und Kopfkeulen » (massues néo-calédoniennes à souche et à tête), fig. 7 (musée de Bâle) : massue à lobes épais à la tête, longueur 65 cm et demi, Ouébia (texte, p. 186). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-52-8",
+      "source": "sarasin-1929",
+      "pagePdf": 15,
+      "zoom": 4,
+      "cadre": [1947, 313, 2198, 1760],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête étoilée, région d’Oubatche",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "52",
+          "figure": "8",
+          "contexte": "Planche 52 de l’atlas, « Neucaledonische Wurzelstock- und Kopfkeulen » (massues néo-calédoniennes à souche et à tête), fig. 8 (musée de Bâle) : massue à tête découpée en étoile de cinq lobes horizontaux, longueur 72 cm, région d’Oubatche (texte, p. 186). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-52-9",
+      "source": "sarasin-1929",
+      "pagePdf": 15,
+      "zoom": 4,
+      "cadre": [2152, 387, 2360, 1756],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête hémisphérique côtelée, région d’Oubatche",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "52",
+          "figure": "9",
+          "contexte": "Planche 52 de l’atlas, « Neucaledonische Wurzelstock- und Kopfkeulen » (massues néo-calédoniennes à souche et à tête), fig. 9 (musée de Bâle) : massue à tête hémisphérique profondément côtelée, longueur 68 cm, région d’Oubatche (texte, p. 186). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-53-1",
+      "source": "sarasin-1929",
+      "pagePdf": 16,
+      "zoom": 4,
+      "cadre": [209, 315, 372, 1699],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue droite à tête en gland, Pamboa",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "53",
+          "figure": "1",
+          "contexte": "Planche 53 de l’atlas, « Neucaledonische Keulen mit Eichel- und Schildkrötenkopf » (massues néo-calédoniennes à tête de gland et à tête de tortue), fig. 1 (musée de Bâle) : massue droite à tête en gland, Pamboa ; longueur de 67 à 73 cm pour les fig. 1 à 3 (texte, p. 187). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-53-11",
+      "source": "sarasin-1929",
+      "pagePdf": 16,
+      "zoom": 4,
+      "cadre": [733, 1825, 979, 3355],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête de tortue, vallée de la Tiouaka",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "53",
+          "figure": "11",
+          "contexte": "Planche 53 de l’atlas, « Neucaledonische Keulen mit Eichel- und Schildkrötenkopf » (massues néo-calédoniennes à tête de gland et à tête de tortue), fig. 11 (musée de Bâle) : massue à tête de tortue, longueur 75 cm, vallée de la Tiouaka (texte, p. 189). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-53-12",
+      "source": "sarasin-1929",
+      "pagePdf": 16,
+      "zoom": 4,
+      "cadre": [1055, 1900, 1434, 3333],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête de tortue, vallée de la Tiouaka",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "53",
+          "figure": "12",
+          "contexte": "Planche 53 de l’atlas, « Neucaledonische Keulen mit Eichel- und Schildkrötenkopf » (massues néo-calédoniennes à tête de gland et à tête de tortue), fig. 12 (musée de Bâle) : massue à tête de tortue, longueur 70 cm, vallée de la Tiouaka (texte, p. 189). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-54-1",
+      "source": "sarasin-1929",
+      "pagePdf": 17,
+      "zoom": 4,
+      "cadre": [175, 252, 971, 1783],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête d’oiseau, Kanala",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "54",
+          "figure": "1",
+          "contexte": "Planche 54 de l’atlas, « Neucaledonische Keulen mit Vogelkopf, Sichelkeulen und aberrante Formen » (massues néo-calédoniennes à tête d’oiseau, massues en faucille et formes aberrantes), fig. 1 (musée de Bâle) : massue à tête d’oiseau ou massue en faucille (Vogelkopf- oder Sichelkeule), Kanala ; longueur de 66 à 77 cm pour les fig. 1 à 6 (texte, p. 189-191). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-54-2",
+      "source": "sarasin-1929",
+      "pagePdf": 17,
+      "zoom": 4,
+      "cadre": [487, 1050, 759, 2197],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue d’enfant à tête d’oiseau, vallée de la Négropo",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "54",
+          "figure": "2",
+          "contexte": "Planche 54 de l’atlas, « Neucaledonische Keulen mit Vogelkopf, Sichelkeulen und aberrante Formen » (massues néo-calédoniennes à tête d’oiseau, massues en faucille et formes aberrantes), fig. 2 (musée de Bâle) : massue d’enfant en forme de massue à tête d’oiseau, longueur 57 cm, vallée de la Négropo (texte, p. 189-191). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-54-3",
+      "source": "sarasin-1929",
+      "pagePdf": 17,
+      "zoom": 4,
+      "cadre": [420, 775, 1074, 2219],
+      "rotation": 0,
+      "masques": [[73, 281, 333, 1416]],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête d’oiseau",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "54",
+          "figure": "3",
+          "contexte": "Planche 54 de l’atlas, « Neucaledonische Keulen mit Vogelkopf, Sichelkeulen und aberrante Formen » (massues néo-calédoniennes à tête d’oiseau, massues en faucille et formes aberrantes), fig. 3 (musée de Bâle) : massue à tête d’oiseau, provenance précise inconnue ; longueur de 66 à 77 cm pour les fig. 1 à 6 (texte, p. 189-191). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-54-4",
+      "source": "sarasin-1929",
+      "pagePdf": 17,
+      "zoom": 4,
+      "cadre": [665, 512, 1324, 1874],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête d’oiseau, vallée de la Négropo",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "54",
+          "figure": "4",
+          "contexte": "Planche 54 de l’atlas, « Neucaledonische Keulen mit Vogelkopf, Sichelkeulen und aberrante Formen » (massues néo-calédoniennes à tête d’oiseau, massues en faucille et formes aberrantes), fig. 4 (musée de Bâle) : massue à tête d’oiseau, vallée de la Négropo ; longueur de 66 à 77 cm pour les fig. 1 à 6 (texte, p. 189-191). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-54-5",
+      "source": "sarasin-1929",
+      "pagePdf": 17,
+      "zoom": 4,
+      "cadre": [1394, 266, 1941, 1678],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête d’oiseau",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "54",
+          "figure": "5",
+          "contexte": "Planche 54 de l’atlas, « Neucaledonische Keulen mit Vogelkopf, Sichelkeulen und aberrante Formen » (massues néo-calédoniennes à tête d’oiseau, massues en faucille et formes aberrantes), fig. 5 (musée de Bâle) : massue à tête d’oiseau, provenance précise inconnue ; longueur de 66 à 77 cm pour les fig. 1 à 6 (texte, p. 189-191). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-55-2",
+      "source": "sarasin-1929",
+      "pagePdf": 18,
+      "zoom": 4,
+      "cadre": [442, 181, 636, 1769],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête semi-ovale, Maré",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "2",
+          "contexte": "Planche 55 de l’atlas, « Keulen der Loyalty-Inseln » (massues des îles Loyauté), fig. 2 (musée de Bâle) : massue à tête semi-ovale, longueur 78 cm, Maré (texte, p. 186). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "ile": "Maré"
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-55-4",
+      "source": "sarasin-1929",
+      "pagePdf": 18,
+      "zoom": 4,
+      "cadre": [834, 566, 1098, 1763],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête conique côtelée, Ouvéa",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "4",
+          "contexte": "Planche 55 de l’atlas, « Keulen der Loyalty-Inseln » (massues des îles Loyauté), fig. 4 (musée de Bâle) : massue à tête conique côtelée, longueur 58 cm et demi, Ouvéa (texte, p. 187). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "ile": "Ouvéa"
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-55-8",
+      "source": "sarasin-1929",
+      "pagePdf": 18,
+      "zoom": 4,
+      "cadre": [1617, 461, 1853, 1948],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête en champignon, Maré",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "8",
+          "contexte": "Planche 55 de l’atlas, « Keulen der Loyalty-Inseln » (massues des îles Loyauté), fig. 8 (musée de Bâle) : massue à tête en forme de champignon, longueur 72 cm et demi, Maré (texte, p. 188). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "ile": "Maré"
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-55-11",
+      "source": "sarasin-1929",
+      "pagePdf": 18,
+      "zoom": 4,
+      "cadre": [322, 2040, 528, 3381],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue courbe à tête en gland, Lifou",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "11",
+          "contexte": "Planche 55 de l’atlas, « Keulen der Loyalty-Inseln » (massues des îles Loyauté), fig. 11 (musée de Bâle) : massue courbe à tête en gland, longueur 66 cm, Lifou (texte, p. 188). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "ile": "Lifou"
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-55-15",
+      "source": "sarasin-1929",
+      "pagePdf": 18,
+      "zoom": 4,
+      "cadre": [1557, 2051, 2125, 3301],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue à tête d’oiseau, Lifou",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "15",
+          "contexte": "Planche 55 de l’atlas, « Keulen der Loyalty-Inseln » (massues des îles Loyauté), fig. 15 (musée de Bâle) : massue à tête d’oiseau (Vogelkopfkeule), longueur 62 cm, Lifou (texte, p. 190). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "ile": "Lifou"
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-64-8",
+      "source": "sarasin-1929",
+      "pagePdf": 20,
+      "zoom": 4,
+      "cadre": [1361, 1206, 1908, 3195],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 218,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Bambou gravé, Tchambouenne",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "64",
+          "figure": "8",
+          "contexte": "Planche 64 de l’atlas, « Spiele, gravierte Bambusrohre und Holzvogel » (jeux, bambous gravés et oiseau de bois), fig. 8 (musée de Bâle) : bambou gravé de 38 cm de long, Tchambouenne, près d’Oubatche (fig. 7) ; ici une partie du bambou, photographiée en plus grand (texte, p. 53-54 et 156). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le décor gravé."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      }
+    },
+    {
+      "id": "nc-sarasin1929-65-2",
+      "source": "sarasin-1929",
+      "pagePdf": 21,
+      "zoom": 4,
+      "cadre": [829, 361, 1706, 2088],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Masque à chevelure et jupe de plumes, Hienghène",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "65",
+          "figure": "2",
+          "contexte": "Planche 65 de l’atlas, « Masken » (masques), fig. 2 (musée de Bâle) : masque ; hauteur du bord inférieur du bois jusqu’au sommet de la boule de cheveux, 80 cm, Hienghène (texte, p. 237). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-65-4",
+      "source": "sarasin-1929",
+      "pagePdf": 21,
+      "zoom": 4,
+      "cadre": [310, 2273, 797, 3153],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 222,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Masque à bouche ouverte, Houailou",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "65",
+          "figure": "4",
+          "contexte": "Planche 65 de l’atlas, « Masken » (masques), fig. 4 (musée de Bâle) : masque de bois, hauteur 27 cm et demi, Houailou (texte, p. 237). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-65-5",
+      "source": "sarasin-1929",
+      "pagePdf": 21,
+      "zoom": 4,
+      "cadre": [1806, 2179, 2349, 3252],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 222,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Masque",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "65",
+          "figure": "5",
+          "contexte": "Planche 65 de l’atlas, « Masken » (masques), fig. 5 (musée de Bâle) : masque, hauteur 36 cm, provenance précise inconnue (texte, p. 238). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-66-2",
+      "source": "sarasin-1929",
+      "pagePdf": 22,
+      "zoom": 4,
+      "cadre": [1277, 201, 2434, 1936],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Masque à jupe de plumes, Bopope",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "66",
+          "figure": "2",
+          "contexte": "Planche 66 de l’atlas, « Masken » (masques), fig. 2 (musée de Bâle) : masque, partie de bois haute de 23 cm, Bopope (texte, p. 237). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-66-3",
+      "source": "sarasin-1929",
+      "pagePdf": 22,
+      "zoom": 4,
+      "cadre": [540, 2009, 929, 3449],
+      "rotation": 0,
+      "masques": [[160, 1380, 250, 1440]],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Masque à tête haute",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "66",
+          "figure": "3",
+          "contexte": "Planche 66 de l’atlas, « Masken » (masques), fig. 3 (musée de Bâle) : masque haut de 53 cm, provenance précise inconnue (texte, p. 238). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-66-4",
+      "source": "sarasin-1929",
+      "pagePdf": 22,
+      "zoom": 4,
+      "cadre": [1150, 2027, 1585, 3394],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Masque à tête haute",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "66",
+          "figure": "4",
+          "contexte": "Planche 66 de l’atlas, « Masken » (masques), fig. 4 (musée de Bâle) : masque haut de 55 cm, provenance précise inconnue (texte, p. 238). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-69-3",
+      "source": "sarasin-1929",
+      "pagePdf": 23,
+      "zoom": 4,
+      "cadre": [280, 1993, 621, 3221],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Idole de bois, région d’Oubatche",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "69",
+          "figure": "3",
+          "contexte": "Planche 69 de l’atlas, « Heilige Plätze und Idole » (lieux sacrés et idoles), fig. 3 (musée de Bâle) : idole de bois, démon de la pluie (Regendämon), hauteur 31 cm, région d’Oubatche (texte, p. 295). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-69-4",
+      "source": "sarasin-1929",
+      "pagePdf": 23,
+      "zoom": 4,
+      "cadre": [674, 1848, 993, 3215],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Idole de bois des Pamboa",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "69",
+          "figure": "4",
+          "contexte": "Planche 69 de l’atlas, « Heilige Plätze und Idole » (lieux sacrés et idoles), fig. 4 (musée de Bâle) : idole de bois des Pamboa, hauteur 35 cm, comme la fig. 5 (texte, p. 295). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-69-5",
+      "source": "sarasin-1929",
+      "pagePdf": 23,
+      "zoom": 4,
+      "cadre": [1061, 2208, 1306, 3211],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Idole de bois des Pamboa",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "69",
+          "figure": "5",
+          "contexte": "Planche 69 de l’atlas, « Heilige Plätze und Idole » (lieux sacrés et idoles), fig. 5 (musée de Bâle) : idole de bois des Pamboa, hauteur 25 cm, comme la fig. 4 (texte, p. 295). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-70-1",
+      "source": "sarasin-1929",
+      "pagePdf": 24,
+      "zoom": 4,
+      "cadre": [326, 338, 694, 1632],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Enfant dans un panier de portage, figure magique de bois, Pamboa",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "70",
+          "figure": "1",
+          "contexte": "Planche 70 de l’atlas, « Idole und Zaubermittel » (idoles et moyens magiques), fig. 1 (musée de Bâle) : figure de bois d’un enfant dans un panier de portage, charme pour obtenir des enfants, longueur 32 cm, Pamboa (texte, p. 295-296). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-sarasin1929-70-7",
+      "source": "sarasin-1929",
+      "pagePdf": 24,
+      "zoom": 4,
+      "cadre": [1881, 1749, 2130, 3131],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "fiche": {
+        "nom": "Massue magique d’une idole de pierre, Lifou",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "70",
+          "figure": "7",
+          "contexte": "Planche 70 de l’atlas, « Idole und Zaubermittel » (idoles et moyens magiques), fig. 7 (musée de Bâle) : massue magique, longueur 44 cm, appartenant à une idole de pierre, Lifou (texte, p. 297). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "ile": "Lifou"
+      },
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      }
+    },
+    {
+      "id": "nc-bm1910-102",
+      "source": "british-museum-1910",
+      "pagePdf": 153,
+      "zoom": 4,
+      "cadre": [397, 261, 1170, 1925],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 20000,
+      "sansBord": false,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Hache cérémonielle à lame de jade",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "102",
+          "page": 124,
+          "contexte": "« Ceremonial axe with jade blade, the handle bound with flying-fox fur braid. New Caledonia. » : hache cérémonielle à lame de jade, le manche entouré d’une tresse de poil de roussette ; Nouvelle-Calédonie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-bm1910-107-a",
+      "source": "british-museum-1910",
+      "pagePdf": 160,
+      "zoom": 4,
+      "cadre": [688, 371, 1244, 1425],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Massue de bois",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "107, à gauche",
+          "page": 129,
+          "contexte": "« Wooden clubs from New Caledonia. » : deux massues de bois de Nouvelle-Calédonie ; la massue de gauche. Les massues néo-calédoniennes se reconnaissent à l’épaississement brusque de l’extrémité du manche ; leur forme est tantôt en champignon, tantôt en pic. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-bm1910-107-b",
+      "source": "british-museum-1910",
+      "pagePdf": 160,
+      "zoom": 4,
+      "cadre": [855, 597, 1165, 1762],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Massue de bois",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "107, à droite",
+          "page": 129,
+          "contexte": "« Wooden clubs from New Caledonia. » : deux massues de bois de Nouvelle-Calédonie ; la massue de droite. Les massues néo-calédoniennes se reconnaissent à l’épaississement brusque de l’extrémité du manche ; leur forme est tantôt en champignon, tantôt en pic. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-bm1910-120",
+      "source": "british-museum-1910",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [183, 268, 876, 1860],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 20000,
+      "sansBord": false,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Masque cérémoniel",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "120",
+          "page": 140,
+          "contexte": "« Ceremonial mask from New Caledonia. » : masque cérémoniel de Nouvelle-Calédonie, avec sa coiffure et sa barbe. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-edge-129-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 288,
+      "zoom": 4,
+      "cadre": [400, 800, 780, 1440],
+      "rotation": 0,
+      "masques": [[135, 5, 200, 60], [0, 270, 55, 330], [315, 0, 380, 140], [270, 430, 380, 560], [0, 0, 45, 55]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Masque",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "129",
+          "figure": "1",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 129 (collection Rosehill, Winchester, « New Caledonia »), n° 1 : « Mask » (masque). Longueur 20 pouces (environ 51 cm)."
+        }
+      }
+    },
+    {
+      "id": "nc-edge-133-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 296,
+      "zoom": 4,
+      "cadre": [2040, 500, 2330, 980],
+      "rotation": 0,
+      "masques": [[225, 75, 300, 118], [225, 198, 300, 236]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Figure humaine sculptée",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "133",
+          "figure": "4",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 133 (British Museum, « New Caledonia »), n° 4 : « Human figure carved in wood » (figure humaine sculptée dans le bois). Hauteur 15 pouces environ (environ 38 cm)."
         }
       }
     }

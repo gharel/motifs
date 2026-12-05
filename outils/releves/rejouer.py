@@ -43,7 +43,8 @@ def _lire(url):
 
 def pdf_source(cle, info):
     """Chemin de la numérisation, téléchargée si absente : un PDF (`telechargement`) ou des images de
-    pages (`images` : modèle d'adresse avec {page}, première et dernière page, résolution) assemblées en PDF."""
+    pages (`images` : modèle d'adresse avec {page}, première et dernière page, pages `autres` à la suite,
+    résolution) assemblées en PDF."""
     chemin = SCANS / info["fichier"]
     if not chemin.exists():
         SCANS.mkdir(parents=True, exist_ok=True)
@@ -53,7 +54,8 @@ def pdf_source(cle, info):
             im = info["images"]
             print(f"Téléchargement de {cle} : pages {im['debut']} à {im['fin']} depuis {im['modele']}…")
             doc = fitz.open()
-            for numero in range(im["debut"], im["fin"] + 1):
+            # `autres` : pages hors de la plage, ajoutées à la suite dans cet ordre (leurs pages PDF suivent la plage).
+            for numero in [*range(im["debut"], im["fin"] + 1), *im.get("autres", [])]:
                 donnees = _lire(im["modele"].format(page=numero))
                 pixels = fitz.Pixmap(donnees)
                 largeur, hauteur = pixels.width, pixels.height

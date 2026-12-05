@@ -25,6 +25,16 @@
     "speiser-1913": {
       "fichier": "speiser-1913-two-years.pdf",
       "telechargement": "https://archive.org/download/twoyearswithnati00spei/twoyearswithnati00spei.pdf"
+    },
+    "sarasin-1929": {
+      "fichier": "sarasin-1929-atlas-planches.pdf",
+      "images": {
+        "modele": "https://www.e-rara.ch/i3f/v20/{page}/full/full/0/default.jpg",
+        "debut": 31162251,
+        "fin": 31162259,
+        "ppp": 288,
+        "autres": [31162163, 31162195, 31162239, 31162243, 31162247, 31162291, 31162295, 31162299, 31162303, 31162307, 31162335, 31162343, 31162347, 31162351, 31162363, 31162367]
+      }
     }
   },
   "communs": {
@@ -337,6 +347,35 @@
       }
     },
     {
+      "id": "va-bm1910-121",
+      "source": "british-museum-1910",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [610, 353, 1244, 1863],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Herminette double à lames de coquillage, Ambrym",
+        "sansNom": true,
+        "ile": "Ambrym",
+        "type": "objet",
+        "supports": ["bois", "autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "121",
+          "page": 141,
+          "contexte": "« Double adze with shell blades. Ambrym Island, New Hebrides. » : herminette double à lames de coquillage, île d’Ambrym, Nouvelles-Hébrides. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
       "id": "va-rivers-5-a1",
       "source": "rivers-1914",
       "pagePdf": 108,
@@ -611,6 +650,221 @@
       }
     },
     {
+      "id": "va-edge-139-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [654, 153, 772, 1255],
+      "rotation": 0,
+      "masques": [[0, 0, 45, 40], [87, 0, 118, 40], [0, 40, 42, 80], [98, 40, 118, 80], [0, 80, 40, 120], [104, 80, 118, 120], [0, 120, 40, 160], [110, 120, 118, 160], [0, 160, 40, 200], [112, 160, 118, 200], [0, 200, 10, 240], [115, 200, 118, 240], [0, 240, 11, 280], [0, 280, 36, 320], [0, 320, 33, 360], [0, 360, 32, 400], [0, 400, 34, 440], [0, 440, 50, 480], [108, 440, 118, 480], [0, 480, 56, 520], [105, 480, 118, 520], [0, 520, 57, 560], [102, 520, 118, 560], [0, 560, 59, 600], [100, 560, 118, 600], [0, 600, 61, 640], [99, 600, 118, 640], [0, 640, 63, 680], [98, 640, 118, 680], [0, 680, 64, 720], [99, 680, 118, 720], [0, 720, 65, 760], [100, 720, 118, 760], [0, 760, 66, 800], [100, 760, 118, 800], [0, 800, 66, 840], [100, 800, 118, 840], [0, 840, 67, 880], [100, 840, 118, 880], [0, 880, 68, 920], [101, 880, 118, 920], [0, 920, 66, 960], [104, 920, 118, 960], [0, 960, 63, 1000], [108, 960, 118, 1000], [0, 1000, 70, 1040], [102, 1000, 118, 1040], [0, 1040, 69, 1080], [104, 1040, 118, 1080], [0, 1080, 76, 1120], [101, 1080, 118, 1120]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête plate sculptée, Ambrym",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "3",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 3 : massue, « Ambrym I. » (Ambrym). Longueur 46 pouces et demi (environ 118 cm)."
+        },
+        "ile": "Ambrym"
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
+      "id": "va-edge-139-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [989, 160, 1133, 1133],
+      "rotation": 0,
+      "masques": [[0, 0, 10, 40], [91, 0, 144, 40], [0, 40, 10, 80], [108, 40, 144, 80], [0, 80, 57, 120], [115, 80, 144, 120], [0, 120, 69, 160], [116, 120, 144, 160], [0, 160, 70, 200], [117, 160, 144, 200], [0, 200, 71, 240], [117, 200, 144, 240], [0, 240, 72, 280], [116, 240, 144, 280], [0, 280, 72, 320], [116, 280, 144, 320], [0, 320, 73, 360], [116, 320, 144, 360], [0, 360, 74, 400], [117, 360, 144, 400], [0, 400, 75, 440], [117, 400, 144, 440], [0, 440, 76, 480], [117, 440, 144, 480], [0, 480, 77, 520], [117, 480, 144, 520], [0, 520, 78, 560], [118, 520, 144, 560], [0, 560, 79, 600], [118, 560, 144, 600], [0, 600, 81, 640], [119, 600, 144, 640], [0, 640, 83, 680], [120, 640, 144, 680], [0, 680, 84, 720], [121, 680, 144, 720], [0, 720, 85, 760], [121, 720, 144, 760], [0, 760, 87, 800], [121, 760, 144, 800], [0, 800, 88, 840], [122, 800, 144, 840], [0, 840, 90, 880], [122, 840, 144, 880], [0, 880, 76, 920], [134, 880, 144, 920], [0, 920, 77, 960], [133, 920, 144, 960], [0, 960, 144, 1000]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue en crosse, Erromango",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "5",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 5 : massue, « Erromango I. » (Erromango). Longueur 39 pouces (environ 99 cm)."
+        },
+        "ile": "Erromango"
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
+      "id": "va-edge-139-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1186, 166, 1307, 1184],
+      "rotation": 0,
+      "masques": [[0, 0, 10, 40], [111, 0, 121, 40], [0, 40, 10, 80], [111, 40, 121, 80], [0, 80, 31, 120], [92, 80, 121, 120], [0, 120, 37, 160], [85, 120, 121, 160], [0, 160, 38, 200], [83, 160, 121, 200], [0, 200, 39, 240], [81, 200, 121, 240], [0, 240, 39, 280], [80, 240, 121, 280], [0, 280, 40, 320], [79, 280, 121, 320], [0, 320, 41, 360], [79, 320, 121, 360], [0, 360, 42, 400], [80, 360, 121, 400], [0, 400, 43, 440], [81, 400, 121, 440], [0, 440, 44, 480], [81, 440, 121, 480], [0, 480, 46, 520], [82, 480, 121, 520], [0, 520, 47, 560], [82, 520, 121, 560], [0, 560, 48, 600], [82, 560, 121, 600], [0, 600, 49, 640], [82, 600, 121, 640], [0, 640, 49, 680], [83, 640, 121, 680], [0, 680, 50, 720], [84, 680, 121, 720], [0, 720, 50, 760], [84, 720, 121, 760], [0, 760, 51, 800], [85, 760, 121, 800], [0, 800, 52, 840], [86, 800, 121, 840], [0, 840, 53, 880], [87, 840, 121, 880], [0, 880, 54, 920], [87, 880, 121, 920], [0, 920, 54, 960], [88, 920, 121, 960], [0, 960, 54, 1000], [88, 960, 121, 1000], [0, 1000, 55, 1040], [87, 1000, 121, 1040]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Longue massue à tête évasée, Tanna",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "6",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 6 : « longue massue de bois brun lourd », Tanna. Longueur 50 pouces et demi (environ 128 cm)."
+        },
+        "ile": "Tanna"
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
+      "id": "va-edge-139-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1344, 182, 1498, 1323],
+      "rotation": 0,
+      "masques": [[0, 0, 15, 40], [136, 0, 154, 40], [0, 40, 9, 80], [144, 40, 154, 80], [0, 80, 42, 120], [116, 80, 154, 120], [0, 120, 44, 160], [116, 120, 154, 160], [0, 160, 45, 200], [116, 160, 154, 200], [0, 200, 45, 240], [116, 200, 154, 240], [0, 240, 46, 280], [117, 240, 154, 280], [0, 280, 46, 320], [113, 280, 154, 320], [0, 320, 54, 360], [102, 320, 154, 360], [0, 360, 55, 400], [100, 360, 154, 400], [0, 400, 56, 440], [99, 400, 154, 440], [0, 440, 55, 480], [100, 440, 154, 480], [0, 480, 56, 520], [100, 480, 154, 520], [0, 520, 56, 560], [100, 520, 154, 560], [0, 560, 56, 600], [100, 560, 154, 600], [0, 600, 57, 640], [100, 600, 154, 640], [0, 640, 58, 680], [101, 640, 154, 680], [0, 680, 58, 720], [101, 680, 154, 720], [0, 720, 59, 760], [102, 720, 154, 760], [0, 760, 60, 800], [103, 760, 154, 800], [0, 800, 63, 840], [103, 800, 154, 840], [0, 840, 65, 880], [104, 840, 154, 880], [0, 880, 67, 920], [105, 880, 154, 920], [0, 920, 65, 960], [106, 920, 154, 960], [0, 960, 68, 1000], [107, 960, 154, 1000], [0, 1000, 61, 1040], [118, 1000, 154, 1040], [0, 1040, 52, 1080], [123, 1040, 154, 1080], [0, 1080, 55, 1120], [128, 1080, 154, 1120], [0, 1120, 94, 1160], [124, 1120, 154, 1160]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête transversale",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "7",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 7 : massue « de bois rouge sombre », « Lepers I. » (Île des Lépreux, nom donné par l’album). Longueur 47 pouces et demi (environ 121 cm)."
+        }
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
+      "id": "va-edge-139-9",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1711, 194, 1817, 1254],
+      "rotation": 0,
+      "masques": [[0, 0, 28, 40], [72, 0, 106, 40], [0, 40, 16, 80], [81, 40, 106, 80], [0, 80, 9, 120], [88, 80, 106, 120], [0, 120, 10, 160], [90, 120, 106, 160], [0, 160, 13, 200], [89, 160, 106, 200], [0, 200, 14, 240], [86, 200, 106, 240], [0, 240, 16, 280], [82, 240, 106, 280], [0, 280, 20, 320], [79, 280, 106, 320], [0, 320, 21, 360], [77, 320, 106, 360], [0, 360, 24, 400], [77, 360, 106, 400], [0, 400, 25, 440], [77, 400, 106, 440], [0, 440, 26, 480], [78, 440, 106, 480], [0, 480, 27, 520], [78, 480, 106, 520], [0, 520, 27, 560], [77, 520, 106, 560], [0, 560, 28, 600], [77, 560, 106, 600], [0, 600, 29, 640], [76, 600, 106, 640], [0, 640, 33, 680], [77, 640, 106, 680], [0, 680, 35, 720], [79, 680, 106, 720], [0, 720, 35, 760], [79, 720, 106, 760], [0, 760, 39, 800], [80, 760, 106, 800], [0, 800, 40, 840], [81, 800, 106, 840], [0, 840, 37, 880], [81, 840, 106, 880], [0, 880, 37, 920], [81, 880, 106, 920], [0, 920, 37, 960], [83, 920, 106, 960], [0, 960, 36, 1000], [88, 960, 106, 1000], [0, 1000, 29, 1040], [95, 1000, 106, 1040], [0, 1040, 44, 1080], [76, 1040, 106, 1080]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête en fer de lance, Malekula",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "9",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 9 : massue « de bois brun lourd », « Mallicolo I. » (Malekula). Longueur 30 pouces et demi (environ 77 cm)."
+        },
+        "ile": "Malekula"
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
+      "id": "va-edge-139-10",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1864, 197, 1954, 1185],
+      "rotation": 0,
+      "masques": [[0, 0, 29, 40], [62, 0, 90, 40], [0, 40, 10, 80], [79, 40, 90, 80], [0, 80, 16, 120], [77, 80, 90, 120], [0, 120, 22, 160], [69, 120, 90, 160], [0, 160, 23, 200], [66, 160, 90, 200], [0, 200, 23, 240], [64, 200, 90, 240], [0, 240, 23, 280], [63, 240, 90, 280], [0, 280, 22, 320], [64, 280, 90, 320], [0, 320, 23, 360], [64, 320, 90, 360], [0, 360, 24, 400], [64, 360, 90, 400], [0, 400, 25, 440], [65, 400, 90, 440], [0, 440, 25, 480], [66, 440, 90, 480], [0, 480, 26, 520], [66, 480, 90, 520], [0, 520, 28, 560], [66, 520, 90, 560], [0, 560, 29, 600], [67, 560, 90, 600], [0, 600, 31, 640], [67, 600, 90, 640], [0, 640, 32, 680], [67, 640, 90, 680], [0, 680, 34, 720], [68, 680, 90, 720], [0, 720, 35, 760], [68, 720, 90, 760], [0, 760, 36, 800], [68, 760, 90, 800], [0, 800, 30, 840], [73, 800, 90, 840], [0, 840, 30, 880], [74, 840, 90, 880], [0, 880, 32, 920], [73, 880, 90, 920], [0, 920, 36, 960], [71, 920, 90, 960], [0, 960, 37, 1000], [71, 960, 90, 1000]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête allongée, Pentecôte",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "10",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 10 : massue « de bois rougeâtre finement marqué », « le type courant à l’île Pentecôte » (annoté « Somerville »). Longueur 48 pouces (environ 122 cm)."
+        },
+        "ile": "Pentecôte"
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
+      "id": "va-edge-139-11",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [2025, 186, 2120, 1121],
+      "rotation": 0,
+      "masques": [[0, 0, 13, 40], [74, 0, 95, 40], [0, 40, 14, 80], [75, 40, 95, 80], [0, 80, 12, 120], [77, 80, 95, 120], [0, 120, 10, 160], [77, 120, 95, 160], [0, 160, 11, 200], [76, 160, 95, 200], [0, 200, 13, 240], [73, 200, 95, 240], [0, 240, 18, 280], [74, 240, 95, 280], [0, 280, 20, 320], [75, 280, 95, 320], [0, 320, 27, 360], [63, 320, 95, 360], [0, 360, 28, 400], [61, 360, 95, 400], [0, 400, 28, 440], [61, 400, 95, 440], [0, 440, 28, 480], [61, 440, 95, 480], [0, 480, 30, 520], [61, 480, 95, 520], [0, 520, 30, 560], [62, 520, 95, 560], [0, 560, 30, 600], [62, 560, 95, 600], [0, 600, 31, 640], [63, 600, 95, 640], [0, 640, 31, 680], [65, 640, 95, 680], [0, 680, 32, 720], [65, 680, 95, 720], [0, 720, 33, 760], [66, 720, 95, 760], [0, 760, 34, 800], [68, 760, 95, 800], [0, 800, 35, 840], [70, 800, 95, 840], [0, 840, 34, 880], [72, 840, 95, 880], [0, 880, 19, 920], [85, 880, 95, 920], [0, 920, 41, 960], [67, 920, 95, 960]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête à crêtes, Erromango",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "11",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 11 : massue dont la tête porte, de chaque côté, « une légère crête longitudinale en saillie », Erromango. Longueur 42 pouces et demi (environ 108 cm)."
+        },
+        "ile": "Erromango"
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
+      "id": "va-edge-139-12",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [2208, 184, 2296, 1262],
+      "rotation": 0,
+      "masques": [[0, 0, 20, 40], [54, 0, 88, 40], [0, 40, 25, 80], [52, 40, 88, 80], [0, 80, 19, 120], [60, 80, 88, 120], [0, 120, 12, 160], [68, 120, 88, 160], [0, 160, 10, 200], [71, 160, 88, 200], [0, 200, 10, 240], [71, 200, 88, 240], [0, 240, 11, 280], [71, 240, 88, 280], [0, 280, 13, 320], [70, 280, 88, 320], [0, 320, 15, 360], [64, 320, 88, 360], [0, 360, 14, 400], [62, 360, 88, 400], [0, 400, 18, 440], [57, 400, 88, 440], [0, 440, 25, 480], [55, 440, 88, 480], [0, 480, 24, 520], [55, 480, 88, 520], [0, 520, 25, 560], [55, 520, 88, 560], [0, 560, 24, 600], [55, 560, 88, 600], [0, 600, 24, 640], [55, 600, 88, 640], [0, 640, 25, 680], [56, 640, 88, 680], [0, 680, 25, 720], [56, 680, 88, 720], [0, 720, 26, 760], [56, 720, 88, 760], [0, 760, 26, 800], [57, 760, 88, 800], [0, 800, 26, 840], [57, 800, 88, 840], [0, 840, 27, 880], [58, 840, 88, 880], [0, 880, 27, 920], [58, 880, 88, 920], [0, 920, 28, 960], [58, 920, 88, 960], [0, 960, 28, 1000], [59, 960, 88, 1000], [0, 1000, 26, 1040], [67, 1000, 88, 1040], [0, 1040, 11, 1080], [78, 1040, 88, 1080]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête fuselée, Erromango",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "12",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 12 : massue « de bois rouge », Erromango (« Do »). Longueur 32 pouces et demi (environ 83 cm)."
+        },
+        "ile": "Erromango"
+      },
+      "liaison": 2,
+      "margeBande": 4
+    },
+    {
       "id": "va-edge-144-1",
       "source": "edge-partington-1890",
       "pagePdf": 320,
@@ -682,6 +936,35 @@
           "planche": "151",
           "figure": "9",
           "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 151 (« en la possession du Rév. H. R. Codrington », « The Banks’ Islands »), n° 9 : « couteau servant à découper les poudings indigènes. Mota ». Longueur 17 pouces (environ 43 cm). Manche ajouré terminé par deux cornes dentelées."
+        }
+      }
+    },
+    {
+      "id": "va-sarasin1929-55-14",
+      "source": "sarasin-1929",
+      "pagePdf": 18,
+      "zoom": 4,
+      "cadre": [322, 2040, 528, 3381],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "sansBord": true,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Massue venue des Nouvelles-Hébrides, recueillie à Lifou",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "14",
+          "contexte": "Planche 55 de l’atlas, « Keulen der Loyalty-Inseln » (massues des îles Loyauté), fig. 14 (musée de Bâle) : massue originaire des Nouvelles-Hébrides (« von den Neuen-Hebriden stammende Keule »), longueur 74 cm, Lifou ; l’île d’origine dans l’archipel n’est pas donnée (texte, p. 191). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
         }
       }
     }
