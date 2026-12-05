@@ -41,7 +41,7 @@ export default defineConfig({
   base: "./",
   plugins: [serviceWorker()],
   // Le corpus (JSON) tient dans le paquet principal : l’appli entière est gardée hors ligne.
-  // 325 motifs au 5 décembre 2026 : 2,3 Mo, 0,86 Mo compressé ; le seuil suit le corpus.
-  build: { target: "es2022", assetsInlineLimit: 0, chunkSizeWarningLimit: 2600 },
+  // 374 motifs au 5 décembre 2026 : 2,6 Mo, 1 Mo compressé ; le seuil suit le corpus.
+  build: { target: "es2022", assetsInlineLimit: 0, chunkSizeWarningLimit: 2800 },
   test: { include: ["src/**/*.test.ts"] },
 });

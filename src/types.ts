@@ -59,6 +59,8 @@ export interface Motif {
   trace: Trace;
   /** Photographie de la source détourée, même cadre que le tracé (spec 020) : `photos/<id>.webp`. */
   photo?: string | null;
+  /** Nature de cette image quand ce n’est pas une photographie (une sculpture connue par un dessin ou une gravure). */
+  image?: "dessin" | "gravure";
   /** Ordre du tracé documenté (017) : sous-chemins dans l’ordre, avec leur source. */
   ordreTrace?: { etapes: string[]; source: string; page?: number | string } | null;
   /** Motif personnel (Mes motifs) : jamais publié ni partagé. */

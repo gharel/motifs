@@ -15,6 +15,7 @@ Les sculptures connues seulement par une photographie (flèches faîtières de l
 - [ ] Atelier, gabarit, calque, profondeurs, PDF de planches : le contour, comme avant (un gabarit se découpe sur un contour).
 - [ ] Fiche « Relevé » : le statut dit que la photographie est dans le domaine public et que seul le contour est sous CC BY 4.0.
 - [ ] La photographie a un texte alternatif (« Photographie de … d’après Sarasin 1929 »).
+- [ ] Une sculpture connue par une gravure ou un dessin (Codrington 1891, Edge-Partington 1890…) suit le même chemin ; le relevé le dit (`image` : `gravure` ou `dessin`) et la fiche écrit « Gravure de… », « Dessin de… » (ajout du 5 décembre 2026).
 
 ## Vérification
 

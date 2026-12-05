@@ -61,6 +61,8 @@ describe("corpus", () => {
         expect(m.techniques?.length, "au moins une technique").toBeGreaterThan(0);
         for (const t of m.techniques ?? []) expect(TECHNIQUES).toContain(t);
         // Photographie détourée (spec 020) : le fichier existe et a les proportions du tracé.
+        if (m.image) expect(["dessin", "gravure"], `${m.id} : image`).toContain(m.image);
+        if (m.image) expect(m.photo, `${m.id} : image sans photo`).toBeTruthy();
         if (m.photo) {
           expect(m.photo).toBe(`photos/${m.id}.webp`);
           expect(PHOTOS[m.photo], m.photo).toBeDefined();

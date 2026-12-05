@@ -19,6 +19,12 @@ export function citationComplete(s: Source): string {
   return morceaux.join(", ");
 }
 
+/** « Photographie de… », « Dessin de… » ou « Gravure de… » : l’image de la source montrée sur la fiche (spec 020). */
+function legendeImage(m: Motif): string {
+  const nature = m.image === "dessin" ? "Dessin" : m.image === "gravure" ? "Gravure" : "Photographie";
+  return `${nature} de ${m.nom}, d’après ${citationCourte(m.releve.source)}`;
+}
+
 function dire(d: Dire): string {
   const nature = d.nature === "traduction" ? "Traduction du nom" : "Sens rapporté";
   const ref = `${citationCourte(d.source)}${d.page ? `, p.${NBSP}${d.page}` : ""}`;
@@ -81,7 +87,7 @@ function contenu(m: Motif): string {
             : ""
         }
         <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" role="group" aria-label="${m.photo ? "Sculpture" : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
-          ${svgMotif(m, `role="img" aria-label="${m.photo ? `Photographie de ${esc(m.nom)}, d’après ${esc(citationCourte(m.releve.source))}` : `Tracé du motif ${esc(m.nom)}`}"`, "les-deux")}
+          ${svgMotif(m, `role="img" aria-label="${m.photo ? esc(legendeImage(m)) : `Tracé du motif ${esc(m.nom)}`}"`, "les-deux")}
           <div class="commandes">
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="plus" aria-label="Zoomer" title="Zoomer">${icone("zoomplus")}</button>
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="moins" aria-label="Dézoomer" title="Dézoomer">${icone("zoommoins")}</button>
@@ -114,7 +120,7 @@ function contenu(m: Motif): string {
                   <div><dt>Source</dt><dd>${src ? citationComplete(src) : esc(r.source)}</dd></div>
                   ${emplacement ? `<div><dt>Emplacement</dt><dd>${esc(emplacement)}</dd></div>` : ""}
                   ${r.contexte ? `<div><dt>Contexte</dt><dd>${esc(r.contexte)}</dd></div>` : ""}
-                  <div><dt>Statut</dt><dd>${esc(src?.statut ?? "")} · ${m.photo ? `photographie de la source dans le domaine public ; contour sous licence ${esc(m.licenceTrace)}` : `tracé sous licence ${esc(m.licenceTrace)}`}</dd></div>
+                  <div><dt>Statut</dt><dd>${esc(src?.statut ?? "")} · ${m.photo ? `${m.image ?? "photographie"} de la source dans le domaine public ; contour sous licence ${esc(m.licenceTrace)}` : `tracé sous licence ${esc(m.licenceTrace)}`}</dd></div>
                   <div><dt>Citer</dt><dd class="cite">${esc(m.nom)}, ${esc(aire.nom)}, d’après ${esc(referenceReleve(m))}. Tracé Motifs, ${esc(m.licenceTrace)}.</dd></div>
                 </dl>
                 ${lien ? `<p style="margin-top:12px"><a class="ui-btn ui-btn--outline ui-btn--sm" href="${esc(lien)}" target="_blank" rel="noopener">Voir la page numérisée${icone("externe")}</a></p>` : ""}
@@ -172,7 +178,7 @@ export const vueMotif: Vue = {
       const photo = choix.dataset.affichage === "photo";
       planche.classList.toggle("vue-photo", photo);
       section.querySelectorAll("[data-affichage]").forEach((b) => b.setAttribute("aria-checked", String(b === choix)));
-      planche.querySelector("svg")!.setAttribute("aria-label", photo ? `Photographie de ${courant.nom}, d’après ${citationCourte(courant.releve.source)}` : `Contour de ${courant.nom}`);
+      planche.querySelector("svg")!.setAttribute("aria-label", photo ? legendeImage(courant) : `Contour de ${courant.nom}`);
     });
     if (requete.get("trace") === "1" && m.ordreTrace) {
       const { animerTrace } = await import("./trace-anime");

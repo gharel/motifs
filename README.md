@@ -21,12 +21,12 @@ Bibliothèque de motifs du Pacifique pour la sculpture sur bois : Marquises, Pol
 
 ## Corpus et sources
 
-Version actuelle : **325 motifs**, tous relevés dans des ouvrages du domaine public.
+Version actuelle : **374 motifs**, tous relevés dans des ouvrages du domaine public.
 
 - **Marquises (237)** : Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922) ; Karl von den Steinen, *Die Marquesaner und ihre Kunst* (1925 et 1928) ; Ralph Linton, *The Material Culture of the Marquesas Islands* (1923) ; E. S. Craighill Handy, *The Native Culture in the Marquesas* (1923).
-- **Polynésie (6)** : Hjalmar Stolpe, *Entwickelungserscheinungen in der Ornamentik der Naturvölker* (1892) ; Robert T. Aitken, *Ethnology of Tubuai* (Bishop Museum, 1930).
+- **Polynésie (35)** : Hjalmar Stolpe, *Entwickelungserscheinungen in der Ornamentik der Naturvölker* (1892) ; Robert T. Aitken, *Ethnology of Tubuai* (Bishop Museum, 1930) ; James Edge-Partington et Charles Heape, *An Album of the Weapons… of the Natives of the Pacific Islands* (1890) ; British Museum, *Handbook to the Ethnographical Collections* (1910) ; Sydney Parkinson, *A Journal of a Voyage to the South Seas* (1773) ; John Hawkesworth, *An Account of the Voyages…* (1773) ; Henry Ling Roth, *Tatu in the Society Islands* (1905).
 - **Nouvelle-Calédonie (78)** : les 47 pétroglyphes de Marius Archambault, *Note sur l’épigraphie des monuments lithiques de la Nouvelle-Calédonie* (1909) ; le tatouage « frégate », les flèches faîtières de Kanala et les portes de Lifou de Fritz Sarasin, *La Nouvelle-Calédonie et les îles Loyalty* (1917) ; 22 flèches faîtières photographiées de son *Atlas* (1929).
-- **Vanuatu (4)** : Robert Henry Codrington, *The Melanesians* (1891) ; A. Bernard Deacon, *Notes on some islands of the New Hebrides* (1929).
+- **Vanuatu (24)** : Robert Henry Codrington, *The Melanesians* (1891) ; A. Bernard Deacon, *Notes on some islands of the New Hebrides* (1929) ; British Museum, *Handbook to the Ethnographical Collections* (1910) ; W. H. R. Rivers, *The History of Melanesian Society* (1914) ; Edge-Partington et Heape (1890).
 
 Quand une source ne nomme pas un motif, la fiche le dit et porte un titre descriptif ; la lecture de l’auteur (« croix de Malte », « barque »…) reste la sienne, jamais un sens. Les ouvrages encore protégés sont cités, jamais reproduits.
 

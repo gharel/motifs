@@ -67,11 +67,11 @@ Objectif, sous réserve des sources exploitables (principe 1) :
 | Aire | Cible | Source principale | Relevés au 5 décembre 2026 |
 |---|---|---|---|
 | Marquises | 40 motifs au moins | Handy 1922 (planches III à XXXVIII, noms par planche, traductions p. 25) ; von den Steinen 1925-1928 | 237 (Handy 1922, von den Steinen 1925 et 1928, Linton 1923, Handy 1923) |
-| Polynésie (Australes, Société…) | 10 au moins | Bishop Museum Bulletins 1922-1930, objets de musées en domaine public | 6 (Stolpe 1892, Aitken 1930) |
+| Polynésie (Australes, Société…) | 10 au moins | Bishop Museum Bulletins 1922-1930, objets de musées en domaine public | 35 (Stolpe 1892, Aitken 1930, Edge-Partington 1890, British Museum 1910, Parkinson et Hawkesworth 1773, Ling Roth 1905) |
 | Nouvelle-Calédonie | 10 au moins | Sarasin 1929, Leenhardt | 78 (Archambault 1909, Sarasin 1917, Sarasin 1929) |
-| Vanuatu | 6 au moins | Deacon 1934 | 4 (Codrington 1891, Deacon 1929) |
+| Vanuatu | 6 au moins | Deacon 1934 | 24 (Codrington 1891, Deacon 1929, British Museum 1910, Rivers 1914, Edge-Partington 1890) |
 
-Polynésie et Vanuatu restent sous la cible : les ouvrages libres et exploitables (dessins au trait, île donnée) sont rares. Greiner 1923 (HathiTrust), Deacon 1934 (JSTOR) et Leenhardt 1930 ne sont pas accessibles automatiquement ; le détail des sources retenues et écartées est dans `outils/releves/README.md`.
+Polynésie et Vanuatu dépassent la cible depuis l’élargissement du 5 décembre 2026 (sculptures entières : A’a, ti’i, tambours, massues, couteaux *igot*). Greiner 1923 (HathiTrust), Deacon 1934 (JSTOR) et Leenhardt 1930 ne sont toujours pas accessibles automatiquement ; aucune source libre ne montre de tambour de Tanna ; le détail des sources retenues et écartées est dans `outils/releves/README.md`.
 
 Chaîne de relevé (`outils/releves/`, hors application) : télécharger la numérisation (jamais versionnée), rendre la page en niveaux de gris, découper la figure, binariser, retirer lettres et poussières, vectoriser (imagetracerjs, ADR 0004), produire une planche de contrôle (relevé à côté du tracé) vérifiée à l’œil avant d’entrer dans le corpus. Essai du 4 décembre 2026 : cinq motifs de la planche XX de Handy (pakiei, kaka’a, honu, po’i’i, vai me’ama), fidèles au relevé.
 

@@ -9,6 +9,26 @@
     "aitken-1930": {
       "fichier": "aitken-1930.pdf",
       "telechargement": "https://archive.org/download/aitken/aitken.pdf"
+    },
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "parkinson-1773": {
+      "fichier": "parkinson-1773.pdf",
+      "telechargement": "https://archive.org/download/b20663699/b20663699.pdf"
+    },
+    "hawkesworth-1773": {
+      "fichier": "hawkesworth-1773-vol2.pdf",
+      "telechargement": "https://archive.org/download/b30413801_0002/b30413801_0002.pdf"
+    },
+    "lingroth-1905": {
+      "fichier": "lingroth-1905-jai35.pdf",
+      "telechargement": "https://archive.org/download/sim_royal-anthropological-institute-of-great-britain-ireland_1905_35/sim_royal-anthropological-institute-of-great-britain-ireland_1905_35.pdf"
     }
   },
   "communs": {
@@ -160,6 +180,872 @@
           "figure": "1, c",
           "page": 65,
           "contexte": "Bout du corps d’un battoir à tapa de Tubuai (Bishop Museum B. 4669a) : quadrants dont le haut et le bas sont taillés 2 mm plus bas que les autres."
+        }
+      }
+    },
+    {
+      "id": "po-edge-11-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 48,
+      "zoom": 4,
+      "cadre": [1870, 770, 2265, 1480],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Planchette sculptée des deux faces, Ra’ivavae",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "11",
+          "figure": "3",
+          "contexte": "Planche « South East Pacific » (British Museum) : n° 3, « pièce plate de bois finement sculptée sur les deux faces », High Island (le n° 1 de la planche est dit « High Island, Austral Group (Toubouai) ») ; l’index des lieux de l’album renvoie « Raivavai » à « High I. ». Décor de cercles, d’un soleil et de losanges, dessiné en partie seulement. Longueur 12 ¼ pouces (31 cm)."
+        }
+      }
+    },
+    {
+      "id": "po-edge-12-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 50,
+      "zoom": 4,
+      "cadre": [2185, 325, 2445, 1315],
+      "rotation": 0,
+      "masques": [[135, 725, 235, 815]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Récipient de bois sculpté, Ra’ivavae",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "12",
+          "figure": "4",
+          "contexte": "Planche « South East Pacific » (Bristol Museum) : n° 4, « récipient de bois finement sculpté », High Island, Austral Group ; l’index des lieux de l’album renvoie « Raivavai » à « High I. ». Longueur 18 pouces (46 cm), largeur 5 pouces (13 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-16-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 60,
+      "zoom": 4,
+      "cadre": [1035, 308, 1265, 1430],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Tambour à pied ajouré, Ra’ivavae",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "16",
+          "figure": "2",
+          "contexte": "Planche « Hervey or Cook Islands », tambours (British Museum, prêt de la London Missionary Society) : « n° 2, de High I., Austral Group » ; l’index des lieux de l’album renvoie « Raivavai » à « High I. ». Les n° 1, 2 et 3 sont en bois, le bout qui sert couvert d’une peau de poisson tenue par de fortes cordelettes de bourre de coco. Longueur 49 ½ pouces (126 cm), diamètre 14 ¼ pouces (36 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-20-2-face",
+      "source": "edge-partington-1890",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [1700, 228, 2075, 1290],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Taaroa-upoo-vahu",
+        "autresNoms": ["Aa"],
+        "ile": "Rurutu",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "20",
+          "figure": "2, face",
+          "contexte": "L’idole Taaroa-upoo-vahu (appelée aussi Aa, d’après Williams, p. 44), dieu national de l’île de Rurutu et aussi divinité suprême de la Polynésie. L’intérieur est creux et servait à déposer de petites idoles pour qu’elles soient déifiées ; la vue de côté montre le dos amovible (renvoi à Ellis, Polynesian Researches, vol. II, p. 220). British Museum ; hauteur 43 pouces (109 cm). Vue de face. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-20-2-profil",
+      "source": "edge-partington-1890",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [1120, 225, 1460, 1320],
+      "rotation": 0,
+      "masques": [[320, 440, 340, 480]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Taaroa-upoo-vahu",
+        "autresNoms": ["Aa"],
+        "ile": "Rurutu",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "20",
+          "figure": "2, profil",
+          "contexte": "L’idole Taaroa-upoo-vahu (appelée aussi Aa, d’après Williams, p. 44), dieu national de l’île de Rurutu et aussi divinité suprême de la Polynésie. L’intérieur est creux et servait à déposer de petites idoles pour qu’elles soient déifiées ; la vue de côté montre le dos amovible (renvoi à Ellis, Polynesian Researches, vol. II, p. 220). British Museum ; hauteur 43 pouces (109 cm). Vue de côté, qui montre le dos amovible. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-21-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [630, 250, 880, 730],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Idole de corail, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "21",
+          "figure": "2",
+          "contexte": "Planche « South East Pacific » (British Museum) : n° 2, « idole de corail à laquelle s’attachait la légende selon laquelle le prêtre pouvait la jeter à la mer et la faire revenir à la nage », Tahiti. Hauteur 15 pouces (38 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-24-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [1306, 101, 1562, 825],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Figure de bois sculptée, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "5",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 5 et 6, « figures de bois sculptées ; dieux ( ?) ». Hauteur 27 pouces (69 cm)."
+        }
+      }
+    },
+    {
+      "id": "po-edge-24-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [1765, 92, 2057, 686],
+      "rotation": 0,
+      "masques": [[280, 3, 292, 48], [240, 408, 292, 458]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Figure de bois sculptée à chevelure, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "6",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 5 et 6, « figures de bois sculptées ; dieux ( ?) ». Hauteur 22 pouces (56 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-24-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [1300, 880, 1615, 1438],
+      "rotation": 0,
+      "masques": [[150, 0, 206, 42]],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Ornement sacré de pirogue à deux figures, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "7",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 7, « figures sculptées » ; une note ajoute : « ornement sacré d’une pirogue » (renvoi à Ellis, Polynesian Researches, vol. 2, p. 221). Hauteur 13 pouces (33 cm)."
+        }
+      }
+    },
+    {
+      "id": "po-edge-24-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [1840, 745, 2060, 1200],
+      "rotation": 0,
+      "masques": [[120, 60, 210, 105], [110, 175, 220, 240], [165, 420, 220, 455]],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Figure sur cheville à coquillage, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "8",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 8, « figure sculptée debout sur une cheville à laquelle est attachée une coquille d’ovule ; fétiche ( ?) ». Longueur 7 ¼ pouces (18 cm)."
+        }
+      }
+    },
+    {
+      "id": "po-edge-24-9",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [2130, 186, 2337, 1125],
+      "rotation": 0,
+      "masques": [[170, 814, 207, 864]],
+      "seuil": 140,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Figure sur bâton en zigzag, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "9",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 9, « figure sculptée sur un bâton en zigzag, probablement un manche de chasse-mouches » (renvoi à Parkinson, Voyage, 1784, p. 76). Longueur 15 pouces (38 cm)."
+        }
+      }
+    },
+    {
+      "id": "po-edge-26-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 80,
+      "zoom": 4,
+      "cadre": [870, 235, 1905, 545],
+      "rotation": 0,
+      "masques": [[980, 140, 1035, 205]],
+      "seuil": 178,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.5,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "fare-na-atua",
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "sanctuaire",
+            "original": "A shrine (fare-na-atua)",
+            "source": "edge-partington-1890",
+            "page": "pl. 26"
+          }
+        ],
+        "releve": {
+          "planche": "26",
+          "figure": "1",
+          "contexte": "Planche « East Pacific » (British Museum, prêt de la London Missionary Society) : n° 1, « maison pour abriter les petites idoles au marae », Tahiti ; une note dit « sanctuaire (fare-na-atua) d’une idole Tii-vahine » (renvois à Tyerman et Bennet, 1831, II, p. 58, et à Hawkesworth, 1773, II, p. 252). Longueur 34 ½ pouces (88 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-26-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 80,
+      "zoom": 4,
+      "cadre": [935, 1210, 2315, 1425],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Tahiri Anunaehau",
+        "autresNoms": ["Anunaehau"],
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["os"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "le manche de l’éventail sacré avec lequel le prêtre chassait les mouches pendant ses dévotions",
+            "original": "the handle of the sacred fan with which the priest drove away flies while engaged in his devotions",
+            "source": "edge-partington-1890",
+            "page": "pl. 26"
+          }
+        ],
+        "releve": {
+          "planche": "26",
+          "figure": "2",
+          "contexte": "Planche « East Pacific » (British Museum, prêt de la London Missionary Society) : n° 2, « bâton sculpté dans un os de baleine, avec la représentation d’une figure humaine au gros bout, peut-être le manche d’un chasse-mouches », Tahiti. Une note dit que le Juvenile Missionary Magazine (1886, p. 42) le décrit sous le nom de « Tahiri Anunaehau » (« Anunaehau » dans une seconde note). Longueur 9 ½ pouces (24 cm)."
+        }
+      }
+    },
+    {
+      "id": "po-edge-32-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 92,
+      "zoom": 4,
+      "cadre": [455, 190, 692, 450],
+      "rotation": 0,
+      "masques": [[185, 96, 225, 128]],
+      "seuil": 175,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pilon de basalte à tête en T",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "32",
+          "figure": "1",
+          "contexte": "Planche « Tahitian Group » (British Museum) : n° 1 à 4, « pilons à nourriture en basalte » ; n° 1 et 4 : renvoi à « Parkinson’s Voy. 1784, 17 ». Hauteur 7 pouces (18 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-32-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 92,
+      "zoom": 4,
+      "cadre": [980, 200, 1145, 468],
+      "rotation": 0,
+      "masques": [[148, 85, 165, 120]],
+      "seuil": 175,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pilon de basalte à tête plate",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "32",
+          "figure": "3",
+          "contexte": "Planche « Tahitian Group » (British Museum) : n° 1 à 4, « pilons à nourriture en basalte » ; n° 2 à 9 : renvoi au troisième voyage de Cook, 1784, II, p. 210. Hauteur 6 ½ pouces (17 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-32-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 92,
+      "zoom": 4,
+      "cadre": [1255, 235, 1385, 472],
+      "rotation": 0,
+      "masques": [[113, 55, 130, 90]],
+      "seuil": 175,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pilon de basalte à tête crénelée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "32",
+          "figure": "4",
+          "contexte": "Planche « Tahitian Group » (British Museum) : n° 1 à 4, « pilons à nourriture en basalte » ; n° 1 et 4 : renvoi à « Parkinson’s Voy. 1784, 17 ». Hauteur 5 pouces (13 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-32-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 92,
+      "zoom": 4,
+      "cadre": [495, 520, 1030, 785],
+      "rotation": 0,
+      "masques": [[215, 5, 270, 40], [200, 168, 285, 245]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Tabouret de bois dur",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "32",
+          "figure": "7",
+          "contexte": "Planche « Tahitian Group » (British Museum) : n° 7 et 8, « tabourets de bois dur » ; « ils servent d’oreillers » ; n° 2 à 9 : renvoi au troisième voyage de Cook, 1784, II, p. 210. Hauteur 6 ¾ pouces (17 cm), longueur 14 ½ pouces (37 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-bm1910-129-4",
+      "source": "british-museum-1910",
+      "pagePdf": 181,
+      "zoom": 5,
+      "cadre": [278, 960, 608, 1490],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pilon à poi à deux cornes, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "129, 4",
+          "page": 148,
+          "contexte": "Fig. 129 : « pilons à poi de Polynésie » ; n° 4, 5 et 6 : Tahiti. Le texte (p. 147) dit que la racine du taro était pilée pour en faire une sorte de farine, mêlée d’eau puis laissée à fermenter : la pâte obtenue, le poi, se faisait dans toutes les îles. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-bm1910-129-5",
+      "source": "british-museum-1910",
+      "pagePdf": 181,
+      "zoom": 5,
+      "cadre": [735, 1008, 1148, 1458],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pilon à poi à tête en T, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "129, 5",
+          "page": 148,
+          "contexte": "Fig. 129 : « pilons à poi de Polynésie » ; n° 4, 5 et 6 : Tahiti. Le texte (p. 147) dit que la racine du taro était pilée pour en faire une sorte de farine, mêlée d’eau puis laissée à fermenter : la pâte obtenue, le poi, se faisait dans toutes les îles. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-bm1910-129-6",
+      "source": "british-museum-1910",
+      "pagePdf": 181,
+      "zoom": 5,
+      "cadre": [1232, 982, 1526, 1479],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pilon à poi à tête crénelée, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "129, 6",
+          "page": 148,
+          "contexte": "Fig. 129 : « pilons à poi de Polynésie » ; n° 4, 5 et 6 : Tahiti. Le texte (p. 147) dit que la racine du taro était pilée pour en faire une sorte de farine, mêlée d’eau puis laissée à fermenter : la pâte obtenue, le poi, se faisait dans toutes les îles. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-bm1910-141",
+      "source": "british-museum-1910",
+      "pagePdf": 194,
+      "zoom": 5,
+      "cadre": [200, 1150, 1480, 1535],
+      "rotation": 0,
+      "masques": [[110, 210, 192, 385], [580, 350, 740, 385]],
+      "seuil": 145,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 1500
+      },
+      "fiche": {
+        "nom": "Sanctuaire pour la figure d’une déesse, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "141",
+          "page": 159,
+          "contexte": "Fig. 141 : « sanctuaire pour la figure d’une déesse », Tahiti. Relevé limité au sanctuaire, sans la petite figure posée à sa gauche ni l’échelle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-bm1910-pl8-face",
+      "source": "british-museum-1910",
+      "pagePdf": 192,
+      "zoom": 5,
+      "cadre": [140, 225, 852, 2420],
+      "rotation": 0,
+      "masques": [[0, 2013, 108, 2195], [203, 2013, 442, 2195], [550, 2013, 712, 2195], [108, 2113, 203, 2195], [442, 2100, 550, 2195]],
+      "seuil": 168,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 1700
+      },
+      "fiche": {
+        "nom": "Tangaroa Upao Vahu",
+        "ile": "Rurutu",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VIII",
+          "figure": "face",
+          "contexte": "Figure de bois de Tangaroa Upao Vahu, « le dieu polynésien de la mer », représenté en train de créer les autres dieux et les hommes. Quand on la trouva, le dos creux contenait un certain nombre de petites idoles. Île de Rurutu, groupe des Australes. Vue de face. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-bm1910-pl8-dos",
+      "source": "british-museum-1910",
+      "pagePdf": 192,
+      "zoom": 5,
+      "cadre": [862, 225, 1620, 2420],
+      "rotation": 0,
+      "masques": [[0, 2018, 18, 2195], [113, 2018, 333, 2195], [438, 2018, 758, 2195], [18, 2127, 113, 2195], [333, 2117, 438, 2195], [690, 1655, 758, 2018]],
+      "seuil": 168,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 3200
+      },
+      "fiche": {
+        "nom": "Tangaroa Upao Vahu",
+        "ile": "Rurutu",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VIII",
+          "figure": "dos",
+          "contexte": "Figure de bois de Tangaroa Upao Vahu, « le dieu polynésien de la mer », représenté en train de créer les autres dieux et les hommes. Quand on la trouva, le dos creux contenait un certain nombre de petites idoles. Île de Rurutu, groupe des Australes. Vue de dos, avec la cavité du dos. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-parkinson-13-7",
+      "source": "parkinson-1773",
+      "pagePdf": 131,
+      "zoom": 4,
+      "cadre": [215, 935, 750, 1815],
+      "rotation": 90,
+      "masques": [[47, 400, 90, 460]],
+      "seuil": 192,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Ebupa",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tabouret",
+            "original": "An Ebupa, or Stool",
+            "source": "parkinson-1773",
+            "page": 76
+          }
+        ],
+        "releve": {
+          "planche": "XIII",
+          "figure": "7",
+          "contexte": "Planche XIII, « divers instruments et ustensiles des naturels d’Otaheite et des îles voisines » ; l’explication (p. 75-76) dit que les ustensiles d’Otaheite et des îles voisines sont semblables. N° 7 : « un Ebupa, ou tabouret, qui sert d’oreiller ; ils posent généralement dessus un morceau de leur étoffe avant d’y mettre la tête. Il y en a de nombreuses tailles ; les très grands leur servent aussi de sièges. Celui de la figure mesurait douze pouces et demi de long (32 cm), mais certains ont deux pieds. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-parkinson-13-10",
+      "source": "parkinson-1773",
+      "pagePdf": 131,
+      "zoom": 4,
+      "cadre": [1300, 1275, 1995, 1735],
+      "rotation": 90,
+      "masques": [[300, 50, 355, 130], [652, 25, 695, 77]],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Pilon de pierre à pâte",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "10",
+          "contexte": "Planche XIII, « divers instruments et ustensiles des naturels d’Otaheite et des îles voisines » ; l’explication (p. 75-76) dit que les ustensiles d’Otaheite et des îles voisines sont semblables. N° 10 : « figure du pilon de pierre à pâte ; il mesurait sept pouces et quart de haut » (18 cm). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-parkinson-13-11",
+      "source": "parkinson-1773",
+      "pagePdf": 131,
+      "zoom": 4,
+      "cadre": [280, 2160, 1600, 2300],
+      "rotation": 90,
+      "masques": [[520, 0, 560, 52], [850, 125, 910, 140], [1050, 0, 1320, 65]],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Manche de chasse-mouches à figure",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "11",
+          "contexte": "Planche XIII, « divers instruments et ustensiles des naturels d’Otaheite et des îles voisines » ; l’explication (p. 75-76) dit que les ustensiles d’Otaheite et des îles voisines sont semblables. N° 11 : « un chasse-mouches, dont le manche, fait d’un bois dur et brun, est long de treize pouces » (33 cm). Relevé limité au manche, sans les plumes. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hawkesworth-12-g",
+      "source": "hawkesworth-1773",
+      "pagePdf": 219,
+      "zoom": 4,
+      "cadre": [325, 640, 636, 1505],
+      "rotation": 0,
+      "masques": [[273, 700, 311, 865]],
+      "seuil": 140,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 4,
+        "trouMaxi": 1800
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Manche de chasse-mouches à figure debout, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "12",
+          "figure": "à gauche",
+          "contexte": "Planche 12 du volume II, en regard de la p. 185 (description d’Otaheite). L’explication des planches (« A description of the cuts », volume I, p. xxxvi) dit : « The middle figure represents a fly-flap of the Island Ohiteroa ; the two side figures, handles of the same instruments made in Otaheite », à l’échelle d’un tiers. Manche de gauche, surmonté d’une figure debout ; relevé limité à la figure et au haut du manche. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hawkesworth-12-d",
+      "source": "hawkesworth-1773",
+      "pagePdf": 219,
+      "zoom": 4,
+      "cadre": [2085, 620, 2480, 1445],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 145,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 800
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Manche de chasse-mouches à figure assise, Tahiti",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "12",
+          "figure": "à droite",
+          "contexte": "Planche 12 du volume II, en regard de la p. 185 (description d’Otaheite). L’explication des planches (« A description of the cuts », volume I, p. xxxvi) dit : « The middle figure represents a fly-flap of the Island Ohiteroa ; the two side figures, handles of the same instruments made in Otaheite », à l’échelle d’un tiers. Manche de droite, surmonté d’une figure ; relevé limité à la figure et au haut du manche. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-lingroth-23-1",
+      "source": "lingroth-1905",
+      "pagePdf": 358,
+      "zoom": 5.6,
+      "cadre": [985, 1274, 1440, 1714],
+      "rotation": 0,
+      "masques": [[27, 0, 52, 81], [27, 81, 46, 150], [30, 412, 65, 440], [65, 423, 103, 440], [163, 433, 213, 440]],
+      "seuil": 150,
+      "tailleMini": 15,
+      "fiche": {
+        "nom": "towmarro et avaree",
+        "ile": "Tahiti",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "nom des parties des fesses qui ne forment qu’une masse noire",
+            "original": "the parts which are one mass of black on the buttocks are named towmarro",
+            "source": "lingroth-1905",
+            "page": 284
+          },
+          {
+            "nature": "rapporte",
+            "texte": "nom des arches qu’ils dessinent sur leurs fesses",
+            "original": "The arches which they design on their buttocks obtain the name of avaree",
+            "source": "lingroth-1905",
+            "page": 284
+          }
+        ],
+        "releve": {
+          "planche": "XXIII",
+          "figure": "1, en bas à droite",
+          "contexte": "Planche XXIII, fig. 1 : « fesses et reins tatoués de naturels de Tahiti », d’après les dessins de l’expédition de Cook au British Museum (explication des planches, p. 294). Relevé limité au tatouage des fesses vues de dos, sans le contour du corps : la masse noire et, au-dessus, les arches bordées de points. Ling Roth cite J. R. Forster (p. 284) : « les arches qu’ils dessinent sur leurs fesses portent le nom d’avaree ; les parties des fesses qui ne forment qu’une masse noire sont nommées towmarro »."
         }
       }
     }

@@ -9,6 +9,22 @@
     "deacon-1929": {
       "fichier": "deacon-1929.pdf",
       "telechargement": "https://archive.org/download/dli.ministry.15597/19246.16831.pdf"
+    },
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "rivers-1914": {
+      "fichier": "rivers-1914-vol1.pdf",
+      "telechargement": "https://archive.org/download/historyofmelanes01rive/historyofmelanes01rive.pdf"
+    },
+    "speiser-1913": {
+      "fichier": "speiser-1913-two-years.pdf",
+      "telechargement": "https://archive.org/download/twoyearswithnati00spei/twoyearswithnati00spei.pdf"
     }
   },
   "communs": {
@@ -89,6 +105,66 @@
       }
     },
     {
+      "id": "va-codrington-33-1",
+      "source": "codrington-1891",
+      "pagePdf": 358,
+      "zoom": 4,
+      "cadre": [760, 500, 960, 1538],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Tambour debout à deux visages, Ambrym",
+        "sansNom": true,
+        "ile": "Ambrym",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "33, à gauche",
+          "page": 337,
+          "contexte": "« Ambrym drums » (liste des illustrations : « Drums at Ambrym, New Hebrides. From a photograph by Capt. Acland, R.N. »). Codrington décrit ces tambours taillés dans un tronc d’arbre creusé par une fente longue et étroite, dont la lèvre, taillée mince, reçoit les coups des baguettes : « dans toutes ces îles les tambours reposent à plat sur le sol, mais à Ambrym et dans le sud des Nouvelles-Hébrides ils sont dressés, le pied enterré et le sommet effilé taillé en visage ». Tambour de gauche, dont le haut porte deux visages l’un au-dessus de l’autre ; la fente court sous le visage du bas. Le pied, pris dans l’herbe sur la gravure, est coupé au ras du sol. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-codrington-33-2",
+      "source": "codrington-1891",
+      "pagePdf": 358,
+      "zoom": 4,
+      "cadre": [1030, 660, 1170, 1543],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 10000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Tambour debout à sommet effilé, Ambrym",
+        "sansNom": true,
+        "ile": "Ambrym",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "33, à droite",
+          "page": 337,
+          "contexte": "« Ambrym drums » (liste des illustrations : « Drums at Ambrym, New Hebrides. From a photograph by Capt. Acland, R.N. »). Codrington décrit ces tambours taillés dans un tronc d’arbre creusé par une fente longue et étroite, dont la lèvre, taillée mince, reçoit les coups des baguettes : « dans toutes ces îles les tambours reposent à plat sur le sol, mais à Ambrym et dans le sud des Nouvelles-Hébrides ils sont dressés, le pied enterré et le sommet effilé taillé en visage ». Tambour de droite, plus petit, au sommet effilé, sans visage visible sur la gravure. Le pied, pris dans l’herbe, est coupé au ras du sol. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
       "id": "va-deacon1929-3",
       "source": "deacon-1929",
       "pagePdf": 587,
@@ -108,6 +184,504 @@
           "figure": "3",
           "page": 479,
           "contexte": "Peinture corporelle du grade Wutai, dans le sud-ouest de Santo : « a blue stripe running in a curve from the right shoulder down the right side of the chest to the side of the body just below the ribs. This painting is known as et-sa »."
+        }
+      }
+    },
+    {
+      "id": "va-bm1910-116",
+      "source": "british-museum-1910",
+      "pagePdf": 169,
+      "zoom": 4,
+      "cadre": [290, 280, 520, 2030],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 3000
+      },
+      "fiche": {
+        "nom": "Gong à tête sculptée, Malekula",
+        "sansNom": true,
+        "ile": "Malekula",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "116",
+          "page": 136,
+          "contexte": "« Wooden gong from Malekula, New Hebrides » : gong (tambour à fente) en bois de Malekula. Le manuel : « ceux des Nouvelles-Hébrides sont particulièrement remarquables, par leur taille comme par leur position (on les garde debout), et parce qu’ils sont ornés d’une tête grotesque sculptée à une extrémité ». L’échelle de 10 pouces imprimée à côté de l’objet n’est pas relevée. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-bm1910-108-1",
+      "source": "british-museum-1910",
+      "pagePdf": 161,
+      "zoom": 4,
+      "cadre": [400, 515, 545, 1855],
+      "rotation": 0,
+      "masques": [[68, 0, 92, 11]],
+      "seuil": 200,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à tête étoilée, Tanna",
+        "sansNom": true,
+        "ile": "Tanna",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "108, n° 1",
+          "page": 130,
+          "contexte": "« Wooden clubs from the New Hebrides. 1 and 3. Tanna. 2. Eromango. 4. Pentecost » : massues de bois des Nouvelles-Hébrides ; le manuel note qu’aux Nouvelles-Hébrides on pare les coups avec des massues. N° 1, Tanna, de profil : tête en champignon à pointes ; la tête vue de dessus, une étoile à huit pointes, est dessinée au-dessus (relevé à part) et le pied vu de dessous au-dessous. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-bm1910-108-1-dessus",
+      "source": "british-museum-1910",
+      "pagePdf": 161,
+      "zoom": 4,
+      "cadre": [412, 296, 566, 410],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 1.0,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Tête étoilée de massue vue de dessus, Tanna",
+        "sansNom": true,
+        "ile": "Tanna",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "108, n° 1 (tête vue de dessus)",
+          "page": 130,
+          "contexte": "« Wooden clubs from the New Hebrides. 1 and 3. Tanna. 2. Eromango. 4. Pentecost » : massues de bois des Nouvelles-Hébrides ; le manuel note qu’aux Nouvelles-Hébrides on pare les coups avec des massues. Tête de la massue n° 1 de Tanna vue de dessus, une étoile à huit pointes, reliée au profil par un pointillé sur la figure. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-bm1910-108-2",
+      "source": "british-museum-1910",
+      "pagePdf": 161,
+      "zoom": 4,
+      "cadre": [580, 590, 700, 1855],
+      "rotation": 0,
+      "masques": [[55, 0, 75, 34]],
+      "seuil": 200,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à renflement fuselé, Erromango",
+        "sansNom": true,
+        "ile": "Erromango",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "108, n° 2",
+          "page": 130,
+          "contexte": "« Wooden clubs from the New Hebrides. 1 and 3. Tanna. 2. Eromango. 4. Pentecost » : massues de bois des Nouvelles-Hébrides ; le manuel note qu’aux Nouvelles-Hébrides on pare les coups avec des massues. N° 2, Erromango (« Eromango »), de profil ; la tête vue de dessus et le pied vu de dessous, dessinés à part, ne sont pas relevés. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-bm1910-108-3",
+      "source": "british-museum-1910",
+      "pagePdf": 161,
+      "zoom": 4,
+      "cadre": [750, 536, 880, 1915],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à tête conique, Tanna",
+        "sansNom": true,
+        "ile": "Tanna",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "108, n° 3",
+          "page": 130,
+          "contexte": "« Wooden clubs from the New Hebrides. 1 and 3. Tanna. 2. Eromango. 4. Pentecost » : massues de bois des Nouvelles-Hébrides ; le manuel note qu’aux Nouvelles-Hébrides on pare les coups avec des massues. N° 3, Tanna, de profil : tête conique sur un collet à quatre ergots, pommeau au pied ; la tête vue de dessus, dessinée à part, n’est pas relevée. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-5-a1",
+      "source": "rivers-1914",
+      "pagePdf": 108,
+      "zoom": 4,
+      "cadre": [247, 74, 422, 994],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "V",
+          "figure": "A 1",
+          "contexte": "Pl. V, « Pudding-Knives », A 1 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. A 1 et A 2 servent aux hommes du rang Kworokworolava et des rangs supérieurs ; les têtes de A 1, 2 et 3 sont bordées de fines dentelures. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-5-a4",
+      "source": "rivers-1914",
+      "pagePdf": 108,
+      "zoom": 4,
+      "cadre": [735, 132, 915, 936],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "V",
+          "figure": "A 4",
+          "contexte": "Pl. V, « Pudding-Knives », A 4 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. Les couteaux du rang Mwele se distingueraient par les fines dentelures du manche ; si c’est exact, A 4 et A 5 appartiennent aussi à ce rang. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-5-b6",
+      "source": "rivers-1914",
+      "pagePdf": 108,
+      "zoom": 4,
+      "cadre": [660, 1030, 815, 2140],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "V",
+          "figure": "B 6",
+          "contexte": "Pl. V, « Pudding-Knives », B 6 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-5-b7",
+      "source": "rivers-1914",
+      "pagePdf": 108,
+      "zoom": 4,
+      "cadre": [808, 1060, 1008, 2150],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 400
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "V",
+          "figure": "B 7",
+          "contexte": "Pl. V, « Pudding-Knives », B 7 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. B 7 sert à la division Lano et aux rangs supérieurs. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-6-c1",
+      "source": "rivers-1914",
+      "pagePdf": 110,
+      "zoom": 4,
+      "cadre": [180, 590, 320, 1570],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "C 1",
+          "contexte": "Pl. VI, « Pudding-Knives », C 1 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. C 1 sert à la division Lano et aux rangs supérieurs. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-6-c3",
+      "source": "rivers-1914",
+      "pagePdf": 110,
+      "zoom": 4,
+      "cadre": [495, 590, 655, 1600],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "C 3",
+          "contexte": "Pl. VI, « Pudding-Knives », C 3 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. C 3 sert au rang Mwele et aux rangs supérieurs. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-6-c4",
+      "source": "rivers-1914",
+      "pagePdf": 110,
+      "zoom": 4,
+      "cadre": [670, 590, 825, 1560],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "C 4",
+          "contexte": "Pl. VI, « Pudding-Knives », C 4 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-rivers-7-d1",
+      "source": "rivers-1914",
+      "pagePdf": 112,
+      "zoom": 4,
+      "cadre": [135, 655, 295, 1600],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "igot",
+        "ile": "Ureparapara",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VII",
+          "figure": "D 1",
+          "contexte": "Pl. VII, « Pudding-Knives », D 1 : couteau à pouding à manche ajouré. Rivers : « dans certaines îles, des couteaux d’une forme particulière, appelés igot, servent à couper les poudings de fruit à pain ou d’autres matières. Ces couteaux semblent s’être développés surtout dans l’île d’Ureparapara et, à deux exceptions près, tous ceux des pl. V, VI et VII en viennent » ; la plupart ont été donnés au musée de Cambridge par J. C. Palmer. « Le haut, ou manche, de la plupart d’entre eux représente la figure humaine à divers degrés de stylisation. » Certains ne servent qu’à certains rangs du Sukwe. D 1 et D 2 « dérivent du til ou espadon » ; ce grand couteau à motif de poisson sert à la division Lano et aux rangs supérieurs. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "va-edge-139-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [410, 360, 650, 1430],
+      "rotation": 0,
+      "masques": [[174, 625, 240, 660], [174, 722, 240, 760]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à visage, Pentecôte",
+        "sansNom": true,
+        "ile": "Pentecôte",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "1",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 1 : « massue de bois brun portée par une lanière passée sur l’épaule, pendant dans le dos ; pour s’en servir, on la ramène d’une secousse, on la fait tourner au-dessus de la tête et on la lance vers l’adversaire, la lanière glissant le long du bras ou retenue dans la main, puis on ramène la massue d’une secousse. Île Pentecôte. » Longueur 32 pouces et demi (environ 83 cm). La tête porte un visage ; la lanière tressée est relevée avec la massue."
+        }
+      }
+    },
+    {
+      "id": "va-edge-139-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1560, 190, 1634, 1205],
+      "rotation": 0,
+      "masques": [[56, 563, 74, 592], [54, 680, 74, 708]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête en bouton, Tanna",
+        "sansNom": true,
+        "ile": "Tanna",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "139",
+          "figure": "8",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 139 (British Museum, « The New Hebrides »), n° 8 : « Tanna ». Longueur 40 pouces (environ 1 m). Massue à tête en bouton sur un collet sculpté de losanges ; la tête vue de dessus, dessinée à côté, n’est pas relevée."
+        }
+      }
+    },
+    {
+      "id": "va-edge-144-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 320,
+      "zoom": 4,
+      "cadre": [1270, 125, 1456, 1345],
+      "rotation": 0,
+      "masques": [[177, 50, 186, 80]],
+      "seuil": 150,
+      "tailleMini": 25,
+      "fiche": {
+        "nom": "Figure masculine sculptée, Malekula",
+        "sansNom": true,
+        "ile": "Malekula",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "144",
+          "figure": "1",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 144 (Blackmore Museum, Salisbury, « The New Hebrides »), n° 1 : « figure masculine grossièrement sculptée dans le bois, une partie du visage blanchie. Mallicolo » (Malekula). Longueur 25 pouces (environ 64 cm)."
+        }
+      }
+    },
+    {
+      "id": "va-edge-151-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 334,
+      "zoom": 8,
+      "cadre": [1955, 664, 3124, 800],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Décor gravé d’un ornement d’oreille en bambou, îles Banks",
+        "sansNom": true,
+        "ile": "Îles Banks",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "151",
+          "figure": "3",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 151 (« en la possession du Rév. H. R. Codrington », « The Banks’ Islands »), n° 3 : n° 1, 2 et 3, « ornements d’oreille en bambou au décor gravé ». Longueur 3 pouces un quart (environ 8 cm). Le tube est dessiné en volume, non déroulé ; les cordons noués à son extrémité ne sont pas relevés. La source ne donne pas d’île précise (« îles Banks »)."
+        }
+      }
+    },
+    {
+      "id": "va-edge-151-9",
+      "source": "edge-partington-1890",
+      "pagePdf": 334,
+      "zoom": 4,
+      "cadre": [1985, 180, 2238, 1528],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Couteau à pouding, Mota",
+        "sansNom": true,
+        "ile": "Mota",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "151",
+          "figure": "9",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 151 (« en la possession du Rév. H. R. Codrington », « The Banks’ Islands »), n° 9 : « couteau servant à découper les poudings indigènes. Mota ». Longueur 17 pouces (environ 43 cm). Manche ajouré terminé par deux cornes dentelées."
         }
       }
     }

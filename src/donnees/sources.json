@@ -103,5 +103,65 @@
     "lieu": "Munich, C. W. Kreidel’s Verlag",
     "statut": "Domaine public (auteur mort en 1942 ; photographies sans auteur nommé, publiées il y a plus de 70 ans)",
     "lien": "https://doi.org/10.3931/e-rara-142405"
+  },
+  "edge-partington-1890": {
+    "auteur": "James Edge-Partington et Charles Heape",
+    "court": "Edge-Partington 1890",
+    "titre": "An Album of the Weapons, Tools, Ornaments, Articles of Dress etc. of the Natives of the Pacific Islands, première série",
+    "annee": 1890,
+    "lieu": "Manchester, à compte d’auteur",
+    "statut": "Domaine public (dessins et descriptions de James Edge-Partington, mort en 1930 ; Charles Heape, coéditeur, mort en 1926)",
+    "lien": "https://archive.org/details/albumofweaponsto04edge"
+  },
+  "british-museum-1910": {
+    "auteur": "British Museum (T. A. Joyce et O. M. Dalton, sous la direction de C. H. Read)",
+    "court": "British Museum 1910",
+    "titre": "Handbook to the Ethnographical Collections",
+    "annee": 1910,
+    "lieu": "Londres, British Museum",
+    "statut": "Domaine public (auteurs morts en 1929, 1942 et 1945 ; figures sans autre auteur nommé)",
+    "lien": "https://archive.org/details/handbooktoethnog00brituoft"
+  },
+  "parkinson-1773": {
+    "auteur": "Sydney Parkinson",
+    "titre": "A Journal of a Voyage to the South Seas, in His Majesty’s Ship the Endeavour",
+    "annee": 1773,
+    "lieu": "Londres, Stanfield Parkinson",
+    "statut": "Domaine public (auteur mort en 1771 ; planche dessinée par S. H. Grimm, mort en 1794, gravée en 1773)",
+    "lien": "https://archive.org/details/b20663699"
+  },
+  "hawkesworth-1773": {
+    "auteur": "John Hawkesworth",
+    "titre": "An Account of the Voyages Undertaken by the Order of His Present Majesty for Making Discoveries in the Southern Hemisphere, volume 2",
+    "annee": 1773,
+    "lieu": "Londres, Strahan et Cadell",
+    "statut": "Domaine public (auteur mort en 1773 ; planches gravées en 1773)",
+    "lien": "https://archive.org/details/b30413801_0002"
+  },
+  "lingroth-1905": {
+    "auteur": "Henry Ling Roth",
+    "court": "Ling Roth 1905",
+    "titre": "Tatu in the Society Islands",
+    "annee": 1905,
+    "collection": "Journal of the Anthropological Institute 35, p. 283-294",
+    "lieu": "Londres",
+    "statut": "Domaine public (auteur mort en 1925 ; dessins de l’expédition de Cook, XVIIIe siècle)",
+    "lien": "https://archive.org/details/sim_royal-anthropological-institute-of-great-britain-ireland_1905_35"
+  },
+  "rivers-1914": {
+    "auteur": "W. H. R. Rivers",
+    "titre": "The History of Melanesian Society, volume 1",
+    "annee": 1914,
+    "lieu": "Cambridge, University Press",
+    "statut": "Domaine public (auteur mort en 1922 ; photographies sans auteur nommé, publiées il y a plus de 70 ans)",
+    "lien": "https://archive.org/details/historyofmelanes01rive"
+  },
+  "speiser-1913": {
+    "auteur": "Felix Speiser",
+    "titre": "Two Years with the Natives in the Western Pacific",
+    "annee": 1913,
+    "lieu": "Londres, Mills & Boon",
+    "statut": "Domaine public (auteur mort en 1949 ; photographies sans autre auteur nommé)",
+    "lien": "https://archive.org/details/twoyearswithnati00spei"
   }
 }

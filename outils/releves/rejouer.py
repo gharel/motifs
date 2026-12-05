@@ -114,6 +114,8 @@ def motif(rel, conf, svg):
         ("releve", releve), ("objets", f.get("objets", [])), ("usage", f["usage"]), ("licenceTrace", f["licenceTrace"]),
         ("trace", OrderedDict([("viewBox", f"0 0 {largeur} {hauteur}"), ("d", d), ("remplissage", "evenodd")])),
         ("photo", f"photos/{rel['id']}.webp" if avec_photo(rel) else None),
+        # Nature de l'image de la source quand ce n'est pas une photographie : « dessin » ou « gravure ».
+        ("image", rel.get("image") if avec_photo(rel) else None),
     ])
 
 
