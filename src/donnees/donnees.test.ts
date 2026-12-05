@@ -7,7 +7,7 @@ import type { Motif, Source } from "../types";
 import sources from "./sources.json";
 import usages from "./usages.json";
 import essencesJson from "./essences.json";
-import { AIRES, TOUTES_AIRES } from "../corpus";
+import { AIRES, motifsDeFrise, ORDRE_AIRES, REGIONS, TOUTES_AIRES } from "../corpus";
 import { ZONES } from "../vues/carte-aires";
 
 const parFichier = import.meta.glob<Motif[]>("./{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
@@ -161,5 +161,17 @@ describe("essences", () => {
       expect(i.auteur).toBeTruthy();
       expect(i.source).toMatch(/^https:\/\//);
     }
+  });
+});
+
+describe("régions et frise décorative (spec 025)", () => {
+  it("chaque aire du corpus appartient à une seule région", () => {
+    for (const a of TOUTES_AIRES) expect(REGIONS.filter((r) => r.aires.includes(a)).length, a).toBe(1);
+  });
+  it("la frise décorative prend un motif par aire", () => {
+    const f = motifsDeFrise();
+    expect(new Set(f.map((m) => m.aire)).size).toBe(f.length);
+    expect(f.length).toBe(ORDRE_AIRES.length);
+    for (const m of f) expect(m.trace.d).toBeTruthy();
   });
 });

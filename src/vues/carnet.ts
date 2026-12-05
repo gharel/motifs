@@ -6,7 +6,20 @@ import essencesJson from "../donnees/essences.json";
 import { annoncer, aujourdhui, confirmer, dateCourte, dialogue, esc, icone, identifiant, lireNombre, NBSP, pluriel } from "../outils";
 import { compresser, ecrire, ecrireReglage, lire, lister, reglage, supprimer, urlPhoto } from "../stockage";
 import type { Etape, Frise, Piece } from "../types";
+import { friseDeco } from "./frise-deco";
 import type { Vue } from "./vue";
+
+// Lien vers les essences (spec 025) : une carte avec quatre échantillons de bois photographiés (spec 024).
+function carteEssences(): string {
+  const bois = (essencesJson as unknown as { nomLatin: string; images?: { vue: string; fichier: string }[] }[])
+    .map((e) => ({ nom: e.nomLatin, img: e.images?.find((i) => i.vue === "bois") }))
+    .filter((e) => e.img)
+    .slice(0, 4);
+  return `<a class="ui-card carte-essences" href="#/essences">
+    <div class="carte-essences__images" aria-hidden="true">${bois.map((e) => `<img src="./essences/${esc(e.img!.fichier)}" alt="" loading="lazy" decoding="async">`).join("")}</div>
+    <div><span class="ui-card__title">Essences du Pacifique ${icone("droite")}</span><span class="ui-card__description">Treize bois sculptés : noms, densité, usages anciens, protection, et l’arbre, la feuille, l’écorce et le bois en photos.</span></div>
+  </a>`;
+}
 
 export const ETAPES: Record<Etape, string> = { idee: "Idée", degrossi: "Dégrossi", taille: "Taille", finition: "Finition", terminee: "Terminée" };
 const ORDRE_ETAPES = Object.keys(ETAPES) as Etape[];
@@ -93,9 +106,10 @@ export const vueCarnet: Vue = {
           ? `<div class="rangee" style="justify-content:space-between;margin-bottom:12px"><p class="ui-note">${pluriel(pieces.length, "pièce")} · ${duree(pieces.reduce((t, p) => t + totalMinutes(p.seances), 0))} au total</p>
               <div class="ui-tabs" role="group" aria-label="Trier"><a class="ui-tabs__trigger" href="#/carnet" aria-current="${tri === "date" ? "true" : "false"}">Par date</a><a class="ui-tabs__trigger" href="#/carnet?tri=etape" aria-current="${tri === "etape" ? "true" : "false"}">Par étape</a></div></div>
              <div class="pieces">${cartes.join("")}</div>`
-          : `<div class="vide"><p>Aucune pièce pour l’instant. Créez-en une pour noter le bois, les mesures, les motifs choisis, l’avancement en photos et le temps passé.</p></div>`
+          : `<div class="vide vide-illustre">${friseDeco("filigrane", 8)}<p><strong>Votre première pièce commence ici.</strong> Notez le bois, les mesures, les motifs choisis, l’avancement en photos et le temps passé, de l’idée à la finition.</p><button class="ui-btn ui-btn--outline ui-btn--sm" type="button" data-nouvelle-piece>${icone("plus")}Créer une pièce</button></div>`
       }
-      <p class="ui-note" style="margin-top:16px"><a href="#/essences">Fiches des essences du Pacifique</a></p>`;
+      ${carteEssences()}`;
+    section.querySelector("[data-nouvelle-piece]")?.addEventListener("click", () => section.querySelector<HTMLButtonElement>("#nouvelle-piece")!.click());
     section.querySelector("#nouvelle-piece")!.addEventListener("click", async () => {
       const p = pieceVide();
       p.nom = "Nouvelle pièce";

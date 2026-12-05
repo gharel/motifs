@@ -11,6 +11,7 @@ import { ecrire, ecrireReglage, lire, lister, reglage, supprimer } from "../stoc
 import type { Frise, Motif, Symetrie } from "../types";
 import { ajouterAuCarnet } from "./carnet";
 import { remplirParLots } from "./lots";
+import { friseDeco } from "./frise-deco";
 import type { Vue } from "./vue";
 
 let section: HTMLElement;
@@ -181,7 +182,7 @@ function dessinerApercus() {
   const frise = section.querySelector<HTMLElement>("#frise")!;
   const note = section.querySelector<HTMLElement>("#longueur-frise")!;
   if (!f.sequence.length) {
-    frise.innerHTML = `<p class="ui-note">Ajoutez un motif pour voir la frise.</p>`;
+    frise.innerHTML = `<div class="frise-vide">${friseDeco("filigrane", 7)}<p class="ui-note">Ajoutez jusqu’à six motifs : la frise se compose ici, prête à enrouler sur la pièce.</p><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/catalogue">${icone("catalogue")}Choisir dans le catalogue</a></div>`;
     note.textContent = "";
     section.querySelector("#mesures")!.innerHTML = "";
     section.querySelector("#developpe")!.innerHTML = "";

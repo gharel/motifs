@@ -1,12 +1,13 @@
 // Catalogue (spec 002) : recherche, filtres combinables, carte des aires, grille de cartes.
 
-import { AIRES, ileDistincte, MATIERES, ORDRE_AIRES, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
+import { AIRES, ileDistincte, MATIERES, ORDRE_AIRES, REGIONS, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
 import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/recherche";
 import { esc, FINE, icone, pluriel } from "../outils";
 import { remplirParLots } from "./lots";
 import type { Motif, Technique } from "../types";
 import type { Vue } from "./vue";
 import { ZONES } from "./carte-aires";
+import { friseDeco } from "./frise-deco";
 
 let filtres: Filtres = { ...FILTRES_VIDES };
 let section: HTMLElement;
@@ -38,7 +39,7 @@ function options(valeurs: [string, string][], courant: string, tous: string): st
 export function carte(m: Motif): string {
   const trad = traduction(m);
   const aire = AIRES[m.aire];
-  return `<a class="carte-motif" href="#/motif/${encodeURIComponent(m.id)}">
+  return `<a class="carte-motif" href="#/motif/${encodeURIComponent(m.id)}" style="--aire:${aire.couleur}">
     <div class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}${m.personnel ? '<span class="ui-badge">Mon motif</span>' : ""}</div>
     <div class="texte"><span class="nom">${esc(m.nom)}</span>${trad ? `<span class="trad">${esc(trad)}</span>` : ""}
     <span class="aire"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}${ileDistincte(m) ? ` · ${esc(ileDistincte(m)!)}` : ""}</span></div>
@@ -68,16 +69,18 @@ function dessiner(focusSur?: string) {
     <div class="rangee barre-filtres">
       <label class="recherche"><span class="sr-only">Rechercher un motif</span>${icone("recherche")}
         <input class="ui-input" type="search" id="recherche" placeholder="Nom, traduction, île${FINE}: crabe, poii…" value="${esc(filtres.texte)}" autocomplete="off" enterkeyhint="search" /></label>
-      <div class="defilant selecteurs"><select class="ui-select" id="f-technique" aria-label="Technique">${options(techniques.map((t) => [t, TECHNIQUES[t]]), filtres.technique, "Toutes les techniques")}</select>
+      <div class="defilant selecteurs"><select class="ui-select" id="f-aire" aria-label="Aire culturelle">
+        <option value="">Toutes les aires</option>${REGIONS.map((r) => {
+          const aires = r.aires.filter((a) => ORDRE_AIRES.includes(a));
+          return aires.length ? `<optgroup label="${esc(r.nom)}">${aires.map((a) => `<option value="${a}"${filtres.aire === a ? " selected" : ""}>${esc(AIRES[a].nom)} (${parAire(a)})</option>`).join("")}</optgroup>` : "";
+        }).join("")}</select>
+      <select class="ui-select" id="f-technique" aria-label="Technique">${options(techniques.map((t) => [t, TECHNIQUES[t]]), filtres.technique, "Toutes les techniques")}</select>
       <select class="ui-select" id="f-type" aria-label="Sujet">${options(Object.entries(TYPES), filtres.type, "Tous les sujets")}</select>
       <select class="ui-select" id="f-ile" aria-label="Île">${options(iles.map((i) => [i, i]), filtres.ile, "Toutes les îles")}</select>
       <select class="ui-select" id="f-support" aria-label="Matière">${options(matieres.map((s) => [s, SUPPORTS[s]]), filtres.support, "Toutes les matières")}</select>
       ${aMesMotifs ? `<select class="ui-select" id="f-bibliotheque" aria-label="Bibliothèque">${options([["publique", "Bibliothèque publique"], ["mienne", "Mes motifs"]], filtres.bibliotheque, "Toutes les bibliothèques")}</select>` : ""}</div>
     </div>
-    <div class="filtres defilant" role="group" aria-label="Aire culturelle">
-      <button class="puce" type="button" aria-pressed="${!filtres.aire}" data-aire="">Toutes les aires</button>
-      ${ORDRE_AIRES.map((a) => `<button class="puce" type="button" aria-pressed="${filtres.aire === a}" data-aire="${a}"><span class="pastille-aire" style="background:${AIRES[a].couleur}"></span>${AIRES[a].nom} <span class="discret">(${parAire(a)})</span></button>`).join("")}
-    </div>`;
+    ${filtres.aire && filtres.aire in AIRES ? `<div class="rangee aire-active"><button class="puce puce-retirer" type="button" id="retirer-aire" aria-label="Retirer le filtre ${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}" style="--aire:${AIRES[filtres.aire as keyof typeof AIRES].couleur}"><span class="pastille-aire"></span>${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}${icone("croix")}</button></div>` : ""}    </div>`;
 
   section.querySelector(".compteur")!.innerHTML = `<span>${pluriel(resultats.length, "motif")}</span>${n ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="effacer">Effacer les filtres</button>` : ""}`;
 
@@ -116,6 +119,7 @@ function choisirAire(aire: string) {
 let pret = false;
 function preparer() {
   section.innerHTML = `
+    ${friseDeco("frise-tete")}
     <div class="tete-vue"><div><h1 id="t-catalogue">Catalogue</h1>
       <p class="ui-note">Motifs relevés dans des ouvrages anciens du domaine public, chacun avec sa source.</p></div>
       <div class="rangee"><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/apprendre">${icone("apprendre")}Apprendre les noms</a><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/planches">${icone("planche")}Planches d’atelier</a></div>
@@ -141,6 +145,11 @@ function preparer() {
   section.addEventListener("change", (e) => {
     const cible = e.target as HTMLSelectElement;
     const cle = { "f-technique": "technique", "f-ile": "ile", "f-type": "type", "f-support": "support", "f-bibliotheque": "bibliotheque" }[cible.id] as keyof Filtres | undefined;
+    if (cible.id === "f-aire") {
+      filtres = { ...filtres, aire: cible.value, ile: "" };
+      dessiner("#f-aire");
+      return;
+    }
     if (cle) {
       filtres = { ...filtres, [cle]: cible.value };
       dessiner(`#${cible.id}`);
@@ -148,10 +157,9 @@ function preparer() {
   });
   section.addEventListener("click", (e) => {
     const cible = e.target as Element;
-    const puce = cible.closest<HTMLElement>(".puce[data-aire]");
-    if (puce) {
-      filtres = { ...filtres, aire: puce.dataset.aire ?? "", ile: "" };
-      dessiner(`.puce[data-aire="${puce.dataset.aire}"]`);
+    if (cible.closest("#retirer-aire")) {
+      filtres = { ...filtres, aire: "", ile: "" };
+      dessiner("#f-aire");
       return;
     }
     const zone = cible.closest<SVGGElement>("[data-zone]");

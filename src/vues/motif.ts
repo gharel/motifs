@@ -86,7 +86,7 @@ function contenu(m: Motif): string {
                 <button class="ui-tabs__trigger" type="button" role="radio" aria-checked="false" data-affichage="contour">Contour</button></div>`
             : ""
         }
-        <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" role="group" aria-label="${m.photo ? "Sculpture" : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
+        <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" style="--aire:${AIRES[m.aire].couleur}" role="group" aria-label="${m.photo ? "Sculpture" : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
           ${svgMotif(m, `role="img" aria-label="${m.photo ? esc(legendeImage(m)) : `Tracé du motif ${esc(m.nom)}`}"`, "les-deux")}
           <div class="commandes">
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="plus" aria-label="Zoomer" title="Zoomer">${icone("zoomplus")}</button>

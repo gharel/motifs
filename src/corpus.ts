@@ -70,6 +70,30 @@ export const TOUTES_AIRES = ORDRE_FICHIERS as Aire[];
 /** Aires affichées : celles qui ont au moins un motif dans le corpus (spec 021 : pas de puce vide). */
 export const ORDRE_AIRES: Aire[] = TOUTES_AIRES.filter((a) => CORPUS.some((m) => m.aire === a));
 
+/** Grandes régions du Pacifique insulaire (spec 025) : regroupent les aires dans les listes. Fidji est rangée en Mélanésie, Rotuma en Polynésie. */
+export const REGIONS: { nom: string; aires: Aire[] }[] = [
+  { nom: "Polynésie", aires: ["marquises", "polynesie", "nouvelle-zelande", "tonga", "samoa", "niue", "tuvalu", "tokelau", "rotuma", "iles-cook", "hawai", "rapa-nui"] as Aire[] },
+  { nom: "Mélanésie", aires: ["nouvelle-caledonie", "vanuatu", "fidji", "papouasie-nouvelle-guinee", "detroit-de-torres", "salomon"] as Aire[] },
+  { nom: "Micronésie", aires: ["palaos", "carolines", "iles-marshall", "kiribati"] as Aire[] },
+];
+
+/** Un motif par aire pour les frises décoratives (spec 025) : tracé ramassé de longueur médiane, sinon contour d’une sculpture. */
+export function motifsDeFrise(nombre = ORDRE_AIRES.length): Motif[] {
+  const choix: Motif[] = [];
+  const ramasse = (m: Motif) => {
+    const { l, h } = vbDe(m);
+    return l / h > 0.6 && l / h < 1.7;
+  };
+  for (const a of ORDRE_AIRES) {
+    const traces = CORPUS.filter((m) => m.aire === a && m.trace?.d);
+    // Tracé d’abord, puis contour d’une sculpture photographiée, ramassés de préférence.
+    const passes = [traces.filter((m) => !m.photo && ramasse(m)), traces.filter(ramasse), traces];
+    const candidats = (passes.find((p) => p.length) ?? []).sort((x, y) => x.trace.d.length - y.trace.d.length);
+    if (candidats.length) choix.push(candidats[Math.floor(candidats.length / 2)]);
+  }
+  return choix.slice(0, nombre);
+}
+
 export const TYPES: Record<TypeMotif, string> = {
   "figure-humaine": "Figure humaine",
   "visage-yeux": "Visage et yeux",

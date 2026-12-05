@@ -476,6 +476,18 @@ input[type="range"] {
 .catalogue .carte-pacifique {
   gap: 12px;
   margin: 4px 0 8px;
+  padding-block: 14px;
+}
+/* Bureau (spec 025) : la recherche sur toute la largeur, les listes dessous à la largeur de leur texte. */
+@media (min-width: 900px) {
+  .catalogue .barre-filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .catalogue .barre-filtres .recherche {
+    flex: 1 0 100%;
+  }
 }
 .carte-pacifique summary {
   cursor: pointer;
@@ -541,14 +553,35 @@ input[type="range"] {
   text-decoration: none;
   position: relative;
 }
-.carte-motif:hover {
+.carte-motif {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.carte-motif:hover,
+.carte-motif:focus-visible {
   border-color: var(--input);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md, 0 4px 14px oklch(0 0 0 / 0.08));
+}
+@media (prefers-reduced-motion: reduce) {
+  .carte-motif {
+    transition: none;
+  }
+  .carte-motif:hover,
+  .carte-motif:focus-visible {
+    transform: none;
+  }
 }
 .carte-motif .vignette {
   position: relative;
   aspect-ratio: 4 / 3;
   background: var(--papier);
-  border-bottom: 1px solid var(--border);
+  /* Liseré de la couleur de l’aire (spec 025), doublé du nom sous la vignette. */
+  border-bottom: 3px solid var(--aire, var(--border));
+}
+/* Spec 025 : tracé teinté de la couleur de son aire, assez foncé pour rester net sur le papier. */
+.carte-motif .trace,
+#planche .trace {
+  fill: color-mix(in oklab, var(--aire, var(--encre)) 55%, var(--encre));
 }
 .carte-motif .vignette svg {
   position: absolute;
@@ -1598,6 +1631,123 @@ a.puce {
   color: var(--muted-foreground);
   font-size: 11px;
 }
+/* ---------- Frise décorative (spec 025) ---------- */
+.frise-deco {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  overflow: hidden;
+  height: 44px;
+  margin: 0 0 18px;
+  padding: 8px 14px;
+  border-radius: var(--radius-xl);
+  background: color-mix(in oklab, var(--marque) 9%, var(--papier));
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+}
+.frise-deco span {
+  flex: 0 0 auto;
+  height: 100%;
+  aspect-ratio: 1;
+  display: grid;
+}
+.frise-deco svg {
+  width: 100%;
+  height: 100%;
+}
+.frise-deco .trace {
+  fill: var(--aire);
+}
+@media (min-width: 900px) {
+  .frise-deco.frise-tete {
+    height: 64px;
+    gap: 22px;
+  }
+}
+.frise-deco.filigrane {
+  background: none;
+  opacity: 0.6;
+  margin: 0;
+  justify-content: center;
+}
+
+.vide-illustre {
+  justify-items: center;
+  text-align: center;
+  padding: 20px 16px 24px;
+}
+.vide-illustre .frise-deco,
+.frise-vide .frise-deco {
+  width: 100%;
+}
+.frise-vide {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  text-align: center;
+  padding: 8px 0;
+}
+.carte-essences {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+  padding: 14px;
+  color: inherit;
+  text-decoration: none;
+}
+@media (min-width: 640px) {
+  .carte-essences {
+    grid-template-columns: 240px minmax(0, 1fr);
+    align-items: center;
+  }
+}
+.carte-essences:hover {
+  border-color: var(--input);
+}
+.carte-essences__images {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.carte-essences__images img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+.carte-essences .ui-card__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.carte-essences .ui-card__title .icone {
+  width: 16px;
+  height: 16px;
+}
+.carte-essences > div:last-child {
+  display: grid;
+  gap: 4px;
+}
+
+/* Aire choisie : puce colorée qu’on retire d’un geste. */
+.aire-active {
+  margin-top: 8px;
+}
+.puce-retirer {
+  border-color: var(--aire);
+  background: color-mix(in oklab, var(--aire) 12%, var(--background));
+}
+.puce-retirer .pastille-aire {
+  background: var(--aire);
+}
+.puce-retirer .icone {
+  width: 14px;
+  height: 14px;
+}
+
 .surligne {
   background: color-mix(in oklch, var(--primary) 18%, transparent);
   border-radius: 4px;
