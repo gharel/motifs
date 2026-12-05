@@ -475,8 +475,8 @@ input[type="range"] {
 }
 /* Carte des aires (spec 023) : pleine largeur au-dessus de la grille, repliable ; elle défile de côté sur téléphone. */
 .catalogue .carte-pacifique {
-  gap: 12px;
-  margin: 4px 0 8px;
+  gap: 4px;
+  margin: 16px 0 20px;
   padding-block: 14px;
 }
 /* Bureau (spec 025) : la recherche sur toute la largeur, les listes dessous à la largeur de leur texte. */
