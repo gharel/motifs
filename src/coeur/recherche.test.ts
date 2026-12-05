@@ -42,6 +42,10 @@ describe("filtrer", () => {
   it("cherche aussi sur l’île", () => {
     expect(filtrer(tous, { ...FILTRES_VIDES, texte: "ua pou" }).map((m) => m.id)).toEqual(["a", "b"]);
   });
+  it("filtre par langue du nom, sans les motifs sans nom (badge de la fiche)", () => {
+    const l = [base({ id: "m", langue: "marquisien" }), base({ id: "n", langue: "marquisien", sansNom: true }), base({ id: "o", langue: "maori" })];
+    expect(filtrer(l, { ...FILTRES_VIDES, langue: "marquisien" }).map((m) => m.id)).toEqual(["m"]);
+  });
   it("combine les filtres", () => {
     expect(filtrer(tous, { ...FILTRES_VIDES, aire: "marquises", type: "animal" }).map((m) => m.id)).toEqual(["a"]);
     expect(filtrer(tous, { ...FILTRES_VIDES, support: "bois" }).map((m) => m.id)).toEqual(["c"]);

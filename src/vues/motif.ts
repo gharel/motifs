@@ -9,6 +9,13 @@ import { zoomable } from "../zoom";
 import { ajouterAuCarnet } from "./carnet";
 import type { Vue } from "./vue";
 
+/** Badge de la fiche (demande du 6 décembre 2026) : un lien vers le catalogue filtré sur ce seul critère. */
+function badgeLien(filtre: Record<string, string>, variante: "" | "outline" | "secondary", contenu: string, perso: boolean): string {
+  const classe = `ui-badge${variante ? ` ui-badge--${variante}` : ""}`;
+  if (perso) filtre = { ...filtre, bibliotheque: "mienne" };
+  return `<a class="${classe} badge-lien" href="#/catalogue?${new URLSearchParams(filtre)}">${contenu}</a>`;
+}
+
 export const DEPOT = "https://github.com/gharel/motifs";
 
 export function citationComplete(s: Source): string {
@@ -65,15 +72,15 @@ function contenu(m: Motif): string {
       ${m.graphieActuelle ? `<p class="discret">Graphie actuelle${FINE}: ${esc(m.graphieActuelle)}</p>` : ""}
       ${m.autresNoms.length ? `<p class="discret">Autres noms${FINE}: ${m.autresNoms.map(esc).join(", ")}</p>` : ""}
       <div class="badges">
-        <span class="ui-badge ui-badge--outline"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}</span>
-        ${ileDistincte(m) ? `<span class="ui-badge ui-badge--secondary">${esc(ileDistincte(m)!)}</span>` : ""}
-        ${(m.techniques ?? []).map((t) => `<span class="ui-badge">${esc(TECHNIQUES[t] ?? t)}</span>`).join("")}
-        <span class="ui-badge ui-badge--secondary">${esc(TYPES[m.type])}</span>
+        ${badgeLien({ aire: m.aire }, "outline", `<span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}`, !!perso)}
+        ${ileDistincte(m) ? badgeLien({ aire: m.aire, ile: m.ile! }, "secondary", esc(ileDistincte(m)!), !!perso) : ""}
+        ${(m.techniques ?? []).map((t) => badgeLien({ technique: t }, "", esc(TECHNIQUES[t] ?? t), !!perso)).join("")}
+        ${badgeLien({ type: m.type }, "secondary", esc(TYPES[m.type]), !!perso)}
         ${m.supports
           .filter((s) => !m.techniques?.length || MATIERES.includes(s))
-          .map((s) => `<span class="ui-badge ui-badge--secondary">${esc(SUPPORTS[s] ?? s)}</span>`)
+          .map((s) => badgeLien({ support: s }, "secondary", esc(SUPPORTS[s] ?? s), !!perso))
           .join("")}
-        ${m.langue && !m.sansNom ? `<span class="ui-badge ui-badge--outline">Nom ${esc(m.langue)}</span>` : ""}
+        ${m.langue && !m.sansNom ? badgeLien({ langue: m.langue }, "outline", `Nom ${esc(m.langue)}`, !!perso) : ""}
         ${perso ? '<span class="ui-badge">Mon motif</span>' : ""}
       </div>
     </div>

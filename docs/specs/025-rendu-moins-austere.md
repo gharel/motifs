@@ -34,3 +34,5 @@ Livrée le 5 décembre 2026.
 - Vérifié : 1 100 tests Vitest, `tsc` sans erreur, axe-core sans violation ni débordement sur 416 pages (320, 390, 820, 1440 px, clair et sombre). Catalogue : LCP de 0,9 à 1,1 s (1,6 s avant), 24 cartes au premier lot.
 - Non fait : sur téléphone, l’atelier vide montre sa frise en filigrane sous le formulaire, hors du premier écran.
 
+
+Retours du 6 décembre 2026 : la frise d’en-tête perd son fondu sur les côtés (les motifs qui ne tiennent pas passent à une ligne cachée au lieu d’être coupés) ; les tracés du catalogue et de la fiche reviennent en noir, les photos gardent leurs couleurs d’origine (la teinte d’aire est retirée, seul le liseré reste) ; chaque badge de la fiche (aire, île, technique, sujet, matière, langue du nom) mène au catalogue filtré sur ce critère, avec un filtre `langue` nouveau et sa puce qu’on retire.

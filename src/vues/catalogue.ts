@@ -49,7 +49,7 @@ export function carte(m: Motif): string {
 function ecrireAdresse() {
   const p = new URLSearchParams();
   if (filtres.texte) p.set("q", filtres.texte);
-  for (const cle of ["technique", "aire", "ile", "type", "support", "bibliotheque"] as const) if (filtres[cle]) p.set(cle, filtres[cle]);
+  for (const cle of ["technique", "aire", "ile", "type", "support", "langue", "bibliotheque"] as const) if (filtres[cle]) p.set(cle, filtres[cle]);
   const requete = p.toString();
   history.replaceState(null, "", `#/catalogue${requete ? `?${requete}` : ""}`);
 }
@@ -80,7 +80,7 @@ function dessiner(focusSur?: string) {
       <select class="ui-select" id="f-support" aria-label="Matière">${options(matieres.map((s) => [s, SUPPORTS[s]]), filtres.support, "Toutes les matières")}</select>
       ${aMesMotifs ? `<select class="ui-select" id="f-bibliotheque" aria-label="Bibliothèque">${options([["publique", "Bibliothèque publique"], ["mienne", "Mes motifs"]], filtres.bibliotheque, "Toutes les bibliothèques")}</select>` : ""}</div>
     </div>
-    ${filtres.aire && filtres.aire in AIRES ? `<div class="rangee aire-active"><button class="puce puce-retirer" type="button" id="retirer-aire" aria-label="Retirer le filtre ${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}" style="--aire:${AIRES[filtres.aire as keyof typeof AIRES].couleur}"><span class="pastille-aire"></span>${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}${icone("croix")}</button></div>` : ""}    </div>`;
+    ${(filtres.aire && filtres.aire in AIRES) || filtres.langue ? `<div class="rangee aire-active">${filtres.aire && filtres.aire in AIRES ? `<button class="puce puce-retirer" type="button" id="retirer-aire" aria-label="Retirer le filtre ${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}" style="--aire:${AIRES[filtres.aire as keyof typeof AIRES].couleur}"><span class="pastille-aire"></span>${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}${icone("croix")}</button>` : ""}${filtres.langue ? `<button class="puce puce-retirer" type="button" id="retirer-langue" aria-label="Retirer le filtre Nom ${esc(filtres.langue)}">Nom ${esc(filtres.langue)}${icone("croix")}</button>` : ""}</div>` : ""}    </div>`;
 
   section.querySelector(".compteur")!.innerHTML = `<span>${pluriel(resultats.length, "motif")}</span>${n ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="effacer">Effacer les filtres</button>` : ""}`;
 
@@ -157,6 +157,11 @@ function preparer() {
   });
   section.addEventListener("click", (e) => {
     const cible = e.target as Element;
+    if (cible.closest("#retirer-langue")) {
+      filtres = { ...filtres, langue: "" };
+      dessiner("#recherche");
+      return;
+    }
     if (cible.closest("#retirer-aire")) {
       filtres = { ...filtres, aire: "", ile: "" };
       dessiner("#f-aire");
@@ -192,6 +197,7 @@ export const vueCatalogue: Vue = {
         type: requete.get("type") ?? "",
         support: requete.get("support") ?? "",
         technique: requete.get("technique") ?? "",
+        langue: requete.get("langue") ?? "",
         bibliotheque: (requete.get("bibliotheque") as Filtres["bibliotheque"]) ?? "",
       };
     dessiner();

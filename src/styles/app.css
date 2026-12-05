@@ -579,11 +579,6 @@ input[type="range"] {
   /* Liseré de la couleur de l’aire (spec 025), doublé du nom sous la vignette. */
   border-bottom: 3px solid var(--aire, var(--border));
 }
-/* Spec 025 : tracé teinté de la couleur de son aire, assez foncé pour rester net sur le papier. */
-.carte-motif .trace,
-#planche .trace {
-  fill: color-mix(in oklab, var(--aire, var(--encre)) 55%, var(--encre));
-}
 .carte-motif .vignette svg {
   position: absolute;
   inset: 14px;
@@ -1643,8 +1638,9 @@ a.puce {
   padding: 8px 14px;
   border-radius: var(--radius-xl);
   background: color-mix(in oklab, var(--marque) 9%, var(--papier));
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+  /* Sans fondu : les motifs qui ne tiennent pas passent à la ligne, cachée, plutôt que d’être coupés. */
+  flex-wrap: wrap;
+  justify-content: space-between;
 }
 .frise-deco span {
   flex: 0 0 auto;
@@ -1935,4 +1931,18 @@ a.puce {
   .grille-planche .choix-planche .ui-note {
     font-size: 12px;
   }
+}
+
+/* Badges de la fiche : liens vers le catalogue filtré. */
+a.badge-lien {
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+a.badge-lien:hover {
+  border-color: var(--foreground);
+}
+a.badge-lien:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
 }
