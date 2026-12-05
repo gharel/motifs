@@ -10,6 +10,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -44,6 +47,9 @@
     "ile": "Ua Pou",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -82,6 +88,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -116,6 +125,9 @@
     "ile": "Hiva Oa",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -154,6 +166,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -180,6 +195,9 @@
     "ile": "Fatu Hiva",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -218,6 +236,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -244,6 +265,9 @@
     "ile": "Fatu Hiva",
     "type": "objet",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -282,6 +306,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -308,6 +335,9 @@
     "ile": "Nuku Hiva",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -346,6 +376,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -372,6 +405,9 @@
     "ile": "Hiva Oa",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -410,6 +446,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -446,6 +485,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -472,6 +514,9 @@
     "ile": "Fatu Hiva",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -512,6 +557,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -546,6 +594,9 @@
     "ile": "Fatu Hiva",
     "type": "vegetal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -584,6 +635,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -618,6 +672,9 @@
     "ile": "Nuku Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -656,6 +713,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -690,6 +750,9 @@
     "ile": "Ua Pou",
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -728,6 +791,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -762,6 +828,9 @@
     "ile": "Fatu Hiva",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -800,6 +869,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -834,6 +906,9 @@
     "ile": "Nuku Hiva",
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -872,6 +947,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -908,6 +986,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -934,6 +1015,9 @@
     "ile": "Fatu Hiva",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [],
@@ -964,6 +1048,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -990,6 +1077,9 @@
     "ile": "Fatu Hiva",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1028,6 +1118,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -1054,6 +1147,9 @@
     "ile": "Fatu Hiva",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1092,6 +1188,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1126,6 +1225,9 @@
     "ile": "Fatu Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1164,6 +1266,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1198,6 +1303,9 @@
     "ile": "Ua Pou",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1236,6 +1344,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1270,6 +1381,9 @@
     "ile": "Ua Pou",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1308,6 +1422,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -1334,6 +1451,9 @@
     "ile": "Ua Pou",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1372,6 +1492,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1406,6 +1529,9 @@
     "ile": "Ua Pou",
     "type": "objet",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1444,6 +1570,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1480,6 +1609,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -1506,6 +1638,9 @@
     "ile": "Ua Pou",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1544,6 +1679,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1578,6 +1716,9 @@
     "ile": "Ua Pou",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1616,6 +1757,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1650,6 +1794,9 @@
     "ile": "Ua Pou",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1688,6 +1835,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1722,6 +1872,9 @@
     "ile": "Ua Pou",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1760,6 +1913,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -1786,6 +1942,9 @@
     "ile": "Ua Pou",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1824,6 +1983,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1858,6 +2020,9 @@
     "ile": "Hiva Oa",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1896,6 +2061,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -1922,6 +2090,9 @@
     "ile": "Hiva Oa",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -1960,6 +2131,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -1996,6 +2170,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -2022,6 +2199,9 @@
     "ile": "Hiva Oa",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2060,6 +2240,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2094,6 +2277,9 @@
     "ile": "Hiva Oa",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2132,6 +2318,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2166,6 +2355,9 @@
     "ile": "Hiva Oa",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2204,6 +2396,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2240,6 +2435,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -2266,6 +2464,9 @@
     "ile": "Hiva Oa",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2304,6 +2505,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2338,6 +2542,9 @@
     "ile": "Hiva Oa",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2376,6 +2583,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2410,6 +2620,9 @@
     "ile": "Hiva Oa",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2448,6 +2661,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2482,6 +2698,9 @@
     "ile": "Hiva Oa",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2520,6 +2739,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2554,6 +2776,9 @@
     "ile": "Hiva Oa",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2592,6 +2817,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2628,6 +2856,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2662,6 +2893,9 @@
     "ile": "Hiva Oa",
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2702,6 +2936,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -2728,6 +2965,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2766,6 +3006,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2800,6 +3043,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2838,6 +3084,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2872,6 +3121,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2910,6 +3162,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -2944,6 +3199,9 @@
     "ile": null,
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -2982,6 +3240,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -3008,6 +3269,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3046,6 +3310,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3080,6 +3347,9 @@
     "ile": null,
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3118,6 +3388,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3152,6 +3425,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3190,6 +3466,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3224,6 +3503,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3262,6 +3544,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3296,6 +3581,9 @@
     "ile": null,
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3334,6 +3622,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -3360,6 +3651,9 @@
     "ile": null,
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3398,6 +3692,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3432,6 +3729,9 @@
     "ile": "Tahu Ata",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3470,6 +3770,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -3496,6 +3799,9 @@
     "ile": "Tahu Ata",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [],
@@ -3526,6 +3832,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -3554,6 +3863,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -3580,6 +3892,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3618,6 +3933,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3654,6 +3972,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3688,6 +4009,9 @@
     "ile": "Nuku Hiva",
     "type": "vegetal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3728,6 +4052,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3762,6 +4089,9 @@
     "ile": "Nuku Hiva",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3800,6 +4130,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3834,6 +4167,9 @@
     "ile": "Nuku Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3872,6 +4208,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3906,6 +4245,9 @@
     "ile": "Fatu Hiva",
     "type": "objet",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -3944,6 +4286,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -3978,6 +4323,9 @@
     "ile": "Fatu Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -4016,6 +4364,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -4050,6 +4401,9 @@
     "ile": "Fatu Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -4088,6 +4442,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -4116,6 +4473,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -4142,6 +4502,9 @@
     "ile": "Fatu Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -4180,6 +4543,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -4206,6 +4572,9 @@
     "ile": "Fatu Hiva",
     "type": "objet",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -4244,6 +4613,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -4270,6 +4642,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [],
@@ -4300,6 +4675,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1922",
@@ -4326,6 +4704,9 @@
     "ile": "Fatu Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -4364,6 +4745,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -4400,6 +4784,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -4434,6 +4821,9 @@
     "ile": "Fatu Hiva",
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -4473,6 +4863,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4501,6 +4894,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -4531,6 +4927,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4559,6 +4958,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -4589,6 +4991,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4617,6 +5022,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -4647,6 +5055,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4675,6 +5086,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -4705,6 +5119,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4733,6 +5150,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -4763,6 +5183,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4791,6 +5214,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -4821,6 +5247,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4850,6 +5279,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -4877,6 +5309,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -4914,6 +5349,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -4949,6 +5387,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -4986,6 +5427,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -5021,6 +5465,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -5058,6 +5505,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -5094,6 +5544,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5121,6 +5574,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5150,6 +5606,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5178,6 +5637,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5205,6 +5667,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5235,6 +5700,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5262,6 +5730,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -5298,6 +5769,9 @@
     "type": "visage-yeux",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -5336,6 +5810,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5364,6 +5841,9 @@
     "type": "figure-humaine",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5394,6 +5874,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5422,6 +5905,9 @@
     "type": "figure-humaine",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5452,6 +5938,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5480,6 +5969,9 @@
     "type": "figure-humaine",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5510,6 +6002,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5538,6 +6033,9 @@
     "type": "figure-humaine",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5568,6 +6066,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5596,6 +6097,9 @@
     "type": "figure-humaine",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5626,6 +6130,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5654,6 +6161,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5684,6 +6194,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5712,6 +6225,9 @@
     "type": "animal",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5742,6 +6258,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5770,6 +6289,9 @@
     "type": "animal",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5800,6 +6322,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5828,6 +6353,9 @@
     "type": "animal",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5858,6 +6386,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5887,6 +6418,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "linton-1923",
@@ -5914,6 +6448,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -5944,6 +6481,9 @@
     "supports": [
       "pierre"
     ],
+    "techniques": [
+      "sculpture"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1923",
@@ -5973,6 +6513,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "sculpture"
+    ],
     "dires": [],
     "releve": {
       "source": "handy-1923",
@@ -6000,6 +6543,9 @@
     "type": "objet",
     "supports": [
       "os"
+    ],
+    "techniques": [
+      "sculpture"
     ],
     "dires": [],
     "releve": {
@@ -6030,6 +6576,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "vondensteinen-1928",
@@ -6058,6 +6607,9 @@
     "type": "geometrique",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -6088,6 +6640,9 @@
     "supports": [
       "bambou"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "vondensteinen-1928",
@@ -6117,6 +6672,9 @@
     "supports": [
       "bambou"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "vondensteinen-1928",
@@ -6144,6 +6702,9 @@
     "type": "figure-humaine",
     "supports": [
       "pierre"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -6180,6 +6741,9 @@
     "type": "animal",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -6222,6 +6786,9 @@
     "ile": null,
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6267,6 +6834,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6308,6 +6878,9 @@
     "ile": null,
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6353,6 +6926,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6394,6 +6970,9 @@
     "ile": null,
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6439,6 +7018,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6480,6 +7062,9 @@
     "ile": null,
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6528,6 +7113,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6571,6 +7159,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6605,6 +7196,9 @@
     "ile": null,
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6643,6 +7237,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "vondensteinen-1925",
@@ -6669,6 +7266,9 @@
     "ile": null,
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6714,6 +7314,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6755,6 +7358,9 @@
     "ile": "Fatu Hiva",
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6803,6 +7409,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6848,6 +7457,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6882,6 +7494,9 @@
     "ile": null,
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -6927,6 +7542,10 @@
     "supports": [
       "autre"
     ],
+    "techniques": [
+      "tatouage",
+      "gravure"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -6965,6 +7584,10 @@
     "supports": [
       "tatouage",
       "autre"
+    ],
+    "techniques": [
+      "tatouage",
+      "gravure"
     ],
     "dires": [
       {
@@ -7010,6 +7633,10 @@
       "tatouage",
       "autre"
     ],
+    "techniques": [
+      "tatouage",
+      "gravure"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7046,6 +7673,10 @@
     "supports": [
       "tatouage",
       "autre"
+    ],
+    "techniques": [
+      "tatouage",
+      "gravure"
     ],
     "dires": [
       {
@@ -7084,6 +7715,10 @@
       "tatouage",
       "autre"
     ],
+    "techniques": [
+      "tatouage",
+      "gravure"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7118,6 +7753,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7156,6 +7794,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7190,6 +7831,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7235,6 +7879,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7271,6 +7918,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7305,6 +7955,9 @@
     "ile": null,
     "type": "geometrique",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7350,6 +8003,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7393,6 +8049,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "vondensteinen-1925",
@@ -7419,6 +8078,9 @@
     "ile": null,
     "type": "figure-humaine",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7457,6 +8119,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [],
     "releve": {
       "source": "vondensteinen-1925",
@@ -7483,6 +8148,9 @@
     "ile": null,
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7528,6 +8196,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7569,6 +8240,9 @@
     "ile": null,
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7614,6 +8288,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7655,6 +8332,9 @@
     "ile": null,
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7700,6 +8380,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7741,6 +8424,9 @@
     "ile": null,
     "type": "visage-yeux",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7786,6 +8472,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7820,6 +8509,9 @@
     "ile": null,
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7858,6 +8550,9 @@
     "ile": "Fatu Hiva",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -7910,6 +8605,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -7952,6 +8650,9 @@
     "type": "animal",
     "supports": [
       "bois"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [
       {
@@ -7996,6 +8697,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -8037,6 +8741,9 @@
     "ile": null,
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [
@@ -8082,6 +8789,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -8118,6 +8828,9 @@
     "supports": [
       "tatouage"
     ],
+    "techniques": [
+      "tatouage"
+    ],
     "dires": [
       {
         "nature": "traduction",
@@ -8152,6 +8865,9 @@
     "ile": "Hiva Oa",
     "type": "animal",
     "supports": [
+      "tatouage"
+    ],
+    "techniques": [
       "tatouage"
     ],
     "dires": [

@@ -4,6 +4,8 @@ export type Aire = "marquises" | "polynesie" | "nouvelle-caledonie" | "vanuatu";
 export type AireOuAutre = Aire | "autre";
 export type TypeMotif = "figure-humaine" | "visage-yeux" | "animal" | "vegetal" | "objet" | "geometrique";
 export type Support = "tatouage" | "bois" | "pierre" | "bambou" | "tapa" | "sable" | "os" | "autre";
+/** Technique (spec 019) : tatouage, pièce sculptée entière, décor gravé ou en relief, pétroglyphe, peinture, sable. */
+export type Technique = "tatouage" | "sculpture" | "gravure" | "petroglyphe" | "peinture" | "sable";
 export type Usage = "patrimoine-vivant" | "accord-coutumier" | "kanak" | "personnel";
 
 export interface Dire {
@@ -47,12 +49,16 @@ export interface Motif {
   ile?: string | null;
   type: TypeMotif;
   supports: Support[];
+  /** Obligatoire dans le corpus ; absente des motifs personnels. */
+  techniques?: Technique[];
   dires: Dire[];
   releve: Releve;
   objets: ObjetReference[];
   usage: Usage;
   licenceTrace: string;
   trace: Trace;
+  /** Photographie de la source détourée, même cadre que le tracé (spec 020) : `photos/<id>.webp`. */
+  photo?: string | null;
   /** Ordre du tracé documenté (017) : sous-chemins dans l’ordre, avec leur source. */
   ordreTrace?: { etapes: string[]; source: string; page?: number | string } | null;
   /** Motif personnel (Mes motifs) : jamais publié ni partagé. */

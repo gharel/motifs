@@ -7,7 +7,7 @@
 Chaque aire a son fichier aires/<aire>.json (sources, champs communs, relevés). Étapes : téléchargement
 de la numérisation si absente (outils/sources/scans/, ignoré par git), rendu des pages, découpe, masques,
 binarisation, nettoyage (preparer.py), vectorisation (vectoriser.mjs, imagetracerjs), corpus JSON,
-planches de contrôle (controle/<aire>/).
+planches de contrôle (controle/<aire>/), photographies détourées des objets photographiés (public/photos/).
 """
 from collections import OrderedDict
 from pathlib import Path
@@ -29,6 +29,7 @@ RACINE = ICI.parent.parent
 SCANS = RACINE / "outils" / "sources" / "scans"
 TRAVAIL = SCANS / "travail"
 DONNEES = RACINE / "src" / "donnees"
+PHOTOS = RACINE / "public" / "photos"
 AIRES = ICI / "aires"
 CONTROLE = ICI / "controle"
 SOURCES = json.loads((DONNEES / "sources.json").read_text(encoding="utf-8"))
@@ -108,10 +109,17 @@ def motif(rel, conf, svg):
         ("id", rel["id"]), ("nom", f["nom"]), ("sansNom", f.get("sansNom")),
         ("graphieActuelle", f.get("graphieActuelle")), ("autresNoms", f.get("autresNoms", [])),
         ("langue", f.get("langue")), ("aire", f["aire"]), ("ile", f.get("ile")),
-        ("type", f["type"]), ("supports", f["supports"]), ("dires", f.get("dires", [])),
+        ("type", f["type"]), ("supports", f["supports"]), ("techniques", f["techniques"]),
+        ("dires", f.get("dires", [])),
         ("releve", releve), ("objets", f.get("objets", [])), ("usage", f["usage"]), ("licenceTrace", f["licenceTrace"]),
         ("trace", OrderedDict([("viewBox", f"0 0 {largeur} {hauteur}"), ("d", d), ("remplissage", "evenodd")])),
+        ("photo", f"photos/{rel['id']}.webp" if avec_photo(rel) else None),
     ])
+
+
+def avec_photo(rel):
+    """Objet photographié (option `silhouette`) : sa photographie détourée accompagne le contour (spec 020)."""
+    return rel.get("photo", bool(rel.get("silhouette")))
 
 
 def cle_planche(m):
@@ -156,7 +164,14 @@ def rejouer_aire(fichier, planche, dossier_controle, hauteur):
         noir, garde = preparer.selectionner(decoupe, rel.get("seuil", 140), rel.get("tailleMini", 350),
                                             rel.get("sansBord", False), rel.get("silhouette"))
         decoupes[rel["id"]] = (decoupe, noir & ~garde)
+        if avec_photo(rel):
+            preparer.photo_detouree(decoupe, garde, PHOTOS / f"{rel['id']}.webp")
     vectoriser(png, svg)
+    if not planche:  # rejeu complet : pas de photographie orpheline
+        gardees = {f"{r['id']}.webp" for r in releves if avec_photo(r)}
+        for ancienne in PHOTOS.glob(f"{conf['prefixe']}*.webp"):
+            if ancienne.name not in gardees:
+                ancienne.unlink()
 
     motifs = [motif(rel, conf, (svg / f"{rel['id']}.svg").read_text(encoding="utf-8")) for rel in releves]
 

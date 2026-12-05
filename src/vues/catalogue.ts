@@ -1,9 +1,9 @@
 // Catalogue (spec 002) : recherche, filtres combinables, carte des aires, grille de cartes.
 
-import { AIRES, ORDRE_AIRES, SUPPORTS, svgMotif, tous, traduction, TYPES } from "../corpus";
+import { AIRES, MATIERES, ORDRE_AIRES, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
 import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/recherche";
 import { esc, FINE, icone, pluriel } from "../outils";
-import type { Motif } from "../types";
+import type { Motif, Technique } from "../types";
 import type { Vue } from "./vue";
 
 let filtres: Filtres = { ...FILTRES_VIDES };
@@ -34,7 +34,7 @@ export function carte(m: Motif): string {
   const trad = traduction(m);
   const aire = AIRES[m.aire];
   return `<a class="carte-motif" href="#/motif/${encodeURIComponent(m.id)}">
-    <div class="vignette">${svgMotif(m)}${m.personnel ? '<span class="ui-badge">Mon motif</span>' : ""}</div>
+    <div class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}${m.personnel ? '<span class="ui-badge">Mon motif</span>' : ""}</div>
     <div class="texte"><span class="nom">${esc(m.nom)}</span>${trad ? `<span class="trad">${esc(trad)}</span>` : ""}
     <span class="aire"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}${m.ile ? ` · ${esc(m.ile)}` : ""}</span></div>
   </a>`;
@@ -43,7 +43,7 @@ export function carte(m: Motif): string {
 function ecrireAdresse() {
   const p = new URLSearchParams();
   if (filtres.texte) p.set("q", filtres.texte);
-  for (const cle of ["aire", "ile", "type", "support", "bibliotheque"] as const) if (filtres[cle]) p.set(cle, filtres[cle]);
+  for (const cle of ["technique", "aire", "ile", "type", "support", "bibliotheque"] as const) if (filtres[cle]) p.set(cle, filtres[cle]);
   const requete = p.toString();
   history.replaceState(null, "", `#/catalogue${requete ? `?${requete}` : ""}`);
 }
@@ -56,14 +56,17 @@ function dessiner(focusSur?: string) {
   const parAire = (a: string) => filtrer(motifs, { ...filtres, aire: a, ile: "" }).length;
   const aMesMotifs = motifs.some((m) => m.personnel);
   const n = filtresActifs(filtres);
+  const techniques = (Object.keys(TECHNIQUES) as Technique[]).filter((t) => motifs.some((m) => m.techniques?.includes(t)));
+  const matieres = MATIERES.filter((s) => motifs.some((m) => m.supports.includes(s)));
 
   section.querySelector(".zone-filtres")!.innerHTML = `
     <div class="rangee barre-filtres">
       <label class="recherche"><span class="sr-only">Rechercher un motif</span>${icone("recherche")}
         <input class="ui-input" type="search" id="recherche" placeholder="Nom, traduction, île${FINE}: crabe, poii…" value="${esc(filtres.texte)}" autocomplete="off" enterkeyhint="search" /></label>
-      <div class="defilant selecteurs"><select class="ui-select" id="f-ile" aria-label="Île">${options(iles.map((i) => [i, i]), filtres.ile, "Toutes les îles")}</select>
-      <select class="ui-select" id="f-type" aria-label="Type">${options(Object.entries(TYPES), filtres.type, "Tous les types")}</select>
-      <select class="ui-select" id="f-support" aria-label="Support">${options(Object.entries(SUPPORTS).filter(([k]) => k !== "autre"), filtres.support, "Tous les supports")}</select>
+      <div class="defilant selecteurs"><select class="ui-select" id="f-technique" aria-label="Technique">${options(techniques.map((t) => [t, TECHNIQUES[t]]), filtres.technique, "Toutes les techniques")}</select>
+      <select class="ui-select" id="f-type" aria-label="Sujet">${options(Object.entries(TYPES), filtres.type, "Tous les sujets")}</select>
+      <select class="ui-select" id="f-ile" aria-label="Île">${options(iles.map((i) => [i, i]), filtres.ile, "Toutes les îles")}</select>
+      <select class="ui-select" id="f-support" aria-label="Matière">${options(matieres.map((s) => [s, SUPPORTS[s]]), filtres.support, "Toutes les matières")}</select>
       ${aMesMotifs ? `<select class="ui-select" id="f-bibliotheque" aria-label="Bibliothèque">${options([["publique", "Bibliothèque publique"], ["mienne", "Mes motifs"]], filtres.bibliotheque, "Toutes les bibliothèques")}</select>` : ""}</div>
     </div>
     <div class="filtres defilant" role="group" aria-label="Aire culturelle">
@@ -134,7 +137,7 @@ function preparer() {
   });
   section.addEventListener("change", (e) => {
     const cible = e.target as HTMLSelectElement;
-    const cle = { "f-ile": "ile", "f-type": "type", "f-support": "support", "f-bibliotheque": "bibliotheque" }[cible.id] as keyof Filtres | undefined;
+    const cle = { "f-technique": "technique", "f-ile": "ile", "f-type": "type", "f-support": "support", "f-bibliotheque": "bibliotheque" }[cible.id] as keyof Filtres | undefined;
     if (cle) {
       filtres = { ...filtres, [cle]: cible.value };
       dessiner(`#${cible.id}`);
@@ -177,6 +180,7 @@ export const vueCatalogue: Vue = {
         ile: requete.get("ile") ?? "",
         type: requete.get("type") ?? "",
         support: requete.get("support") ?? "",
+        technique: requete.get("technique") ?? "",
         bibliotheque: (requete.get("bibliotheque") as Filtres["bibliotheque"]) ?? "",
       };
     dessiner();

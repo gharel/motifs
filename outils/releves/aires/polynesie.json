@@ -16,7 +16,8 @@
     "supports": ["bois"],
     "objets": [],
     "usage": "patrimoine-vivant",
-    "licenceTrace": "CC BY 4.0"
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["gravure"]
   },
   "releves": [
     {
@@ -38,7 +39,8 @@
           "figure": "30",
           "page": 37,
           "contexte": "Pommeau d’un objet en forme de pagaie, collection Pitt Rivers n° 551, « Raivavai » : figures accroupies, bras levés."
-        }
+        },
+        "techniques": ["sculpture"]
       }
     },
     {
@@ -82,7 +84,8 @@
           "figure": "56",
           "page": 44,
           "contexte": "Face d’un pommeau d’objet en forme de pagaie, musée de Copenhague I. e. 116, demi-grandeur : quatre femmes en vêtements modernes. L’objet aurait été acheté au roi de Raivavai ; il porte le nom ATOPA, une syllabe par figure, et la date 1846 sur la quatrième."
-        }
+        },
+        "techniques": ["sculpture"]
       }
     },
     {
@@ -104,7 +107,8 @@
           "figure": "57",
           "page": 44,
           "contexte": "Revers du même pommeau (Copenhague I. e. 116) : une figure masculine « en costume européen » (chemise sur le pantalon), selon Stolpe."
-        }
+        },
+        "techniques": ["sculpture"]
       }
     },
     {

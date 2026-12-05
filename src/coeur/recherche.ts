@@ -15,10 +15,11 @@ export interface Filtres {
   ile: string;
   type: string;
   support: string;
+  technique: string;
   bibliotheque: "" | "publique" | "mienne";
 }
 
-export const FILTRES_VIDES: Filtres = { texte: "", aire: "", ile: "", type: "", support: "", bibliotheque: "" };
+export const FILTRES_VIDES: Filtres = { texte: "", aire: "", ile: "", type: "", support: "", technique: "", bibliotheque: "" };
 
 export function texteIndexe(m: Motif): string {
   const dires = m.dires.map((d) => `${d.texte} ${d.original ?? ""}`).join(" ");
@@ -30,6 +31,7 @@ export function correspond(m: Motif, f: Filtres): boolean {
   if (f.ile && (m.ile ?? "") !== f.ile) return false;
   if (f.type && m.type !== f.type) return false;
   if (f.support && !m.supports.includes(f.support as Motif["supports"][number])) return false;
+  if (f.technique && !(m.techniques ?? []).includes(f.technique as NonNullable<Motif["techniques"]>[number])) return false;
   if (f.bibliotheque === "publique" && m.personnel) return false;
   if (f.bibliotheque === "mienne" && !m.personnel) return false;
   const q = normaliser(f.texte);
@@ -43,5 +45,5 @@ export function filtrer(motifs: Motif[], f: Filtres): Motif[] {
 }
 
 export function filtresActifs(f: Filtres): number {
-  return [f.texte.trim(), f.aire, f.ile, f.type, f.support, f.bibliotheque].filter(Boolean).length;
+  return [f.texte.trim(), f.aire, f.ile, f.type, f.support, f.technique, f.bibliotheque].filter(Boolean).length;
 }

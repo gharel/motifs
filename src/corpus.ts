@@ -1,7 +1,7 @@
 // Corpus de Motifs : un fichier par aire dans src/donnees/, les sources, les motifs personnels.
 // Les fichiers d’aire absents (aire pas encore relevée) sont simplement ignorés.
 
-import type { Aire, AireOuAutre, Motif, MonMotif, Source, Support, TypeMotif, Usage } from "./types";
+import type { Aire, AireOuAutre, Motif, MonMotif, Source, Support, Technique, TypeMotif, Usage } from "./types";
 import usagesJson from "./donnees/usages.json";
 
 const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu}.json", { eager: true, import: "default" });
@@ -54,6 +54,18 @@ export const TYPES: Record<TypeMotif, string> = {
   objet: "Objet",
   geometrique: "Géométrique",
 };
+
+export const TECHNIQUES: Record<Technique, string> = {
+  tatouage: "Tatouage",
+  sculpture: "Sculpture",
+  gravure: "Gravure et relief",
+  petroglyphe: "Pétroglyphe",
+  peinture: "Peinture",
+  sable: "Dessin sur le sable",
+};
+
+/** Supports qui sont des matières (filtre « Matière ») : le tatouage et le sable sont des techniques. */
+export const MATIERES: Support[] = ["bois", "pierre", "os", "bambou", "tapa"];
 
 export const SUPPORTS: Record<Support, string> = {
   tatouage: "Tatouage",
@@ -145,7 +157,12 @@ export function vbDe(m: Motif): { x: number; y: number; l: number; h: number } {
   return { x, y, l, h };
 }
 
-/** Le tracé en SVG, mis à l’échelle de son conteneur. */
-export function svgMotif(m: Motif, attributs = 'aria-hidden="true"'): string {
-  return `<svg viewBox="${m.trace.viewBox}" ${attributs} preserveAspectRatio="xMidYMid meet"><path class="trace" fill-rule="${m.trace.remplissage}" d="${m.trace.d}"/></svg>`;
+/** Le tracé en SVG, mis à l’échelle de son conteneur. `vue` : « contour » (le tracé seul, pour l’atelier et
+ *  les gabarits), « photo » (la photographie détourée si le motif en a une, spec 020) ou « les-deux » (fiche : la
+ *  photographie et le tracé superposés, montrés l’un ou l’autre par la classe du conteneur). */
+export function svgMotif(m: Motif, attributs = 'aria-hidden="true"', vue: "contour" | "photo" | "les-deux" = "contour"): string {
+  const { l, h } = vbDe(m);
+  const photo = m.photo && vue !== "contour" ? `<image class="photo" href="${m.photo}" x="0" y="0" width="${l}" height="${h}" preserveAspectRatio="none"/>` : "";
+  const trace = !photo || vue === "les-deux" ? `<path class="trace" fill-rule="${m.trace.remplissage}" d="${m.trace.d}"/>` : "";
+  return `<svg viewBox="${m.trace.viewBox}" ${attributs} preserveAspectRatio="xMidYMid meet">${photo}${trace}</svg>`;
 }

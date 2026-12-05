@@ -84,7 +84,7 @@ Dépouillement du 5 décembre 2026. Règle : un motif n’entre que si la source
 
 - `aire` : identifiant de l’aire ; `prefixe` : début obligatoire des identifiants (`mq-`, `po-`, `nc-`, `va-`).
 - `sources` : pour chaque ouvrage, le nom du fichier PDF et son adresse de téléchargement (`telechargement`), ou, quand le PDF n’est pas libre, les images de pages à assembler (`images` : modèle d’adresse avec `{page}`, première et dernière page imprimée, résolution en ppp).
-- `communs` : champs identiques pour tous les motifs de l’aire (langue, aire, supports, objets, statut d’usage, licence du tracé).
+- `communs` : champs identiques pour tous les motifs de l’aire (langue, aire, supports, techniques, objets, statut d’usage, licence du tracé) ; un relevé les remplace dans sa `fiche`.
 - `releves` : un objet par motif.
   - `id` : préfixe de l’aire, ouvrage, puis planche et figure (`mq-handy-<planche en chiffres>-<groupe en minuscule, ou x>-<lettre ou numéro>`).
   - `pagePdf` (à partir de 0), `zoom` (4 par défaut, 8 ou 10 pour les petits détails).
@@ -93,8 +93,8 @@ Dépouillement du 5 décembre 2026. Règle : un motif n’entre que si la source
   - `masques` : rectangles `[x0, y0, x1, y1]` blanchis, en pixels de la découpe avant rotation.
   - `seuil` (140 par défaut, plus haut pour les traits fins et gris), `tailleMini` (350 par défaut, plus bas quand le motif a de petits éléments, en pixels au zoom du relevé).
   - `sansBord` (facultatif) : écarte aussi les taches qui touchent le bord du cadre (contour d’une jambe ou d’un visage qui traverse la découpe).
-  - `silhouette` (facultatif, pour une photographie) : `{"flou": 1.5, "trouMaxi": 150}`. L’image est lissée (flou gaussien, en pixels), seuillée, puis les trous intérieurs de moins de `trouMaxi` pixels (reflets sur le bois) sont bouchés ; les plus grands (jours à travers l’objet) restent ouverts. Le tracé est le contour plein de l’objet ; la fiche le dit dans son contexte.
-  - `fiche` : nom tel que la source l’écrit (apostrophe typographique), autres noms, île (seulement si la source la donne), type, `dires` (traduction ou sens, seulement quand la source les donne), `releve` (planche, figure, page imprimée, contexte : traduction de la légende). Quand la source ne nomme pas le motif : `sansNom: true` et un titre descriptif court en français dans `nom` (jamais un nom inventé dans une langue du Pacifique).
+  - `silhouette` (facultatif, pour une photographie) : `{"flou": 1.5, "trouMaxi": 150}`. L’image est lissée (flou gaussien, en pixels), seuillée, puis les trous intérieurs de moins de `trouMaxi` pixels (reflets sur le bois) sont bouchés ; les plus grands (jours à travers l’objet) restent ouverts. Le tracé est le contour plein de l’objet ; la fiche le dit dans son contexte. La chaîne exporte aussi la photographie détourée par cette silhouette (spec 020) : `public/photos/<id>.webp`, niveaux de gris étirés sur l’objet, fond transparent, 720 px au plus, cadrée comme le tracé ; la fiche la montre (« Sculpture | Contour »). `photo: false` l’empêche, `photo: true` la demande sans silhouette.
+  - `fiche` : nom tel que la source l’écrit (apostrophe typographique), autres noms, île (seulement si la source la donne), type (le sujet), `techniques` (spec 019, si elle diffère de `communs` : `tatouage` ; `sculpture`, la pièce sculptée entière, tiki, statue, pommeau, flèche faîtière, tambour ; `gravure`, décor incisé, en creux ou en bas-relief sur un objet ; `petroglyphe` ; `peinture` ; `sable`), `dires` (traduction ou sens, seulement quand la source les donne), `releve` (planche, figure, page imprimée, contexte : traduction de la légende). Quand la source ne nomme pas le motif : `sansNom: true` et un titre descriptif court en français dans `nom` (jamais un nom inventé dans une langue du Pacifique).
 
 ## Ajouter un motif
 

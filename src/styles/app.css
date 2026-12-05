@@ -625,6 +625,14 @@ input[type="range"] {
   width: 100%;
   height: 100%;
 }
+/* Sculpture photographiée (spec 020) : la photographie ou le contour, dans le même cadre. */
+.planche.vue-photo .trace,
+.planche:not(.vue-photo) .photo {
+  display: none;
+}
+#affichage {
+  margin-bottom: -4px;
+}
 .planche .commandes {
   position: absolute;
   right: 8px;

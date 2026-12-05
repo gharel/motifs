@@ -14,6 +14,29 @@ const SOURCES = sources as Record<string, Source>;
 const tous = Object.values(parAire).flat();
 const TYPES = ["figure-humaine", "visage-yeux", "animal", "vegetal", "objet", "geometrique"];
 const SUPPORTS = ["tatouage", "bois", "pierre", "bambou", "tapa", "sable", "os", "autre"];
+const TECHNIQUES = ["tatouage", "sculpture", "gravure", "petroglyphe", "peinture", "sable"];
+
+// Photographies détourées (spec 020), lues en données pour en vérifier la taille.
+const PHOTOS = Object.fromEntries(
+  Object.entries(import.meta.glob<string>("../../public/photos/*.webp", { eager: true, query: "?inline", import: "default" })).map(([f, url]) => [
+    f.replace("../../public/", ""),
+    url,
+  ]),
+);
+
+/** Largeur et hauteur d’une image WebP (formats VP8X, VP8L et VP8), depuis son adresse en données. */
+function tailleWebp(url: string): [number, number] {
+  const o = Uint8Array.from(atob(url.split(",")[1]), (c) => c.charCodeAt(0));
+  const u24 = (i: number) => o[i] | (o[i + 1] << 8) | (o[i + 2] << 16);
+  const u16 = (i: number) => o[i] | (o[i + 1] << 8);
+  const morceau = String.fromCharCode(...o.slice(12, 16));
+  if (morceau === "VP8X") return [1 + u24(24), 1 + u24(27)];
+  if (morceau === "VP8L") {
+    const b = (o[21] | (o[22] << 8) | (o[23] << 16) | (o[24] << 24)) >>> 0;
+    return [1 + (b & 0x3fff), 1 + ((b >>> 14) & 0x3fff)];
+  }
+  return [u16(26) & 0x3fff, u16(28) & 0x3fff];
+}
 
 describe("corpus", () => {
   it("au moins une aire relevée", () => {
@@ -34,6 +57,17 @@ describe("corpus", () => {
         expect(TYPES).toContain(m.type);
         expect(m.supports.length).toBeGreaterThan(0);
         for (const s of m.supports) expect(SUPPORTS).toContain(s);
+        // Technique obligatoire (spec 019).
+        expect(m.techniques?.length, "au moins une technique").toBeGreaterThan(0);
+        for (const t of m.techniques ?? []) expect(TECHNIQUES).toContain(t);
+        // Photographie détourée (spec 020) : le fichier existe et a les proportions du tracé.
+        if (m.photo) {
+          expect(m.photo).toBe(`photos/${m.id}.webp`);
+          expect(PHOTOS[m.photo], m.photo).toBeDefined();
+          const [l, h] = tailleWebp(PHOTOS[m.photo]);
+          const [, , vl, vh] = m.trace.viewBox.split(/[\s,]+/).map(Number);
+          expect(Math.abs(l / h - vl / vh) / (vl / vh)).toBeLessThan(0.02);
+        }
         expect(Object.keys(usages)).toContain(m.usage);
         expect(m.usage).not.toBe("personnel");
         expect(m.licenceTrace).toBe("CC BY 4.0");

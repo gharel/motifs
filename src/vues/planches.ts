@@ -26,7 +26,7 @@ function grille(): string {
   return liste
     .map((m) => {
       const pris = choisis.includes(m.id);
-      return `<label class="choix-planche${pris ? " pris" : ""}"><input type="checkbox" value="${esc(m.id)}"${pris ? " checked" : ""}${!pris && choisis.length >= MAX ? " disabled" : ""} /><span class="vignette">${svgMotif(m)}</span><span class="nom">${esc(m.nom)}</span><span class="ui-note">${esc(AIRES[m.aire].nom)}</span></label>`;
+      return `<label class="choix-planche${pris ? " pris" : ""}"><input type="checkbox" value="${esc(m.id)}"${pris ? " checked" : ""}${!pris && choisis.length >= MAX ? " disabled" : ""} /><span class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}</span><span class="nom">${esc(m.nom)}</span><span class="ui-note">${esc(AIRES[m.aire].nom)}</span></label>`;
     })
     .join("");
 }

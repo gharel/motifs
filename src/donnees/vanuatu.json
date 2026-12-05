@@ -10,6 +10,9 @@
     "supports": [
       "autre"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "codrington-1891",
@@ -37,6 +40,9 @@
     "type": "geometrique",
     "supports": [
       "autre"
+    ],
+    "techniques": [
+      "gravure"
     ],
     "dires": [],
     "releve": {
@@ -66,6 +72,9 @@
     "supports": [
       "bois"
     ],
+    "techniques": [
+      "gravure"
+    ],
     "dires": [],
     "releve": {
       "source": "codrington-1891",
@@ -92,6 +101,9 @@
     "type": "figure-humaine",
     "supports": [
       "autre"
+    ],
+    "techniques": [
+      "peinture"
     ],
     "dires": [],
     "releve": {

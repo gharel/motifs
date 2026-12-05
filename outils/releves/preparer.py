@@ -85,6 +85,28 @@ def nettoyer(decoupe, seuil=140, taille_mini=350, sans_bord=False, reglages_silh
     return np.pad(motif, MARGE, constant_values=False)
 
 
+def photo_detouree(decoupe, garde, sortie, taille_max=720):
+    """Photographie de la source détourée par la silhouette (spec 020) : même cadre que le tracé (boîte de ce
+    qui est gardé + MARGE), fond transparent, niveaux étirés sur l'objet, WebP de `taille_max` px au plus.
+    Renvoie (largeur, hauteur) de l'image écrite."""
+    ys, xs = np.nonzero(garde)
+    y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    gris = np.pad(decoupe[y0:y1, x0:x1].astype(float), MARGE, constant_values=255)
+    masque = np.pad(garde[y0:y1, x0:x1], MARGE, constant_values=False)
+    masque = ndimage.binary_dilation(masque, iterations=1)
+    bas, haut = np.percentile(gris[masque], [1, 99])
+    if haut > bas:
+        gris = np.clip((gris - bas) * 255 / (haut - bas), 0, 255)
+    alpha = np.clip(ndimage.gaussian_filter(masque.astype(float), 0.8) * 255, 0, 255)
+    img = Image.fromarray(np.dstack([gris, gris, gris, alpha]).astype("uint8"), "RGBA")
+    k = taille_max / max(img.size)
+    if k < 1:
+        img = img.resize((round(img.width * k), round(img.height * k)), Image.LANCZOS)
+    Path(sortie).parent.mkdir(parents=True, exist_ok=True)
+    img.save(sortie, "WEBP", quality=80, method=6)
+    return img.size
+
+
 def enregistrer(motif, sortie):
     """Enregistre le motif binaire en PNG RGBA (noir sur blanc), lu par vectoriser.mjs."""
     img = Image.fromarray(np.where(motif, 0, 255).astype("uint8")).convert("RGBA")

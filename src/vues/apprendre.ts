@@ -39,7 +39,7 @@ function carte(): string {
   const trad = m.dires.filter((d) => d.nature === "traduction");
   return `<div class="ui-card pile carte-apprendre">
     <p class="ui-note">${pluriel(file.length, "carte")} pour aujourd’hui</p>
-    <div class="recto">${svgMotif(m, `role="img" aria-label="Motif à nommer"`)}</div>
+    <div class="recto">${svgMotif(m, `role="img" aria-label="Motif à nommer"`, "photo")}</div>
     ${
       retournee
         ? `<div class="verso pile-serree" aria-live="polite"><h2>${esc(m.nom)}${m.graphieActuelle ? ` <span class="ui-note">(${esc(m.graphieActuelle)})</span>` : ""}</h2>

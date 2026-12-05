@@ -15,7 +15,8 @@
     "aire": "vanuatu",
     "objets": [],
     "usage": "accord-coutumier",
-    "licenceTrace": "CC BY 4.0"
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["gravure"]
   },
   "releves": [
     {
@@ -101,6 +102,7 @@
         "ile": "Espiritu Santo",
         "type": "figure-humaine",
         "supports": ["autre"],
+        "techniques": ["peinture"],
         "dires": [],
         "releve": {
           "figure": "3",

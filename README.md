@@ -6,7 +6,8 @@ Bibliothèque de motifs du Pacifique pour la sculpture sur bois : Marquises, Pol
 
 ## Ce qu’elle fait
 
-- **Catalogue** filtrable par aire, île, type et support, avec une carte des aires.
+- **Catalogue** filtrable par technique (tatouage, sculpture, gravure et relief, pétroglyphe, peinture), sujet, île, matière et aire, avec une carte des aires.
+- **Sculptures photographiées** : la photographie de l’ouvrage, détourée, et son contour pour le gabarit.
 - **Fiche** de chaque motif : nom selon la source, traduction seulement si la source la donne (sinon « Sens non documenté »), planche et figure d’origine avec lien vers la page numérisée, statut d’usage.
 - **Atelier de frises** : jusqu’à six motifs, symétries, filets, négatif ; enroulement sur un cylindre, un cône ou un profil mesuré ; partage par lien (motifs du corpus seulement).
 - **Gabarit à l’échelle** : PDF découpé en feuilles A4, A3 ou Lettre avec plan d’assemblage, recouvrement, repères de collage et règle de contrôle de 50 mm ; SVG à l’échelle et PNG 300 ppp.
@@ -22,9 +23,9 @@ Bibliothèque de motifs du Pacifique pour la sculpture sur bois : Marquises, Pol
 
 Version actuelle : **325 motifs**, tous relevés dans des ouvrages du domaine public.
 
-- **Marquises (52)** : Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922).
+- **Marquises (237)** : Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922) ; Karl von den Steinen, *Die Marquesaner und ihre Kunst* (1925 et 1928) ; Ralph Linton, *The Material Culture of the Marquesas Islands* (1923) ; E. S. Craighill Handy, *The Native Culture in the Marquesas* (1923).
 - **Polynésie (6)** : Hjalmar Stolpe, *Entwickelungserscheinungen in der Ornamentik der Naturvölker* (1892) ; Robert T. Aitken, *Ethnology of Tubuai* (Bishop Museum, 1930).
-- **Nouvelle-Calédonie (54)** : les 47 pétroglyphes de Marius Archambault, *Note sur l’épigraphie des monuments lithiques de la Nouvelle-Calédonie* (1909) ; le tatouage « frégate » et les flèches faîtières de Kanala de Fritz Sarasin, *La Nouvelle-Calédonie et les îles Loyalty* (1917).
+- **Nouvelle-Calédonie (78)** : les 47 pétroglyphes de Marius Archambault, *Note sur l’épigraphie des monuments lithiques de la Nouvelle-Calédonie* (1909) ; le tatouage « frégate », les flèches faîtières de Kanala et les portes de Lifou de Fritz Sarasin, *La Nouvelle-Calédonie et les îles Loyalty* (1917) ; 22 flèches faîtières photographiées de son *Atlas* (1929).
 - **Vanuatu (4)** : Robert Henry Codrington, *The Melanesians* (1891) ; A. Bernard Deacon, *Notes on some islands of the New Hebrides* (1929).
 
 Quand une source ne nomme pas un motif, la fiche le dit et porte un titre descriptif ; la lecture de l’auteur (« croix de Malte », « barque »…) reste la sienne, jamais un sens. Les ouvrages encore protégés sont cités, jamais reproduits.

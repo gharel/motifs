@@ -1,7 +1,7 @@
 // Fiche motif (spec 003) : tracé en grand, ce que disent les sources, relevé, statut d’usage,
 // actions vers l’atelier, le gabarit et le calque, voisins de la même aire.
 
-import { AIRES, alerteUsage, citationCourte, lienReleve, motif, referenceReleve, source, SUPPORTS, svgMotif, tous, TYPES } from "../corpus";
+import { AIRES, alerteUsage, citationCourte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
 import type { Dire, Motif, MonMotif, Source } from "../types";
@@ -61,16 +61,27 @@ function contenu(m: Motif): string {
       <div class="badges">
         <span class="ui-badge ui-badge--outline"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}</span>
         ${m.ile ? `<span class="ui-badge ui-badge--secondary">${esc(m.ile)}</span>` : ""}
+        ${(m.techniques ?? []).map((t) => `<span class="ui-badge">${esc(TECHNIQUES[t] ?? t)}</span>`).join("")}
         <span class="ui-badge ui-badge--secondary">${esc(TYPES[m.type])}</span>
-        ${m.supports.map((s) => `<span class="ui-badge ui-badge--secondary">${esc(SUPPORTS[s] ?? s)}</span>`).join("")}
+        ${m.supports
+          .filter((s) => !m.techniques?.length || MATIERES.includes(s))
+          .map((s) => `<span class="ui-badge ui-badge--secondary">${esc(SUPPORTS[s] ?? s)}</span>`)
+          .join("")}
         ${m.langue && !m.sansNom ? `<span class="ui-badge ui-badge--outline">Nom ${esc(m.langue)}</span>` : ""}
         ${perso ? '<span class="ui-badge">Mon motif</span>' : ""}
       </div>
     </div>
     <div class="fiche">
       <div class="pile">
-        <div class="planche" id="planche" role="group" aria-label="Tracé du motif ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
-          ${svgMotif(m, `role="img" aria-label="Tracé du motif ${esc(m.nom)}"`)}
+        ${
+          m.photo
+            ? `<div class="ui-tabs ui-tabs--block" role="radiogroup" aria-label="Affichage" id="affichage">
+                <button class="ui-tabs__trigger" type="button" role="radio" aria-checked="true" data-affichage="photo">Sculpture</button>
+                <button class="ui-tabs__trigger" type="button" role="radio" aria-checked="false" data-affichage="contour">Contour</button></div>`
+            : ""
+        }
+        <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" role="group" aria-label="${m.photo ? "Sculpture" : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
+          ${svgMotif(m, `role="img" aria-label="${m.photo ? `Photographie de ${esc(m.nom)}, d’après ${esc(citationCourte(m.releve.source))}` : `Tracé du motif ${esc(m.nom)}`}"`, "les-deux")}
           <div class="commandes">
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="plus" aria-label="Zoomer" title="Zoomer">${icone("zoomplus")}</button>
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="moins" aria-label="Dézoomer" title="Dézoomer">${icone("zoommoins")}</button>
@@ -103,7 +114,7 @@ function contenu(m: Motif): string {
                   <div><dt>Source</dt><dd>${src ? citationComplete(src) : esc(r.source)}</dd></div>
                   ${emplacement ? `<div><dt>Emplacement</dt><dd>${esc(emplacement)}</dd></div>` : ""}
                   ${r.contexte ? `<div><dt>Contexte</dt><dd>${esc(r.contexte)}</dd></div>` : ""}
-                  <div><dt>Statut</dt><dd>${esc(src?.statut ?? "")} · tracé sous licence ${esc(m.licenceTrace)}</dd></div>
+                  <div><dt>Statut</dt><dd>${esc(src?.statut ?? "")} · ${m.photo ? `photographie de la source dans le domaine public ; contour sous licence ${esc(m.licenceTrace)}` : `tracé sous licence ${esc(m.licenceTrace)}`}</dd></div>
                   <div><dt>Citer</dt><dd class="cite">${esc(m.nom)}, ${esc(aire.nom)}, d’après ${esc(referenceReleve(m))}. Tracé Motifs, ${esc(m.licenceTrace)}.</dd></div>
                 </dl>
                 ${lien ? `<p style="margin-top:12px"><a class="ui-btn ui-btn--outline ui-btn--sm" href="${esc(lien)}" target="_blank" rel="noopener">Voir la page numérisée${icone("externe")}</a></p>` : ""}
@@ -124,7 +135,7 @@ function contenu(m: Motif): string {
         ${
           v.length
             ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Voisins ${esc(aire.lieu)}</h2><p class="ui-card__description">Même planche ou même type, dans la même aire.</p></div>
-              <div class="voisins">${v.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"><span class="v">${svgMotif(x)}</span><span class="n">${esc(x.nom)}</span></a>`).join("")}</div></div>`
+              <div class="voisins">${v.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"><span class="v">${svgMotif(x, 'aria-hidden="true"', "photo")}</span><span class="n">${esc(x.nom)}</span></a>`).join("")}</div></div>`
             : ""
         }
         ${perso ? "" : `<p class="petit"><a href="${esc(lienSignalement(m))}" target="_blank" rel="noopener">${icone("drapeau")} Signaler une erreur sur ce motif</a></p>`}
@@ -154,6 +165,15 @@ export const vueMotif: Vue = {
       else annoncer(`La frise compte déjà ${MAX_SEQUENCE} motifs : retirez-en un dans l’atelier.`);
     });
     section.querySelector("#vers-carnet")!.addEventListener("click", () => courant && void ajouterAuCarnet("motif", courant.id));
+    // Sculpture photographiée (spec 020) : photographie ou contour, même cadrage et même zoom.
+    section.querySelector("#affichage")?.addEventListener("click", (e) => {
+      const choix = (e.target as Element).closest<HTMLElement>("[data-affichage]");
+      if (!choix || !courant) return;
+      const photo = choix.dataset.affichage === "photo";
+      planche.classList.toggle("vue-photo", photo);
+      section.querySelectorAll("[data-affichage]").forEach((b) => b.setAttribute("aria-checked", String(b === choix)));
+      planche.querySelector("svg")!.setAttribute("aria-label", photo ? `Photographie de ${courant.nom}, d’après ${citationCourte(courant.releve.source)}` : `Contour de ${courant.nom}`);
+    });
     if (requete.get("trace") === "1" && m.ordreTrace) {
       const { animerTrace } = await import("./trace-anime");
       animerTrace(section, m);

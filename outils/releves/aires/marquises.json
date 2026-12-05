@@ -29,7 +29,8 @@
     "supports": ["tatouage"],
     "objets": [],
     "usage": "patrimoine-vivant",
-    "licenceTrace": "CC BY 4.0"
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["tatouage"]
   },
   "releves": [
     {
@@ -3788,6 +3789,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 4, f",
@@ -3813,6 +3815,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 4, g",
@@ -3838,6 +3841,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 4, j",
@@ -3863,6 +3867,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 4, k",
@@ -3888,6 +3893,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 6, a",
@@ -3913,6 +3919,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 6, b",
@@ -3938,6 +3945,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 6, d",
@@ -3963,6 +3971,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXII",
@@ -3988,6 +3997,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXII",
@@ -4013,6 +4023,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXII",
@@ -4038,6 +4049,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXII",
@@ -4063,6 +4075,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXII",
@@ -4088,6 +4101,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXII",
@@ -4113,6 +4127,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXII",
@@ -4137,6 +4152,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4169,6 +4185,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4201,6 +4218,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4233,6 +4251,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4265,6 +4284,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4297,6 +4317,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4329,6 +4350,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIII",
@@ -4353,6 +4375,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIII",
@@ -4377,6 +4400,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIII",
@@ -4401,6 +4425,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIII",
@@ -4425,6 +4450,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIII",
@@ -4450,6 +4476,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIII",
@@ -4474,6 +4501,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4506,6 +4534,7 @@
         "ile": null,
         "type": "visage-yeux",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [
           {
             "nature": "traduction",
@@ -4539,6 +4568,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4564,6 +4594,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4589,6 +4620,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4614,6 +4646,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4639,6 +4672,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4664,6 +4698,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4689,6 +4724,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4714,6 +4750,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4739,6 +4776,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4764,6 +4802,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4789,6 +4828,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4814,6 +4854,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4839,6 +4880,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4864,6 +4906,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4889,6 +4932,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4914,6 +4958,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4939,6 +4984,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4964,6 +5010,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -4989,6 +5036,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -5014,6 +5062,7 @@
         "ile": null,
         "type": "animal",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "planche": "LXIV",
@@ -5038,6 +5087,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "fig. 22, b",
@@ -5063,6 +5113,7 @@
         "ile": null,
         "type": "figure-humaine",
         "supports": ["pierre"],
+        "techniques": ["sculpture"],
         "dires": [],
         "releve": {
           "figure": "fig. 22, d",
@@ -5088,6 +5139,7 @@
         "ile": null,
         "type": "visage-yeux",
         "supports": ["bois"],
+        "techniques": ["sculpture"],
         "dires": [],
         "releve": {
           "figure": "fig. 12, a",
@@ -5112,6 +5164,7 @@
         "ile": null,
         "type": "objet",
         "supports": ["os"],
+        "techniques": ["sculpture"],
         "dires": [],
         "releve": {
           "figure": "fig. 23, d",
@@ -5136,6 +5189,7 @@
         "ile": null,
         "type": "visage-yeux",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "Abb. 179, 6",
@@ -5161,6 +5215,7 @@
         "ile": null,
         "type": "geometrique",
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "Abb. 179, 7",
@@ -5187,6 +5242,7 @@
         "ile": null,
         "type": "visage-yeux",
         "supports": ["bambou"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "Abb. 210, a",
@@ -5212,6 +5268,7 @@
         "ile": null,
         "type": "visage-yeux",
         "supports": ["bambou"],
+        "techniques": ["gravure"],
         "dires": [],
         "releve": {
           "figure": "Abb. 210, g",
@@ -5245,6 +5302,7 @@
           }
         ],
         "supports": ["pierre"],
+        "techniques": ["gravure"],
         "releve": {
           "figure": "Abb. 100, A",
           "page": 153,
@@ -5284,6 +5342,7 @@
           }
         ],
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "releve": {
           "figure": "Abb. 100, K",
           "page": 153,
@@ -5926,6 +5985,7 @@
           }
         ],
         "supports": ["autre"],
+        "techniques": ["tatouage", "gravure"],
         "releve": {
           "figure": "Abb. 81, n° 7",
           "page": 139,
@@ -5965,6 +6025,7 @@
           }
         ],
         "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage", "gravure"],
         "releve": {
           "figure": "Abb. 81, n° 9",
           "page": 139,
@@ -5997,6 +6058,7 @@
           }
         ],
         "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage", "gravure"],
         "releve": {
           "figure": "Abb. 81, n° 11",
           "page": 139,
@@ -6029,6 +6091,7 @@
           }
         ],
         "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage", "gravure"],
         "releve": {
           "figure": "Abb. 81, n° 12",
           "page": 139,
@@ -6061,6 +6124,7 @@
           }
         ],
         "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage", "gravure"],
         "releve": {
           "figure": "Abb. 81, n° 13",
           "page": 139,
@@ -6826,6 +6890,7 @@
           }
         ],
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "releve": {
           "figure": "Abb. 119, f",
           "page": 166,
@@ -6865,6 +6930,7 @@
           }
         ],
         "supports": ["bois"],
+        "techniques": ["gravure"],
         "releve": {
           "figure": "Abb. 119, g",
           "page": 166,

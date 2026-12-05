@@ -93,6 +93,7 @@ Vite et TypeScript sans framework, comme Horizon (ADR 0001) ; PWA avec service w
 | 3 | 007, 008 | Gabarit PDF imprimé à 100 % vérifié avec la règle de contrôle |
 | 4 | 009, 010 | Un motif importé d’une photo et une pièce du carnet avec photos, sauvegarde et restauration |
 | 5 | Corpus Polynésie, Nouvelle-Calédonie, Vanuatu (004) et propositions validées (012 à 018) | Selon les sources trouvées |
+| 6 | 019 filtre par technique, 020 sculptures photographiées (demandes du 5 décembre 2026) | Filtre au catalogue, photographies détourées sur les fiches |
 
 ## 11. Hors périmètre
 

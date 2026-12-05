@@ -18,9 +18,9 @@ const base = (p: Partial<Motif>): Motif => ({
   ...p,
 });
 
-const pakiei = base({ id: "a", nom: "pakiei", ile: "Ua Pou", type: "animal", dires: [{ nature: "traduction", texte: "crabe", original: "crab", source: "handy-1922", page: 25 }] });
+const pakiei = base({ id: "a", techniques: ["tatouage", "gravure"], nom: "pakiei", ile: "Ua Pou", type: "animal", dires: [{ nature: "traduction", texte: "crabe", original: "crab", source: "handy-1922", page: 25 }] });
 const poii = base({ id: "b", nom: "po’i’i", ile: "Ua Pou" });
-const kanak = base({ id: "c", nom: "flèche", aire: "nouvelle-caledonie", supports: ["bois"], type: "objet" });
+const kanak = base({ id: "c", nom: "flèche", aire: "nouvelle-caledonie", supports: ["bois"], type: "objet", techniques: ["sculpture"] });
 const mien = base({ id: "d", nom: "Ma tortue", personnel: true, aire: "autre" });
 const tous = [pakiei, poii, kanak, mien];
 
@@ -46,6 +46,12 @@ describe("filtrer", () => {
     expect(filtrer(tous, { ...FILTRES_VIDES, aire: "marquises", type: "animal" }).map((m) => m.id)).toEqual(["a"]);
     expect(filtrer(tous, { ...FILTRES_VIDES, support: "bois" }).map((m) => m.id)).toEqual(["c"]);
     expect(filtrer(tous, { ...FILTRES_VIDES, aire: "marquises", ile: "Ua Pou", texte: "po" }).map((m) => m.id)).toEqual(["a", "b"]);
+  });
+  it("filtre par technique ; un motif personnel, sans technique, en sort (spec 019)", () => {
+    expect(filtrer(tous, { ...FILTRES_VIDES, technique: "sculpture" }).map((m) => m.id)).toEqual(["c"]);
+    expect(filtrer(tous, { ...FILTRES_VIDES, technique: "gravure" }).map((m) => m.id)).toEqual(["a"]);
+    expect(filtrer(tous, { ...FILTRES_VIDES, technique: "tatouage", aire: "nouvelle-caledonie" })).toEqual([]);
+    expect(filtrer(tous, { ...FILTRES_VIDES, technique: "tatouage" }).map((m) => m.id)).not.toContain("d");
   });
   it("sépare la bibliothèque publique et la mienne", () => {
     expect(filtrer(tous, { ...FILTRES_VIDES, bibliotheque: "mienne" }).map((m) => m.id)).toEqual(["d"]);

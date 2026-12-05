@@ -188,7 +188,7 @@ async function contenuPiece(): Promise<string> {
                   .map((id) => {
                     const m = motif(id);
                     return m
-                      ? `<li><span class="mini">${svgMotif(m)}</span><a href="#/motif/${encodeURIComponent(id)}">${esc(m.nom)}</a><span class="ui-note">${esc(AIRES[m.aire].nom)}</span><a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/gabarit/motif/${encodeURIComponent(id)}">Gabarit</a><button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-retirer-motif="${esc(id)}" aria-label="Retirer ${esc(m.nom)} de la pièce">${icone("croix")}</button></li>`
+                      ? `<li><span class="mini">${svgMotif(m, 'aria-hidden="true"', "photo")}</span><a href="#/motif/${encodeURIComponent(id)}">${esc(m.nom)}</a><span class="ui-note">${esc(AIRES[m.aire].nom)}</span><a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/gabarit/motif/${encodeURIComponent(id)}">Gabarit</a><button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-retirer-motif="${esc(id)}" aria-label="Retirer ${esc(m.nom)} de la pièce">${icone("croix")}</button></li>`
                       : `<li><span class="ui-note">Motif retiré</span><button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-retirer-motif="${esc(id)}" aria-label="Retirer">${icone("croix")}</button></li>`;
                   })
                   .join("")}${frises
