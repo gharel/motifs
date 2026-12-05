@@ -26,6 +26,7 @@
   --aire-tokelau: oklch(0.5 0.07 160);
   --aire-niue: oklch(0.5 0.08 310);
   --aire-salomon: oklch(0.5 0.1 110);
+  --aire-nauru: oklch(0.45 0.05 300);
   --aire-rapa-nui: oklch(0.45 0.03 60);
   /* Papier et encre : les tracés restent noir sur clair, même en thème sombre (ce sont des relevés). */
   --papier: oklch(0.985 0.004 80);

@@ -1,0 +1,265 @@
+{
+  "aire": "nauru",
+  "prefixe": "nr-",
+  "sources": {
+    "hambruch-1915": {
+      "fichier": "hambruch-1915-nauru2.pdf",
+      "telechargement": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hambruch_Nauru_Band2.pdf"
+    }
+  },
+  "communs": {
+    "aire": "nauru",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "accord-coutumier",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "nr-hambruch-324-a",
+      "source": "hambruch-1915",
+      "pagePdf": 235,
+      "zoom": 4,
+      "cadre": [568, 1016, 889, 1722],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 100,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "ę kagāgā",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "releve": {
+          "figure": "324 a",
+          "page": 208,
+          "contexte": "Abb. 324 a, « poignée d’une ligne de pêche, ę kagāgā (face avant) », S. Na. 136 (objet recueilli pour la Wissenschaftliche Stiftung de Hambourg, remis au musée de Hambourg). Hambruch (p. 208-209) donne cette pièce comme exemple de la technique de l’incision, connue mais rarement employée, et seulement pour orner : au couteau ou avec des coquillages tranchants, on taille des lignes ornementales dans le bois tendre ; il ignore ce que l’artiste a voulu exprimer."
+        },
+        "sansNom": false,
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-324-b",
+      "source": "hambruch-1915",
+      "pagePdf": 235,
+      "zoom": 4,
+      "cadre": [1163, 996, 1498, 1722],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 110,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "ę kagāgā",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "releve": {
+          "figure": "324 b",
+          "page": 208,
+          "contexte": "Abb. 324 b, « poignée d’une ligne de pêche, ę kagāgā (face arrière) », S. Na. 136, même objet que l’Abb. 324 a. Hambruch (p. 208-209) donne cette pièce comme exemple de la technique de l’incision, connue mais rarement employée, et seulement pour orner : au couteau ou avec des coquillages tranchants, on taille des lignes ornementales dans le bois tendre ; il ignore ce que l’artiste a voulu exprimer."
+        },
+        "sansNom": false,
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-325",
+      "source": "hambruch-1915",
+      "pagePdf": 236,
+      "zoom": 4,
+      "cadre": [415, 1346, 837, 1470],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 20,
+      "fiche": {
+        "nom": "Rangée de trous percés, bord de coupe à boire",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "releve": {
+          "figure": "325",
+          "page": 209,
+          "contexte": "Abb. 325, « décor du bord d’une coupe à boire », S. Na. 153 ; le trait courbe figure le bord. Hambruch (p. 209) : pour orner, on aligne aussi des trous percés en lignes ornementales (Abb. 325), en variant parfois leur taille pour renforcer l’effet (Abb. 326). Il ne précise pas la matière de ces coupes ; il écrit ailleurs (p. 62) que l’on se sert de coques de noix de coco comme coupes à boire."
+        },
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-326",
+      "source": "hambruch-1915",
+      "pagePdf": 236,
+      "zoom": 4,
+      "cadre": [1160, 1313, 1532, 1472],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 20,
+      "fiche": {
+        "nom": "Trous percés de tailles diverses, bord de coupe à boire",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "releve": {
+          "figure": "326",
+          "page": 209,
+          "contexte": "Abb. 326, « décor du bord d’une coupe à boire », S. Na. 154 ; le trait courbe figure le bord. Hambruch (p. 209) : pour orner, on aligne aussi des trous percés en lignes ornementales (Abb. 325), en variant parfois leur taille pour renforcer l’effet (Abb. 326). Il ne précise pas la matière de ces coupes ; il écrit ailleurs (p. 62) que l’on se sert de coques de noix de coco comme coupes à boire."
+        },
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-262",
+      "source": "hambruch-1915",
+      "pagePdf": 193,
+      "zoom": 4,
+      "cadre": [1640, 600, 1860, 2477],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 400000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "dogoro",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "releve": {
+          "figure": "262",
+          "page": 168,
+          "contexte": "Abb. 262, « massue, dogoro », collection Delaporte. Hambruch (p. 168-169) : la massue a peu d’importance comme arme, c’est le plus souvent un gourdin grossièrement taillé ; les massues plus soignées ont l’aspect de celle-ci : environ ¾ m de long, un bâton de bois dur à section carrée qui s’amincit vers le bas, la tête ressemblant à une pyramide tronquée, entourée en dessous de cordelettes d’ornement. En temps de paix, ces massues servaient aussi de battoirs à nattes. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": false,
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-255",
+      "source": "hambruch-1915",
+      "pagePdf": 187,
+      "zoom": 4,
+      "cadre": [244, 1117, 394, 2600],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 400000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "eǫt",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "releve": {
+          "figure": "255",
+          "page": 162,
+          "contexte": "Abb. 255, « pagaie, eǫt », S. Na. 122 (la coupe de la pale, dessinée à côté, n’est pas relevée). Hambruch (p. 163) : les pagaies sont taillées d’une seule pièce de bois, un long manche arrondi qui passe peu à peu à la pale plate et lancéolée ; celle-ci, en bois léger, a le dessus lisse et le dessous légèrement bombé ; 147 cm de long, pale de 12 cm de large. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": false,
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-254",
+      "source": "hambruch-1915",
+      "pagePdf": 187,
+      "zoom": 4,
+      "cadre": [225, 590, 745, 785],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 200,
+      "fiche": {
+        "nom": "iruĭn ękuǫ",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "releve": {
+          "figure": "254",
+          "page": 162,
+          "contexte": "Abb. 254, « écope, iruĭn ękuǫ », S. Na. 205. Hambruch (p. 163) : l’écope a la forme elliptique habituelle et une poignée tournée vers l’intérieur ; elle est taillée dans un bloc de bois ; 35 cm de long, 12 cm de large et 10 cm de profondeur, poignée de 20 cm."
+        },
+        "sansNom": false,
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-143",
+      "source": "hambruch-1915",
+      "pagePdf": 98,
+      "zoom": 4,
+      "cadre": [302, 841, 624, 1537],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 400000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "amar",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "releve": {
+          "figure": "143",
+          "page": 75,
+          "contexte": "Abb. 143, « maillet de bois, amar », S. Na. 175. Hambruch (p. 74-75) : les maillets, amar (nom sans doute emprunté à l’anglais, note de l’auteur), sont faits du bois dur du Calophyllum ; ce sont souvent de simples gourdins, mais on fait aussi des outils coniques soignés à manche court, qui servent surtout à préparer le pandanus et de pilons en cuisine. Celui-ci est d’une seule pièce, en cône tronqué, le manche court terminé par un pommeau, la base légèrement bombée ; 30 cm de haut, 14 cm de diamètre. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": false,
+        "ile": null,
+        "dires": []
+      }
+    },
+    {
+      "id": "nr-hambruch-36-a",
+      "source": "hambruch-1915",
+      "pagePdf": 35,
+      "zoom": 4,
+      "cadre": [1303, 950, 1551, 1891],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 400000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "eār",
+        "type": "animal",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "releve": {
+          "figure": "36 a",
+          "page": 20,
+          "contexte": "Abb. 36 a, « ornement de poitrine, eār (face avant) », S. Na. 39. Hambruch (p. 21) : la pièce centrale est découpée dans une coquille nacrière en forme de poisson ou de leurre, percée deux fois à la charnière pour le cordon ; le dessus est couvert d’une feuille de pandanus fendue en lanières, reliées en spirale par un liber d’hibiscus noirci et finissant en franges ; 16,5 cm sur 4 cm. Hambruch (p. 212) cite cette pièce parmi les rares essais de formes plastiques, l’imitation d’un corps de poisson. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": false,
+        "ile": null,
+        "dires": []
+      }
+    }
+  ]
+}

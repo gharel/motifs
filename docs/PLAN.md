@@ -4,7 +4,7 @@ Version du 4 décembre 2026, validée le même jour (avec les sept propositions 
 
 ## 1. Le produit en une phrase
 
-Une application web installable, utilisable hors ligne, qui réunit des **motifs du Pacifique relevés dans des sources anciennes du domaine public** (Marquises, Polynésie française, Nouvelle-Calédonie, Vanuatu au départ ; Nouvelle-Zélande, Fidji, Tonga, Samoa, îles Cook, Hawaï et Rapa Nui depuis la spec 021 ; Papouasie-Nouvelle-Guinée, détroit de Torres, îles Salomon, Niue, Tuvalu, Tokelau, Rotuma, Palaos, Carolines, îles Marshall et Kiribati depuis la spec 023), chacun avec sa fiche sourcée, et qui aide à les **porter sur le bois** : frises, enroulement sur une pièce ronde ou conique, gabarit à l’échelle imprimé en feuilles A4, calque sur tablette.
+Une application web installable, utilisable hors ligne, qui réunit des **motifs du Pacifique relevés dans des sources anciennes du domaine public** (Marquises, Polynésie française, Nouvelle-Calédonie, Vanuatu au départ ; Nouvelle-Zélande, Fidji, Tonga, Samoa, îles Cook, Hawaï et Rapa Nui depuis la spec 021 ; Papouasie-Nouvelle-Guinée, détroit de Torres, îles Salomon, Niue, Tuvalu, Tokelau, Rotuma, Palaos, Carolines, îles Marshall et Kiribati depuis la spec 023, Nauru ensuite), chacun avec sa fiche sourcée, et qui aide à les **porter sur le bois** : frises, enroulement sur une pièce ronde ou conique, gabarit à l’échelle imprimé en feuilles A4, calque sur tablette.
 
 ## 2. Pour qui
 
@@ -14,7 +14,7 @@ Un sculpteur sur bois en Nouvelle-Calédonie qui travaille l’art marquisien, p
 
 1. **Aucun motif sans relevé source** : ouvrage, planche, figure, page, lien vers la numérisation. Le tracé est vectorisé depuis ce relevé, jamais dessiné de mémoire.
 2. **Aucun sens inventé.** Un sens s’affiche avec sa source et sa nature : *traduction du nom* (ce que dit la source), *sens rapporté* (source secondaire nommée) ; sinon « sens non documenté ». Jamais les sens qui circulent sur les sites de tatouage.
-3. **Cultures séparées** : chaque motif appartient à une seule aire (une par culture ou par archipel : vingt-deux aires de Polynésie, de Mélanésie et de Micronésie au 5 décembre 2026 ; ADR 0006) et, si la source le dit, à une île. L’atelier signale toute frise qui mélange plusieurs aires. Jamais le mot « tribal ».
+3. **Cultures séparées** : chaque motif appartient à une seule aire (une par culture ou par archipel : vingt-trois aires de Polynésie, de Mélanésie et de Micronésie au 5 décembre 2026 ; ADR 0006) et, si la source le dit, à une île. L’atelier signale toute frise qui mélange plusieurs aires. Jamais le mot « tribal ».
 4. **L’origine voyage avec le motif** : chaque gabarit imprimé porte en pied le nom du motif, son aire et sa source.
 5. **Avertir sans bloquer** (décision du 4 décembre 2026) : tout est exportable ; un motif dont l’usage relève d’un accord coutumier affiche un avertissement avant l’export (ADR 0003).
 6. **Vos données restent sur cet appareil** : aucun compte, aucun envoi, aucune mesure d’audience.

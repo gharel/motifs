@@ -489,5 +489,29 @@ export const ZONES: Record<string, { ovale: string; boite: [number, number, numb
       284.8,
       144.2
     ]
+  },
+  "nauru": {
+    "ovale": "<ellipse class=\"zone\" cx=\"226.7\" cy=\"157.6\" rx=\"16.0\" ry=\"16.0\"/>",
+    "boite": [
+      167.9,
+      135.3,
+      242.7,
+      173.6
+    ],
+    "iles": "<circle class=\"ile\" cx=\"226.7\" cy=\"157.6\" r=\"2.0\"/>",
+    "etiquette": [
+      202.9,
+      145.3,
+      "end"
+    ],
+    "lignes": [
+      "Nauru"
+    ],
+    "trait": [
+      204.9,
+      150.3,
+      211.5,
+      152.5
+    ]
   }
 };

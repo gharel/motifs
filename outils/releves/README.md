@@ -186,11 +186,15 @@ Dépouillement du 5 décembre 2026 (aire ajoutée par la spec 021). Aucune île 
 - Tokelau : J. J. Lister, « Notes on the natives of Fakaofu », *JAI* 21, 1892 (Lister mort en 1927). Écartés : tatouages de poitrine (figures de parents défunts, selon Lister).
 - Rotuma : J. S. Gardiner, « The natives of Rotuma », *JAI* 27, 1898 (Gardiner mort en 1946) ; Edge-Partington 1890 ; British Museum 1910.
 
+### Nauru
+
+- P. Hambruch, *Nauru*, 2e demi-volume, Hambourg, 1915 (Hambruch mort en 1933, G. Thilenius en 1937 ; dessinatrices du musée de Hambourg, E. Weber, E. Mansfeld et E. Gottschau, nommées sans dates : œuvres anonymes publiées il y a plus de 70 ans ; PDF de Wikimedia Commons, d’après HathiTrust) : Abb. 324 a et b (poignée de ligne de pêche incisée), 325 et 326 (trous percés au bord de coupes à boire), 254, 255, 262, 143 (écope, pagaie, massue, maillet), 36 a (pendentif de nacre en poisson). Hambruch (p. 212) : l’art de Nauru est un art de surface, surtout tressé, sans sculpture figurative.
+- Écartés : nattes (Abb. 40-103 et 327-335 : tressage ; motifs des nattes de grossesse propres à chaque famille), tatouage (non traditionnel selon Hambruch, p. 3), Abb. 336 (figure sans doute de Santa Cruz), 259 et armes à dents de requin (liens de cheveux humains), 216 et 218 (hameçons en os humain), 261 (copiée d’Edge-Partington), 287-323 (dessins sur papier), 260 (silhouette qui ne se ferme pas), 108 (plat que Hambruch dit « sans art »).
+
 ### Aires sans motif
 
 - Wallis-et-Futuna : aucune source illustrée libre trouvée ; Burrows, *Ethnology of Futuna* (1936) et *Ethnology of Uvea* (1937), encore protégés.
 - Mariannes : aucune source libre téléchargeable (atlas de Freycinet non trouvé en ligne).
-- Nauru : P. Hambruch, *Nauru* (1914-1915), riche mais dessinatrices non nommées ; à reprendre avec la règle des œuvres anonymes publiées il y a plus de 70 ans.
 
 ## Étapes
 

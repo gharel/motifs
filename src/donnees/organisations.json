@@ -313,5 +313,17 @@
       "https://internalaffairs.gov.ki/cmd/"
     ],
     "verifie": "2026-12-05"
+  },
+  {
+    "id": "naoero-museum",
+    "nom": "Naoero Museum",
+    "aire": "nauru",
+    "role": "Musée national de la république de Nauru, à Yaren, ouvert le 30 janvier 2019 ; il relève du département du patrimoine national, de la culture, du tourisme et du musée Naoero, qui applique la loi de 2026 sur les expressions culturelles traditionnelles.",
+    "url": "https://www.nauru.gov.nr/government/departments/nauru-museum.aspx",
+    "sourcesRole": [
+      "https://www.nauru.gov.nr/government/departments/nauru-museum.aspx",
+      "https://ronlaw.gov.nr/"
+    ],
+    "verifie": "2026-12-05"
   }
 ]

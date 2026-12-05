@@ -21,7 +21,7 @@ Bibliothèque de motifs du Pacifique pour la sculpture sur bois, de la Polynési
 
 ## Corpus et sources
 
-Version actuelle : **994 motifs** dans vingt-deux aires, tous relevés dans des ouvrages du domaine public. Les sculptures connues par une photographie, une gravure ou un dessin de la source montrent cette image détourée, avec leur contour pour le gabarit.
+Version actuelle : **1 003 motifs** dans vingt-trois aires, tous relevés dans des ouvrages du domaine public. Les sculptures connues par une photographie, une gravure ou un dessin de la source montrent cette image détourée, avec leur contour pour le gabarit.
 
 - **Marquises (269)** : Willowdean Chatterson Handy, *Tattooing in the Marquesas* (Bishop Museum, 1922) ; Karl von den Steinen, *Die Marquesaner und ihre Kunst* (1925 et 1928) ; Ralph Linton, *The Material Culture of the Marquesas Islands* (1923) ; E. S. Craighill Handy, *The Native Culture in the Marquesas* (1923) ; Edge-Partington et Heape (1890) ; British Museum (1910).
 - **Polynésie française (63)** : Hjalmar Stolpe, *Entwickelungserscheinungen in der Ornamentik der Naturvölker* (1892) ; Robert T. Aitken, *Ethnology of Tubuai* (Bishop Museum, 1930) ; James Edge-Partington et Charles Heape, *An Album of the Weapons… of the Natives of the Pacific Islands* (1890) ; British Museum, *Handbook to the Ethnographical Collections* (1910) ; Sydney Parkinson, *A Journal of a Voyage to the South Seas* (1773) ; John Hawkesworth, *An Account of the Voyages…* (1773) ; Henry Ling Roth, *Tatu in the Society Islands* (1905).

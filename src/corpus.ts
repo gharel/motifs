@@ -4,10 +4,10 @@
 import type { Aire, AireOuAutre, Motif, MonMotif, Source, Support, Technique, TypeMotif, Usage } from "./types";
 import usagesJson from "./donnees/usages.json";
 
-const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
+const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,nauru,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
 const sourcesJson = import.meta.glob<Record<string, Source>>("./donnees/sources.json", { eager: true, import: "default" });
 
-const ORDRE_FICHIERS = ["marquises", "polynesie", "nouvelle-caledonie", "vanuatu", "palaos", "carolines", "papouasie-nouvelle-guinee", "detroit-de-torres", "salomon", "iles-marshall", "nouvelle-zelande", "rotuma", "fidji", "tuvalu", "kiribati", "tonga", "samoa", "tokelau", "niue", "iles-cook", "hawai", "rapa-nui"];
+const ORDRE_FICHIERS = ["marquises", "polynesie", "nouvelle-caledonie", "vanuatu", "palaos", "carolines", "papouasie-nouvelle-guinee", "detroit-de-torres", "salomon", "nauru", "iles-marshall", "nouvelle-zelande", "rotuma", "fidji", "tuvalu", "kiribati", "tonga", "samoa", "tokelau", "niue", "iles-cook", "hawai", "rapa-nui"];
 /** Motifs dans l’ordre des aires (premières aires d’abord), pas dans l’ordre alphabétique des fichiers. */
 export const CORPUS: Motif[] = ORDRE_FICHIERS.flatMap((a) => aires[`./donnees/${a}.json`] ?? []);
 export const SOURCES: Record<string, Source> = Object.values(sourcesJson)[0] ?? {};
@@ -61,6 +61,7 @@ export const AIRES: Record<AireOuAutre, { nom: string; adjectif: string; lieu: s
   "tokelau": { nom: "Tokelau", adjectif: "des Tokelau", lieu: "aux Tokelau", couleur: "var(--aire-tokelau)" },
   "niue": { nom: "Niue", adjectif: "de Niue", lieu: "à Niue", couleur: "var(--aire-niue)" },
   "salomon": { nom: "Îles Salomon", adjectif: "des îles Salomon", lieu: "aux îles Salomon", couleur: "var(--aire-salomon)" },
+  "nauru": { nom: "Nauru", adjectif: "de Nauru", lieu: "à Nauru", couleur: "var(--aire-nauru)" },
   autre: { nom: "Autre", adjectif: "d’une autre aire", lieu: "ailleurs", couleur: "var(--muted-foreground)" },
 };
 
@@ -74,7 +75,7 @@ export const ORDRE_AIRES: Aire[] = TOUTES_AIRES.filter((a) => CORPUS.some((m) =>
 export const REGIONS: { nom: string; aires: Aire[] }[] = [
   { nom: "Polynésie", aires: ["marquises", "polynesie", "nouvelle-zelande", "tonga", "samoa", "niue", "tuvalu", "tokelau", "rotuma", "iles-cook", "hawai", "rapa-nui"] as Aire[] },
   { nom: "Mélanésie", aires: ["nouvelle-caledonie", "vanuatu", "fidji", "papouasie-nouvelle-guinee", "detroit-de-torres", "salomon"] as Aire[] },
-  { nom: "Micronésie", aires: ["palaos", "carolines", "iles-marshall", "kiribati"] as Aire[] },
+  { nom: "Micronésie", aires: ["palaos", "carolines", "nauru", "iles-marshall", "kiribati"] as Aire[] },
 ];
 
 /** Un motif par aire pour les frises décoratives (spec 025) : tracé ramassé de longueur médiane, sinon contour d’une sculpture. */

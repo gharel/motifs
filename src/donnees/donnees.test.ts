@@ -10,7 +10,7 @@ import essencesJson from "./essences.json";
 import { AIRES, motifsDeFrise, ORDRE_AIRES, REGIONS, TOUTES_AIRES } from "../corpus";
 import { ZONES } from "../vues/carte-aires";
 
-const parFichier = import.meta.glob<Motif[]>("./{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
+const parFichier = import.meta.glob<Motif[]>("./{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,nauru,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
 const parAire = Object.fromEntries(Object.entries(parFichier).map(([f, l]) => [f.replace(/^\.\/|\.json$/g, ""), l]));
 const SOURCES = sources as Record<string, Source>;
 const tous = Object.values(parAire).flat();

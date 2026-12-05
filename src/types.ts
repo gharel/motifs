@@ -10,6 +10,7 @@ export type Aire =
   | "papouasie-nouvelle-guinee"
   | "detroit-de-torres"
   | "salomon"
+  | "nauru"
   | "iles-marshall"
   | "nouvelle-zelande"
   | "rotuma"
