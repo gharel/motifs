@@ -1,0 +1,1124 @@
+{
+  "aire": "salomon",
+  "prefixe": "sb-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "codrington-1891": {
+      "fichier": "codrington-1891.pdf",
+      "telechargement": "https://archive.org/download/melanesiansstudi00codruoft/melanesiansstudi00codruoft.pdf"
+    },
+    "guppy-1887": {
+      "fichier": "guppy-1887.pdf",
+      "telechargement": "https://archive.org/download/solomonislandsth00guppuoft/solomonislandsth00guppuoft.pdf"
+    },
+    "somerville-1897": {
+      "fichier": "somerville-1897-jai26.pdf",
+      "telechargement": "https://archive.org/download/sim_royal-anthropological-institute-of-great-britain-ireland_february-11-1896-january-26-1897_26/sim_royal-anthropological-institute-of-great-britain-ireland_february-11-1896-january-26-1897_26.pdf"
+    },
+    "fox-1924": {
+      "fichier": "fox-1924.pdf",
+      "telechargement": "https://archive.org/download/thresholdofpacif00foxc/thresholdofpacif00foxc.pdf"
+    }
+  },
+  "communs": {
+    "aire": "salomon",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "sb-edge-155-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 342,
+      "zoom": 4,
+      "cadre": [560, 290, 2165, 462],
+      "rotation": 0,
+      "masques": [[1460, 110, 1530, 172], [175, 155, 370, 172]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue peinte en rouge et noir",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "155",
+          "figure": "1",
+          "contexte": "Planche « Santa Cruz Islands », collection Heape : « Clubs of light whitened wood with designs upon them painted in red & black » (massues de bois clair blanchi, à décors peints en rouge et noir). N° 1, longueur 35 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-156-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 344,
+      "zoom": 4,
+      "cadre": [1995, 246, 2192, 1528],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "156",
+          "figure": "1",
+          "contexte": "Planche « The Walter Coote Collection, Santa Cruz » : n° 1, « Club », longueur 25 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-156-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 344,
+      "zoom": 4,
+      "cadre": [408, 1300, 1172, 1516],
+      "rotation": 0,
+      "masques": [[552, 0, 632, 22]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Boîte à chaux en bambou",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "156",
+          "figure": "5",
+          "contexte": "Planche « The Walter Coote Collection, Santa Cruz » : n° 5, « Lime box made of bamboo » (boîte à chaux faite de bambou). Le décor relevé est celui que montre le dessin ; la légende n’en dit rien de plus."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-158-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 348,
+      "zoom": 4,
+      "cadre": [419, 660, 1030, 921],
+      "rotation": 0,
+      "masques": [[536, 125, 611, 220]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Appui-tête peint en rouge, noir et blanc",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "158",
+          "figure": "4",
+          "contexte": "Planche des îles Santa Cruz, objets en la possession du Rév. R. H. Codrington : n° 4, « Pillow ornamented with red black & white colors » (oreiller orné de couleurs rouge, noire et blanche). Longueur 18 pouces, hauteur 6 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-159-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 350,
+      "zoom": 4,
+      "cadre": [577, 266, 1690, 592],
+      "rotation": 0,
+      "masques": [[428, 289, 593, 326], [923, 164, 1113, 326]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Bol à nourriture en forme de verrat",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "159",
+          "figure": "1",
+          "contexte": "Planche des îles Santa Cruz, collection A. Lister-Kaye : n° 1, « Feeding bowl of light colored wood in the form of a boar » (bol à nourriture de bois clair en forme de verrat). Longueur 26 pouces et demi."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-159-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 350,
+      "zoom": 4,
+      "cadre": [1629, 122, 2340, 353],
+      "rotation": 0,
+      "masques": [[159, 108, 253, 148], [431, 158, 531, 208], [0, 143, 53, 208]],
+      "seuil": 105,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Petit bol peint pour les enfants",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "159",
+          "figure": "4",
+          "contexte": "Planche des îles Santa Cruz, collection A. Lister-Kaye : n° 4, « Small do. decorated in red black & white, used by children » (petit bol à nourriture décoré de rouge, de noir et de blanc, dont se servent les enfants). Longueur 9 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-160-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 352,
+      "zoom": 4,
+      "cadre": [328, 1140, 2255, 1325],
+      "rotation": 0,
+      "masques": [[867, 35, 947, 72], [737, 135, 842, 185]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Pagaie peinte en rouge et noir",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "160",
+          "figure": "3",
+          "contexte": "Planche des îles Santa Cruz : n° 3, « Paddle whitened & ornamented in red & black. The common form has no colored ornamentation » (pagaie blanchie et ornée de rouge et de noir ; la forme courante n’a pas de décor de couleur). Longueur 74 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-161-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 354,
+      "zoom": 4,
+      "cadre": [578, 246, 1008, 1180],
+      "rotation": 0,
+      "masques": [[202, 519, 267, 559], [357, 470, 430, 934]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Flotteur pour la pêche au poisson volant",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "161",
+          "figure": "1",
+          "contexte": "Planche des îles Santa Cruz : n° 1, flotteur de bois lesté d’une pierre qui le tient droit dans l’eau, pour la pêche au poisson volant. Il y en a dix attachés à chaque pirogue, et chacun porte une marque différente ; l’hameçon est en écaille de tortue, appâté de crabe. Ils sont peints en blanc au-dessus et en noir au-dessous de la ligne de flottaison. Longueur 13 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-161-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 354,
+      "zoom": 4,
+      "cadre": [1935, 253, 2161, 883],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 100,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Boîte à chaux en bambou gravé",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "161",
+          "figure": "3",
+          "contexte": "Planche des îles Santa Cruz : n° 3, « Chunam box of bamboo with etched ornament used by the upper classes » (boîte à chaux de bambou à décor gravé, en usage dans les classes supérieures). La gravure se fait quand le bambou est vert, et noircit en séchant. Hauteur 5 pouces et demi. La planche précise : « N° 3 & 4 are from the Solomon Is. » (les n° 3 et 4 viennent des îles Salomon), sans nommer d’île."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-163-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 358,
+      "zoom": 4,
+      "cadre": [1198, 269, 1573, 1068],
+      "rotation": 0,
+      "masques": [[357, 431, 375, 581]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Taluna",
+        "sansNom": false,
+        "ile": "Îles Santa Cruz",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "un esprit",
+            "original": "A Spirit (Taluna)",
+            "source": "edge-partington-1890",
+            "page": 163
+          }
+        ],
+        "releve": {
+          "planche": "163",
+          "figure": "1",
+          "contexte": "Planche des îles Santa Cruz, collection A. Lister-Kaye : n° 1, « A Spirit (Taluna) placed between a sick or wounded man and death: should the man die they say the spirit must have been asleep » (un esprit, placé entre un malade ou un blessé et la mort ; si l’homme meurt, on dit que l’esprit devait dormir). Hauteur 12 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-163-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 358,
+      "zoom": 4,
+      "cadre": [1697, 577, 2269, 1604],
+      "rotation": 0,
+      "masques": [[508, 463, 572, 508], [148, 778, 221, 821]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Planchette peinte pour tenir les rouleaux de monnaie",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "163",
+          "figure": "2",
+          "contexte": "Planche des îles Santa Cruz, collection A. Lister-Kaye : n° 2, pièce de bois plate qui sert à maintenir en place les rouleaux de monnaie indigène ; décorée de rouge, de noir et de blanc et ornée de fils de graines de larmes-de-Job (Coix), les deux faces ont le même décor. Longueur 8 pouces et demi."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-163-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 358,
+      "zoom": 4,
+      "cadre": [425, 733, 1026, 977],
+      "rotation": 0,
+      "masques": [[523, 141, 595, 182], [475, 215, 575, 244]],
+      "seuil": 105,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Ornement d’avant de pirogue",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "163",
+          "figure": "8",
+          "contexte": "Planche des îles Santa Cruz, collection A. Lister-Kaye : n° 8, « Ornament fixed in the front of a canoe, decorated in red black & white » (ornement fixé à l’avant d’une pirogue, décoré de rouge, de noir et de blanc). Ils sont censés maintenir le beau temps et assurer ainsi une traversée calme. Longueur 13 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-164-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 360,
+      "zoom": 4,
+      "cadre": [558, 646, 1237, 1106],
+      "rotation": 0,
+      "masques": [[342, 419, 452, 460]],
+      "seuil": 115,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Appui-tête couvert de décors peints",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "164",
+          "figure": "3",
+          "contexte": "Planche des îles Santa Cruz, collections A. Lister-Kaye et Greenall (Warrington), « Pillows » : les n° 3, 4 et 5 sont entièrement couverts de pigments rouges, noirs et blancs en décors élaborés. N° 3, longueur 14 pouces."
+        }
+      }
+    },
+    {
+      "id": "sb-edge-165-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 362,
+      "zoom": 4,
+      "cadre": [1385, 915, 2405, 1345],
+      "rotation": 0,
+      "masques": [[660, 240, 815, 290], [0, 280, 27, 330], [0, 385, 425, 430], [625, 385, 1020, 430]],
+      "seuil": 130,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Appui-tête peint en rouge et noir",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "165",
+          "figure": "3",
+          "contexte": "Planche des îles Santa Cruz, objets du Rév. Alfred Penny : n° 3, « Pillow of whitened wood decorated in red & black » (oreiller de bois blanchi décoré de rouge et de noir). 22 pouces sur 6 pouces et demi."
+        }
+      }
+    },
+    {
+      "id": "sb-guppy-74-10",
+      "source": "guppy-1887",
+      "pagePdf": 106,
+      "zoom": 4,
+      "cadre": [790, 1190, 1315, 1980],
+      "rotation": 0,
+      "masques": [[435, 365, 485, 405]],
+      "seuil": 225,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 3000
+      },
+      "fiche": {
+        "nom": "Dieu de pirogue",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "face à la p. 74",
+          "figure": "10",
+          "contexte": "Planche photographique face à la p. 74 : « 10. Canoe-God, lashed to the stem » (dieu de pirogue, attaché à l’étrave). Au texte (p. 138), dans le détroit de Bougainville, de petites figures de bois sont fixées à l’étrave des pirogues comme divinités protectrices, coiffées d’un chapeau d’allure européenne ; p. 139, le motif de nacre incrustée du dieu de pirogue ne serait qu’un chevron brisé. La légende ne nomme pas d’île. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "sb-guppy-74-5b",
+      "source": "guppy-1887",
+      "pagePdf": 106,
+      "zoom": 4,
+      "cadre": [500, 1340, 670, 1965],
+      "rotation": 0,
+      "masques": [[155, 0, 205, 390], [0, 0, 75, 535], [132, 210, 152, 252]],
+      "seuil": 225,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 400
+      },
+      "fiche": {
+        "nom": "Massue",
+        "sansNom": true,
+        "ile": "Makira (San Cristoval)",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "face à la p. 74",
+          "figure": "5, à droite",
+          "contexte": "Planche photographique face à la p. 74 : « 5. St. Christoval Clubs » (massues de San Cristoval), celle de droite. Au texte (p. 73), cette massue sert aussi d’arme défensive : sa lame plate et recourbée détourne une lance ou une flèche ; lourde, elle coule, ce n’est donc pas une pagaie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "sb-guppy-138-flotteur",
+      "source": "guppy-1887",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [745, 500, 825, 1230],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Flotteur de pêche à figure d’oiseau",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "Fish-float",
+          "page": 138,
+          "contexte": "Gravure de la p. 138, « Fish-float » (flotteur de pêche), sans île indiquée."
+        }
+      }
+    },
+    {
+      "id": "sb-guppy-138-crochet",
+      "source": "guppy-1887",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [430, 625, 595, 1040],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Crochet de suspension",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "Hanging-hook",
+          "page": 138,
+          "contexte": "Gravure de la p. 138, « Hanging-hook » (crochet de suspension), sans île indiquée."
+        }
+      }
+    },
+    {
+      "id": "sb-bm1910-14",
+      "source": "british-museum-1910",
+      "pagePdf": 42,
+      "zoom": 4,
+      "cadre": [304, 591, 1082, 1520],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Décor tiré des oiseaux (balbuzard)",
+        "sansNom": true,
+        "ile": "Nouvelle-Géorgie",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "14",
+          "page": 21,
+          "contexte": "Fig. 14, « Ornament taken from bird-life (fish-hawk). New Georgia, Solomon Islands » (ornement tiré de la vie des oiseaux, balbuzard ; Nouvelle-Géorgie). Le manuel ne précise ni l’objet ni la technique."
+        }
+      }
+    },
+    {
+      "id": "sb-bm1910-105",
+      "source": "british-museum-1910",
+      "pagePdf": 158,
+      "zoom": 4,
+      "cadre": [325, 875, 1040, 1192],
+      "rotation": 0,
+      "masques": [[637, 289, 683, 317]],
+      "seuil": 215,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 800
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Bol à nourriture sculpté",
+        "sansNom": true,
+        "ile": "Makira (San Cristoval)",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "105",
+          "page": 127,
+          "contexte": "Fig. 105, « Carved wooden food-bowl. San Cristoval, Solomon Islands » (bol à nourriture en bois sculpté, San Cristoval). Au texte, dans l’est des Salomon, les motifs d’oiseaux et de poissons dominent. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "sb-bm1910-114",
+      "source": "british-museum-1910",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [140, 505, 1365, 855],
+      "rotation": 0,
+      "masques": [[0, 220, 52, 257], [95, 200, 186, 277], [64, 195, 78, 310], [152, 195, 163, 217], [0, 273, 288, 350], [484, 195, 498, 335], [460, 333, 525, 350], [728, 228, 762, 267], [1112, 193, 1182, 350], [978, 293, 1088, 333]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue de danse",
+        "sansNom": true,
+        "ile": "Îles Santa Cruz",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "114",
+          "page": 135,
+          "contexte": "Fig. 114, « Dancing club. Santa Cruz Group » (massue de danse, groupe de Santa Cruz). Les coupes et la vue de côté qui l’accompagnent ne sont pas relevées."
+        }
+      }
+    },
+    {
+      "id": "sb-bm1910-122b",
+      "source": "british-museum-1910",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [170, 155, 930, 2025],
+      "rotation": 0,
+      "masques": [[0, 625, 242, 1870], [460, 137, 692, 1870], [692, 285, 760, 1870]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Massue à tête recourbée",
+        "sansNom": true,
+        "ile": "Makira (San Cristoval)",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "122 b",
+          "page": 142,
+          "contexte": "Fig. 122, « Wooden clubs from the Solomon Islands », b : San Cristoval (massue de bois)."
+        }
+      }
+    },
+    {
+      "id": "sb-bm1910-122c",
+      "source": "british-museum-1910",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [632, 288, 808, 2032],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à lame sculptée",
+        "sansNom": true,
+        "ile": "Santa Isabel (Ysabel)",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "122 c",
+          "page": 142,
+          "contexte": "Fig. 122, « Wooden clubs from the Solomon Islands », c : Ysabel (massue de bois). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "sb-bm1910-122d",
+      "source": "british-museum-1910",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [905, 285, 1125, 2025],
+      "rotation": 0,
+      "masques": [[175, 645, 220, 1740]],
+      "seuil": 190,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à lame en feuille",
+        "sansNom": true,
+        "ile": "Nggela (Florida)",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "122 d",
+          "page": 142,
+          "contexte": "Fig. 122, « Wooden clubs from the Solomon Islands », d : Florida (massue de bois). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "sb-codrington-25",
+      "source": "codrington-1891",
+      "pagePdf": 338,
+      "zoom": 4,
+      "cadre": [612, 396, 925, 1000],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 180,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 1.0,
+        "trouMaxi": 300
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Flotteur pour la pêche au poisson volant",
+        "sansNom": true,
+        "ile": "Santa Cruz",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "Santa Cruz float",
+          "page": 317,
+          "contexte": "« Santa Cruz float » (flotteur de Santa Cruz), conservé au Blackmore Museum de Salisbury, p. 317. Au texte : pour pêcher le poisson volant depuis une pirogue, il faut une ligne très longue et légère ; à Santa Cruz et aux îles Salomon on emploie un flotteur, un bâton court ou un fût de bois surmonté d’une forme d’oiseau, lesté d’une pierre. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "sb-codrington-26",
+      "source": "codrington-1891",
+      "pagePdf": 338,
+      "zoom": 4,
+      "cadre": [1004, 257, 1256, 1967],
+      "rotation": 0,
+      "masques": [[0, 833, 116, 1433], [0, 1433, 106, 1710]],
+      "seuil": 180,
+      "tailleMini": 10000,
+      "silhouette": {
+        "flou": 1.0,
+        "trouMaxi": 300
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Flotteur à figure d’oiseau",
+        "sansNom": true,
+        "ile": "Malaita (Malanta)",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "Malanta float",
+          "page": 317,
+          "contexte": "« Malanta float » (flotteur de Malanta), de la collection de l’auteur, dessiné par le Rév. H. H. Minchin, p. 317. En note : sur les flotteurs des îles Salomon où figure un oiseau, la ligne s’enroule dans le creux du dos de l’oiseau et sur une saillie faite pour cela en dessous ; ces flotteurs ne servent qu’à prendre le poisson volant. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "sb-codrington-28",
+      "source": "codrington-1891",
+      "pagePdf": 349,
+      "zoom": 4,
+      "cadre": [205, 390, 1260, 690],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 75,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Décor de boîte à chaux",
+        "sansNom": true,
+        "ile": "Santa Isabel (Ysabel)",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "Lime-box. Ysabel",
+          "page": 328,
+          "contexte": "« Lime-box. Ysabel » (boîte à chaux d’Ysabel), de la collection de l’auteur, dessinée par le Rév. H. H. Minchin, p. 328. Les ombres du dessin restent en petits traits."
+        }
+      }
+    },
+    {
+      "id": "sb-somerville-2a",
+      "source": "somerville-1897",
+      "pagePdf": 463,
+      "zoom": 4,
+      "cadre": [405, 885, 750, 1350],
+      "rotation": 0,
+      "masques": [[47, 223, 83, 261]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Mbélema",
+        "sansNom": false,
+        "ile": "Nouvelle-Géorgie",
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "frégates",
+            "original": "frigate-birds (mbélema)",
+            "source": "somerville-1897",
+            "page": 380
+          }
+        ],
+        "releve": {
+          "figure": "II a",
+          "page": 380,
+          "contexte": "« Specimens of native drawings. II. a, b, c. Three frigate-birds (Mbélema) » (dessins indigènes : trois frégates), p. 380, oiseau a. Au texte (p. 378), les sujets sont peu nombreux (pirogues, hommes, toto ishu, frégates, marsouins, crocodiles, requins) ; ce dessin-ci fut fait au crayon sur papier pour l’auteur, mais d’ordinaire ces décors sont gravés au couteau sur un bambou ou une gourde à chaux, puis noircis au charbon ou blanchis à la chaux."
+        }
+      }
+    },
+    {
+      "id": "sb-somerville-2b",
+      "source": "somerville-1897",
+      "pagePdf": 463,
+      "zoom": 4,
+      "cadre": [780, 710, 1130, 1545],
+      "rotation": 0,
+      "masques": [[38, 273, 68, 310]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Mbélema",
+        "sansNom": false,
+        "ile": "Nouvelle-Géorgie",
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "frégates",
+            "original": "frigate-birds (mbélema)",
+            "source": "somerville-1897",
+            "page": 380
+          }
+        ],
+        "releve": {
+          "figure": "II b",
+          "page": 380,
+          "contexte": "« Specimens of native drawings. II. a, b, c. Three frigate-birds (Mbélema) » (dessins indigènes : trois frégates), p. 380, oiseau b. Au texte (p. 378), les sujets sont peu nombreux (pirogues, hommes, toto ishu, frégates, marsouins, crocodiles, requins) ; ce dessin-ci fut fait au crayon sur papier pour l’auteur, mais d’ordinaire ces décors sont gravés au couteau sur un bambou ou une gourde à chaux, puis noircis au charbon ou blanchis à la chaux."
+        }
+      }
+    },
+    {
+      "id": "sb-somerville-2c",
+      "source": "somerville-1897",
+      "pagePdf": 463,
+      "zoom": 4,
+      "cadre": [1165, 740, 1530, 1490],
+      "rotation": 0,
+      "masques": [[40, 278, 70, 308], [168, 495, 192, 517]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Mbélema",
+        "sansNom": false,
+        "ile": "Nouvelle-Géorgie",
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "frégates",
+            "original": "frigate-birds (mbélema)",
+            "source": "somerville-1897",
+            "page": 380
+          }
+        ],
+        "releve": {
+          "figure": "II c",
+          "page": 380,
+          "contexte": "« Specimens of native drawings. II. a, b, c. Three frigate-birds (Mbélema) » (dessins indigènes : trois frégates), p. 380, oiseau c. Au texte (p. 378), les sujets sont peu nombreux (pirogues, hommes, toto ishu, frégates, marsouins, crocodiles, requins) ; ce dessin-ci fut fait au crayon sur papier pour l’auteur, mais d’ordinaire ces décors sont gravés au couteau sur un bambou ou une gourde à chaux, puis noircis au charbon ou blanchis à la chaux."
+        }
+      }
+    },
+    {
+      "id": "sb-somerville-2d",
+      "source": "somerville-1897",
+      "pagePdf": 463,
+      "zoom": 4,
+      "cadre": [410, 380, 1095, 695],
+      "rotation": 0,
+      "masques": [[50, 180, 85, 220]],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Kiririu",
+        "sansNom": false,
+        "ile": "Nouvelle-Géorgie",
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "frégate à tête d’homme",
+            "original": "Frigate-bird with man’s head (Kiririu)",
+            "source": "somerville-1897",
+            "page": 380
+          }
+        ],
+        "releve": {
+          "figure": "II d",
+          "page": 380,
+          "contexte": "« Specimens of native drawings. II. d. Frigate-bird with man’s head (Kiririu) » (frégate à tête d’homme), p. 380. Au texte (p. 378), les sujets sont peu nombreux (pirogues, hommes, toto ishu, frégates, marsouins, crocodiles, requins) ; ce dessin-ci fut fait au crayon sur papier pour l’auteur, mais d’ordinaire ces décors sont gravés au couteau sur un bambou ou une gourde à chaux, puis noircis au charbon ou blanchis à la chaux."
+        }
+      }
+    },
+    {
+      "id": "sb-somerville-2e",
+      "source": "somerville-1897",
+      "pagePdf": 463,
+      "zoom": 4,
+      "cadre": [1230, 425, 1408, 668],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Késako",
+        "sansNom": false,
+        "ile": "Nouvelle-Géorgie",
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "homme à tête de frégate",
+            "original": "Man with frigate-bird’s head (Késako)",
+            "source": "somerville-1897",
+            "page": 380
+          }
+        ],
+        "releve": {
+          "figure": "II e",
+          "page": 380,
+          "contexte": "« Specimens of native drawings. II. e. Man with frigate-bird’s head (Késako) » (homme à tête de frégate), p. 380. Au texte (p. 371), un Késoko sculpté surmonte souvent l’étrave des pirogues de guerre ; c’est un monstre marin qui commande aux vents et aux vagues. Au texte (p. 378), les sujets sont peu nombreux (pirogues, hommes, toto ishu, frégates, marsouins, crocodiles, requins) ; ce dessin-ci fut fait au crayon sur papier pour l’auteur, mais d’ordinaire ces décors sont gravés au couteau sur un bambou ou une gourde à chaux, puis noircis au charbon ou blanchis à la chaux."
+        }
+      }
+    },
+    {
+      "id": "sb-somerville-1",
+      "source": "somerville-1897",
+      "pagePdf": 462,
+      "zoom": 4,
+      "cadre": [205, 1720, 1310, 2316],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Scène de pêche au requin",
+        "sansNom": true,
+        "ile": "Nouvelle-Géorgie",
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "I",
+          "page": 379,
+          "contexte": "« Specimens of native drawings. I. Shark-fishing » (dessins indigènes : la pêche au requin), p. 379 : pirogue montée, frégates, requin pris à la ligne. Au texte (p. 378), les sujets sont peu nombreux (pirogues, hommes, toto ishu, frégates, marsouins, crocodiles, requins) ; ce dessin-ci fut fait au crayon sur papier pour l’auteur, mais d’ordinaire ces décors sont gravés au couteau sur un bambou ou une gourde à chaux, puis noircis au charbon ou blanchis à la chaux."
+        }
+      }
+    },
+    {
+      "id": "sb-fox-11-1",
+      "source": "fox-1924",
+      "pagePdf": 32,
+      "zoom": 4,
+      "cadre": [282, 826, 1068, 1048],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Dara manu",
+        "sansNom": false,
+        "ile": "Makira (San Cristoval)",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bols à oiseau",
+            "original": "dara manu, sacred bowls, literally “bird bowls”",
+            "source": "fox-1924",
+            "page": 10
+          }
+        ],
+        "releve": {
+          "figure": "1",
+          "page": 11,
+          "contexte": "« Dara manu, sacred bowls. 1. Dara manu with figure of seagull, to hold sacrifices for warriors » (bol sacré à figure de mouette, pour les sacrifices des guerriers), district d’Arosi, p. 11. Le petit oiseau sculpté au bout représente une mouette (maahe) ; ceux qui partaient en guerre mangeaient dans ce bol. Dessin de Saunitaka. Au texte (p. 10-11), les dara manu, bols sacrés, sont des bols à nourriture sculptés et très prisés où l’on offre encore des sacrifices ; certains étaient des bols de clan."
+        }
+      }
+    },
+    {
+      "id": "sb-fox-11-2",
+      "source": "fox-1924",
+      "pagePdf": 32,
+      "zoom": 4,
+      "cadre": [305, 1088, 1058, 1278],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Dara manu",
+        "sansNom": false,
+        "ile": "Makira (San Cristoval)",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bols à oiseau",
+            "original": "dara manu, sacred bowls, literally “bird bowls”",
+            "source": "fox-1924",
+            "page": 10
+          }
+        ],
+        "releve": {
+          "figure": "2",
+          "page": 11,
+          "contexte": "« 2. Dara manu with figure of snake, to hold sacrifices for the snake clan » (bol sacré à figure de serpent, pour les sacrifices du clan du serpent), district d’Arosi, p. 11. Seuls les hommes du clan du serpent pouvaient en manger les offrandes. Dessin de Saunitaka. Au texte (p. 10-11), les dara manu, bols sacrés, sont des bols à nourriture sculptés et très prisés où l’on offre encore des sacrifices ; certains étaient des bols de clan."
+        }
+      }
+    },
+    {
+      "id": "sb-fox-11-3",
+      "source": "fox-1924",
+      "pagePdf": 32,
+      "zoom": 4,
+      "cadre": [112, 1305, 1250, 1645],
+      "rotation": 0,
+      "masques": [[0, 290, 78, 340]],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Dara manu",
+        "sansNom": false,
+        "ile": "Makira (San Cristoval)",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bols à oiseau",
+            "original": "dara manu, sacred bowls, literally “bird bowls”",
+            "source": "fox-1924",
+            "page": 10
+          }
+        ],
+        "releve": {
+          "figure": "3",
+          "page": 11,
+          "contexte": "« 3. Dara manu with figure of bird and fish, to hold sacrifices for fishermen » (bol sacré à figure d’oiseau tenant un poisson, pour les sacrifices des pêcheurs), district d’Arosi, p. 11. On y plaçait des offrandes quand on partait pêcher, et les pêcheurs les mangeaient. Dessin de Saunitaka. Au texte (p. 10-11), les dara manu, bols sacrés, sont des bols à nourriture sculptés et très prisés où l’on offre encore des sacrifices ; certains étaient des bols de clan."
+        }
+      }
+    },
+    {
+      "id": "sb-fox-12",
+      "source": "fox-1924",
+      "pagePdf": 33,
+      "zoom": 4,
+      "cadre": [130, 870, 1475, 1375],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Bomatana",
+        "sansNom": false,
+        "ile": "Makira (San Cristoval)",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "Bomatana",
+          "page": 12,
+          "contexte": "« Bomatana, a dara manu from Fagani » (Bomatana, un dara manu de Fagani), p. 12. Dara manu, « littéralement “bols à oiseau” » (p. 10), désigne les bols sacrés sculptés."
+        }
+      }
+    },
+    {
+      "id": "sb-fox-292",
+      "source": "fox-1924",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [635, 1645, 965, 1960],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Frégate gravée dans le rocher",
+        "sansNom": true,
+        "ile": "Ulawa",
+        "type": "animal",
+        "supports": ["pierre"],
+        "techniques": ["petroglyphe"],
+        "dires": [],
+        "releve": {
+          "figure": "frigate hawk",
+          "page": 292,
+          "contexte": "Gravures rupestres du point d’eau de Madoa, à Ulawa (p. 292-293) : sur la paroi au-dessus du bassin, de nombreuses gravures, cachées sous la mousse ; « the first is a frigate hawk (p. 292) » (la première est une frégate). La tradition les attribue aux Masi."
+        }
+      }
+    },
+    {
+      "id": "sb-fox-fig11",
+      "source": "fox-1924",
+      "pagePdf": 332,
+      "zoom": 4,
+      "cadre": [170, 1405, 1252, 1540],
+      "rotation": 270,
+      "masques": [[915, 20, 1038, 63]],
+      "seuil": 175,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 300
+      },
+      "fiche": {
+        "nom": "Arme à figures humaines accroupies",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "fig. 11, face à la p. 292",
+          "figure": "arme du milieu",
+          "contexte": "Planche « Weapons with carved human figures » (armes à figures humaines sculptées), fig. 11 face à la p. 292 : l’arme du milieu. Au texte (p. 292), ces figures accroupies, avec un appendice en natte tombant de la tête dans le dos et une sorte de chapeau, sont les mêmes que celles des lances et des poteaux de maisons ; en note, cette attitude se nomme herebasi, « tenant l’arc ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

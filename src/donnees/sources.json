@@ -210,5 +210,130 @@
     "lieu": "Honolulu",
     "statut": "Domaine public (publié aux États-Unis en 1930, à Honolulu ; auteur mort en 1951)",
     "lien": "https://archive.org/details/hiroa-1930-samoan-material-culture"
+  },
+  "kubary-1895": {
+    "auteur": "Jan Stanisław Kubary (avec J. D. E. Schmeltz)",
+    "court": "Kubary 1895",
+    "titre": "Ethnographische Beiträge zur Kenntnis des Karolinen Archipels",
+    "annee": 1895,
+    "lieu": "Leyde, P. W. M. Trap",
+    "statut": "Domaine public (Kubary mort en 1896 ; Schmeltz, qui a mis le texte en forme, mort en 1909 ; planches dessinées par Kubary)",
+    "lien": "https://archive.org/details/ethnographischeb00kuba"
+  },
+  "kramer-1926": {
+    "auteur": "Augustin Krämer",
+    "court": "Krämer 1926",
+    "titre": "Palau, 3e volume (Ergebnisse der Südsee-Expedition 1908-1910, II. Ethnographie, B. Mikronesien, vol. 3)",
+    "annee": 1926,
+    "collection": "Hamburgische Wissenschaftliche Stiftung, publié par G. Thilenius",
+    "lieu": "Hambourg, L. Friederichsen & Co.",
+    "statut": "Domaine public (Krämer mort en 1941, sa collaboratrice Elisabeth Krämer-Bannow en 1945, l’éditeur scientifique Georg Thilenius en 1937 ; photographies de Krämer et de Kubary, dessins de Krämer-Bannow et de dessinateurs anonymes du musée de Hambourg, publiés il y a plus de 70 ans)",
+    "lien": "https://archive.org/details/ergebnissedersud0003prof"
+  },
+  "haddon-1894": {
+    "auteur": "Alfred Cort Haddon",
+    "court": "Haddon 1894",
+    "titre": "The Decorative Art of British New Guinea: a study in Papuan ethnography",
+    "annee": 1894,
+    "collection": "Royal Irish Academy, Cunningham Memoirs, n° X",
+    "lieu": "Dublin",
+    "statut": "Domaine public (auteur mort en 1940 ; planches lithographiées par Edwin Wilson, de Cambridge, mort en 1915 ; figures d’après des photographies anonymes publiées il y a plus de 70 ans)",
+    "lien": "https://archive.org/details/decorativeartbr00haddgoog"
+  },
+  "kramer-1906": {
+    "auteur": "Augustin Krämer",
+    "court": "Krämer 1906",
+    "titre": "Hawaii, Ostmikronesien und Samoa : meine zweite Südseereise (1897-1899) zum Studium der Atolle und ihrer Bewohner",
+    "annee": 1906,
+    "lieu": "Stuttgart, Strecker & Schröder",
+    "statut": "Domaine public (auteur mort en 1941 ; dessins de son épouse Elisabeth Krämer-Bannow, morte en 1945)",
+    "lien": "https://archive.org/details/hawaiiostmikrone00kram"
+  },
+  "stephan-1907": {
+    "auteur": "Emil Stephan",
+    "court": "Stephan 1907",
+    "titre": "Südseekunst : Beiträge zur Kunst des Bismarck-Archipels und zur Urgeschichte der Kunst überhaupt, avec un fascicule de planches (Beiheft, Tafel I-XIII)",
+    "annee": 1907,
+    "lieu": "Berlin, Dietrich Reimer",
+    "collection": "Königliches Museum für Völkerkunde zu Berlin",
+    "statut": "Domaine public (auteur mort en 1908 ; planches sans dessinateur ni photographe nommé, publiées il y a plus de 70 ans)",
+    "lien": "https://nbn-resolving.org/urn:nbn:de:hebis:30:2-327888"
+  },
+  "parkinson-1907": {
+    "auteur": "Richard Parkinson (édité par Bernhard Ankermann)",
+    "court": "Parkinson 1907",
+    "titre": "Dreissig Jahre in der Südsee : Land und Leute, Sitten und Gebräuche im Bismarckarchipel und auf den deutschen Salomoinseln",
+    "annee": 1907,
+    "lieu": "Stuttgart, Strecker & Schröder",
+    "statut": "Domaine public (auteur mort en 1909, éditeur scientifique Bernhard Ankermann mort en 1943 ; figures d’après les photographies de l’auteur, sauf les planches reproduites d’une autre publication, que nous n’utilisons pas)",
+    "lien": "https://archive.org/details/dreissigjahreind00parkuoft"
+  },
+  "loeb-1926": {
+    "auteur": "Edwin M. Loeb",
+    "court": "Loeb 1926",
+    "titre": "History and Traditions of Niue",
+    "annee": 1926,
+    "collection": "Bernice P. Bishop Museum Bulletin 32",
+    "lieu": "Honolulu",
+    "statut": "Domaine public (publié aux États-Unis en 1926, à Honolulu ; numérisation d’une réimpression en fac-similé, sans ajout)",
+    "lien": "https://archive.org/details/historytradition0000unse"
+  },
+  "hedley-1897": {
+    "auteur": "Charles Hedley",
+    "court": "Hedley 1897",
+    "titre": "The Ethnology of Funafuti, dans The Atoll of Funafuti, Ellice Group: its Zoology, Botany, Ethnology, and General Structure",
+    "annee": 1897,
+    "collection": "Australian Museum, Memoir III, partie 4",
+    "lieu": "Sydney",
+    "statut": "Domaine public (auteur mort en 1926 ; figures du texte sans autre auteur nommé ; planche XV dessinée par C. Hedley)",
+    "lien": "https://archive.org/details/atolloffunafutie00austiala"
+  },
+  "gardiner-1898": {
+    "auteur": "J. Stanley Gardiner",
+    "court": "Gardiner 1898",
+    "titre": "The Natives of Rotuma",
+    "annee": 1898,
+    "collection": "Journal of the Anthropological Institute of Great Britain and Ireland, vol. XXVII",
+    "lieu": "Londres",
+    "statut": "Domaine public (auteur mort en 1946 ; figures du texte sans autre auteur nommé)",
+    "lien": "https://archive.org/details/in.ernet.dli.2015.106026"
+  },
+  "lister-1892": {
+    "auteur": "J. J. Lister",
+    "court": "Lister 1892",
+    "titre": "Notes on the Natives of Fakaofu (Bowditch Island), Union Group",
+    "annee": 1892,
+    "collection": "Journal of the Anthropological Institute of Great Britain and Ireland, vol. XXI",
+    "lieu": "Londres",
+    "statut": "Domaine public (auteur mort en 1927 ; planches sans autre auteur nommé)",
+    "lien": "https://archive.org/details/in.ernet.dli.2015.105997"
+  },
+  "guppy-1887": {
+    "auteur": "Henry Brougham Guppy",
+    "court": "Guppy 1887",
+    "titre": "The Solomon Islands and their Natives",
+    "annee": 1887,
+    "lieu": "Londres, Swan Sonnenschein, Lowrey & Co.",
+    "statut": "Domaine public (auteur mort en 1926 ; photographies et gravures sur bois sans autre auteur nommé)",
+    "lien": "https://archive.org/details/solomonislandsth00guppuoft"
+  },
+  "somerville-1897": {
+    "auteur": "Boyle T. Somerville",
+    "court": "Somerville 1897",
+    "titre": "Ethnographical Notes in New Georgia, Solomon Islands",
+    "annee": 1897,
+    "collection": "Journal of the Anthropological Institute of Great Britain and Ireland, vol. 26, p. 357-412",
+    "lieu": "Londres, Anthropological Institute",
+    "statut": "Domaine public (auteur mort en 1936 ; dessins d’habitants de la Nouvelle-Géorgie, sans nom)",
+    "lien": "https://archive.org/details/sim_royal-anthropological-institute-of-great-britain-ireland_february-11-1896-january-26-1897_26"
+  },
+  "fox-1924": {
+    "auteur": "Charles Elliot Fox",
+    "court": "Fox 1924",
+    "titre": "The Threshold of the Pacific: an account of the social organization, magic and religion of the people of San Cristoval in the Solomon Islands",
+    "annee": 1924,
+    "lieu": "Londres, Kegan Paul, Trench, Trubner ; New York, Alfred A. Knopf",
+    "statut": "Domaine public aux États-Unis (publié à New York par Alfred A. Knopf en 1924 ; auteur mort en 1977)",
+    "lien": "https://archive.org/details/thresholdofpacif00foxc"
   }
 }

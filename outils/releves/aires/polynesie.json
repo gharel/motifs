@@ -234,6 +234,66 @@
       }
     },
     {
+      "id": "po-edge-5-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 36,
+      "zoom": 4,
+      "cadre": [495, 150, 912, 1450],
+      "rotation": 0,
+      "masques": [[393, 85, 417, 585], [167, 715, 367, 825], [305, 870, 417, 1300]],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pagaie, îles Gambier",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "5",
+          "figure": "1",
+          "contexte": "Planche « South East Pacific » (British Museum) : n° 1, « pagaie de bois pâle. Îles Gambier. Voir le Voyage de Beechey dans le Pacifique, vol. 1, p. 106 ». Longueur 73 pouces ¾ (187 cm), longueur de la lame 35 pouces. Vue de face et de profil. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-6-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 38,
+      "zoom": 4,
+      "cadre": [535, 889, 1805, 950],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Bâton de chef, îles Gambier",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "6",
+          "figure": "8",
+          "contexte": "Planche « South East Pacific » (British Museum) : n° 8, « bâton de chef. Gambier I. ». Longueur 5 pieds 11 pouces (180 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
       "id": "po-edge-8",
       "source": "edge-partington-1890",
       "pagePdf": 42,
@@ -354,6 +414,36 @@
       }
     },
     {
+      "id": "po-edge-9-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 44,
+      "zoom": 4,
+      "cadre": [1333, 1155, 1956, 1344],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Coupe sculptée en forme de noix de coco",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["gravure", "sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "4",
+          "contexte": "Planche « Austral » (collection du British Museum ; « Hervey or Cook Is. » rayé) : n° 4, « coupe de bois imitant une noix de coco, l’extérieur sculpté tout autour. High Island » ; l’index des lieux de l’album renvoie « Raivavai » à « High I. ». Longueur 7 pouces (18 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
       "id": "po-edge-11-3",
       "source": "edge-partington-1890",
       "pagePdf": 48,
@@ -409,6 +499,36 @@
       }
     },
     {
+      "id": "po-edge-11-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 48,
+      "zoom": 4,
+      "cadre": [733, 205, 1444, 556],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Bol à ablutions",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "11",
+          "figure": "1",
+          "contexte": "Planche « South East Pacific » (British Museum) : n° 1, « bol pour se laver les mains avant les repas. High Island, groupe des Australes (Toubouai) » ; renvoi à Ellis, Polynesian Researches, vol. II, p. 181 ; l’index des lieux de l’album renvoie « Raivavai » à « High I. ». Longueur 14¼ pouces (36 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
       "id": "po-edge-12-4",
       "source": "edge-partington-1890",
       "pagePdf": 50,
@@ -435,6 +555,36 @@
           "planche": "12",
           "figure": "4",
           "contexte": "Planche « South East Pacific » (Bristol Museum) : n° 4, « récipient de bois finement sculpté », High Island, Austral Group ; l’index des lieux de l’album renvoie « Raivavai » à « High I. ». Longueur 18 pouces (46 cm), largeur 5 pouces (13 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-14-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 54,
+      "zoom": 4,
+      "cadre": [1330, 285, 1910, 1410],
+      "rotation": 0,
+      "masques": [[0, 0, 195, 632]],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Herminette à lame de pierre",
+        "sansNom": true,
+        "ile": "Ra’ivavae",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "14",
+          "figure": "4",
+          "contexte": "Planche « South East Pacific » (British Museum) : n° 4, « herminette à lame de pierre. High Island, groupe des Australes. La pierre de ces outils se trouve surtout à Bora-bora, près de Tahiti » ; l’index des lieux de l’album renvoie « Raivavai » à « High I. ». Longueur 26 pouces (66 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
         }
       }
     },
@@ -726,6 +876,96 @@
       }
     },
     {
+      "id": "po-edge-24-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [725, 120, 848, 905],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Image de dieu (?) enveloppée de sennit",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "2",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 1 à 3, « dieux (?) » ; « le n° 2 n’est que partiellement couvert de sennit tressé, le n° 3 l’est entièrement, les membres étant représentés par des cordes de sennit ». Longueur 24 pouces (61 cm). Renvoi à Hawkesworth, 1773, vol. II, p. 257 (n° 9) et au Voyage de Parkinson, 1784, p. 76. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-24-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [915, 120, 1155, 945],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Image de dieu (?) entièrement couverte de sennit",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "3",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 1 à 3, « dieux (?) » ; « le n° 2 n’est que partiellement couvert de sennit tressé, le n° 3 l’est entièrement, les membres étant représentés par des cordes de sennit ». Longueur 26 pouces (66 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-24-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [545, 120, 655, 935],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Image de dieu (?)",
+        "sansNom": true,
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "24",
+          "figure": "1",
+          "contexte": "Planche « Tahiti » (British Museum) : n° 1 à 3, « dieux (?) ». Longueur 25 pouces (64 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
       "id": "po-edge-26-1",
       "source": "edge-partington-1890",
       "pagePdf": 80,
@@ -792,6 +1032,73 @@
           "planche": "26",
           "figure": "2",
           "contexte": "Planche « East Pacific » (British Museum, prêt de la London Missionary Society) : n° 2, « bâton sculpté dans un os de baleine, avec la représentation d’une figure humaine au gros bout, peut-être le manche d’un chasse-mouches », Tahiti. Une note dit que le Juvenile Missionary Magazine (1886, p. 42) le décrit sous le nom de « Tahiri Anunaehau » (« Anunaehau » dans une seconde note). Longueur 9 ½ pouces (24 cm)."
+        }
+      }
+    },
+    {
+      "id": "po-edge-26-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 80,
+      "zoom": 4,
+      "cadre": [465, 645, 2365, 860],
+      "rotation": 0,
+      "masques": [[1555, 140, 1655, 185], [1705, 185, 1795, 215]],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "paeho",
+        "ile": "Tahiti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "massue en forme d’épée",
+            "original": "A sword club called a paeho",
+            "source": "edge-partington-1890",
+            "page": "pl. 26"
+          }
+        ],
+        "releve": {
+          "planche": "26",
+          "figure": "4",
+          "contexte": "Planche « East Pacific » (British Museum, prêt de la London Missionary Society) : n° 4, « massue-épée appelée paeho, portée par le prêtre au heva, la cérémonie funéraire d’un chef défunt », Tahiti. Longueur 67 pouces (170 cm). Une note renvoie à Ellis, Polynesian Researches, vol. I, p. 533. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-28-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 84,
+      "zoom": 4,
+      "cadre": [2140, 125, 2450, 1545],
+      "rotation": 0,
+      "masques": [[0, 5, 160, 445], [230, 725, 300, 775]],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pagaie de gouverne",
+        "sansNom": true,
+        "ile": "Ra’iatea",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "28",
+          "figure": "4",
+          "contexte": "Planche « Tahiti » (British Museum, prêt de la London Missionary Society) : n° 4, « pagaie de gouverne », « Uliétéa (Raiatea) » ; renvoi à Hawkesworth, 1773, vol. II, p. 97, et à un manuscrit du British Museum (Add. MS 15,508, pl. 31, fig. 3). Longueur 61 pouces (155 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
         }
       }
     },
@@ -912,6 +1219,66 @@
           "planche": "32",
           "figure": "7",
           "contexte": "Planche « Tahitian Group » (British Museum) : n° 7 et 8, « tabourets de bois dur » ; « ils servent d’oreillers » ; n° 2 à 9 : renvoi au troisième voyage de Cook, 1784, II, p. 210. Hauteur 6 ¾ pouces (17 cm), longueur 14 ½ pouces (37 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-33-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 94,
+      "zoom": 4,
+      "cadre": [390, 1380, 1500, 1480],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Manche de chasse-mouches à deux figures dos à dos",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "33",
+          "figure": "7",
+          "contexte": "Planche « Tahitian Group » (British Museum) : n° 7, « manche d’un instrument semblable » (au chasse-mouches du n° 6), « avec deux figures dos à dos ». Longueur 24 pouces (61 cm). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-33-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 94,
+      "zoom": 4,
+      "cadre": [1670, 275, 2335, 1095],
+      "rotation": 0,
+      "masques": [[510, 360, 665, 815], [415, 465, 530, 570], [440, 345, 665, 410], [0, 410, 210, 820]],
+      "seuil": 165,
+      "tailleMini": 6000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Écran à main à manche sculpté",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "33",
+          "figure": "4",
+          "contexte": "Planche « Tahitian Group » (British Museum) : n° 3 et 4, « écrans à main en feuille de palmier tressée, à manches de bois dur » ; le manche du n° 4 se termine par une tête sculptée. Longueur 18 pouces (46 cm), largeur 17 pouces. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
         }
       }
     },
@@ -1244,6 +1611,193 @@
           "planche": "XIII",
           "figure": "11",
           "contexte": "Planche XIII, « divers instruments et ustensiles des naturels d’Otaheite et des îles voisines » ; l’explication (p. 75-76) dit que les ustensiles d’Otaheite et des îles voisines sont semblables. N° 11 : « un chasse-mouches, dont le manche, fait d’un bois dur et brun, est long de treize pouces » (33 cm). Relevé limité au manche, sans les plumes. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-parkinson-13-5",
+      "source": "parkinson-1773",
+      "pagePdf": 131,
+      "zoom": 4,
+      "cadre": [350, 3350, 1800, 3650],
+      "rotation": 90,
+      "masques": [[1340, 0, 1450, 15]],
+      "seuil": 185,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Battoir à tapa à faces rainurées",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "5",
+          "contexte": "Planche XIII, « divers instruments et ustensiles des naturels d’Otaheite et des îles voisines » ; l’explication (p. 75-76) dit que les ustensiles d’Otaheite et des îles voisines sont semblables. N° 5 : « le battoir à étoffe, long d’environ quatorze pouces » (36 cm). Le texte (p. 18) dit que les naturels battent l’écorce « avec une sorte de maillet d’une forme oblongue et carrée, dont chaque face est taillée de petites rainures de quatre grosseurs différentes ». Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-parkinson-13-9",
+      "source": "parkinson-1773",
+      "pagePdf": 131,
+      "zoom": 4,
+      "cadre": [1690, 1990, 2465, 3580],
+      "rotation": 90,
+      "masques": [[0, 0, 594, 160], [0, 160, 572, 310], [0, 310, 545, 480], [10, 430, 360, 660], [110, 760, 470, 925], [0, 1010, 355, 1217], [0, 1365, 105, 1590], [757, 0, 790, 310], [740, 310, 770, 810], [715, 810, 750, 1360]],
+      "seuil": 185,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "tovva",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "hachettes, ou plutôt herminettes",
+            "original": "Their hatchets, or rather adzes, which they call tovva",
+            "source": "parkinson-1773",
+            "page": 24
+          }
+        ],
+        "releve": {
+          "planche": "XIII",
+          "figure": "9",
+          "contexte": "Planche XIII, « divers instruments et ustensiles des naturels d’Otaheite et des îles voisines » ; l’explication (p. 75-76) dit que les ustensiles d’Otaheite et des îles voisines sont semblables. N° 9 : « une de leurs hachettes ; le manche de celle-ci était long de quatorze pouces et demi (37 cm), la tête de quatre pouces et demi environ, et le tranchant large de deux pouces ». Le texte (p. 24) dit : « leurs hachettes, ou plutôt herminettes, qu’ils appellent tovva, sont faites en liant une pierre noire dure à l’extrémité d’un manche de bois ». Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hawkesworth-9-battoir",
+      "source": "hawkesworth-1773",
+      "pagePdf": 250,
+      "zoom": 4,
+      "cadre": [105, 2905, 2145, 3340],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 1800
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Battoir à tapa à faces rainurées",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "septième à partir de la gauche (le battoir)",
+          "contexte": "Planche IX du volume II, en regard de la p. 212 (description d’Otaheite) ; l’explication des planches (« A description of the cuts », volume I, p. xxxv) dit que les figures sont à l’échelle d’un tiers de pouce par pouce. « L’instrument avec lequel on bat l’étoffe, au-dessus duquel un carré représente le bout de l’instrument, pour montrer la taille différente des rainures sur les quatre faces, dont le nombre est exprimé en chiffres. » Le carré n’est pas relevé. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hawkesworth-9-herminette",
+      "source": "hawkesworth-1773",
+      "pagePdf": 250,
+      "zoom": 4,
+      "cadre": [415, 700, 2300, 1900],
+      "rotation": 0,
+      "masques": [[0, 0, 865, 540], [125, 900, 1345, 1200]],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 1800
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Herminette à lame de pierre",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "troisième à partir de la gauche (l’herminette)",
+          "contexte": "Planche IX du volume II, en regard de la p. 212 (description d’Otaheite) ; l’explication des planches (« A description of the cuts », volume I, p. xxxv) dit que les figures sont à l’échelle d’un tiers de pouce par pouce. « Une herminette de la plus petite sorte. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hawkesworth-9-flute",
+      "source": "hawkesworth-1773",
+      "pagePdf": 250,
+      "zoom": 4,
+      "cadre": [100, 2255, 2520, 2500],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 1800
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Flûte nasale de bambou à ligatures",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bambou"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "cinquième à partir de la gauche (la flûte nasale)",
+          "contexte": "Planche IX du volume II, en regard de la p. 212 (description d’Otaheite) ; l’explication des planches (« A description of the cuts », volume I, p. xxxv) dit que les figures sont à l’échelle d’un tiers de pouce par pouce. « La flûte nasale. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hawkesworth-10-maillet",
+      "source": "hawkesworth-1773",
+      "pagePdf": 231,
+      "zoom": 4,
+      "cadre": [1860, 720, 2100, 3340],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 1800
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Maillet de tatoueur en forme de pagaie",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "10",
+          "figure": "dernière à droite (le maillet)",
+          "contexte": "Planche X du volume II, en regard de la p. 191 (description d’Otaheite) ; l’explication des planches (« A description of the cuts », volume I, p. xxxv) dit que les figures sont à l’échelle d’un tiers de pouce par pouce. Dernière figure : « l’instrument avec lequel on frappe » les instruments à tatouer « pour percer la peau ». Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
         }
       }
     },

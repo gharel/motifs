@@ -236,5 +236,82 @@
       "https://taurangavananga.com/national-museum/"
     ],
     "verifie": "2026-12-05"
+  },
+  {
+    "id": "yap-hpo",
+    "nom": "Yap Historic Preservation Office",
+    "aire": "carolines",
+    "role": "Bureau de préservation historique de l’État de Yap, sous l’office national des archives, de la culture et de la préservation historique des États fédérés de Micronésie.",
+    "url": "https://nach.gov.fm/yap-hpo/",
+    "sourcesRole": [
+      "https://nach.gov.fm/yap-hpo/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "kosrae-hpo",
+    "nom": "Kosrae State Historic Preservation Office",
+    "aire": "carolines",
+    "role": "Bureau de préservation historique de l’État de Kosrae, au sein de l’autorité de gestion des ressources de l’île (KIRMA).",
+    "url": "https://hpo.kosraestate.gov.fm/about/",
+    "sourcesRole": [
+      "https://hpo.kosraestate.gov.fm/about/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "taoga-niue",
+    "nom": "Tāoga Niue",
+    "aire": "niue",
+    "role": "Département du gouvernement de Niue qui gère le musée et les archives nationales et reçoit les demandes d’accord prévues par la loi Tāoga Niue de 2012.",
+    "url": "https://taoganiue.nu/",
+    "sourcesRole": [
+      "https://taoganiue.nu/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "tsra-culture",
+    "nom": "Torres Strait Regional Authority, Culture, Art and Heritage",
+    "aire": "detroit-de-torres",
+    "role": "Programme de l’autorité régionale du détroit de Torres pour la culture, l’art et le patrimoine, protection des droits de propriété intellectuelle comprise.",
+    "url": "https://www.tsra.gov.au/the-tsra/programs/culture-art-and-heritage/",
+    "sourcesRole": [
+      "https://www.tsra.gov.au/the-tsra/programs/culture-art-and-heritage/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "gab-titui",
+    "nom": "Gab Titui Cultural Centre",
+    "aire": "detroit-de-torres",
+    "role": "Centre culturel du détroit de Torres, à Thursday Island.",
+    "url": "https://www.gabtitui.gov.au/",
+    "sourcesRole": [
+      "https://www.gabtitui.gov.au/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "waan-aelon-in-majel",
+    "nom": "Waan Aelõñ in Majel (Canoes of the Marshall Islands)",
+    "aire": "iles-marshall",
+    "role": "Association de Majuro qui forme les jeunes à la construction de pirogues et à la navigation traditionnelle.",
+    "url": "https://www.canoesmarshallislands.com/",
+    "sourcesRole": [
+      "https://www.canoesmarshallislands.com/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "kiribati-museum",
+    "nom": "Kiribati Culture and Museum (Te Umwanibong)",
+    "aire": "kiribati",
+    "role": "Musée et centre culturel de Kiribati, à Bikenibeu (Tarawa) : objets d’art traditionnel, bibliothèque et archives.",
+    "url": "https://internalaffairs.gov.ki/cmd/",
+    "sourcesRole": [
+      "https://internalaffairs.gov.ki/cmd/"
+    ],
+    "verifie": "2026-12-05"
   }
 ]

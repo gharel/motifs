@@ -1,0 +1,608 @@
+{
+  "aire": "niue",
+  "prefixe": "nu-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "loeb-1926": {
+      "fichier": "loeb-1926.pdf",
+      "telechargement": "https://archive.org/download/historytradition0000unse/historytradition0000unse.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    }
+  },
+  "communs": {
+    "aire": "niue",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "accord-coutumier",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "nu-edge-63-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 154,
+      "zoom": 4,
+      "cadre": [585, 295, 1045, 975],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à deux tranchants, à tête évasée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "63",
+          "figure": "1",
+          "contexte": "Planche de la collection Heape : « Savage Island (Niue). Double edged clubs » (massues à deux tranchants). No 1 ; longueur 21 pouces ½ (≈ 55 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-63-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 154,
+      "zoom": 4,
+      "cadre": [1270, 775, 2170, 1340],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue-sabre à deux tranchants",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "63",
+          "figure": "3",
+          "contexte": "Planche de la collection Heape : « Savage Island (Niue). Double edged clubs » (massues à deux tranchants). No 3 ; longueur 35 pouces (≈ 89 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-63-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 154,
+      "zoom": 4,
+      "cadre": [1465, 1100, 2325, 1490],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à deux tranchants, à lame courbe",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "63",
+          "figure": "4",
+          "contexte": "Planche de la collection Heape : « Savage Island (Niue). Double edged clubs » (massues à deux tranchants). No 4 ; longueur 36 pouces (≈ 91 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-64-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 156,
+      "zoom": 4,
+      "cadre": [1355, 1035, 2395, 1405],
+      "rotation": 0,
+      "masques": [[0, 0, 640, 50]],
+      "seuil": 175,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Pagaie",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "64",
+          "figure": "3",
+          "contexte": "Planche de la collection Heape : « Savage Island (Niue) ». No 3 : « Paddle » (pagaie). Dessin de l’album relevé au trait."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-65-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 158,
+      "zoom": 4,
+      "cadre": [1570, 145, 1735, 1435],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Longue massue à tête de racine",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "65",
+          "figure": "5",
+          "contexte": "Planche du British Museum : « Savage Island (Niue) ». No 5 : « Long club of pale wood with natural root head » (longue massue de bois pâle, la tête taillée dans la racine). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-65-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 158,
+      "zoom": 4,
+      "cadre": [1815, 85, 2225, 1595],
+      "rotation": 0,
+      "masques": [[215, 100, 305, 1335], [140, 250, 200, 300]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 4,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Longue massue coudée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "65",
+          "figure": "7",
+          "contexte": "Planche du British Museum : « Savage Island (Niue) ». No 7 : « Long club of hard yellow wood » (longue massue de bois dur jaune). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-65-9",
+      "source": "edge-partington-1890",
+      "pagePdf": 158,
+      "zoom": 4,
+      "cadre": [2210, 135, 2305, 1165],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Lance à tête ajourée et barbelée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "65",
+          "figure": "9",
+          "contexte": "Planche du British Museum : « Savage Island (Niue) ». No 9 : « Spear with heavy dark wood head bound to a light wooden shaft » (lance à tête de bois sombre et lourd, liée à une hampe de bois léger). Dessin de l’album relevé au trait."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-66-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 160,
+      "zoom": 4,
+      "cadre": [595, 95, 715, 1495],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 4,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à lame plate",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "66",
+          "figure": "1",
+          "contexte": "Planche de la collection Pitt Rivers, Oxford : « Savage Island (Niue) ». Nos 1, 2 et 3 : « Flat bladed clubs » (massues à lame plate) ; ici le no 1, longueur 57 pouces. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-66-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 160,
+      "zoom": 4,
+      "cadre": [1115, 145, 1355, 1525],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à lame plate",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "66",
+          "figure": "2",
+          "contexte": "Planche de la collection Pitt Rivers, Oxford : « Savage Island (Niue) ». Nos 1, 2 et 3 : « Flat bladed clubs » (massues à lame plate) ; ici le no 2, longueur 58 pouces. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-66-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 160,
+      "zoom": 4,
+      "cadre": [1525, 155, 1715, 1365],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 4,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à lame plate",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "66",
+          "figure": "3",
+          "contexte": "Planche de la collection Pitt Rivers, Oxford : « Savage Island (Niue) ». Nos 1, 2 et 3 : « Flat bladed clubs » (massues à lame plate) ; ici le no 3, longueur 46 pouces. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-66-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 160,
+      "zoom": 4,
+      "cadre": [1795, 195, 2305, 315],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 2500,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Appui-tête",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "66",
+          "figure": "4",
+          "contexte": "Planche de la collection Pitt Rivers, Oxford : « Savage Island (Niue) ». No 4 : « Pillow of light wood » (oreiller de bois léger). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-67-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 162,
+      "zoom": 4,
+      "cadre": [1380, 165, 2215, 415],
+      "rotation": 0,
+      "masques": [[460, 0, 600, 36], [640, 0, 705, 78], [700, 10, 795, 56], [770, 185, 835, 250]],
+      "seuil": 170,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Battoir à tapa",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "67",
+          "figure": "3",
+          "contexte": "Planche du British Museum : « Savage Island (Niue) ». No 3 : « Tapa beater of red wood » (battoir à tapa de bois rouge). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-edge-67-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 162,
+      "zoom": 4,
+      "cadre": [1385, 485, 2295, 865],
+      "rotation": 0,
+      "masques": [[230, 0, 910, 75], [190, 255, 910, 380]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Herminette à manche orné",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "67",
+          "figure": "5",
+          "contexte": "Planche du British Museum : « Savage Island (Niue) ». No 5 : « Adze with stone blade bound on with sinnet. On the head of the handle is a projecting knob wrapped with sinnet. The handle itself is ornamented with the usual dotted lines characteristic of Niue » (herminette à lame de pierre liée par une tresse de fibre de coco ; la tête du manche porte un bouton saillant enveloppé de tresse ; le manche lui-même est orné des lignes pointillées habituelles, caractéristiques de Niue). Longueur 24 pouces (≈ 61 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-loeb-8a",
+      "source": "loeb-1926",
+      "pagePdf": 242,
+      "zoom": 4,
+      "cadre": [85, 315, 1515, 875],
+      "rotation": 0,
+      "masques": [[360, 180, 1430, 560]],
+      "seuil": 110,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Toki",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VIII",
+          "figure": "A, a",
+          "contexte": "Planche VIII de Loeb (1926), « Adzes and war implements » (herminettes et armes de guerre), objets de Niue photographiés. A, a : « adzes (toki), a, jade adz, length of haft, 22 inches » (herminettes (toki) ; a, herminette de jade, manche de 22 pouces, ≈ 56 cm). Loeb précise dans le texte que les herminettes (toki) étaient faites de roche corallienne, de coquille de tridacne (geegee) et de pierre volcanique noire (maka uli). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nu-loeb-8cd",
+      "source": "loeb-1926",
+      "pagePdf": 242,
+      "zoom": 4,
+      "cadre": [285, 1910, 1525, 2292],
+      "rotation": 0,
+      "masques": [[130, 75, 1365, 205], [60, 0, 1240, 45]],
+      "seuil": 120,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Akaufua",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VIII",
+          "figure": "C, d",
+          "contexte": "Planche VIII de Loeb (1926), « Adzes and war implements » (herminettes et armes de guerre), objets de Niue photographiés. C, d : « cleaving club (akaufua) » (massue tranchante). Loeb range l’akaufua parmi les massues tranchantes qui servaient d’armes aux Niuéens. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nu-loeb-9k",
+      "source": "loeb-1926",
+      "pagePdf": 243,
+      "zoom": 4,
+      "cadre": [1190, 425, 1275, 1665],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 100,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Katoua",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "K",
+          "contexte": "Planche IX de Loeb (1926), « Spears and clubs » (lances et massues), objets de Niue photographiés. K : « cleaving club (katoua) with manumea ornamentation » (massue tranchante à décor manumea). Dans le texte : « Katoua, a club 3 to 6 feet long with a blade 3 to 6 inches broad » (massue de 3 à 6 pieds, à lame de 3 à 6 pouces de large) ; elle était taillée dans le bois dur et blanc de l’oluolu. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nu-loeb-9l",
+      "source": "loeb-1926",
+      "pagePdf": 243,
+      "zoom": 4,
+      "cadre": [1260, 605, 1370, 1665],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 100,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Ulupuku",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "L",
+          "contexte": "Planche IX de Loeb (1926), « Spears and clubs » (lances et massues), objets de Niue photographiés. L : « small club (ulupuku) used in dancing » (petite massue employée dans les danses). Dans le texte : « Ulu-puku, small hand club, used probably for dances » (petite massue à main, sans doute pour les danses). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": ["Ulu-puku"]
+      }
+    },
+    {
+      "id": "nu-loeb-9n",
+      "source": "loeb-1926",
+      "pagePdf": 243,
+      "zoom": 4,
+      "cadre": [1490, 785, 1580, 1665],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 100,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Massue tranchante à tête lancéolée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "N",
+          "contexte": "Planche IX de Loeb (1926), « Spears and clubs » (lances et massues), objets de Niue photographiés. N : « cleaving club resembling the gutu-mea except for shape of top » (massue tranchante semblable à la gutu-mea, sauf la forme du sommet). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nu-loeb-10d",
+      "source": "loeb-1926",
+      "pagePdf": 244,
+      "zoom": 4,
+      "cadre": [85, 1195, 1615, 1445],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Fohe",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "D",
+          "contexte": "Planche X de Loeb (1926), « Implements used in catching food » (instruments pour se procurer la nourriture), objets de Niue photographiés. D : « paddle (fohe) of toi wood, length 59 inches » (pagaie de bois de toi, ≈ 1,50 m). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nu-bm1910-5c",
+      "source": "british-museum-1910",
+      "pagePdf": 34,
+      "zoom": 4,
+      "cadre": [598, 598, 1002, 1725],
+      "rotation": 0,
+      "masques": [[0, 280, 192, 1002], [300, 430, 404, 540], [372, 78, 404, 150]],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Herminette à lame de pierre",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "5 c",
+          "page": 13,
+          "contexte": "Handbook du British Museum (1910), introduction, figure 5 : « Stone-bladed adzes from Oceania » (herminettes à lame de pierre d’Océanie) ; c : « Niuė » (Niue). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    }
+  ]
+}

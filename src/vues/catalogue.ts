@@ -11,12 +11,14 @@ import { ZONES } from "./carte-aires";
 let filtres: Filtres = { ...FILTRES_VIDES };
 let section: HTMLElement;
 
-/** Carte des aires (spec 021) : contours réels, îles grossies, une zone ovale par aire du corpus. */
+/** Carte des aires (specs 021 et 023) : contours réels, îles grossies, une zone ovale par aire du corpus, noms posés en mer. */
 function carteAires(): string {
   const zones = ORDRE_AIRES.filter((a) => ZONES[a]).map((a) => {
     const z = ZONES[a];
     const [x, y, ancre] = z.etiquette;
-    return `<g data-zone="${a}" role="button" tabindex="0"><title>${esc(AIRES[a].nom)}</title>${z.ovale}${z.iles}<text x="${x}" y="${y}"${ancre === "end" ? ' text-anchor="end"' : ""}>${esc(AIRES[a].nom)}</text></g>`;
+    const lignes = z.lignes.map((t, i) => `<tspan x="${x}"${i ? ' dy="13"' : ""}>${esc(t)}</tspan>`).join("");
+    const trait = z.trait ? `<line class="trait" x1="${z.trait[0]}" y1="${z.trait[1]}" x2="${z.trait[2]}" y2="${z.trait[3]}"/>` : "";
+    return `<g data-zone="${a}" role="button" tabindex="0"><title>${esc(AIRES[a].nom)}</title>${z.ovale}${z.iles}${trait}<text x="${x}" y="${y}"${ancre !== "start" ? ` text-anchor="${ancre}"` : ""}>${lignes}</text></g>`;
   });
   // Cadre : les aires présentes seulement, avec une marge (une carte de quatre aires n’a pas à montrer Hawaï).
   const boites = ORDRE_AIRES.filter((a) => ZONES[a]).map((a) => ZONES[a].boite);
@@ -119,17 +121,15 @@ function preparer() {
       <div class="rangee"><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/apprendre">${icone("apprendre")}Apprendre les noms</a><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/planches">${icone("planche")}Planches d’atelier</a></div>
     </div>
     <div class="catalogue">
-      <div>
-        <div class="zone-filtres"></div>
-        <p class="compteur" aria-live="polite"></p>
-        <div class="grille"></div>
-        <div class="vide" hidden></div>
-      </div>
-      <aside class="ui-card carte-pacifique" aria-labelledby="titre-carte">
-        <div class="ui-card__header"><h2 class="ui-card__title" id="titre-carte">Carte des aires</h2>
-          <p class="ui-card__description">Touchez une aire pour filtrer. Îles grossies, positions réelles.</p></div>
-        ${carteAires()}
-      </aside>
+      <div class="zone-filtres"></div>
+      <details class="ui-card carte-pacifique" id="carte-aires">
+        <summary><h2 class="ui-card__title" id="titre-carte">Carte des aires</h2>
+          <span class="ui-card__description">Touchez une aire pour filtrer. Îles grossies, positions réelles.</span></summary>
+        <div class="carte-defile">${carteAires()}</div>
+      </details>
+      <p class="compteur" aria-live="polite"></p>
+      <div class="grille"></div>
+      <div class="vide" hidden></div>
     </div>`;
   section.addEventListener("input", (e) => {
     const cible = e.target as HTMLInputElement;

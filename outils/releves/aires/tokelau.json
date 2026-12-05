@@ -1,0 +1,50 @@
+{
+  "aire": "tokelau",
+  "prefixe": "tk-",
+  "sources": {
+    "lister-1892": {
+      "fichier": "lister-1892-jai21.pdf",
+      "telechargement": "https://archive.org/download/in.ernet.dli.2015.105997/2015.105997.Journal-Of-The-Anthropological-Institute-Of-Great-Britain-And-Ireland-Vol21.pdf"
+    }
+  },
+  "communs": {
+    "aire": "tokelau",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "tk-lister-9-1",
+      "source": "lister-1892",
+      "pagePdf": 86,
+      "zoom": 4,
+      "cadre": [190, 1440, 1010, 1785],
+      "rotation": 0,
+      "masques": [[130, 5, 180, 45], [780, 285, 820, 335]],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 6,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Hameçon de bois en deux pièces",
+        "ile": "Fakaofo",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "1",
+          "contexte": "Lister (1892), planche IX, figure 1 : « A wooden hook, half size » (hameçon de bois, à la moitié), parmi les « Fish-hooks used by the natives of Fakaofu » (hameçons des habitants de Fakaofo). Dans le texte : les grands hameçons, sans doute pour les requins, sont de bois. L’hameçon est fait de deux pièces, chacune taillée dans une branche fourchue : la plus grande forme l’essentiel de l’hameçon, la ligne attachée à un bout ; à l’autre bout est liée une branche de la seconde pièce, dont l’autre branche, saillante, forme l’ardillon. Les grands hameçons mesurent environ un pied (≈ 30 cm) et leurs ligatures sont protégées par des enveloppes des spathes du cocotier ; la figure représente un petit hameçon de ce modèle. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    }
+  ]
+}

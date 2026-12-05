@@ -1,0 +1,454 @@
+[
+  {
+    "id": "tv-hedley-14",
+    "nom": "Apa",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": "Funafuti",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "14",
+      "page": 248,
+      "pagePdf": 329,
+      "contexte": "Hedley (1897), figure 14 : arme de jet, « apa », modèle fait pour l’auteur par un vieil homme tatoué de Funafuti, les armes d’origine ayant disparu. Pièce lisse de bois dur et lourd (sans doute Pemphis), en fuseau, pointue aux deux bouts ; elle pèse une livre cinq onces et mesure deux pieds de long (≈ 61 cm) pour un pouce trois quarts de plus grand diamètre. On la lançait sur l’ennemi au combat. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 59 699",
+      "d": "M31 4L34 6L38 29L39 54L40 55L43 103L44 104L44 116L46 123L46 129L48 137L48 146L49 147L50 201L51 202L51 213L52 214L53 265L54 266L54 308L53 312L54 313L55 370L54 371L54 379L55 381L54 382L54 413L53 414L53 429L52 430L52 455L50 465L50 485L49 486L49 496L48 497L48 518L47 519L46 546L44 556L44 568L43 569L43 580L42 581L42 592L41 593L41 607L40 608L40 617L38 627L36 662L32 680L31 692L29 695Q25 696 24 694L23 683L21 676L21 669L20 668L17 630L15 624L14 591L13 590L13 562L12 561L12 545L11 544L10 492L9 491L9 480L7 471L7 453L6 452L6 422L5 421L5 401L4 400L4 223L6 214L6 203L5 199L6 198L6 183L8 175Q7 163 9 156Q7 154 8 150L9 149L9 127L12 117L14 99L16 92L16 79L19 64L23 27L26 12L31 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-14.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-15",
+    "nom": "Lakautaua",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": "Funafuti",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "15",
+      "page": 248,
+      "pagePdf": 329,
+      "contexte": "Hedley (1897), figure 15 : modèle de massue-épée, « lakautaua », fait pour l’auteur par le même vieil homme de Funafuti ; grossièrement façonné, il donne sans doute l’aspect général de l’arme ancienne. Lame étroite et lancéolée, tronquée au bout, s’amincissant vers un manche arrondi ; à mi-longueur, une encoche d’un demi-pouce de chaque côté ; de là vers le bout, la lame est ornée sur les deux côtés et les deux faces de vingt cannelures peu profondes, alternées d’une face à l’autre de façon à denteler le bord. Bois dur (sans doute Pemphis) ; une livre trois onces ; un pied sept pouces de long (≈ 48 cm) sur deux pouces et demi de large. L’auteur pense que dents et encoches servaient à saisir et briser les lances de l’ennemi. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 98 511",
+      "d": "M48 4L56 4L66 7L75 15L82 34L84 49L89 67L92 100L91 102L93 112L93 133Q95 134 94 139Q92 140 93 145L94 147Q92 148 93 154L94 159L93 160L93 171L92 172L92 192L91 193L90 210L88 214L86 227L81 239L79 254L74 271L73 286L71 294L71 312L70 313L69 331L68 332L68 356L69 357L70 383L71 384L70 385L70 400Q72 401 71 406L70 407L70 421L69 422L68 437L66 443L65 479L69 490L69 497L66 500L53 507L48 507Q34 504 27 496L27 486L31 466L31 446L27 423L26 395L27 394L27 373L30 356Q29 345 31 339L30 338L30 308L29 307L29 298L27 290L26 273L22 259L22 255L15 235L15 228L10 217L9 197L7 186L7 170L5 164Q7 162 6 158Q4 156 5 151L6 148L5 147L4 131L5 130Q4 121 6 116L5 112L6 111L8 82L10 76L13 54L16 48L16 42L18 39L19 32Q23 28 23 21L31 11L48 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-15.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-59",
+    "nom": "Appui-tête",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": "Funafuti",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "59",
+      "page": 294,
+      "pagePdf": 375,
+      "contexte": "Hedley (1897), figure 59 : « a characteristic specimen of a Funafuti head-rest » (un appui-tête caractéristique de Funafuti). Planche grossièrement taillée, asymétrique, légèrement arquée, portée par deux pieds rugueux et tordus, le tout d’une seule pièce ; bois dur et lourd, poli par l’usage par endroits ; trois livres ; vingt pouces de long (≈ 51 cm), trois et demi de large, cinq de haut. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 413 148",
+      "d": "M26 4L31 4Q35 7 42 7L58 14L71 17L83 23L103 27L113 31L123 31L144 36L161 37L162 38L194 39L195 40L248 40L249 39L272 37L284 33L301 30L340 16Q348 16 354 13L367 13Q382 18 392 29L398 39L409 79L406 84L398 88L380 93L375 97L371 112L370 123L365 134L354 137L345 137L344 138L337 138L327 140L310 135L289 124L284 120L284 112L287 103L288 84L287 82L275 82L265 84L240 85L237 86L236 85L212 85L211 86L203 86L202 85L180 85L179 84L164 83L161 84L155 98L155 101L144 130Q141 138 135 143L129 144L128 143L102 143L101 142L90 141L80 133L72 130Q66 125 68 114L72 93L73 71L64 67L43 50L29 43L23 39L16 30L4 21L4 16L10 10L26 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-59.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-64",
+    "nom": "Tourouma",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": "Funafuti",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "64",
+      "page": 297,
+      "pagePdf": 378,
+      "contexte": "Hedley (1897), figure 64 : boîte-baquet à couvercle, « tourouma ». Les gens de Funafuti emploient ces boîtes de bois sculptées pour garder nourriture, hameçons, tabac et menus objets en pirogue ; le couvercle, attaché par une cordelette, ferme assez bien pour garder le contenu au sec même si la pirogue est submergée. Cette troisième forme a un taquet central sur le couvercle et des taquets à mi-hauteur sur la boîte ; fond plat, sans pieds ; huit pouces de haut jusqu’au taquet (≈ 20 cm). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 244 274",
+      "d": "M94 4Q99 3 100 6L100 11L92 22L92 24Q93 26 95 24L107 20L129 16L131 14L137 7L144 5L148 8L151 8Q153 5 159 6L169 13L185 17L201 23L215 32L221 39L228 50L228 56L227 57L227 67L228 68L229 85L231 92L233 130L234 131L234 141L235 142L235 157L237 166L237 189L239 196L239 227Q242 228 240 235Q221 256 190 265L180 267L174 270L127 270L92 258Q75 250 62 239L58 233L58 219L59 218L59 194L60 193L61 175L60 172Q56 171 55 175L49 183Q47 186 41 185Q38 184 39 179Q45 174 47 165L20 140L10 120L4 96L4 84L11 65L25 48L37 39L48 33L64 28L74 27L78 23L86 11L92 5L94 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-64.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-65",
+    "nom": "Babanak",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "65",
+      "page": 298,
+      "pagePdf": 379,
+      "contexte": "Hedley (1897), figure 65 : plat de bois d’un modèle peu commun, le « babanak », dont le nom, selon l’auteur, suggère une origine micronésienne. Grossièrement circulaire, à paroi évasée finissant en lèvre ; quatre pouces et demi de haut, douze et demi de diamètre en haut (≈ 32 cm), sept à la base. L’auteur note que les bols des Ellice sont sans aucun décor sculpté. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 184 120",
+      "d": "M74 4L96 4L100 6L106 6L112 8L133 9L134 10L151 12L171 20L178 28Q181 32 180 42L167 57L162 67L161 73Q153 82 149 96L144 103L117 113L99 115L98 116L84 116L56 109L45 103L27 77L21 65L15 57Q12 58 13 56Q5 51 4 40Q6 31 14 27L26 19L74 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-65.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-66",
+    "nom": "Kumiti",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "66",
+      "page": 298,
+      "pagePdf": 379,
+      "contexte": "Hedley (1897), figure 66 : le bol à nourriture ordinaire, appelé ici « kumiti ». Auge elliptique s’effilant vers des tenons à chaque bout, sur une base plate de la moitié de la longueur ; deux livres neuf onces ; trois pouces un quart de haut, dix-neuf et demi de long (≈ 50 cm), neuf un quart de large. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 201 62",
+      "d": "M68 4L153 6L154 7L172 9L181 15L192 16L196 20L197 24L194 28Q190 30 184 29L155 49L138 56Q131 58 121 57L120 58L91 58L61 52L22 30Q9 32 5 25L4 20L8 15Q13 13 22 14L37 8L41 8L50 5L67 5L68 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-66.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-67",
+    "nom": "Kumiti tuki",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "67",
+      "page": 298,
+      "pagePdf": 379,
+      "contexte": "Hedley (1897), figure 67 : mortier de bois où l’on pile le taro ou le coco, appelé « kumiti tuki » ; elliptique plutôt que rond, apparemment de bois de Calophyllum ; six livres ; huit pouces de haut (≈ 20 cm), creusé sur six pouces. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 164 141",
+      "d": "M63 4L76 5L77 4L102 4L117 8L148 11Q155 13 159 20L160 27L158 33L158 40L155 49L155 53L152 61L151 72L144 92L141 97L139 107L134 120L128 126L93 137L73 137L67 134L53 132L37 127L28 121L25 114L24 103L19 93L14 73L8 61L4 24L7 16L10 13L19 8L37 7L46 5L62 5L63 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-67.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-68",
+    "nom": "Jini",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "68",
+      "page": 298,
+      "pagePdf": 379,
+      "contexte": "Hedley (1897), figure 68 : pilon à écraser le taro et le coco, du modèle appelé « jini » ; ovale asymétrique, tronqué au gros bout, surmonté à l’autre d’un bouton ; bois dur et lourd, poli, peut-être Thespesia ; trois livres six onces ; dix pouces de long (≈ 25 cm). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 109 190",
+      "d": "M58 4L71 7L77 13L77 22L88 43L98 69Q99 79 103 87L105 105L104 106L103 128L98 144Q90 162 77 176Q73 181 66 183L51 186L42 186L28 183L20 178L15 168L8 145Q8 132 4 123L4 111L12 78L13 67L16 64L22 60L28 47L43 27L50 21L49 13L55 5L58 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-68.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-69",
+    "nom": "Pilon à manche en pagode",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "69",
+      "page": 299,
+      "pagePdf": 380,
+      "contexte": "Hedley (1897), figure 69 : autre pilon, droit, de dix-huit pouces de long (≈ 46 cm), s’effilant de deux pouces et demi à un demi-pouce ; un manche en forme de pagode est formé par une sculpture incisée des quatre derniers pouces. Bois de Pemphis, selon l’auteur. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 47 257",
+      "d": "M32 4L37 6L41 29L41 42L43 45L43 251Q36 255 22 253L14 251L5 246L4 244L4 231L5 230L6 209L8 201L8 179L9 178L9 166L10 165L10 155L11 154L11 140L12 139L12 130L14 119L15 97L18 81L20 44L23 31L22 27L25 11L29 5L32 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-69.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-70",
+    "nom": "Tuki tuki",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "70",
+      "page": 299,
+      "pagePdf": 380,
+      "contexte": "Hedley (1897), figure 70 : troisième forme de pilon, « tuki tuki », en forme de massue, de deux pieds sept pouces et demi (≈ 80 cm) ; diamètre de trois pouces trois quarts à un bout et d’un pouce et demi à l’autre ; cinq livres huit onces. On s’en servait debout, les petits pilons s’employant assis. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 60 417",
+      "d": "M15 4Q22 3 25 8Q28 13 26 24L27 25L27 49L29 60L29 82L31 93L31 124L32 125L32 135L33 136L34 165L33 166L33 176L35 182L35 205L36 206L36 216L37 217L37 237L39 246L40 268L42 275L43 316L45 322L45 334L46 336L45 341L53 384L53 391L56 396L56 405Q52 410 45 411L33 412L32 413L20 413L10 411L5 408Q3 404 4 398L7 385L8 363L10 352L10 301L11 300L12 286L11 283L12 282L12 274L11 273L11 258L12 257L13 235L12 234L12 224L13 221L12 219L13 218L13 132L12 131L12 103L11 102L11 71L9 60L9 36L7 27L8 26L8 12L13 5L15 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-70.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-71",
+    "nom": "Batti",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": "Funafuti",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "figure": "71",
+      "page": 299,
+      "pagePdf": 380,
+      "contexte": "Hedley (1897), figure 71 : le tambour de Funafuti, « batti », du type polynésien : un simple tronc creusé en forme de bateau, frappé à l’extérieur. Il servait autrefois aux danses et aux fêtes ; il ne sert plus qu’à appeler les fidèles au temple. L’exemplaire usé obtenu par l’auteur pesait quatre livres quatre onces et mesurait dix-neuf pouces de long (≈ 48 cm) ; la baguette, « kouta », dix pouces. Dans un autre exemplaire, le tambour était de bois de Thespesia et la baguette de Pemphis. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 241 80",
+      "d": "M22 4L68 5L74 7L85 8L86 7L96 7L97 6L112 6L124 9L133 9L134 8L158 8L159 9L184 9L203 4L225 4L231 7L237 24L237 33L233 48L230 53L222 58L217 59L202 66L167 76L66 76L26 69L17 66L12 62L5 45L4 26Q9 13 20 5L22 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-71.webp",
+    "image": "gravure"
+  },
+  {
+    "id": "tv-hedley-pl15-1",
+    "nom": "Vaka",
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": "Funafuti",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "planche": "XV",
+      "figure": "1",
+      "pagePdf": 396,
+      "contexte": "Hedley (1897), planche XV, figure 1 : « A canoe from Funafuti » (une pirogue de Funafuti), dessinée par C. Hedley. Dans le texte : des grands navires anciens ne subsiste que la petite pirogue de pêche à balancier, « vaka ». Les pirogues de Funafuti ne sont que de petites embarcations, bonnes pour la pêche ou la traversée du lagon ; elles vont à la voile et à la pagaie, la voile, autrefois de nattes de palme ou de pandanus, étant hissée sur deux mâts convergents. Elles calent environ six pouces et pèsent environ un quintal et demi. La plate-forme du balancier ne sert qu’à porter pagaies, mâts, perches et cannes à pêche ; on ne s’y assied jamais. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 333 1794",
+      "d": "M16 4Q25 2 27 8L31 16L39 15L43 19L45 34L47 35L61 46Q67 51 69 61L75 106L77 112L79 128L81 133L83 149L88 167L91 189L96 206L97 215L100 223L102 235L105 242L105 247L108 255L111 272L115 284L116 294L123 319L123 325L130 353L130 358L134 370L134 374L139 393L139 398L144 414L146 428L153 457L154 469L161 504L161 511L164 521L164 528L166 534L168 554L171 564L172 587L173 588L173 599L174 600L174 613L175 614L175 625L176 626L176 635L178 644L179 671L180 672L181 706L182 707Q181 715 183 720L182 721L182 729L184 740L184 778L185 779L185 790L184 791L184 812L185 814L184 815L184 872L183 876L184 877L184 890L183 891L183 913Q181 914 182 920L183 921L183 968L182 969L182 990L180 1000L179 1054L177 1062L177 1076L176 1077L176 1094L175 1099L176 1103L175 1104L175 1115L174 1116L173 1143L171 1152L171 1162L169 1169L169 1180L167 1188L167 1196L165 1200L165 1212L164 1213L164 1223L163 1224L162 1237L163 1239L143 1233L129 1226L120 1212L117 1211L117 1208L112 1202L108 1190L105 1186L103 1177L99 1171L99 1167L96 1160L97 1156L92 1151L91 1143L83 1130Q79 1129 78 1132L77 1143L87 1167L95 1182L95 1185L104 1201L110 1220L112 1235L115 1238Q119 1236 118 1240L119 1240L117 1233L118 1230Q130 1228 133 1236L136 1241L148 1247L155 1248L160 1253L166 1254L175 1261L178 1261L180 1260Q181 1262 186 1261L199 1267L204 1266L208 1268L216 1269L219 1272L225 1274L236 1275L237 1277L238 1280L244 1284L246 1286L248 1286L255 1293Q254 1295 259 1294L263 1293L270 1295L271 1292L269 1288L272 1284Q277 1283 279 1287Q283 1290 284 1298L281 1313L279 1316L274 1315L271 1307L266 1304L263 1306Q263 1300 259 1298L251 1295L237 1284L229 1280L210 1274L201 1273L196 1270L184 1268L168 1261L160 1260L157 1264L157 1275L155 1280L155 1286L153 1294L153 1307L150 1319L150 1327L148 1337L144 1351L143 1362L137 1387L132 1401L132 1405L125 1424L125 1430L127 1433Q121 1434 118 1439Q116 1443 120 1442L128 1448L145 1455L150 1460L160 1461Q162 1464 169 1464L173 1467L178 1467L186 1471L188 1470L200 1476L208 1478L214 1483L238 1492L248 1498L252 1496L247 1487L251 1486Q251 1489 256 1488Q257 1486 262 1487L264 1488L266 1492L267 1498L265 1507L265 1517L264 1518L261 1519L255 1516Q255 1511 252 1509L249 1511Q247 1514 248 1521L247 1523L246 1514Q249 1512 247 1507L245 1502L236 1496L226 1493L205 1481L189 1479L165 1469L153 1467L126 1455L123 1456L122 1460L122 1477L121 1482L122 1483L123 1503L122 1505L118 1506L112 1504L111 1507L111 1530L110 1531L108 1561L109 1563L108 1564L107 1595L105 1606L103 1610L102 1621L110 1629L113 1632Q107 1631 105 1635L107 1638L112 1642L119 1643L129 1650L134 1650L139 1655L148 1656L163 1663L167 1663L173 1667L181 1668L182 1670L184 1672L197 1678L199 1681L209 1686L217 1693L219 1695L228 1700L220 1689L217 1688L218 1686L224 1689L228 1686L230 1682Q229 1688 233 1689L235 1689L239 1694L240 1708L236 1715L236 1718L233 1721Q228 1722 227 1719L226 1716L220 1731L218 1757L222 1761L225 1762L223 1770L227 1771Q230 1770 229 1765L233 1764L240 1758L241 1753L239 1748L245 1741L245 1739L243 1735L245 1732L246 1721L245 1720L245 1712Q252 1706 253 1696Q250 1693 251 1686L253 1679L252 1676L249 1675Q249 1670 253 1668L256 1667Q258 1663 257 1657L256 1653L265 1635L265 1632Q263 1630 264 1626L268 1622L273 1609L271 1606L271 1593Q276 1589 274 1579L273 1575L278 1574L277 1571Q272 1572 274 1568L279 1562L279 1556L276 1551Q272 1552 274 1548Q276 1541 281 1538L283 1530Q287 1529 286 1525Q285 1522 284 1524L282 1525Q278 1523 283 1521Q284 1518 282 1519Q278 1518 279 1513L282 1506L281 1501L287 1496L287 1480L290 1471L290 1462L289 1460Q292 1458 291 1453Q289 1451 290 1446L292 1440L292 1435L290 1436L287 1436L287 1426L291 1420L295 1418L295 1412L292 1404L292 1398Q295 1395 294 1391L290 1390L290 1385L294 1379L295 1372L300 1366L302 1367L301 1361L296 1355L296 1353L300 1347Q295 1343 296 1336L302 1334L301 1330L294 1331L293 1328L297 1323L299 1322L303 1323Q306 1321 305 1316Q301 1312 302 1303L305 1301Q307 1299 306 1293L311 1284Q317 1283 318 1288L320 1290L323 1290L328 1285L329 1287L329 1299L328 1300L327 1322L324 1335L323 1351L322 1352L322 1359L320 1366L320 1375L318 1383L318 1398L317 1399L316 1416L314 1424L312 1456L311 1457L310 1472L308 1477L308 1483L305 1494L305 1509L304 1510L303 1530L298 1559L295 1567L294 1580L291 1589L289 1605L286 1616L286 1634L282 1654L282 1661L278 1675L277 1684L271 1703L269 1716L259 1751L248 1773L242 1781Q233 1782 230 1789L222 1790L217 1787L215 1781L214 1763Q218 1751 216 1735L221 1712L221 1707L218 1702L197 1686L189 1683L177 1675L156 1666L153 1666L137 1660L113 1647L109 1647L103 1651L100 1657L99 1674L102 1685L101 1687L97 1687L91 1685L91 1694L90 1695Q85 1696 84 1694L82 1691L82 1668Q85 1666 83 1660L82 1657L85 1649L85 1645L84 1644L83 1633L85 1630L88 1631Q91 1628 91 1622Q87 1616 87 1607L88 1603L85 1599L85 1586L80 1574L78 1565L79 1562L73 1547L73 1541Q70 1540 71 1543Q68 1544 69 1550L74 1566L77 1587Q81 1593 81 1603L80 1605L76 1606L57 1619L43 1626L28 1638L23 1640L19 1640L12 1631L12 1619L9 1606L9 1584L10 1583L10 1575L9 1574Q11 1566 8 1563L12 1545L12 1565Q10 1566 11 1571L28 1590Q31 1591 30 1589L32 1584L32 1576L33 1575L33 1558L34 1557L34 1539L35 1537Q32 1535 34 1529L35 1528L35 1511L34 1506L27 1508L19 1504L15 1504L12 1502Q9 1500 10 1496L12 1492L14 1480Q12 1478 13 1474L16 1461L16 1452L19 1447Q23 1447 23 1445Q24 1438 22 1439L18 1441L20 1434L20 1426L16 1415L16 1407Q21 1402 20 1392L19 1391L19 1381L20 1380L20 1371L19 1370L18 1342Q21 1340 19 1335Q17 1333 18 1329Q20 1327 19 1323L18 1320L19 1316L18 1315L18 1304L17 1303L17 1270L20 1269L20 1266L17 1262L17 1250L18 1249L18 1241Q15 1238 16 1231L20 1223L21 1227L24 1226L25 1224L25 1213Q23 1211 24 1207L23 1205Q20 1206 21 1204L20 1202L21 1201L21 1184L23 1176L22 1175L21 1155L22 1151L21 1150L21 1113Q18 1109 19 1101L22 1095Q21 1089 23 1088L23 1062L26 1049L26 1036L27 1035L28 1022Q25 1020 27 1014Q29 1012 28 1008L27 1003L28 1002L28 987L29 982L28 981L26 926L24 922L24 900Q20 895 21 886Q24 883 23 878L20 862L20 843L19 842L18 821L19 817L18 816L18 796L17 795L17 784L16 783L16 772L15 771L15 747L14 745L15 743L12 736L12 725Q15 723 13 717Q10 714 11 708Q14 704 13 697L15 695L16 702L19 702L19 686L20 685L20 676L19 675L19 660L21 653L21 646L20 645L20 629L17 621Q20 619 18 613L21 608L21 605Q17 602 18 595Q15 594 16 602L15 603L15 636L14 637L14 647L15 648L15 662L14 667L15 668L15 680L13 679L13 663L12 662L12 607L13 606L13 579L15 576L16 578L17 587L16 591L18 592L18 586L22 576L22 567L20 565L20 552L17 554Q14 551 15 545L16 543Q13 538 14 529L19 522Q17 511 20 506Q17 502 18 496L19 491L22 487L23 488L24 481Q21 480 22 484L20 483Q21 476 17 475L8 471L6 466L6 452L11 453L17 451L19 455L26 454L32 458L36 451L36 441L33 429L32 394L33 393L33 380L36 382L39 387L40 384L40 352L39 351L39 338L38 337L37 286L36 285L35 270Q38 268 36 263L35 262L34 215L33 214L32 134L31 133L30 111L29 107L27 104L17 101L15 103L14 123L15 124L15 137L14 138L14 152L18 154Q22 158 22 166L18 175L22 182L22 190L19 196L19 199Q24 201 22 210Q19 212 20 219Q25 222 23 232Q20 235 21 242L24 249L21 265L27 274Q25 275 26 280L22 286L22 295L26 302L26 311L22 319L5 306L5 300L14 291L16 290L17 287L16 284L9 279L8 273L15 264L16 260L6 251L6 249L14 240L14 237L7 229L7 225Q12 222 13 217Q7 213 6 206L13 198L4 188L4 185L9 179L13 176L14 174L10 168L5 165L4 159L6 155L9 154L12 147L11 145L12 144L12 132Q9 130 11 124L13 114L12 113L12 92L13 91L13 73L14 70L13 69L13 7L16 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-pl15-1.webp",
+    "image": "dessin"
+  },
+  {
+    "id": "tv-hedley-pl15-8",
+    "nom": "Écope",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": "Funafuti",
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "planche": "XV",
+      "figure": "8",
+      "pagePdf": 396,
+      "contexte": "Hedley (1897), planche XV, figure 8 : « Bailer » (écope), dessinée par C. Hedley. Dans le texte : « The Funafuti bailer » (l’écope de Funafuti) est une pelle simple, étroite et profonde, sans doute de bois de Calophyllum ; une livre cinq onces ; un pied de long (≈ 30 cm), deux pouces et demi de profondeur, cinq pouces et demi de large à l’arrière et deux et demi à l’avant. Les côtés sont à angle droit du dos et du fond ; la poignée est une languette médiane attachée au dos et au fond, de sept pouces de long ; le dessous est arrondi pour épouser le fond de la pirogue. Comme la plupart des objets de Funafuti, les écopes se distinguent par leur aspect brut, inachevé, sans le décor sculpté des écopes d’autres archipels. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 133 258",
+      "d": "M46 4L115 4Q115 4 115 9L127 40L126 41L126 55L129 64L129 240L126 241L112 253L112 254L47 254L45 250L35 244L17 237L10 231Q7 226 7 219L4 213L4 187L6 184L10 165L10 147L12 136L14 92L17 83L19 63L27 30Q32 16 43 8L46 6L46 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-pl15-8.webp",
+    "image": "dessin"
+  },
+  {
+    "id": "tv-hedley-pl15-9",
+    "nom": "Pagaie",
+    "sansNom": true,
+    "autresNoms": [],
+    "aire": "tuvalu",
+    "ile": null,
+    "type": "objet",
+    "supports": [
+      "bois"
+    ],
+    "techniques": [
+      "sculpture"
+    ],
+    "dires": [],
+    "releve": {
+      "source": "hedley-1897",
+      "planche": "XV",
+      "figure": "9",
+      "pagePdf": 396,
+      "contexte": "Hedley (1897), planche XV, figure 9 : « Paddle » (pagaie), dessinée par C. Hedley. Dans le texte : les pagaies sont faites strictement pour l’usage, nullement pour la montre. L’exemplaire décrit pèse deux livres deux onces et mesure quatre pieds six pouces (≈ 1,37 m), moitié manche, moitié pale ; le manche fait un pouce et demi de côté, la pale cinq pouces et demi de large, amincie jusqu’à un bord fin, à épaules obliques, côtés parallèles et pointe lancéolée. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+    },
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "trace": {
+      "viewBox": "0 0 52 364",
+      "d": "M7 4L21 4L21 7L20 10L22 11Q21 4 23 4L43 4L44 27L45 28L45 53L46 54L47 65L46 66L46 81L48 90L48 111L47 112Q49 122 46 129L34 147L34 167L35 168L35 214L36 215L37 354L35 359L28 360L23 357L22 355L21 293L20 292L20 240L19 239L19 209L18 208L17 165Q19 163 18 159L17 158L16 146L8 133L4 123L4 89L5 84L4 83L4 73L5 72L5 28L6 27L6 13L7 12L7 4Z",
+      "remplissage": "evenodd"
+    },
+    "photo": "photos/tv-hedley-pl15-9.webp",
+    "image": "dessin"
+  }
+]

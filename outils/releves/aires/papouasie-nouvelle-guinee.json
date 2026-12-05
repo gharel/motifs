@@ -1,0 +1,2999 @@
+{
+  "aire": "papouasie-nouvelle-guinee",
+  "prefixe": "pg-",
+  "sources": {
+    "haddon-1894": {
+      "fichier": "haddon-1894.pdf",
+      "telechargement": "https://archive.org/download/decorativeartbr00haddgoog/decorativeartbr00haddgoog.pdf"
+    },
+    "stephan-1907": {
+      "fichier": "stephan-1907.pdf",
+      "telechargement": "https://sammlungen.ub.uni-frankfurt.de/dsdk/download/pdf/9375025"
+    },
+    "parkinson-1907": {
+      "fichier": "parkinson-1907.pdf",
+      "telechargement": "https://archive.org/download/dreissigjahreind00parkuoft/dreissigjahreind00parkuoft.pdf"
+    }
+  },
+  "communs": {
+    "aire": "papouasie-nouvelle-guinee",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "accord-coutumier",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["gravure"]
+  },
+  "releves": [
+    {
+      "id": "pg-haddon-f53",
+      "source": "haddon-1894",
+      "pagePdf": 199,
+      "zoom": 4,
+      "cadre": [759, 863, 1131, 1950],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Massue, décor gravé",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "53",
+          "page": 187,
+          "contexte": "Frottis de la moitié inférieure du décor d’une massue (type II) ; Cambridge Museum (o. m. 89. x. 2 b) ; un tiers de la grandeur naturelle. Les espaces triangulaires et les centres des ovales sont colorés en rouge, le reste de la partie gravée est blanc."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f57",
+      "source": "haddon-1894",
+      "pagePdf": 201,
+      "zoom": 4,
+      "cadre": [620, 767, 801, 1530],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de spatule",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "57",
+          "page": 189,
+          "contexte": "Frottis du manche d’une spatule, collection de l’auteur ; moitié de la grandeur naturelle. Le texte dit que le motif est une simple variante de la figure 53."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f58",
+      "source": "haddon-1894",
+      "pagePdf": 201,
+      "zoom": 4,
+      "cadre": [933, 680, 1208, 1531],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Massue, décor guilloché",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "58",
+          "page": 189,
+          "contexte": "Frottis des trois quarts inférieurs du décor d’une massue (type II) ; Edinburgh Museum (78. 59. 12) ; un tiers de la grandeur naturelle. Le texte parle d’un guillochis, ou motif en corde."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f60",
+      "source": "haddon-1894",
+      "pagePdf": 201,
+      "zoom": 4,
+      "cadre": [1560, 874, 1763, 1530],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Massue, décor",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "60",
+          "page": 189,
+          "contexte": "Frottis du tiers inférieur du décor d’une massue (type I) ; Cambridge Museum (o. m. 87. 69) ; un tiers de la grandeur naturelle. Le texte parle d’une variante du guillochis, avec une tendance au zigzag."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f63",
+      "source": "haddon-1894",
+      "pagePdf": 202,
+      "zoom": 4,
+      "cadre": [802, 1358, 935, 1993],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de spatule, îles d’Entrecasteaux",
+        "sansNom": true,
+        "ile": "îles d’Entrecasteaux",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "63",
+          "page": 190,
+          "contexte": "Frottis du manche d’une spatule des îles d’Entrecasteaux, Cambridge Museum (o. m. 93. 71. 10) ; un tiers de la grandeur naturelle. Le texte en fait un exemple élégant de tentative de tirer parti de la symétrie causée par l’inversion du motif."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f66",
+      "source": "haddon-1894",
+      "pagePdf": 202,
+      "zoom": 4,
+      "cadre": [1368, 1253, 1505, 1940],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Massue, panneau central",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "66",
+          "page": 190,
+          "contexte": "Frottis des trois cinquièmes supérieurs du panneau central d’une massue (type II) ; Cambridge Museum (o. m. 92. 79) ; un tiers de la grandeur naturelle."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f82",
+      "source": "haddon-1894",
+      "pagePdf": 246,
+      "zoom": 4,
+      "cadre": [681, 657, 1441, 873],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Bol en bois, rebord sculpté",
+        "sansNom": true,
+        "ile": "îles d’Entrecasteaux",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "82",
+          "page": 234,
+          "contexte": "Frottis d’une partie du rebord sculpté d’un bol en bois des îles d’Entrecasteaux, dans la collection de M. A. Goldie ; un tiers de la grandeur naturelle. Le texte dit que le bol vient des îles d’Entrecasteaux mais qu’il est précisément semblable à d’autres des Trobriand."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f92",
+      "source": "haddon-1894",
+      "pagePdf": 256,
+      "zoom": 4,
+      "cadre": [1000, 1390, 1937, 1648],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Bol en bois, rebord sculpté",
+        "sansNom": true,
+        "ile": "îles Trobriand",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "92",
+          "page": 244,
+          "contexte": "Frottis d’une partie du rebord sculpté d’un bol en bois, collection de l’auteur ; probablement des Woodlark ou des Trobriand ; un tiers de la grandeur naturelle. Le texte dit que le motif du rebord est une série de têtes de crocodiles conventionnelles."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f84",
+      "source": "haddon-1894",
+      "pagePdf": 250,
+      "zoom": 4,
+      "cadre": [852, 980, 1083, 1921],
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Spatule à chaux, Trobriand",
+        "sansNom": true,
+        "ile": "îles Trobriand",
+        "type": "objet",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "84",
+          "page": 238,
+          "contexte": "Spatule à chaux des Trobriand, un quart de la grandeur naturelle. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f85",
+      "source": "haddon-1894",
+      "pagePdf": 250,
+      "zoom": 4,
+      "cadre": [1202, 802, 1380, 2123],
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Spatule à chaux, Trobriand",
+        "sansNom": true,
+        "ile": "îles Trobriand",
+        "type": "objet",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "85",
+          "page": 238,
+          "contexte": "Spatule à chaux des Trobriand, un quart de la grandeur naturelle. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f86",
+      "source": "haddon-1894",
+      "pagePdf": 250,
+      "zoom": 4,
+      "cadre": [1430, 960, 1722, 2007],
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Spatule à chaux, Trobriand",
+        "sansNom": true,
+        "ile": "îles Trobriand",
+        "type": "objet",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "86",
+          "page": 238,
+          "contexte": "Spatule à chaux des Trobriand, un quart de la grandeur naturelle. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f87",
+      "source": "haddon-1894",
+      "pagePdf": 250,
+      "zoom": 4,
+      "cadre": [1818, 949, 2000, 2126],
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Spatule à chaux, Trobriand",
+        "sansNom": true,
+        "ile": "îles Trobriand",
+        "type": "objet",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "87",
+          "page": 238,
+          "contexte": "Spatule à chaux des Trobriand, un quart de la grandeur naturelle. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-f91",
+      "source": "haddon-1894",
+      "pagePdf": 253,
+      "zoom": 4,
+      "cadre": [1409, 1018, 1943, 2288],
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Bouclier de danse, Trobriand",
+        "sansNom": true,
+        "ile": "îles Trobriand",
+        "type": "objet",
+        "supports": ["autre"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "figure": "91",
+          "page": 241,
+          "contexte": "Bouclier de danse, Trobriand ; longueur 735 mm. Le texte voisin mentionne un bouclier, vai ova, des Trobriand, donné à l’auteur par M. J. W. Lindt, qui l’a donné au British Museum ; la légende ne dit pas qu’il s’agit de cet exemplaire. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-v-66",
+      "source": "haddon-1894",
+      "pagePdf": 311,
+      "zoom": 4,
+      "cadre": [349, 295, 517, 861],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Gama",
+        "ile": "Kiwai",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "V",
+          "figure": "66",
+          "contexte": "Planche V, rivière Fly. Vue de dessus. Extrémité ouverte (tête) d’un tambour, gama ; obtenu à Sumaiut, île Kiwai, par le Rév. E. B. Savage ; coloré en noir, blanc et rouge. "
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-v-67",
+      "source": "haddon-1894",
+      "pagePdf": 311,
+      "zoom": 4,
+      "cadre": [585, 296, 767, 864],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Gama",
+        "ile": "Kiwai",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "V",
+          "figure": "67",
+          "contexte": "Planche V, rivière Fly. Vue de côté. Extrémité ouverte (tête) d’un tambour, gama ; obtenu à Sumaiut, île Kiwai, par le Rév. E. B. Savage ; coloré en noir, blanc et rouge. "
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-v-73",
+      "source": "haddon-1894",
+      "pagePdf": 311,
+      "zoom": 4,
+      "cadre": [2160, 285, 2319, 847],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Gama",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "V",
+          "figure": "73",
+          "contexte": "Planche V, rivière Fly. Vue de côté d’un tambour semblable à la figure 66, obtenu à la même occasion ; coloré en noir et blanc."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-v-82",
+      "source": "haddon-1894",
+      "pagePdf": 311,
+      "zoom": 4,
+      "cadre": [357, 2254, 1191, 3127],
+      "masques": [[683, 0, 834, 519]],
+      "seuil": 140,
+      "tailleMini": 1500,
+      "fiche": {
+        "nom": "Buruburu",
+        "ile": "rivière Fly",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "V",
+          "figure": "82",
+          "contexte": "Planche V, rivière Fly. Réduction d’après un frottis d’un côté de la tête d’un tambour du type buruburu, long de 1800 mm et large de 210 mm au tympan ; les parties ombrées sont colorées en rouge. En prenant l’extrémité ouverte comme l’avant du tambour et la poignée sur la face supérieure, cette sculpture serait sur le côté droit ; la bordure à gauche de la figure borde le rebord de l’extrémité ouverte, le bas de la figure est sur la ligne médiane dorsale du tambour. Rivière Fly ; environ un cinquième de la grandeur naturelle ; Rome (2575)."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-v-83",
+      "source": "haddon-1894",
+      "pagePdf": 311,
+      "zoom": 4,
+      "cadre": [1500, 2241, 2340, 3127],
+      "masques": [[0, 0, 183, 526]],
+      "seuil": 140,
+      "tailleMini": 1500,
+      "fiche": {
+        "nom": "Tambour sculpté",
+        "sansNom": true,
+        "ile": "rivière Fly",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "V",
+          "figure": "83",
+          "contexte": "Planche V, rivière Fly. Réduction semblable d’après un frottis d’un autre tambour, long de 1100 mm ; rivière Fly ; environ un quart de la grandeur naturelle ; Rome (2574)."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-vi-86",
+      "source": "haddon-1894",
+      "pagePdf": 315,
+      "zoom": 4,
+      "cadre": [652, 352, 997, 1117],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Naua",
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "sansNom": false,
+        "autresNoms": ["Daua", "Reua"],
+        "releve": {
+          "planche": "VI",
+          "figure": "86",
+          "contexte": "Planche VI, golfe de Papouasie. Bouclier oblong ; Berlin Museum. Copié ou calqué d’après une photographie. L’auteur croit que c’est l’un de ceux que le Dr Finsch a obtenus à « Kerrama, Freshwater Bay ». Le texte nomme naua, daua ou reua le grand bouclier oblong, le plus courant dans les musées."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-vi-87",
+      "source": "haddon-1894",
+      "pagePdf": 315,
+      "zoom": 4,
+      "cadre": [1108, 317, 1473, 1140],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Naua",
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "sansNom": false,
+        "autresNoms": ["Daua", "Reua"],
+        "releve": {
+          "planche": "VI",
+          "figure": "87",
+          "contexte": "Planche VI, golfe de Papouasie. Bouclier oblong ; « Motu-Motu », mais plus probablement de Maiva ; longueur 1040 mm, largeur 495 mm (3 pi 5 po sur 1 pi 7½ po) ; Glasgow Museum (89. 67. ao. ; collection Bruce). Copié ou calqué d’après une photographie. L’auteur remercie le directeur du Glasgow Museum. Le texte nomme naua, daua ou reua le grand bouclier oblong, le plus courant dans les musées."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-vi-88",
+      "source": "haddon-1894",
+      "pagePdf": 315,
+      "zoom": 4,
+      "cadre": [1650, 322, 1880, 1071],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Naua",
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "sansNom": false,
+        "autresNoms": ["Daua", "Reua"],
+        "releve": {
+          "planche": "VI",
+          "figure": "88",
+          "contexte": "Planche VI, golfe de Papouasie. Bouclier oblong ; Berlin Museum. Copié ou calqué d’après une photographie. Le texte dit que le visage est doublé sur quelques-uns de ces boucliers. Le texte nomme naua, daua ou reua le grand bouclier oblong, le plus courant dans les musées."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-vi-91",
+      "source": "haddon-1894",
+      "pagePdf": 315,
+      "zoom": 4,
+      "cadre": [680, 1229, 979, 1947],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Bouclier oblong",
+        "sansNom": true,
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "91",
+          "contexte": "Planche VI, golfe de Papouasie. Bouclier oblong ; longueur 820 mm, largeur 340 mm ; Berlin Museum. Copié ou calqué d’après une photographie."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-vi-93",
+      "source": "haddon-1894",
+      "pagePdf": 315,
+      "zoom": 4,
+      "cadre": [1590, 1291, 1853, 1947],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Bouclier ovale",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "93",
+          "contexte": "Planche VI, golfe de Papouasie. Bouclier ovale ; longueur 955 mm, largeur 460 mm ; Cambridge Museum (o. m. 89. x. 5). Copié ou calqué d’après une photographie."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-vi-95",
+      "source": "haddon-1894",
+      "pagePdf": 315,
+      "zoom": 4,
+      "cadre": [1663, 2033, 1826, 2573],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Bouclier ovale",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "95",
+          "contexte": "Planche VI, golfe de Papouasie. Bouclier ovale ; longueur 740 mm, largeur 215 mm ; Cambridge Museum (o. m. 89. x. 5a). Copié ou calqué d’après une photographie."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-vii-118",
+      "source": "haddon-1894",
+      "pagePdf": 319,
+      "zoom": 4,
+      "cadre": [940, 1702, 1708, 2627],
+      "masques": [[0, 0, 160, 265], [647, 0, 768, 465], [693, 715, 768, 925], [0, 848, 227, 925]],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Oiseau, modèle",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VII",
+          "figure": "118",
+          "contexte": "Planche VII, masques du golfe de Papouasie. Modèle d’oiseau ; longueur 700 mm, largeur 680 mm ; collection de l’auteur. D’après une photographie."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-viii-121",
+      "source": "haddon-1894",
+      "pagePdf": 323,
+      "zoom": 4,
+      "cadre": [1735, 440, 2380, 1216],
+      "masques": [[0, 27, 82, 643]],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Cuiller en noix de coco",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VIII",
+          "figure": "121",
+          "contexte": "Planche VIII, golfe de Papouasie. Cuiller en noix de coco ; moitié de la grandeur naturelle ; Glasgow Museum (89. 77. cs. ; collection Bruce). D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-viii-126",
+      "source": "haddon-1894",
+      "pagePdf": 323,
+      "zoom": 4,
+      "cadre": [1182, 471, 1481, 805],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Toratora",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "VIII",
+          "figure": "126",
+          "contexte": "Planche VIII, golfe de Papouasie. Ornement de tête ; Glasgow Museum (87. 30. q). D’après un frottis. Le texte appelle toratora l’ornement porté aux oreilles ou au front : un disque de coquille blanche, rond ou ovale, auquel est fixée une pellicule d’écaille de tortue découpée en un dessin ajouré. Diamètre 67 mm."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-viii-127",
+      "source": "haddon-1894",
+      "pagePdf": 323,
+      "zoom": 4,
+      "cadre": [1875, 1934, 2234, 2307],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Toratora",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "VIII",
+          "figure": "127",
+          "contexte": "Planche VIII, golfe de Papouasie. Ornement de tête ; Glasgow Museum (87. 30. q). D’après un frottis. Le texte appelle toratora l’ornement porté aux oreilles ou au front : un disque de coquille blanche, rond ou ovale, auquel est fixée une pellicule d’écaille de tortue découpée en un dessin ajouré. Diamètre 73 mm."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-viii-132",
+      "source": "haddon-1894",
+      "pagePdf": 323,
+      "zoom": 4,
+      "cadre": [971, 2317, 1240, 3125],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Extrémité de massue",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VIII",
+          "figure": "132",
+          "contexte": "Planche VIII, golfe de Papouasie. Extrémité d’une massue ; un cinquième de la grandeur naturelle ; British Museum (+ 5430). D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-136",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [710, 298, 1869, 893],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, motif de bande, Maiva",
+        "sansNom": true,
+        "ile": "Maiva",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "136",
+          "contexte": "Planche IX, district central. Motif de bande sur une pipe à tabac en bambou de Maiva, représentant probablement des lézards, des coiffes de plumes et la bande, sihi, que portent les hommes. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-137",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [810, 967, 1688, 1328],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, lézard et oiseaux",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "137",
+          "contexte": "Planche IX, district central. Panneau sur une pipe étiquetée Kerama, peut-être de Maiva, contenant un lézard, probablement un Varanus, et trois oiseaux qui pourraient être des Megapodius ; Glasgow Museum (89. 67. dv. ; collection Bruce). D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-139",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [901, 1379, 1624, 1874],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, têtes d’oiseaux, Maiva",
+        "sansNom": true,
+        "ile": "Maiva",
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "139",
+          "contexte": "Planche IX, district central. Croquis d’une partie du décor de la pipe de Maiva de la figure 138, montrant deux têtes d’oiseaux ; l’une est un calao, Buceros ; l’autre est probablement destinée au même, mais il ne restait pas de place pour la corne. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-140",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [316, 267, 648, 1323],
+      "masques": [[0, 1050, 332, 1056]],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, Maiva",
+        "sansNom": true,
+        "ile": "Maiva",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "140",
+          "contexte": "Planche IX, district central. Partie du décor d’une pipe de Maiva. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-141",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [1900, 343, 2317, 1347],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, Maiva",
+        "sansNom": true,
+        "ile": "Maiva",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "141",
+          "contexte": "Planche IX, district central. Partie du décor d’une pipe de Maiva. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-143",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [274, 1420, 482, 2607],
+      "masques": [[153, 780, 208, 1187]],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Spatule à chaux en os, île Yule",
+        "sansNom": true,
+        "ile": "île Yule",
+        "type": "geometrique",
+        "supports": ["os"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "143",
+          "contexte": "Planche IX, district central. Partie de l’ornementation d’une spatule à chaux en os de l’île Yule ; grandeur naturelle ; Rome Museum (2477) ; voir D’Albertis, vol. I, p. 416, n° 31. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-144",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [608, 1433, 812, 2155],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Spatule à chaux en os, île Yule",
+        "sansNom": true,
+        "ile": "île Yule",
+        "type": "geometrique",
+        "supports": ["os"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "144",
+          "contexte": "Planche IX, district central. Partie du décor d’une spatule à chaux en os de l’île Yule ; grandeur naturelle ; Rome Museum (2475) ; voir D’Albertis, vol. I, p. 416, n° 27. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-145",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [427, 2207, 710, 3060],
+      "masques": [[0, 393, 73, 460]],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Fourchette en os, île Yule",
+        "sansNom": true,
+        "ile": "île Yule",
+        "type": "geometrique",
+        "supports": ["os"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "145",
+          "contexte": "Planche IX, district central. Partie du décor d’une fourchette en os à cinq dents de l’île Yule ; grandeur naturelle ; Rome Museum (2465) ; voir D’Albertis, vol. I, p. 416. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-148",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [1116, 2273, 1573, 2728],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Ornement de front en écaille ajourée",
+        "sansNom": true,
+        "ile": "île Yule",
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "148",
+          "contexte": "Planche IX, district central. Ornement de front en écaille de tortue ajourée fixée sur un morceau de coquille de Cymbium, 63 sur 55 mm de diamètre ; île Yule ; Rome Museum (2761, collection D’Albertis). D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-ix-150",
+      "source": "haddon-1894",
+      "pagePdf": 327,
+      "zoom": 4,
+      "cadre": [1710, 2163, 2204, 2805],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "150",
+          "contexte": "Planche IX, district central. Partie de l’ornementation d’une pipe à tabac en bambou ; un tiers de la grandeur naturelle ; longueur de la pipe 810 mm, diamètre 67 mm ; Edinburgh Museum (1885. 91). D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-151",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [253, 281, 1417, 793],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, Koiari",
+        "sansNom": true,
+        "ile": "Koiari",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "151",
+          "contexte": "Planche X, district central. Partie du décor d’une pipe de Koiari au Berlin Museum ; d’après un croquis rapide de l’auteur ; les dessins verticaux sont dessinés un peu trop réguliers, et il devrait y avoir deux lignes au lieu d’une autour de la rangée supérieure de losanges."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-152",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [250, 840, 1236, 1273],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, Kupele",
+        "sansNom": true,
+        "ile": "Kupele",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "152",
+          "contexte": "Planche X, district central. Partie du décor d’une pipe de Kupele, au Berlin Museum. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-154",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [1620, 282, 2364, 647],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, Kupele",
+        "sansNom": true,
+        "ile": "Kupele",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "154",
+          "contexte": "Planche X, district central. Dessin sur la même pipe de Kupele que la figure 152. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-158",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [1978, 2064, 2236, 2607],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "158",
+          "contexte": "Planche X, district central. Dessin sur une pipe de Sogeri (?), au Berlin Museum (vi. 4339). D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-161",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [223, 2860, 592, 3107],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, panneau",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "161",
+          "contexte": "Planche X, district central. Panneau d’une pipe au Dublin Museum (977. 1884). D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-162",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [666, 2880, 1003, 3124],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, panneau",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "162",
+          "contexte": "Planche X, district central. Panneau d’une pipe au Dublin Museum (977. 1884). D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-164",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [1586, 2885, 1926, 3127],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, panneau",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "164",
+          "contexte": "Planche X, district central. Panneau d’une pipe au British Museum (+ 1603). D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-x-165",
+      "source": "haddon-1894",
+      "pagePdf": 331,
+      "zoom": 4,
+      "cadre": [1994, 2883, 2345, 3127],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, panneau",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "165",
+          "contexte": "Planche X, district central. Panneau d’une pipe au British Museum (+ 1603). D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xi-170",
+      "source": "haddon-1894",
+      "pagePdf": 335,
+      "zoom": 4,
+      "cadre": [1088, 430, 1360, 860],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Calebasse à chaux, décor, Kerepunu",
+        "sansNom": true,
+        "ile": "Kerepunu",
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "170",
+          "contexte": "Planche XI, district central. Dessin d’une calebasse à chaux, Kerepunu. D’après un croquis de l’auteur, fait à Mer (île Murray) d’après des objets alors aux mains des missionnaires résidents ; ils sont maintenant dispersés."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xi-171",
+      "source": "haddon-1894",
+      "pagePdf": 335,
+      "zoom": 4,
+      "cadre": [1122, 896, 1295, 1360],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Calebasse à chaux, décor, Kerepunu",
+        "sansNom": true,
+        "ile": "Kerepunu",
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "171",
+          "contexte": "Planche XI, district central. Dessin d’une calebasse à chaux, Kerepunu. D’après un croquis de l’auteur, fait à Mer (île Murray) d’après des objets alors aux mains des missionnaires résidents ; ils sont maintenant dispersés."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xi-178",
+      "source": "haddon-1894",
+      "pagePdf": 335,
+      "zoom": 4,
+      "cadre": [260, 2146, 807, 2560],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, baie Cloudy",
+        "sansNom": true,
+        "ile": "baie Cloudy",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "178",
+          "contexte": "Planche XI, district central. Partie du décor d’une pipe à tabac en bambou de la baie Cloudy ; la tache ronde est le trou d’insertion du fourneau ; la longueur de la pipe suit la largeur de la page ; longueur totale de la pipe 390 mm ; diamètre 65 mm. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xi-179",
+      "source": "haddon-1894",
+      "pagePdf": 335,
+      "zoom": 4,
+      "cadre": [912, 1992, 1373, 2553],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, baie Cloudy",
+        "sansNom": true,
+        "ile": "baie Cloudy",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "179",
+          "contexte": "Planche XI, district central. Partie du décor d’une pipe à tabac en bambou de la baie Cloudy ; la tache ronde est le trou d’insertion du fourneau ; la longueur de la pipe suit la largeur de la page ; longueur totale de la pipe 430 mm. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xi-180",
+      "source": "haddon-1894",
+      "pagePdf": 335,
+      "zoom": 4,
+      "cadre": [1552, 1913, 2084, 2459],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, baie Cloudy",
+        "sansNom": true,
+        "ile": "baie Cloudy",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "180",
+          "contexte": "Planche XI, district central. Partie du décor d’une pipe à tabac en bambou de la baie Cloudy ; la tache ronde est le trou d’insertion du fourneau ; la longueur de la pipe suit la largeur de la page ; longueur totale de la pipe 400 mm ; diamètre 55 mm. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xi-182",
+      "source": "haddon-1894",
+      "pagePdf": 335,
+      "zoom": 4,
+      "cadre": [949, 2642, 1350, 3092],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, baie Cloudy",
+        "sansNom": true,
+        "ile": "baie Cloudy",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "182",
+          "contexte": "Planche XI, district central. Partie du décor d’une pipe à tabac en bambou de la baie Cloudy ; la tache ronde est le trou d’insertion du fourneau ; la longueur de la pipe suit la largeur de la page ; longueur totale de la pipe 415 mm. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xi-183",
+      "source": "haddon-1894",
+      "pagePdf": 335,
+      "zoom": 4,
+      "cadre": [1564, 2489, 2130, 3111],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Pipe en bambou, décor, baie Cloudy",
+        "sansNom": true,
+        "ile": "baie Cloudy",
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "183",
+          "contexte": "Planche XI, district central. Partie du décor d’une pipe à tabac en bambou de la baie Cloudy ; la tache ronde est le trou d’insertion du fourneau ; la longueur de la pipe suit la largeur de la page ; longueur totale de la pipe 380 mm. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-184",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [334, 313, 1341, 517],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Ornement de tombe, Suau",
+        "sansNom": true,
+        "ile": "Suau",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "184",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Partie d’un « ornement de bois suspendu horizontalement au-dessus des tombes » à Suau (South Cape). La partie restante est presque aussi longue encore et se termine par une pointe en forme de cheville. Le croquis n’est pas à l’échelle ; l’original est coloré en noir, rouge et blanc. L’objet est en la possession de M. J. W. Lindt, de Melbourne."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-186",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [306, 556, 1346, 756],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de spatule",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "186",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Manche de spatule ; moitié de la grandeur naturelle. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-188",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [294, 780, 1353, 1155],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de pagaie, Tauwara",
+        "sansNom": true,
+        "ile": "Tauwara",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "188",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Manche de pagaie de Tauwara (baie de Milne) ; le croquis n’est pas à l’échelle. En la possession de M. Lindt, de Melbourne. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-190",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [295, 1217, 1302, 1419],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de pagaie, Tassai",
+        "sansNom": true,
+        "ile": "Tassai (île Brumer)",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "190",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Manche de pagaie de Tassai (île Brumer) ; environ deux cinquièmes de la grandeur naturelle ; longueur de la sculpture 217 mm ; Cambridge Museum (o. m. 89. x. 1 b). D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-192",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [315, 1493, 1307, 1726],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de spatule",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "192",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Manche de spatule ; un peu moins de la moitié de la grandeur naturelle ; Leiden Museum. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-194",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [298, 1788, 1103, 1977],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de pagaie",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "194",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Manche de pagaie ; deux cinquièmes de la grandeur naturelle ; musée de la London Missionary Society. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-195",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [1519, 1813, 2283, 2020],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de spatule, Tauwara",
+        "sansNom": true,
+        "ile": "Tauwara",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "195",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Manche de spatule de Tauwara (baie de Milne) ; un peu plus de la moitié de la grandeur naturelle. Collection de l’auteur. D’après un frottis."
+        }
+      }
+    },
+    {
+      "id": "pg-haddon-xii-200",
+      "source": "haddon-1894",
+      "pagePdf": 339,
+      "zoom": 4,
+      "cadre": [1451, 2341, 2291, 2528],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Manche de spatule",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "200",
+          "contexte": "Planche XII, district de Massim, motif d’oiseau et de crocodile. Manche de spatule ; environ deux cinquièmes de la grandeur naturelle. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "pg-stephan-12-1",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [461, 501, 628, 1864],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 207,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "paño-paño",
+        "ile": "Nouvelle-Irlande",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "1",
+          "contexte": "Pilier de maison « paño-paño » de King, long de 1,90 m (no VI 23769 du musée de Berlin). D’après le texte (p. 28, fig. 39), il fut sculpté par le grand-père du chef actuel, Palong Pulo ; c’est le seul pilier de maison sculpté du district de Kandaß ; il servait dans la maison des célibataires de King aussi de montant de porte, puis fut remplacé par un tronc brut. L’auteur le date d’environ 1830 ou 1840 ; on y voit, d’après le texte, un demi-tubercule de taro. Les parties du pilier portent des noms de parties du corps. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-2",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [654, 494, 800, 2111],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 207,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Pilier de maison, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "2",
+          "contexte": "Pilier de maison de la maison des célibataires de Lamassa, long de 2,29 m (no VI 23770). Le texte (p. 30, fig. 41, d’après un dessin du Barriai Selin) précise que le vieil homme interrogé ne nommait, pour ce pilier, que quelques parties de la « tête ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-3",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [824, 494, 998, 2087],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 207,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Pilier de maison, Lambom",
+        "ile": "Lambom",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "3",
+          "contexte": "Pilier de maison de Taanrinu, sur Lambom, long de 2,25 m (no VI 23767). La légende ajoute que l’on n’a rien pu apprendre de plus. Le texte (p. 29) le rattache aux trois piliers de Lambom, dont la culture renvoie, dit l’auteur, plutôt vers l’est. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-4",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [1042, 478, 1247, 2216],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 207,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Pilier de maison, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "4",
+          "contexte": "Pilier de maison de Lamassa, long de 2,40 m (no VI 23766). D’après le texte (p. 29, fig. 40), le « tronc » du pilier porte quatre paires de bras, réunies deux à deux en « épaules » ; les paires supérieures sont tournées de 180° par rapport aux inférieures. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-5",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [1266, 478, 1459, 1899],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 207,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Pilier de maison, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "5",
+          "contexte": "Pilier de maison de la maison des célibataires de Lamassa, long de 2 m (no VI 23768 ; texte p. 28, fig. 38). Le vieil homme du village nommait les parties du pilier d’après le corps (tête, bouche, cou, tronc, main, bras) et appelait le reste bourrelet, peinture de danse ou poisson ; la base est dite fruit « pau ». L’auteur note la ressemblance entre les « poissons » de ce pilier et les « épaules » du no 4. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-6",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [1466, 466, 1656, 2212],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 207,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Pilier de maison, Lambom",
+        "ile": "Lambom",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "6",
+          "contexte": "Pilier de maison de Liliná, sur Lambom, long de 2,32 m (no VI 23765). Visage humain aux oreilles stylisées ; épaules et bras comme au no 4 de la planche. Avec le no 7, il portait l’une des poutres maîtresses « kambörr » sur un des longs côtés de la maison des célibataires ; le visage regardait l’une des deux portes. Le texte (p. 29) décrit un petit visage partiellement stylisé sculpté sur un renflement, le fût partagé par un bourrelet et deux gorges, et deux paires de bras. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-7",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [1678, 478, 1864, 2064],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 207,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Pilier de maison, Lambom",
+        "ile": "Lambom",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "7",
+          "contexte": "Pilier de maison de Liliná, sur Lambom, long de 2,19 m (no VI 23764 ; voir le no 6). Dans la bouche, une touffe d’herbe « kamlai », que l’on porte ainsi à la bouche au combat à la manière des sui-sui. La coiffe sur la tête se nomme « kalinpull ». D’après le texte (p. 29), cette coiffe forme avec le « toit du crâne » le logement de la poutre maîtresse de la hutte ; un bourrelet « balbal » entoure le pilier au niveau du bassin. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-8",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [2238, 419, 2471, 2071],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 196,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Pilier de maison, Lambom",
+        "ile": "Lambom",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "8",
+          "contexte": "Pilier de maison de Kandarámm, sur Lambom, long de 2,35 m (no VI 23763 ; le nom indigène, lu « oaritt (?) », est donné avec un point d’interrogation). Figure humaine entière. D’après la légende, la même peinture est usuelle à Lamassa comme parure de danse : bandeau « palarin » à points « leintörr », parure de joue « kangurin », barbe « kambéss », peinture de poitrine « rorohinn ». Le texte (p. 29) y voit un homme en parure de danse, la tête trop grosse pour le tronc, les bras raidis contre le corps, les pouces écartés vers l’arrière, sans pieds ; l’extrémité inférieure épaisse est en grande partie enfouie dans le sol. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-9",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [2494, 419, 2746, 2205],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 196,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "paño-paño",
+        "ile": "Nouvelle-Irlande",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "9",
+          "contexte": "Colonne « paño-paño » de King (no VI 23772). Elle ne servait pas de support : une prise dans le dos permet de l’attacher. Le grand-père de Palong Pulo l’a sculptée ; on n’a rien pu apprendre de sa signification. Le texte (p. 27) précise qu’elle était attachée à un des longs murs de la maison des célibataires de King, qu’elle servait peut-être à des fins de culte et qu’elle date d’environ 1830 ou 1840 ; il relève son torse mince, ses bras et ses doigts raides et le large bourrelet qui termine la figure. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-10",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [2748, 419, 2904, 2153],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 196,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Bâton de chef, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "10",
+          "contexte": "Bâton de chef de Lamassa, long de 1,27 m (no VI 23779). Sculpté d’après un ancien modèle : il n’existe plus de pièces anciennes. Voir le texte, p. 32, fig. 46. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-11",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [2913, 419, 3040, 1972],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 196,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "Modèle de pilier, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "11",
+          "contexte": "Modèle de pilier de Lamassa, long de 1,15 m (no VI 23771), probablement aussi un bois de danse ; peint en blanc, jaune et rouge. Voir le texte, p. 30, fig. 43 : entre les « bras » on distingue poitrine, dos et côtés. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-12-16",
+      "source": "stephan-1907",
+      "pagePdf": 173,
+      "zoom": 4,
+      "cadre": [3454, 1078, 3647, 2329],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 196,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 5000
+      },
+      "fiche": {
+        "nom": "pano-pano",
+        "ile": "Nouvelle-Irlande",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "Doppeltafel I/II",
+          "figure": "16",
+          "contexte": "Bâton de danse « pano-pano » de King, long de 0,41 m (no VI 23775). Le fabricant lui-même l’a interprété comme une figure humaine, jambes tournées de 90° ; une plume sur la tête. Le texte (p. 30-31) note que la tête a deux visages et porte, sur la touffe de cheveux noirs, une longue plume de coq dressée. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-iv-1",
+      "source": "stephan-1907",
+      "pagePdf": 181,
+      "zoom": 4,
+      "cadre": [345, 485, 1755, 1070],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Plat à légumes, Lambom",
+        "ile": "Lambom",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IV",
+          "figure": "1",
+          "contexte": "Planche IV, no 1 : plat à légumes (« Gemüseschale ») de Lambom, long de 49 cm, haut de 14 cm. Sculpture du Barriai Pore. La légende nomme : un scorpion « ápap » (bouche, bras, queue) ; un végétal marin, probablement une ascidie « paráño » ; un petit poisson « kukulekko » (avec ses entrailles) ; un grand poisson « ia » ; un bijou que l’on glisse au bras pendant la danse ; un animal qui vit sur la plage, « kanamánama imatátul » ; un serpent « mota-mota ». Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-vi-1",
+      "source": "stephan-1907",
+      "pagePdf": 189,
+      "zoom": 4,
+      "cadre": [866, 391, 1193, 1473],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Cimier de pirogue, Watpi",
+        "ile": "Nouvelle-Irlande",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "1",
+          "contexte": "Planche VI, no 1 (no VI 23728) : cimier de pirogue (« Monaufsatz ») « kam » de Watpi, long de 1,05 m. La figure se nomme « turanon » et porte de hauts cheveux sur la tête. Un homme qui avait fréquenté quelque temps l’école des missionnaires l’a appelée « diable qui habite la brousse » (texte, p. 31 : un petit personnage très stylisé). Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-vi-8",
+      "source": "stephan-1907",
+      "pagePdf": 189,
+      "zoom": 4,
+      "cadre": [339, 1529, 541, 2584],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Bois de danse, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "8",
+          "contexte": "Planche VI, no 8 (no VI 23784) : bois de danse de Lamassa, long de 86 cm, représentant un iguane « kailám ». Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-vi-9",
+      "source": "stephan-1907",
+      "pagePdf": 189,
+      "zoom": 4,
+      "cadre": [527, 1967, 758, 2386],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Bois de danse, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "9",
+          "contexte": "Planche VI, no 9 (no VI 23783) : bois de danse de Lamassa, long de 32 cm, représentant une grenouille « kaupirr ». Elle se porte à l’horizontale sur un petit bâton planté dans le ventre. Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-vi-10",
+      "source": "stephan-1907",
+      "pagePdf": 189,
+      "zoom": 4,
+      "cadre": [1539, 1261, 1788, 2118],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Bois de danse, Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "10",
+          "contexte": "Planche VI, no 10 (no VI 23785) : bois de danse de Lamassa, long de 70 cm, représentant un kangourou « vuakinn ». Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-3a",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [696, 391, 847, 1539],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 50000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "3a",
+          "contexte": "Planche X, no 3 (no VI 23732), face a : pagaie de Lamassa, longue de 1,64 m, en bois dur « makurr » comme le no 1. Selon la légende, la division à angle droit est « butösch » (sens inconnu), les zigzags « dai » sont les ailes de la frégate, les spirales « anoll » ressemblent à l’opercule d’un escargot de mer et le réseau est un filet « a umbene ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-3b",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [871, 391, 1040, 1539],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 50000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "3b",
+          "contexte": "Planche X, no 3 (no VI 23732), face b : pagaie de Lamassa, longue de 1,64 m, en bois dur « makurr ». La légende y voit la spirale de l’opercule d’escargot « anoll » et les ailes de la frégate. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-4a",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [1061, 395, 1216, 1515],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 50000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "4a",
+          "contexte": "Planche X, no 4 (no VI 23734), face a : pagaie de Kait, longue de 1,495 m, sculptée et peinte. L’auteur la juge de très mauvaise facture, un travail hâtif fait sur commande. Les triangles de la nervure médiane « lunäss » sont les boucliers de protection de la bernache (planche VII, no 11) ; au-dessus, un lézard, puis « kiombo » (opercule, planche VII, no 12) et « daula », la frégate. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-4b",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [1266, 360, 1416, 1553],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 50000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "4b",
+          "contexte": "Planche X, no 4 (no VI 23734), face b : pagaie de Kait, longue de 1,495 m (hâtive, faite sur commande, selon l’auteur). Les triangles « lunäss » sont les boucliers de protection de la bernache ; au-dessus, « daula », les ailes de la frégate. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-5a",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [1431, 367, 1605, 1482],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 50000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "5a",
+          "contexte": "Planche X, no 5 (no VI 23733), face a : pagaie de Kait, longue de 1,525 m, de même facture que le no 4. La légende nomme « toktok », cicatrices ornementales des fesses et des cuisses des femmes ; une spirale d’opercule « kiombo » ; « kután », animal qui sort de la mer et se chauffe sur la plage ; « binbinitt », petit coquillage ; « lunäss » ; « daula », deux frégates ; à la queue, deux poissons « lolo sissï » superposés. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-5b",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [1619, 384, 1793, 1452],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 50000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "5b",
+          "contexte": "Planche X, no 5 (no VI 23733), face b : pagaie de Kait, longue de 1,525 m, de même facture que le no 4. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-6a",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [348, 1807, 522, 2786],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 40000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Buka",
+        "ile": "Buka",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "6a",
+          "contexte": "Planche X, no 6 (no VI 23685), face a : pagaie longue de 1,38 m, achetée à Kait mais qui, dit la légende, vient certainement de Buka. Un scorpion « bukálo » en lutte avec un crabe de sac « kukó » (voir aussi p. 117). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-x-6b",
+      "source": "stephan-1907",
+      "pagePdf": 205,
+      "zoom": 4,
+      "cadre": [532, 1807, 706, 2762],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 40000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Buka",
+        "ile": "Buka",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "6b",
+          "contexte": "Planche X, no 6 (no VI 23685), face b : pagaie longue de 1,38 m, achetée à Kait mais qui vient certainement de Buka d’après la légende. Le décor « tintambai » reproduit les cicatrices ornementales de la cuisse des hommes. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xi-1a",
+      "source": "stephan-1907",
+      "pagePdf": 209,
+      "zoom": 4,
+      "cadre": [353, 376, 696, 2753],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 140000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "1a",
+          "contexte": "Planche XI, no 1 (no VI 23677) : pagaie de Lamassa, longue de 1,76 m, sculptée par Artwua, de Aua. Face a, selon la légende : un filet « lüpo » ; « artwua », animal marin, peut-être un trépang ; « fuatsi », la panicule de fleurs de Cordyline terminalis ; « rara ialo », étoile de mer ou araignée de mer ; « pulo », l’œil ; « alli die wao », un tressage de feuille de cocotier. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xi-1b",
+      "source": "stephan-1907",
+      "pagePdf": 209,
+      "zoom": 4,
+      "cadre": [696, 372, 1040, 2753],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 140000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Lamassa",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "1b",
+          "contexte": "Planche XI, no 1 (no VI 23677), face b : pagaie de Lamassa sculptée par Artwua, de Aua. Selon la légende : « artwua », animal marin, peut-être un trépang ; « ñta », poisson ; « paiowo », arme à dents de requin ; le barbillon de la lance « ort ort » ; « ori ort », une « lance » dans une « arme à dents de requin ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xi-4",
+      "source": "stephan-1907",
+      "pagePdf": 209,
+      "zoom": 4,
+      "cadre": [1139, 400, 1821, 1962],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Aua",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "4",
+          "contexte": "Planche XI, no 4 (no VI 23593) : pagaie de Aua, longue de 1,36 m, sculptée par un homme de Aua. La légende nomme : « alli die wao », tressage de feuille de cocotier ; « rara ialo », étoile de mer ou araignée de mer ; « ori ori », lance à barbelures. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xii-1a",
+      "source": "stephan-1907",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [315, 400, 687, 2706],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 120000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "1a",
+          "contexte": "Planche XII, no 1 (no VI 23680 du musée de Berlin) : pagaie de Kait, longue de 1,73 m. Une partie de la sculpture (les éléments 1b i à k) vient de Kait, tout le reste est du Barriai Pore (voir planche IV). Face a. La légende nomme notamment « semana mana » (perce-oreille), « tamagogo » (étoile de mer), « gigima » (étoile) et « mota mota » (serpent) ; un poisson (tête « illabola », ventre, dos, nageoire caudale) et un homme dont les bras « baggera » saisissent les poissons. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xii-1b",
+      "source": "stephan-1907",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [678, 388, 1045, 2706],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 120000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "1b",
+          "contexte": "Planche XII, no 1 (no VI 23680 du musée de Berlin) : pagaie de Kait, longue de 1,73 m. Une partie de la sculpture (les éléments 1b i à k) vient de Kait, tout le reste est du Barriai Pore (voir planche IV). Face b. Parmi les éléments nommés dans la légende : « eau », l’avant-toit (goutte du toit) ; très probablement de petits bancs de couchage glissés sous la tête, « matambumbu » ; une étoile « gigima » ; une étoile de mer « tamagogo » ; la crête de dents d’un « œil » « ta kerlekerle », soit les pointes de Tridacna gigas ; et, pour les parties de Kait, des antennes de papillon, l’opercule « kuronokiombo » de Turbo pethiolatus dans un oursin et des branches de corail « kamban ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xii-4a",
+      "source": "stephan-1907",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [1038, 400, 1351, 2706],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 140000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "4a",
+          "contexte": "Planche XII, no 4 (no VI 23678) : pagaie de Kait longue de 1,73 m, sculptée par Kaloga, insulaire des îles Françaises (« Französischen Insulaner »). Face a : la légende nomme « ndjili », racines aériennes d’un arbre ; « ranamagónn », animal ou plante de la forêt ; « motó-motó », serpent ; « ririnna », os de la tête du poisson « igón » ; « matana kakaparága », yeux d’un masque de danse, et « villi », la sculpture ou la peinture de ce masque. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xii-2",
+      "source": "stephan-1907",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [1285, 395, 1558, 2216],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 140000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "2",
+          "contexte": "Planche XII, no 2 (no VI 23679) : pagaie de Kait longue de 1,71 m, sculptée par le Barriai Selin. La légende nomme : un masque de visage (a), dont les pointes « ta keile kerle » sont les pointes « peintes » des feuilles de pandanus « mèe » ; « kanamánama imatátul » (voir planche IV, no 1 g) ; un poisson (écailles dentelées « idledlé », colonne vertébrale et arêtes, entrailles « imogal ») ; l’œil et le bord inférieur de l’orbite « matada tabore » ; « semana mana », le perce-oreille. Selin y voit, dans les lignes en zigzag, les piquants de la feuille de pandanus (texte, p. 25). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xii-4b",
+      "source": "stephan-1907",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [1520, 588, 1812, 2706],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 140000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Pagaie de Kait",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XII",
+          "figure": "4b",
+          "contexte": "Planche XII, no 4 (no VI 23678), face b : pagaie de Kait sculptée par Kaloga, insulaire des îles Françaises. Selon la légende, le motif trois fois répété représente un animal marin (un polype ?) « makawe » ; les pointes sont ses ventouses « kinandara » et la bouche est au centre. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xiii-1",
+      "source": "stephan-1907",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [461, 1096, 734, 1609],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "lorr",
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "crâne (sens de « lorr » sur la péninsule de la Gazelle)",
+            "original": "lorr bedeutet auf der Gazelle-Halbinsel einfach Schädel",
+            "source": "stephan-1907",
+            "page": "Tafel XIII"
+          }
+        ],
+        "releve": {
+          "planche": "XIII",
+          "figure": "1",
+          "contexte": "Planche XIII, no 1 (no VI 23796) : masque de bois « lorr » de Watpi, haut de 36 cm. La légende précise que « lorr » signifie simplement « crâne » sur la péninsule de la Gazelle ; la bouche est nommée « mumbu », gueule de poisson (croquis de la légende). Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xiii-3",
+      "source": "stephan-1907",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [885, 372, 1242, 1153],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "lorr",
+        "ile": "Nouvelle-Irlande",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "3",
+          "contexte": "Planche XIII, no 3 (no VI 23793) : masque de bois « lorr » de King, haut de 53 cm, avec un toit en raphia « malu ». Il aurait été porté lors d’une danse en l’honneur du soleil. La légende nomme : « meseriñ », cheveux ; « binokalañ », parure de front ; « naparí », bandeau frontal ; la peinture de danse « binlürr » (« retenir les larmes », selon Bley) ; « lunuss » ; « kapun daula », ailes de la frégate. Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xiii-4",
+      "source": "stephan-1907",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [438, 348, 809, 1045],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "lorr",
+        "ile": "Nouvelle-Irlande",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "4",
+          "contexte": "Planche XIII, no 4 (no VI 23794) : masque de bois « lorr » de Kait, haut de 37 cm, au toit de raphia surmonté d’un peigne de fibres végétales. La légende nomme l’oreille, les larmes « nullirr » et « talu », animal de la forêt. Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xiii-7a",
+      "source": "stephan-1907",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [431, 1614, 816, 2433],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 40000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "pinóño",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "7a",
+          "contexte": "Planche XIII, no 7a (no VI 23774) : bouclier sculpté « pinóño » de King, haut de 64 cm. D’après la légende, imitation d’un bouclier des Salomon, sculptée de mémoire par Mañin (voir texte, p. 107, fig. 85 et 86). Éléments nommés : anse ou œillet « bitino natu » (nombril) ; « kiombo » ; corne du scarabée de cocotier « pañgóll » ; aile d’oiseau « arumembene piko » ; dos de la seiche « wosso numunañ » ; étoiles ; branches de corail « lokono kamban » ; lézard ou serpent « tañáo ». Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xiii-8",
+      "source": "stephan-1907",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [494, 2447, 1760, 2706],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 40000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "palai",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "8",
+          "contexte": "Planche XIII, no 8 : bouclier sculpté « palai » de King, long de 1,23 m (indiqué « 1,23 cm » dans la légende, visiblement par erreur), fabriqué par Palong Pulo (voir texte, p. 57) (no VI 23773). Éléments nommés : « daula », la frégate ; « sur na lal », arêtes du poisson « lal » ; fermeture du fil de monnaie ; « lukulukún », bras d’hommes ; tête du poisson « lal ». Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-stephan-xiii-6",
+      "source": "stephan-1907",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [991, 1224, 1339, 2456],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 224,
+      "tailleMini": 40000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 6000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "kambulu",
+        "ile": "Nouvelle-Irlande",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "XIII",
+          "figure": "6",
+          "contexte": "Planche XIII, no 6 (no VI 23759) : lit « kambulu » de la maison des célibataires de King, long de 1,55 m. Selon la légende, c’est le seul lit peint de toute la côte ; il était couvert d’une natte de raphia cousue. Pour le sens des peintures, la légende renvoie au texte, p. 110, fig. 88. Planche en couleurs de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-35-g",
+      "source": "parkinson-1907",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [333, 389, 900, 2067],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Bouclier des Sulka",
+        "ile": "Nouvelle-Bretagne",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "35, à gauche",
+          "page": 232,
+          "contexte": "Légende : « Schild der Sulka » (bouclier des Sulka) ; la figure montre un même bouclier vu de face et du revers. Le texte (p. 233-235) décrit, pour l’ouest de la Nouvelle-Poméranie (Neupommern), trois sortes de boucliers inconnus sur la péninsule de la Gazelle ; celui-ci, caractéristique du district, est un ovale très allongé dont le grand diamètre vaut environ trois fois le petit, taillé dans un bois blanc léger, la face externe légèrement bombée, les bords ourlés d’une couture de lanières de rotin ; au croisement des deux diamètres, une bosse en saillie à laquelle répond, au revers, le creux qui contient la poignée ; sur la bosse, des lanières de rotin se croisent. Les deux faces portent des ornements incisés rehaussés de peinture. L’auteur n’a pu en obtenir d’explication et note que les Sulka rejettent toute lecture de ces motifs en figures humaines. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-35-d",
+      "source": "parkinson-1907",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [967, 411, 1556, 2078],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 60000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Bouclier des Sulka",
+        "ile": "Nouvelle-Bretagne",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "35, à droite",
+          "page": 232,
+          "contexte": "Légende : « Schild der Sulka » (bouclier des Sulka) ; la figure montre un même bouclier vu de face et du revers. Le texte (p. 233-235) décrit, pour l’ouest de la Nouvelle-Poméranie (Neupommern), trois sortes de boucliers inconnus sur la péninsule de la Gazelle ; celui-ci, caractéristique du district, est un ovale très allongé dont le grand diamètre vaut environ trois fois le petit, taillé dans un bois blanc léger, la face externe légèrement bombée, les bords ourlés d’une couture de lanières de rotin ; au croisement des deux diamètres, une bosse en saillie à laquelle répond, au revers, le creux qui contient la poignée ; sur la bosse, des lanières de rotin se croisent. Les deux faces portent des ornements incisés rehaussés de peinture. L’auteur n’a pu en obtenir d’explication et note que les Sulka rejettent toute lecture de ces motifs en figures humaines. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-62",
+      "source": "parkinson-1907",
+      "pagePdf": 439,
+      "zoom": 4,
+      "cadre": [244, 822, 1516, 1556],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 40000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Bol à deux anses sculptées",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "62",
+          "page": 358,
+          "contexte": "Légende : « Holzschüssel von den Admiralitätsinseln » (bol de bois des îles de l’Amirauté). Le texte (p. 358-359) dit que la forme la plus courante est circulaire, de 15 à 125 cm de diamètre, sur quatre pieds ronds taillés dans la masse ; le bord supérieur est circulaire et soigneusement poli à l’intérieur comme à l’extérieur ; le bord externe porte en général un ornement en bande ; le plus soigné est l’ensemble des grandes anses rapportées qui dépassent le bord, simple ornement, car elles ne se prêtent pas à soulever ces bols parfois très lourds. Les motifs de ces anses sont des figures d’homme, de crocodile ou d’oiseau, associées à une spirale. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-119",
+      "source": "parkinson-1907",
+      "pagePdf": 769,
+      "zoom": 4,
+      "cadre": [244, 673, 1127, 1382],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 40000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "kepong",
+        "ile": "Nouvelle-Irlande",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "119",
+          "page": 644,
+          "contexte": "Légende : « Maske, Neumecklenburg » (masque, Neumecklenburg). La figure est citée par le texte (p. 644) à la fin de la description des masques « kepong » (« vaniss » aux îles Gardner), consacrés exclusivement à la mémoire des défunts ; ils ont de chaque côté de la tête des appendices en forme d’ailes, parfois en sculpture ajourée soignée, qui représentent les oreilles. On ne les danse pas : les parents mâles du défunt les posent sur la tête et vont en silence de maison en maison. L’auteur précise que ces masques, comme les autres sculptures de la fête des morts, sont faits en secret mais exposés publiquement le jour de la fête, après quoi on ne les cache plus guère. Une note indique que le dessin coloré de la couverture représente le même masque. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-65-1",
+      "source": "parkinson-1907",
+      "pagePdf": 442,
+      "zoom": 4,
+      "cadre": [232, 196, 1456, 344],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Bande décorative 1 de la figure 65",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "65, bande 1 en partant du haut",
+          "page": 361,
+          "contexte": "Légende : « Ornamente von Schöpflöffeln, Wassergefäßen usw. der Admiralitätsinsulaner » (ornements de louches, de vases à eau, etc. des insulaires de l’Amirauté). Dessin au trait de l’ouvrage, planche entre les p. 360 et 362 ; la légende ne dit pas de quel objet vient chaque bande. Le texte (p. 360) range les manches de louches en trois groupes : planche plate ajourée, ornée d’entailles et de petits triangles ; manches où domine la spirale ; manches à motifs d’animaux variés."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-65-2",
+      "source": "parkinson-1907",
+      "pagePdf": 442,
+      "zoom": 4,
+      "cadre": [252, 404, 1432, 668],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Bande décorative 2 de la figure 65",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "65, bande 2 en partant du haut",
+          "page": 361,
+          "contexte": "Légende : « Ornamente von Schöpflöffeln, Wassergefäßen usw. der Admiralitätsinsulaner » (ornements de louches, de vases à eau, etc. des insulaires de l’Amirauté). Dessin au trait de l’ouvrage, planche entre les p. 360 et 362 ; la légende ne dit pas de quel objet vient chaque bande. Le texte (p. 360) range les manches de louches en trois groupes : planche plate ajourée, ornée d’entailles et de petits triangles ; manches où domine la spirale ; manches à motifs d’animaux variés."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-65-3",
+      "source": "parkinson-1907",
+      "pagePdf": 442,
+      "zoom": 4,
+      "cadre": [268, 736, 1452, 996],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Bande décorative 3 de la figure 65",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "65, bande 3 en partant du haut",
+          "page": 361,
+          "contexte": "Légende : « Ornamente von Schöpflöffeln, Wassergefäßen usw. der Admiralitätsinsulaner » (ornements de louches, de vases à eau, etc. des insulaires de l’Amirauté). Dessin au trait de l’ouvrage, planche entre les p. 360 et 362 ; la légende ne dit pas de quel objet vient chaque bande. Le texte (p. 360) range les manches de louches en trois groupes : planche plate ajourée, ornée d’entailles et de petits triangles ; manches où domine la spirale ; manches à motifs d’animaux variés."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-65-4",
+      "source": "parkinson-1907",
+      "pagePdf": 442,
+      "zoom": 4,
+      "cadre": [278, 1088, 1440, 1344],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Bande décorative 4 de la figure 65",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "65, bande 4 en partant du haut",
+          "page": 361,
+          "contexte": "Légende : « Ornamente von Schöpflöffeln, Wassergefäßen usw. der Admiralitätsinsulaner » (ornements de louches, de vases à eau, etc. des insulaires de l’Amirauté). Dessin au trait de l’ouvrage, planche entre les p. 360 et 362 ; la légende ne dit pas de quel objet vient chaque bande. Le texte (p. 360) range les manches de louches en trois groupes : planche plate ajourée, ornée d’entailles et de petits triangles ; manches où domine la spirale ; manches à motifs d’animaux variés."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-65-5",
+      "source": "parkinson-1907",
+      "pagePdf": 442,
+      "zoom": 4,
+      "cadre": [322, 1436, 1452, 1704],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Bande décorative 5 de la figure 65",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "65, bande 5 en partant du haut",
+          "page": 361,
+          "contexte": "Légende : « Ornamente von Schöpflöffeln, Wassergefäßen usw. der Admiralitätsinsulaner » (ornements de louches, de vases à eau, etc. des insulaires de l’Amirauté). Dessin au trait de l’ouvrage, planche entre les p. 360 et 362 ; la légende ne dit pas de quel objet vient chaque bande. Le texte (p. 360) range les manches de louches en trois groupes : planche plate ajourée, ornée d’entailles et de petits triangles ; manches où domine la spirale ; manches à motifs d’animaux variés."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "pg-parkinson-65-6",
+      "source": "parkinson-1907",
+      "pagePdf": 442,
+      "zoom": 4,
+      "cadre": [332, 1828, 1452, 2144],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Bande décorative 6 de la figure 65",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "65, bande 6 en partant du haut",
+          "page": 361,
+          "contexte": "Légende : « Ornamente von Schöpflöffeln, Wassergefäßen usw. der Admiralitätsinsulaner » (ornements de louches, de vases à eau, etc. des insulaires de l’Amirauté). Dessin au trait de l’ouvrage, planche entre les p. 360 et 362 ; la légende ne dit pas de quel objet vient chaque bande. Le texte (p. 360) range les manches de louches en trois groupes : planche plate ajourée, ornée d’entailles et de petits triangles ; manches où domine la spirale ; manches à motifs d’animaux variés."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    }
+  ]
+}

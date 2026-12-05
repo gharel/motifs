@@ -1,0 +1,500 @@
+{
+  "aire": "kiribati",
+  "prefixe": "ki-",
+  "sources": {
+    "kramer-1906": {
+      "fichier": "kramer-1906.pdf",
+      "telechargement": "https://archive.org/download/hawaiiostmikrone00kram/hawaiiostmikrone00kram.pdf"
+    },
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    }
+  },
+  "communs": {
+    "aire": "kiribati",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "ki-kramer-20-a",
+      "source": "kramer-1906",
+      "pagePdf": 319,
+      "zoom": 4,
+      "cadre": [184, 264, 575, 2200],
+      "rotation": 0,
+      "masques": [[345, 480, 391, 900]],
+      "seuil": 200,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "ubudu",
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "armes de main à dents de requin",
+            "original": "Haifischzahnhandwaffen ubudu",
+            "source": "kramer-1906",
+            "page": 278
+          }
+        ],
+        "releve": {
+          "figure": "20, à gauche",
+          "page": 278,
+          "contexte": "« Haifischzahnhandwaffen ubudu » : arme de main à dents de requin, figure 20, p. 278 ; Krämer parle ailleurs du « Haifischdolch ubudu » (poignard à dents de requin) et écrit que Tapitúea est « le véritable pays » des armes à dents de requin et des cuirasses tressées qui en protègent."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-20-b",
+      "source": "kramer-1906",
+      "pagePdf": 319,
+      "zoom": 4,
+      "cadre": [575, 240, 800, 1480],
+      "rotation": 0,
+      "masques": [[170, 690, 225, 1240]],
+      "seuil": 200,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "ubudu",
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "armes de main à dents de requin",
+            "original": "Haifischzahnhandwaffen ubudu",
+            "source": "kramer-1906",
+            "page": 278
+          }
+        ],
+        "releve": {
+          "figure": "20, à droite",
+          "page": 278,
+          "contexte": "« Haifischzahnhandwaffen ubudu » : seconde arme dessinée dans la figure 20, p. 278."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-g",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [219, 1440, 480, 2008],
+      "rotation": 0,
+      "masques": [[211, 420, 266, 485]],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage du mollet d’une femme",
+        "sansNom": true,
+        "ile": "Tabiteuea",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "27 g",
+          "page": 347,
+          "contexte": "Fig. 27 g, « Tatauierung der Gilbertinsulaner » : mollet vu de l’intérieur d’une femme de Tapitúea. Krämer signale la parenté des plaques carrées des mollets des femmes avec Ponape, Yap et les îles Mortlock."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-c",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [1051, 1357, 1305, 2010],
+      "rotation": 0,
+      "masques": [[0, 508, 59, 548]],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage du mollet d’un homme",
+        "sansNom": true,
+        "ile": "Onotoa",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "la figure montre une nervure médiane portant des barbes ; les Gilbertins ont expliqué à Krämer que ce sont des palmes de cocotier",
+            "original": "a — f zeigt deutlich eine Mittelrippe, an der Fiedern sitzen, wie auch die Gilbertiner mir erklärten, dass es Kokoswedel seien",
+            "source": "kramer-1906",
+            "page": 348
+          }
+        ],
+        "releve": {
+          "figure": "27 c",
+          "page": 347,
+          "contexte": "Fig. 27 c, « Tatauierung der Gilbertinsulaner » : mollet vu de l’intérieur d’un homme d’Onoatoa. Krämer écrit que l’ancien tatouage est le mieux montré par a à c chez les hommes."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-m",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [620, 458, 752, 770],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage de l’avant-bras d’une jeune fille",
+        "sansNom": true,
+        "ile": "Tabiteuea",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "27 m",
+          "page": 347,
+          "contexte": "Fig. 27 m, « Tatauierung der Gilbertinsulaner » : avant-bras d’une jeune fille de Tapitúea. Krämer écrit qu’à Tapitúea, comme sur les autres îles, les jeunes ne se faisaient plus tatouer que la face intérieure des avant-bras, comme le montrent les figures 26 et 27, l à u, et le dos des mains."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-n",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [770, 364, 928, 740],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage de l’avant-bras d’un homme",
+        "sansNom": true,
+        "ile": "Tabiteuea",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "27 n",
+          "page": 347,
+          "contexte": "Fig. 27 n, « Tatauierung der Gilbertinsulaner » : face intérieure de l’avant-bras (n, avant-bras droit, avec o, l’avant-bras gauche) d’un homme de Tapitúea. Krämer écrit qu’à Tapitúea les jeunes ne se faisaient plus tatouer que la face intérieure des avant-bras."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-l",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [310, 925, 460, 1310],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage de l’avant-bras d’une jeune fille",
+        "sansNom": true,
+        "ile": "Tabiteuea",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "27 l",
+          "page": 347,
+          "contexte": "Fig. 27 l, « Tatauierung der Gilbertinsulaner » : face intérieure de l’avant-bras (« Innenarm ») d’une jeune fille de Tapitúea, avec le dos de la main (k). Krämer écrit qu’à Tapitúea les jeunes ne se faisaient plus tatouer que la face intérieure des avant-bras et le dos des mains."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-q",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [503, 932, 640, 1308],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage de l’avant-bras d’une jeune fille",
+        "sansNom": true,
+        "ile": "Nonouti",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "27 q",
+          "page": 347,
+          "contexte": "Fig. 27 q, « Tatauierung der Gilbertinsulaner » : face intérieure de l’avant-bras d’une jeune fille de Nonuti (p à u : « Innenseiten der Unterarme von Mädchen auf Nonuti »). Krämer écrit que les jeunes ne se faisaient plus tatouer que la face intérieure des avant-bras."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-t",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [976, 925, 1120, 1310],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage de l’avant-bras d’une jeune fille",
+        "sansNom": true,
+        "ile": "Nonouti",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "27 t",
+          "page": 347,
+          "contexte": "Fig. 27 t, « Tatauierung der Gilbertinsulaner » : face intérieure de l’avant-bras d’une jeune fille de Nonuti (p à u : « Innenseiten der Unterarme von Mädchen auf Nonuti »). Krämer écrit que les jeunes ne se faisaient plus tatouer que la face intérieure des avant-bras."
+        }
+      }
+    },
+    {
+      "id": "ki-kramer-27-u",
+      "source": "kramer-1906",
+      "pagePdf": 392,
+      "zoom": 4,
+      "cadre": [1128, 925, 1250, 1286],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 195,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Tatouage de l’avant-bras d’une jeune fille",
+        "sansNom": true,
+        "ile": "Nonouti",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "27 u",
+          "page": 347,
+          "contexte": "Fig. 27 u, « Tatauierung der Gilbertinsulaner » : face intérieure de l’avant-bras d’une jeune fille de Nonuti (p à u : « Innenseiten der Unterarme von Mädchen auf Nonuti »). Krämer écrit que les jeunes ne se faisaient plus tatouer que la face intérieure des avant-bras."
+        }
+      }
+    },
+    {
+      "id": "ki-edge-171-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 380,
+      "zoom": 6,
+      "cadre": [1402, 610, 1480, 1910],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 120,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Épée à dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "171",
+          "figure": "2",
+          "contexte": "Planche 171, « Kingsmill Islands » (« The Heape Collection »), légende manuscrite : « Sharks teeth Swords » pour les nos 2, 3, 4 et 7 ; nos 5 et 6 « from the Pitt Rivers Collection Oxford ». Note de l’album : « The wood of which the weapons from this group are made is generally drift & the teeth are fastened between strips of the ribs of the palm leaf, the lashings of sinnet going right round & not thro’ perforated holes in the wood as in other groups » (le bois de ces armes est le plus souvent du bois flotté ; les dents sont fixées entre des bandes de nervures de palme, les ligatures de sennit faisant le tour sans passer par des trous percés dans le bois, comme dans d’autres groupes). Figure n° 2, longueur inscrite : 28 pouces."
+        }
+      }
+    },
+    {
+      "id": "ki-edge-171-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 380,
+      "zoom": 6,
+      "cadre": [1520, 720, 1635, 1720],
+      "rotation": 0,
+      "masques": [[79, 735, 110, 785]],
+      "seuil": 120,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Épée à dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "171",
+          "figure": "3",
+          "contexte": "Planche 171, « Kingsmill Islands » (« The Heape Collection »), légende manuscrite : « Sharks teeth Swords » pour les nos 2, 3, 4 et 7 ; nos 5 et 6 « from the Pitt Rivers Collection Oxford ». Note de l’album : « The wood of which the weapons from this group are made is generally drift & the teeth are fastened between strips of the ribs of the palm leaf, the lashings of sinnet going right round & not thro’ perforated holes in the wood as in other groups » (le bois de ces armes est le plus souvent du bois flotté ; les dents sont fixées entre des bandes de nervures de palme, les ligatures de sennit faisant le tour sans passer par des trous percés dans le bois, comme dans d’autres groupes). Figure n° 3, longueur inscrite : 24 pouces."
+        }
+      }
+    },
+    {
+      "id": "ki-edge-171-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 380,
+      "zoom": 6,
+      "cadre": [1800, 400, 2210, 1850],
+      "rotation": 0,
+      "masques": [[240, 55, 360, 135], [203, 1135, 330, 1212]],
+      "seuil": 120,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Épée à dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "171",
+          "figure": "4",
+          "contexte": "Planche 171, « Kingsmill Islands » (« The Heape Collection »), légende manuscrite : « Sharks teeth Swords » pour les nos 2, 3, 4 et 7 ; nos 5 et 6 « from the Pitt Rivers Collection Oxford ». Note de l’album : « The wood of which the weapons from this group are made is generally drift & the teeth are fastened between strips of the ribs of the palm leaf, the lashings of sinnet going right round & not thro’ perforated holes in the wood as in other groups » (le bois de ces armes est le plus souvent du bois flotté ; les dents sont fixées entre des bandes de nervures de palme, les ligatures de sennit faisant le tour sans passer par des trous percés dans le bois, comme dans d’autres groupes). Figure n° 4, longueur inscrite : 32 pouces."
+        }
+      }
+    },
+    {
+      "id": "ki-edge-171-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 380,
+      "zoom": 6,
+      "cadre": [2310, 590, 2850, 1940],
+      "rotation": 0,
+      "masques": [[395, 180, 475, 235], [460, 740, 535, 790], [405, 1115, 500, 1180]],
+      "seuil": 120,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Épée à dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "171",
+          "figure": "5",
+          "contexte": "Planche 171, « Kingsmill Islands » (« The Heape Collection »), légende manuscrite : « Sharks teeth Swords » pour les nos 2, 3, 4 et 7 ; nos 5 et 6 « from the Pitt Rivers Collection Oxford ». Note de l’album : « The wood of which the weapons from this group are made is generally drift & the teeth are fastened between strips of the ribs of the palm leaf, the lashings of sinnet going right round & not thro’ perforated holes in the wood as in other groups » (le bois de ces armes est le plus souvent du bois flotté ; les dents sont fixées entre des bandes de nervures de palme, les ligatures de sennit faisant le tour sans passer par des trous percés dans le bois, comme dans d’autres groupes). Figure n° 5, longueur inscrite : 29 pouces."
+        }
+      }
+    },
+    {
+      "id": "ki-edge-171-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 380,
+      "zoom": 6,
+      "cadre": [2990, 150, 3150, 2370],
+      "rotation": 0,
+      "masques": [[0, 1955, 45, 2020], [55, 1898, 92, 1958], [170, 1470, 210, 1520]],
+      "seuil": 120,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Épée à dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "171",
+          "figure": "6",
+          "contexte": "Planche 171, « Kingsmill Islands » (« The Heape Collection »), légende manuscrite : « Sharks teeth Swords » pour les nos 2, 3, 4 et 7 ; nos 5 et 6 « from the Pitt Rivers Collection Oxford ». Note de l’album : « The wood of which the weapons from this group are made is generally drift & the teeth are fastened between strips of the ribs of the palm leaf, the lashings of sinnet going right round & not thro’ perforated holes in the wood as in other groups » (le bois de ces armes est le plus souvent du bois flotté ; les dents sont fixées entre des bandes de nervures de palme, les ligatures de sennit faisant le tour sans passer par des trous percés dans le bois, comme dans d’autres groupes). Figure n° 6, longueur inscrite : 60 pouces."
+        }
+      }
+    },
+    {
+      "id": "ki-edge-171-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 380,
+      "zoom": 6,
+      "cadre": [405, 2075, 2990, 2190],
+      "rotation": 0,
+      "masques": [[0, 0, 13, 115]],
+      "seuil": 120,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Épée à dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "171",
+          "figure": "7",
+          "contexte": "Planche 171, « Kingsmill Islands » (« The Heape Collection »), légende manuscrite : « Sharks teeth Swords » pour les nos 2, 3, 4 et 7 ; nos 5 et 6 « from the Pitt Rivers Collection Oxford ». Note de l’album : « The wood of which the weapons from this group are made is generally drift & the teeth are fastened between strips of the ribs of the palm leaf, the lashings of sinnet going right round & not thro’ perforated holes in the wood as in other groups » (le bois de ces armes est le plus souvent du bois flotté ; les dents sont fixées entre des bandes de nervures de palme, les ligatures de sennit faisant le tour sans passer par des trous percés dans le bois, comme dans d’autres groupes). Figure n° 7, longueur inscrite : 60 pouces."
+        }
+      }
+    },
+    {
+      "id": "ki-bm1910-137-h",
+      "source": "british-museum-1910",
+      "pagePdf": 189,
+      "zoom": 4,
+      "cadre": [1000, 262, 1160, 1745],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 9000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Lance à parer",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "137 h",
+          "page": 156,
+          "contexte": "Fig. 137 h, lance à parer (« parrying spear »). Fig. 137, « Types of spears from Polynesia and Micronesia » (p. 156) : « h. Gilbert Islands (parrying spear). i. Gilbert Islands. » Le Handbook écrit que les armes bordées de dents de requin sont caractéristiques des îles Gilbert (p. 171). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ki-bm1910-137-i",
+      "source": "british-museum-1910",
+      "pagePdf": 189,
+      "zoom": 4,
+      "cadre": [1190, 262, 1320, 1745],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 9000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Lance à bords dentés",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "137 i",
+          "page": 156,
+          "contexte": "Fig. 137 i, lance des îles Gilbert (sans autre précision). Fig. 137, « Types of spears from Polynesia and Micronesia » (p. 156) : « h. Gilbert Islands (parrying spear). i. Gilbert Islands. » Le Handbook écrit que les armes bordées de dents de requin sont caractéristiques des îles Gilbert (p. 171). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

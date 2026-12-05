@@ -1,0 +1,168 @@
+{
+  "aire": "rotuma",
+  "prefixe": "rt-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "gardiner-1898": {
+      "fichier": "gardiner-1898-jai27.pdf",
+      "telechargement": "https://archive.org/download/in.ernet.dli.2015.106026/2015.106026.Journal-Of-The-Anthropological-Institute-Of-Great-Britain-And-Ireland-Vol27.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    }
+  },
+  "communs": {
+    "aire": "rotuma",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "rt-edge-93-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 214,
+      "zoom": 4,
+      "cadre": [440, 200, 1560, 1330],
+      "rotation": 0,
+      "masques": [[1070, 100, 1120, 200], [990, 200, 1120, 300], [900, 300, 1120, 400], [810, 400, 1120, 500], [720, 500, 1120, 600], [630, 600, 1120, 700], [550, 700, 1120, 800], [460, 800, 1120, 900], [460, 900, 1120, 990], [0, 0, 420, 640]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à décor incisé",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "93",
+          "figure": "1",
+          "contexte": "Planche de la collection Heape. No 1 : « Club from the Island of Rotumah. The decoration on the handle is merely scratched » (massue de l’île de Rotuma ; le décor du manche est simplement gratté). Longueur 47 pouces (≈ 1,19 m). Sur la même planche, les nos 2 à 4 sont donnés comme samoans ou tongiens et l’agrandissement de décor figuré à côté est celui du no 3, de Samoa : ils ne sont pas relevés ici. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "rt-bm1910-5b",
+      "source": "british-museum-1910",
+      "pagePdf": 34,
+      "zoom": 4,
+      "cadre": [528, 885, 762, 1600],
+      "rotation": 0,
+      "masques": [[0, 115, 125, 720]],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Herminette à lame de pierre",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "5 b",
+          "page": 13,
+          "contexte": "Handbook du British Museum (1910), introduction, figure 5 : « Stone-bladed adzes from Oceania » (herminettes à lame de pierre d’Océanie) ; b : « Rotumah ». Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "rt-gardiner-1",
+      "source": "gardiner-1898",
+      "pagePdf": 476,
+      "zoom": 4,
+      "cadre": [190, 1200, 1020, 1635],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Fuol",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "C’est aussi le nom d’un coquillage bivalve du récif de Matusa, dont le motif passait pour être tiré.",
+            "original": "the name for this is fuol, but this is also the name of a bivalve shell found on the reef at Matusa, from which the pattern was supposed to be taken",
+            "source": "gardiner-1898",
+            "page": 414
+          }
+        ],
+        "releve": {
+          "figure": "1",
+          "page": 414,
+          "contexte": "Gardiner (1898), figure 1 : « Typical tattoo marking of the drawers, or fuol » (motif typique du tatouage en « caleçon », ou fuol), au quart. Les hommes étaient toujours tatoués d’un caleçon allant de la taille à un peu sous le genou ; les vieillards affirmaient que les femmes ne l’avaient jamais porté. Entre la taille et les genoux, la surface est grossièrement divisée en parallélogrammes d’environ 8 pouces sur 3 ½, séparés par des lignes d’environ ¾ de pouce ; tout le dessin est en lignes droites. La figure montre un parallélogramme pris sur la hanche droite, son grand axe suivant la cuisse. Les instruments étaient faits d’os de tortue, à une à cinq dents."
+        }
+      }
+    },
+    {
+      "id": "rt-gardiner-2",
+      "source": "gardiner-1898",
+      "pagePdf": 477,
+      "zoom": 4,
+      "cadre": [140, 735, 1245, 1632],
+      "rotation": 0,
+      "masques": [[530, 0, 590, 920]],
+      "seuil": 150,
+      "tailleMini": 15,
+      "fiche": {
+        "nom": "Sas",
+        "ile": null,
+        "type": "vegetal",
+        "supports": ["autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "2",
+          "page": 415,
+          "contexte": "Gardiner (1898), figure 2 : « Tattoo markings on the shoulders, the sas. On the left shoulder is seen the perero » (tatouages des épaules, le sas ; sur l’épaule gauche on voit le perero). Le sas est un ensemble de marques sur les épaules et les bras des hommes. Sur l’épaule gauche, juste au-dessus de l’aisselle, par devant, se trouve un dessin figurant un buisson ou une fleur : le moiera représente un buisson, quatre tiges partant d’un même point, chacune à quatre feuilles figurées par des cercles ; le perero passe pour représenter une fleur très odorante que l’on offre volontiers à son amoureuse (koiluga). D’autres motifs, étoiles, cercles, etc., descendent jusqu’au coude, plus ou moins en séries."
+        }
+      }
+    },
+    {
+      "id": "rt-gardiner-3",
+      "source": "gardiner-1898",
+      "pagePdf": 478,
+      "zoom": 4,
+      "cadre": [435, 1035, 885, 1475],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Suun",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "3",
+          "page": 416,
+          "contexte": "Gardiner (1898), figure 3 : « Tattoo mark of the women, or suun » (marque de tatouage des femmes, ou suun), aux deux tiers. Les tatouages propres aux femmes étaient trois suun sur chaque bras : trois cercles enfermant des dessins, toujours les mêmes. Elles avaient en outre le niglolo, une marque oblique sur chaque articulation des doigts et une petite tache sur la main, sous la base du pouce."
+        }
+      }
+    }
+  ]
+}

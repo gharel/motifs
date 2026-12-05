@@ -1,0 +1,278 @@
+{
+  "aire": "iles-marshall",
+  "prefixe": "mh-",
+  "sources": {
+    "kramer-1906": {
+      "fichier": "kramer-1906.pdf",
+      "telechargement": "https://archive.org/download/hawaiiostmikrone00kram/hawaiiostmikrone00kram.pdf"
+    }
+  },
+  "communs": {
+    "aire": "iles-marshall",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "mh-kramer-37-a",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [965, 500, 1105, 662],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Motif en L",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, a (1er, en haut à gauche)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement a (1er, en haut à gauche) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-b",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [1110, 500, 1290, 670],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Motif en croix",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, b (2e, en haut à droite)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement b (2e, en haut à droite) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-c",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [955, 688, 1115, 820],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Carré à quatre triangles hachurés en moulinet",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, c (3e)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement c (3e) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-d",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [1130, 683, 1290, 820],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Carré à quatre pales courbes en moulinet",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, d (4e)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement d (4e) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-e",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [960, 858, 1360, 952],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Bande en zigzag de parallélogrammes hachurés",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, e (5e)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement e (5e) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-f",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [940, 948, 1305, 1025],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Bande à poteaux",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, f (6e)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement f (6e) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-g",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [995, 1065, 1195, 1255],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Motif en équerres emboîtées",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, g (7e)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement g (7e) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-h",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [955, 1295, 1250, 1380],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Bande de losanges hachurés",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, h (8e)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement h (8e) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-37-i",
+      "source": "kramer-1906",
+      "pagePdf": 452,
+      "zoom": 4,
+      "cadre": [920, 1390, 1260, 1465],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Bande de triangles hachurés",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage", "autre"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "37, i (9e)",
+          "page": 405,
+          "contexte": "Fig. 37, « Matten- und Tatauierornamente von Ralik-Ratak » (ornements de nattes et de tatouage de Ralik-Ratak), p. 405 : la légende ne nomme pas chaque ornement. Krämer écrit que beaucoup d’ornaments des Marshall sont répandus dans le monde entier (zigzags, bande de losanges, bande d’angles), qu’ils sont souvent identiques sur les nattes et dans le tatouage, et qu’il ne faut pas en tirer de conclusion sur des emprunts. Ornement i (9e) de la figure."
+        }
+      }
+    },
+    {
+      "id": "mh-kramer-39a-feu",
+      "source": "kramer-1906",
+      "pagePdf": 453,
+      "zoom": 4,
+      "cadre": [940, 1337, 1320, 1483],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 12,
+      "fiche": {
+        "nom": "Motif des crochets à feu",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "la ligne se compose de nombreux petits crochets à feu",
+            "original": "wie die Linie aus zahlreichen Feuerhäkchen bestehe",
+            "source": "kramer-1906",
+            "page": 407
+          }
+        ],
+        "releve": {
+          "figure": "39 a",
+          "page": 407,
+          "contexte": "Légende de la planche (p. 406) : « Fig. 38. Brusttatauierung bei einem Raliker im Bastrock. — Fig. 39. Rückentatauierung nebst Feuerhakenmuster (39 a). — Fig. 40. Gesichtstatauierung eines Ratakhäuptlings. — Fig. 41. Frauentatauierung. » Fig. 39 a, motif du carré du dos (dógorak) : Krämer, en le copiant sur le dos des insulaires, l’a d’abord vu comme de nombreuses lignes parallèles verticales portant chacune de nombreux traits transversaux épais (39 a à droite) ; il dit l’avoir trouvé ainsi chez Hernsheim. Les insulaires lui ont montré que la ligne se compose de nombreux petits crochets à feu, qu’il a dessinés au milieu et à gauche de la figure 39 a. Le « L » de la planche est masqué."
+        }
+      }
+    }
+  ]
+}

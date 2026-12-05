@@ -54,6 +54,8 @@ Autres ouvrages (sources `vondensteinen-1925`, `linton-1923`, `handy-1923`, `von
 
 ### Polynésie française (Société, Australes, Tuamotu, Gambier ; hors Marquises)
 
+- Spec 023 : Edge-Partington et Heape, *Album*, 1890, pl. 5, 6, 9, 11, 14, 24, 26, 28 et 33 (Ra’ivavae, Tahiti, Ra’iatea, Gambier) ; Parkinson 1773, pl. XIII ; Hawkesworth 1773, pl. IX et X. Écartés : pilon et grande herminette de Hawkesworth (gravures qui mêlent plusieurs objets) ; aucun dieu de Mangareva dans une source libre.
+
 Dépouillement du 5 décembre 2026. Règle : un motif n’entre que si la source le place dans l’une de ces îles ; les figures sans île, ou que la source rattache aux îles Hervey (Cook), restent dehors.
 
 - Hjalmar Stolpe, « Entwickelungserscheinungen in der Ornamentik der Naturvölker », *Mittheilungen der Anthropologischen Gesellschaft in Wien* 22, 1892 (volume complet `stolpe-1892-volume.pdf`, article en pages 142 à 195 du PDF ; page imprimée = page PDF − 123). Retenus : fig. 30, 53, 56, 57. Écartés : fig. 25 et 28 (Ra’ivavae, mais relevés par frottage, trop granuleux pour un tracé fidèle), fig. 21 et 22 (gravures ombrées d’objets entiers), fig. 24, 26, 27, 29, 31 à 47 et 54, 55 (île non donnée : Stolpe range ces objets « en forme de pagaie » parmi ceux des îles Hervey et Tubuai), fig. 16 à 20, 44, 48 à 52 (Mangaia, îles Cook).
@@ -142,6 +144,54 @@ Dépouillement du 5 décembre 2026 (aire ajoutée par la spec 021). Aucune île 
 - British Museum, *Handbook*, 1910 : fig. 147 (figure de bois, de face et de profil).
 - Écarté : Routledge, *The Mystery of Easter Island*, 1919 (dates de mort de tous les auteurs et photographes non établies).
 
+### Palaos
+
+- J. S. Kubary, *Ethnographische Beiträge zur Kenntnis des Karolinen Archipels*, Leyde, 1895 (Kubary mort en 1896, J. D. E. Schmeltz en 1909) : pl. XL, fig. 13 à 15 et 18, pl. XLI, fig. 2, 4, 8 et 9, pl. XLII, fig. 2 (peintures et gravures des maisons d’hommes *bai*). Écartés : pl. XL, fig. 17 et pl. XLIII, fig. 3 (scènes sexuelles), pl. XLV et XLVI (trame de demi-teinte), tracés illisibles.
+- A. Krämer, *Palau*, vol. 3, Hambourg, 1926 (Krämer mort en 1941, E. Krämer-Bannow en 1945, G. Thilenius en 1937 ; dessinateurs anonymes du musée de Hambourg, publiés il y a plus de 70 ans) : abb. 26 (onze motifs de tatouage nommés et traduits), abb. 35 et 36 (louches sculptées).
+- Edge-Partington et Heape, *Album*, 1890 : pl. 181 et 182, n° 1 à 3 et 9.
+- Écartés : Krämer, *Palau* vol. 1, 2 et 5 (rien de propre à relever), *dilukai* (photographies non relevées).
+
+### Carolines
+
+- Kubary 1895 : pl. VI, fig. 6 a à g (motifs des maisons de Yap), pl. IX, fig. 2 (chevron sculpté de Fefan), pl. XI, fig. 8 (anneaux tatoués de l’avant-bras, Sonsorol). Écartés : pl. XI, fig. 1, 3, 4 et 6 (corps entiers tatoués), pl. IX, fig. 6 et 7 (tracés écrasés).
+- Edge-Partington et Heape, *Album*, 1890 : pl. 179, n° 1 et 2 (herminette, pagaie de danse des Mortlock).
+
+### Papouasie-Nouvelle-Guinée
+
+- A. C. Haddon, *The Decorative Art of British New Guinea*, Dublin, 1894 (Haddon mort en 1940 ; planches lithographiées par Edwin Wilson, mort en 1915 ; figures d’après des photographies anonymes) : pl. V à XII et figures du texte (tambours, boucliers, pipes en bambou, spatules à chaux, manches de pagaie du Massim). Écartés : figures d’après les photographies d’H. Oldland et de J. W. Lindt (dates de mort non établies), *gopi* (rhombes sacrés), tablettes et masques d’une maison des hommes (*eramo*), tracés illisibles.
+- Emil Stephan, *Südseekunst*, Berlin, 1907 (Stephan mort en 1908 ; planches sans auteur nommé) : piliers de maison, pagaies et masques *lorr* de Nouvelle-Irlande, pagaies de Buka.
+- Richard Parkinson, *Dreißig Jahre in der Südsee*, Stuttgart, 1907 (Parkinson mort en 1909, B. Ankermann en 1943) : boucliers sulka, masque *kepong*, bol et bandes décoratives des îles de l’Amirauté.
+- British Museum, *Handbook*, 1910. Écartée : fig. 119 (sculpture d’un « temple » de Nouvelle-Irlande, par prudence).
+
+### Détroit de Torres
+
+- Haddon 1894 : pl. I (tambours *warup*, imprimée en blanc sur noir : option `inverse`), pl. III et IV (animaux gravés, harpons *wap*, charme à dugong *dĕger*), figures du texte (peignes).
+
+### Îles Salomon
+
+- Edge-Partington et Heape, *Album*, 1890 : pl. 155 à 165 (îles Santa Cruz : massues, appuie-tête, bols, flotteurs, *taluna*).
+- H. B. Guppy, *The Solomon Islands and their Natives*, Londres, 1887 (Guppy mort en 1926) ; Boyle Somerville, « Ethnographical notes in New Georgia », *JAI* 26, 1897 (Somerville mort en 1936 ; dessins d’habitants anonymes) ; C. E. Fox, *The Threshold of the Pacific*, Londres et New York, 1924 (publié aux États-Unis avant 1931) ; Codrington 1891 ; British Museum 1910.
+- Écartés : Codrington, fig. 16 (étui à reliques de *tindalo*), fig. 10 et dessins d’*adaro* (dessins sur papier), British Museum fig. 112 (crâne), planches 191 à 238 d’Edge-Partington (absentes de la numérisation).
+
+### Îles Marshall et Kiribati
+
+- A. Krämer, *Hawaii, Ostmikronesien und Samoa*, Stuttgart, 1906 (Krämer mort en 1941 ; dessins d’E. Krämer-Bannow, morte en 1945) : Marshall, fig. 37 (ornements de tatouage), fig. 39 a ; Kiribati, fig. 20 (*ubudu*), fig. 27 (tatouages des bras et des mollets).
+- Edge-Partington et Heape, *Album*, 1890 : pl. 171 (épées à dents de requin, « Kingsmill Islands ») ; British Museum, *Handbook*, 1910 : fig. 137 h et i.
+- Écartés : cartes de navigation *medo* (fig. 44 : leur lecture est tenue secrète, selon Krämer), corps et visages tatoués entiers, motifs de nattes (le tressage n’est pas une technique de l’appli).
+
+### Niue, Tuvalu, Tokelau, Rotuma
+
+- Niue : E. M. Loeb, *History and Traditions of Niue*, Honolulu, 1926 (publié aux États-Unis) ; Edge-Partington et Heape, *Album*, 1890, pl. 63 à 67 ; British Museum 1910. Écartés : objets à liens de cheveux humains.
+- Tuvalu : C. Hedley, « General account of the atoll of Funafuti », *Australian Museum Memoir* III, 1897 (Hedley mort en 1926). Écartées : planches XIII et XIV (dessinateur N. Hardy, date de mort non établie).
+- Tokelau : J. J. Lister, « Notes on the natives of Fakaofu », *JAI* 21, 1892 (Lister mort en 1927). Écartés : tatouages de poitrine (figures de parents défunts, selon Lister).
+- Rotuma : J. S. Gardiner, « The natives of Rotuma », *JAI* 27, 1898 (Gardiner mort en 1946) ; Edge-Partington 1890 ; British Museum 1910.
+
+### Aires sans motif
+
+- Wallis-et-Futuna : aucune source illustrée libre trouvée ; Burrows, *Ethnology of Futuna* (1936) et *Ethnology of Uvea* (1937), encore protégés.
+- Mariannes : aucune source libre téléchargeable (atlas de Freycinet non trouvé en ligne).
+- Nauru : P. Hambruch, *Nauru* (1914-1915), riche mais dessinatrices non nommées ; à reprendre avec la règle des œuvres anonymes publiées il y a plus de 70 ans.
+
 ## Étapes
 
 1. `preparer.py` : rendu de la page en niveaux de gris au zoom demandé (PyMuPDF), découpe du cadre, masques blancs, rotation, binarisation (noir sous le seuil ; pour un objet photographié sur fond clair, silhouette pleine, voir `silhouette`), retrait des composantes connexes de moins de `tailleMini` pixels (lettres de renvoi, poussières, bouts de motifs voisins), recadrage avec 4 px de marge.
@@ -159,6 +209,7 @@ Dépouillement du 5 décembre 2026 (aire ajoutée par la spec 021). Aucune île 
   - `pagePdf` (à partir de 0), `zoom` (4 par défaut, 8 ou 10 pour les petits détails).
   - `cadre` : `[x0, y0, x1, y1]` en pixels du rendu à ce zoom, sur la page telle qu’imprimée.
   - `rotation` : en degrés, sens horaire (90 pour les planches imprimées à l’italienne).
+  - `inverse` : `true` pour une planche imprimée en blanc sur noir ; la page est inversée avant la découpe.
   - `masques` : rectangles `[x0, y0, x1, y1]` blanchis, en pixels de la découpe avant rotation.
   - `seuil` (140 par défaut, plus haut pour les traits fins et gris), `tailleMini` (350 par défaut, plus bas quand le motif a de petits éléments, en pixels au zoom du relevé).
   - `sansBord` (facultatif) : écarte aussi les taches qui touchent le bord du cadre (contour d’une jambe ou d’un visage qui traverse la découpe).

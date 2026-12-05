@@ -1,0 +1,320 @@
+{
+  "aire": "carolines",
+  "prefixe": "fm-",
+  "sources": {
+    "kubary-1895": {
+      "fichier": "kubary-1895.pdf",
+      "telechargement": "https://archive.org/download/ethnographischeb00kuba/ethnographischeb00kuba.pdf"
+    },
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    }
+  },
+  "communs": {
+    "aire": "carolines",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "fm-kubary-6-a",
+      "source": "kubary-1895",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [195, 1780, 905, 1885],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif de sculpture de maison, Yap (a)",
+        "sansNom": true,
+        "ile": "Yap",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "6a",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. VI, fig. 6 a : un des motifs les plus usités des sculptures des maisons de Yap (« die gebräuchlichsten Muster der yapschen, in den Häusern angewandten Schnitzereien », fig. 6 a-g)."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-6-b",
+      "source": "kubary-1895",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [935, 1780, 1474, 1885],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif de sculpture de maison, Yap (b)",
+        "sansNom": true,
+        "ile": "Yap",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "6b",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. VI, fig. 6 b : un des motifs les plus usités des sculptures des maisons de Yap (« die gebräuchlichsten Muster der yapschen, in den Häusern angewandten Schnitzereien », fig. 6 a-g)."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-6-c",
+      "source": "kubary-1895",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [190, 1930, 535, 2040],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif de sculpture de maison, Yap (c)",
+        "sansNom": true,
+        "ile": "Yap",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "6c",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. VI, fig. 6 c : un des motifs les plus usités des sculptures des maisons de Yap (« die gebräuchlichsten Muster der yapschen, in den Häusern angewandten Schnitzereien », fig. 6 a-g)."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-6-d",
+      "source": "kubary-1895",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [560, 1930, 915, 2040],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif de sculpture de maison, Yap (d)",
+        "sansNom": true,
+        "ile": "Yap",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "6d",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. VI, fig. 6 d : un des motifs les plus usités des sculptures des maisons de Yap (« die gebräuchlichsten Muster der yapschen, in den Häusern angewandten Schnitzereien », fig. 6 a-g)."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-6-e",
+      "source": "kubary-1895",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [945, 1930, 1474, 2040],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif de sculpture de maison, Yap (e)",
+        "sansNom": true,
+        "ile": "Yap",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "6e",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. VI, fig. 6 e : un des motifs les plus usités des sculptures des maisons de Yap (« die gebräuchlichsten Muster der yapschen, in den Häusern angewandten Schnitzereien », fig. 6 a-g)."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-6-f",
+      "source": "kubary-1895",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [310, 2080, 1345, 2205],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif de sculpture de maison, Yap (f)",
+        "sansNom": true,
+        "ile": "Yap",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "6f",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. VI, fig. 6 f : un des motifs les plus usités des sculptures des maisons de Yap (« die gebräuchlichsten Muster der yapschen, in den Häusern angewandten Schnitzereien », fig. 6 a-g)."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-6-g",
+      "source": "kubary-1895",
+      "pagePdf": 152,
+      "zoom": 4,
+      "cadre": [342, 2232, 1350, 2399],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Motif de sculpture de maison, Yap (g)",
+        "sansNom": true,
+        "ile": "Yap",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "6g",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. VI, fig. 6 g : un des motifs les plus usités des sculptures des maisons de Yap (« die gebräuchlichsten Muster der yapschen, in den Häusern angewandten Schnitzereien », fig. 6 a-g)."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-9-2",
+      "source": "kubary-1895",
+      "pagePdf": 158,
+      "zoom": 4,
+      "cadre": [99, 242, 495, 2295],
+      "rotation": 0,
+      "masques": [[151, 1923, 346, 1973], [186, 56, 231, 98]],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Sparre sculptée du Ut de Sapulion",
+        "sansNom": true,
+        "ile": "Fefan",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "2",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. IX, fig. 2 : sparres de toit sculptées et peintes du Ut (maison commune) de Sapulion, à Sópore, île de Fefan, îles Ruk. Kubary dit en avoir trouvé 4 sur plus de 90 sparres, que leurs propriétaires tiennent pour de précieux objets d’art, transférés des vieux Ut dans les nouveaux ; il y voit les restes d’un art de bâtir plus soigné."
+        }
+      }
+    },
+    {
+      "id": "fm-kubary-11-8",
+      "source": "kubary-1895",
+      "pagePdf": 162,
+      "zoom": 4,
+      "cadre": [1240, 2027, 1560, 2215],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Anneaux de l’avant-bras, tatouage de Sonsorol",
+        "sansNom": true,
+        "ile": "Sonsorol",
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "planche": "XI",
+          "figure": "8",
+          "page": null,
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XI, fig. 8 : les anneaux de l’avant-bras (tatouage de Sonsorol, « Sonsol »)."
+        }
+      }
+    },
+    {
+      "id": "fm-edge-179-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 396,
+      "zoom": 4,
+      "cadre": [1700, 90, 1950, 1600],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pagaie de danse",
+        "sansNom": true,
+        "ile": "Mortlock",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "179",
+          "figure": "2",
+          "page": null,
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 179 (collection Pitt Rivers, Oxford, « Caroline Islands »), no 2 : « A dance paddle with blade ornamented in yellow & black », Mortlock Id. ; longueur 60 pouces. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fm-edge-179-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 396,
+      "zoom": 4,
+      "cadre": [600, 330, 1650, 970],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Herminette à lame ligaturée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "179",
+          "figure": "1",
+          "page": null,
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 179 (collection Pitt Rivers, Oxford, « Caroline Islands »), no 1 : herminette (« Adze ») dont la lame est ligaturée à la cordelette, avec au-dessus une bande d’écorce noire (?) ornée de rangs de cauris rouges (« red cowry eyes ») ; longueur 60 pouces. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

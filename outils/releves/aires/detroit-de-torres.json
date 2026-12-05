@@ -1,0 +1,945 @@
+{
+  "aire": "detroit-de-torres",
+  "prefixe": "ts-",
+  "sources": {
+    "haddon-1894": {
+      "fichier": "haddon-1894.pdf",
+      "telechargement": "https://archive.org/download/decorativeartbr00haddgoog/decorativeartbr00haddgoog.pdf"
+    }
+  },
+  "communs": {
+    "aire": "detroit-de-torres",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["gravure"]
+  },
+  "releves": [
+    {
+      "id": "ts-haddon-i-1",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [984, 543, 1576, 810],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Muralug",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "1",
+          "contexte": "Partie centrale de l’ornementation de la mâchoire supérieure du grand tambour, warup. Réduit de moitié d’après un frottis. Muralug ; British Museum (C. C. 6915 ; collection Kennett)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-2",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [624, 574, 872, 1038],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Nagir",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "2",
+          "contexte": "Partie centrale de l’ornementation de la mâchoire supérieure du grand tambour, warup. Réduit de moitié d’après un frottis. Nagir ; collection de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-3",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [1212, 1010, 1487, 1237],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "3",
+          "contexte": "Partie centrale de l’ornementation de la mâchoire supérieure du grand tambour, warup. Réduit de moitié d’après un frottis. Sans localité ; Edinburgh Museum (1885. 84)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-4",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [1720, 548, 2118, 860],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "4",
+          "contexte": "Partie centrale de l’ornementation de la mâchoire supérieure du grand tambour, warup. Réduit de moitié d’après un frottis. Sans localité ; Cambridge Museum (o. m. 92. 9). La ligne supérieure et la boucle terminale sont colorées en rouge dans l’original."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-5",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [846, 1335, 1769, 2125],
+      "masques": [[787, 0, 923, 398], [0, 325, 104, 465]],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Tud",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "5",
+          "contexte": "Partie centrale de l’ornementation de la mâchoire supérieure du grand tambour, warup. Réduit de moitié d’après un frottis. Tud ; British Museum (C. C. ; collection Haddon)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-6",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [1600, 978, 2137, 1733],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Nagir",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "6",
+          "contexte": "Partie centrale de l’ornementation de la mâchoire supérieure du grand tambour, warup. Réduit de moitié d’après un frottis. Nagir ; collection de M. J. Edge-Partington (collecté par l’auteur)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-7",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [507, 1072, 989, 1769],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Saibai",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "7",
+          "contexte": "Partie centrale de l’ornementation de la mâchoire supérieure du grand tambour, warup. Réduit de moitié d’après un frottis. Saibai ; collection de M. A. Goldie. L’espace triangulaire blanc central est coloré en rouge dans l’original."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-9",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [649, 2072, 911, 2604],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Mer",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "9",
+          "contexte": "Ornement de bande sur un warup. Réduit de moitié d’après un frottis. Mer ; collection du professeur C. Stewart (collecté par l’auteur)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-10",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [1011, 2213, 1135, 2450],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Tud",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "10",
+          "contexte": "Ornement de bande sur un warup. Réduit de moitié d’après un frottis. Tud ; British Museum (voir la figure 5)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-11",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [1239, 2207, 1373, 2460],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Nagir",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "11",
+          "contexte": "Ornement de bande sur un warup. Réduit de moitié d’après un frottis. Nagir ; collection de l’auteur (voir la figure 2)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-12",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [1472, 2140, 1826, 2582],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Warup",
+        "ile": "Saibai",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "12",
+          "contexte": "Ornement de bande sur un warup. Réduit de moitié d’après un frottis. Saibai ; Dresden Museum (6357)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-i-13",
+      "source": "haddon-1894",
+      "pagePdf": 295,
+      "zoom": 4,
+      "cadre": [1834, 2040, 2067, 2765],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 700,
+      "inverse": true,
+      "fiche": {
+        "nom": "Buruburu",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "I",
+          "figure": "13",
+          "contexte": "Dessin sur un petit tambour, buruburu (sans localité) ; Cambridge Museum (o. m. 86. 71) ; voir la figure 17 c, p. 43. Le texte dit que le buruburu est un tambour plus cylindrique que le warup, avec un manche toujours présent."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-23",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [1647, 419, 2113, 639],
+      "masques": [[36, 0, 103, 21]],
+      "seuil": 200,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Requin, motif sur nacre",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "23",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Requin (Carcharodon rondeletii ?) ; coquille de nacre ; Berlin Museum (vi. 657)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-25",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [1627, 1046, 2129, 1262],
+      "masques": [[13, 0, 86, 41]],
+      "seuil": 200,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Requin-zèbre ou requin-tigre, motif sur pipe",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "25",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Requin-zèbre ou requin-tigre (Stegostoma tigrinum) ? ; British Museum (collection Douglas). Dans l’autre dessin de cette pipe, le corps du requin est couvert de lignes transversales."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-29",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [1588, 679, 2113, 967],
+      "masques": [[22, 8, 85, 74]],
+      "seuil": 200,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Poisson-sucet, motif sur nacre",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "29",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Poisson-sucet (Echeneis naucrates) ; coquille de nacre ; Berlin Museum (vi. 657)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-30",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [905, 2601, 1291, 2892],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 1500,
+      "fiche": {
+        "nom": "Petit poisson, motif sur peigne, Mer",
+        "sansNom": true,
+        "ile": "Mer",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "30",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Larve de gymnodonte ? ; peigne en bois ; voir la figure 3 b, p. 16 ; Mer ; British Museum (collection Haddon)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-32",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [561, 1978, 785, 2267],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Rainette, motif sur pipe",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "32",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Rainette (Hyla coerulea) ; pipe à tabac ; Oxford Museum."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-36",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [950, 1327, 1380, 2533],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "fiche": {
+        "nom": "Crocodile, motif gravé, Saibai",
+        "sansNom": true,
+        "ile": "Saibai",
+        "type": "animal",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "36",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Crocodile (Crocodilus porosus) ; Saibai ; voir la figure 33."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-37",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [1200, 2873, 1725, 3133],
+      "masques": [[280, 200, 360, 260]],
+      "seuil": 230,
+      "tailleMini": 700,
+      "fiche": {
+        "nom": "Casoar, motif sur tambour",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "37",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Casoar (Casuarius) ; buruburu ; voir la figure 17 c, p. 43 ; Cambridge (o. m. 86. 71)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-38",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [367, 1643, 798, 1938],
+      "masques": [[113, 157, 186, 217]],
+      "seuil": 170,
+      "tailleMini": 1500,
+      "fiche": {
+        "nom": "Aigle de mer, motif gravé, Muralug",
+        "sansNom": true,
+        "ile": "Muralug",
+        "type": "animal",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "38",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Aigle de mer (Haliaetus) ; Muralug ; voir la figure 19."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-39",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [236, 1050, 950, 1215],
+      "masques": [],
+      "seuil": 230,
+      "tailleMini": 700,
+      "fiche": {
+        "nom": "Dauphin, motif gravé",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "39",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Dauphin (Delphinus ?) ; British Museum ; voir la figure 25."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-41",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [1360, 1293, 2262, 1543],
+      "masques": [[700, 234, 790, 250]],
+      "seuil": 245,
+      "tailleMini": 120,
+      "fiche": {
+        "nom": "Dugong, motif sur tambour",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "41",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Dugong (Halicore australis) ; warup ; collection du Rév. E. B. Savage ; voir la figure 15, p. 39."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-42",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [274, 2460, 878, 2873],
+      "masques": [[419, 300, 493, 367]],
+      "seuil": 200,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Dingo, motif gravé, Saibai",
+        "sansNom": true,
+        "ile": "Saibai",
+        "type": "animal",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "42",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Dingo (Canis dingo) ; Saibai ; voir la figure 33."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iii-45",
+      "source": "haddon-1894",
+      "pagePdf": 303,
+      "zoom": 4,
+      "cadre": [1800, 2100, 2167, 3036],
+      "masques": [[320, 530, 367, 613]],
+      "seuil": 230,
+      "tailleMini": 700,
+      "fiche": {
+        "nom": "Homme portant une tortue, Saibai",
+        "sansNom": true,
+        "ile": "Saibai",
+        "type": "figure-humaine",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "III",
+          "figure": "45",
+          "contexte": "Représentation d’animal, planche III ; réduit environ de moitié. Homme avec une tortue ; Saibai ; voir la figure 33. L’homme porte une ceinture, des brassards (musur) et des jambières (makamak)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-46",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [286, 295, 1573, 566],
+      "masques": [],
+      "seuil": 235,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 300000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Requin sculpté",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IV",
+          "figure": "46",
+          "contexte": "Planche IV. Requin (Charcarodon ?) sculpté dans le bois ; longueur 171 mm ; Liverpool Museum. D’après un croquis de l’auteur. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-52",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [233, 1146, 1042, 1417],
+      "masques": [[0, 0, 809, 7]],
+      "seuil": 215,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 300000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Dĕger",
+        "ile": "Mer",
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "52",
+          "contexte": "Planche IV. Charme à dugong, dĕger, sculpté dans le bois ; Mer ; longueur 160 mm ; collection de l’auteur. Le texte dit que les petits modèles de dugong en bois, d’environ 150 mm, degger, sont courants à Mer et en reproduisent assez fidèlement les traits. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-57",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [760, 1909, 1460, 2040],
+      "masques": [],
+      "seuil": 235,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 300000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Wap",
+        "ile": "Mabuiag",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "57",
+          "contexte": "Planche IV. Extrémité du manche d’un wap (harpon à dugong) ; Mabuiag ; longueur de la tête et du cou 590 mm, diamètre vertical 79 mm ; British Museum (C. C.) ; voir l’« Album ». D’après des croquis et des frottis. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-58",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [260, 2094, 995, 2261],
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 300000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Wap",
+        "ile": "Mer",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "58",
+          "contexte": "Planche IV. Vue de côté de l’extrémité d’un wap (harpon à dugong) ; Mer ; longueur de la tête 230 mm ; Glasgow Museum (89. 67. al. ; collection Bruce). D’après un croquis de l’auteur (les figures 58 à 60 sont les vues de côté, de dessus et de dessous). Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-61",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [288, 2871, 942, 3033],
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 300000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Wap",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "61",
+          "contexte": "Planche IV. Vue de côté d’un wap semblable (extrémité du harpon à dugong) ; longueur de la tête 230 mm ; British Museum (C. C. 3283 ; collection MacFarlane). D’après un croquis de l’auteur. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-62",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [1093, 2050, 1375, 2633],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Wap",
+        "ile": "Mabuiag",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "62",
+          "contexte": "Planche IV. Ornement de bande de la figure 57 (Mabuiag). Dessiné d’après l’objet par M. Wilson."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-63",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [1021, 2694, 1431, 3038],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Wap",
+        "ile": "Mabuiag",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "63",
+          "contexte": "Planche IV. Ornement des narines de la même pièce que la figure 57 (Mabuiag). Dessiné d’après l’objet par M. Wilson."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-64",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [1450, 1783, 1707, 2717],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Wap",
+        "ile": "Tud",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "64",
+          "contexte": "Planche IV. Ornement de bande d’un wap appartenant à Maino, chef de Tud. D’après un croquis de l’auteur."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-iv-65",
+      "source": "haddon-1894",
+      "pagePdf": 307,
+      "zoom": 4,
+      "cadre": [1502, 2767, 1683, 3030],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 600,
+      "fiche": {
+        "nom": "Wap",
+        "ile": "Tud",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "planche": "IV",
+          "figure": "65",
+          "contexte": "Planche IV. Ornement des narines du même wap que la figure 64, appartenant à Maino, chef de Tud."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-f3a",
+      "source": "haddon-1894",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [1276, 727, 1622, 1449],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Peigne en bois, Mer",
+        "sansNom": true,
+        "ile": "Mer",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "3, a",
+          "page": 16,
+          "contexte": "Frottis du manche d’un peigne en bois de Mer, collection de l’auteur ; réduit aux deux tiers. Le texte dit que ce peigne présente un motif symétrique par rapport à la ligne médiane."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-f3b",
+      "source": "haddon-1894",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [1663, 677, 2116, 1518],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Peigne en bois, Mer",
+        "sansNom": true,
+        "ile": "Mer",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "3, b",
+          "page": 16,
+          "contexte": "Frottis du manche d’un peigne en bois de Mer, British Museum, collecté par l’auteur ; réduit aux deux tiers. Le texte dit que le dessin, simple, est élégant, que des yeux conventionnels y sont représentés et qu’un poisson grotesque est gravé au dos (planche III, figure 30)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-f5b",
+      "source": "haddon-1894",
+      "pagePdf": 29,
+      "zoom": 4,
+      "cadre": [1613, 1114, 1840, 1520],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Sabagorar",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "figure": "5, b",
+          "page": 17,
+          "contexte": "Frottis de motifs découpés dans des objets en écaille de tortue, réduit de moitié : partie centrale d’un sabagorar, British Museum (voir la figure 12). Le texte dit que les ornements en écaille de tortue appelés sabagorar sont décorés d’une manière très semblable à celle des ter (lignes profondément incisées ou lignes finement ondulées gravées)."
+        }
+      }
+    },
+    {
+      "id": "ts-haddon-f5c",
+      "source": "haddon-1894",
+      "pagePdf": 29,
+      "zoom": 4,
+      "cadre": [1867, 1062, 1968, 1507],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Ter",
+        "ile": "Mer",
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "sansNom": false,
+        "releve": {
+          "figure": "5, c",
+          "page": 17,
+          "contexte": "Frottis de motifs découpés dans des objets en écaille de tortue, réduit de moitié : extrémité supérieure d’un ter de Mer, British Museum. Le texte dit que ces outils, ter, servaient à percer le nez des nourrissons et à effilocher les feuilles dont on faisait les jupes, et qu’ils faisaient partie du trousseau de mariage d’une jeune fille ; le motif est fait ici de lignes profondément incisées et de lignes finement ondulées gravées."
+        }
+      }
+    }
+  ]
+}

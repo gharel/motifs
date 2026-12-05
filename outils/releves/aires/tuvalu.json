@@ -1,0 +1,430 @@
+{
+  "aire": "tuvalu",
+  "prefixe": "tv-",
+  "sources": {
+    "hedley-1897": {
+      "fichier": "hedley-1897.pdf",
+      "telechargement": "https://archive.org/download/atolloffunafutie00austiala/atolloffunafutie00austiala.pdf"
+    }
+  },
+  "communs": {
+    "aire": "tuvalu",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "tv-hedley-14",
+      "source": "hedley-1897",
+      "pagePdf": 329,
+      "zoom": 4,
+      "cadre": [168, 218, 222, 932],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Apa",
+        "ile": "Funafuti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "14",
+          "page": 248,
+          "contexte": "Hedley (1897), figure 14 : arme de jet, « apa », modèle fait pour l’auteur par un vieil homme tatoué de Funafuti, les armes d’origine ayant disparu. Pièce lisse de bois dur et lourd (sans doute Pemphis), en fuseau, pointue aux deux bouts ; elle pèse une livre cinq onces et mesure deux pieds de long (≈ 61 cm) pour un pouce trois quarts de plus grand diamètre. On la lançait sur l’ennemi au combat. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-15",
+      "source": "hedley-1897",
+      "pagePdf": 329,
+      "zoom": 4,
+      "cadre": [128, 988, 242, 1568],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Lakautaua",
+        "ile": "Funafuti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "15",
+          "page": 248,
+          "contexte": "Hedley (1897), figure 15 : modèle de massue-épée, « lakautaua », fait pour l’auteur par le même vieil homme de Funafuti ; grossièrement façonné, il donne sans doute l’aspect général de l’arme ancienne. Lame étroite et lancéolée, tronquée au bout, s’amincissant vers un manche arrondi ; à mi-longueur, une encoche d’un demi-pouce de chaque côté ; de là vers le bout, la lame est ornée sur les deux côtés et les deux faces de vingt cannelures peu profondes, alternées d’une face à l’autre de façon à denteler le bord. Bois dur (sans doute Pemphis) ; une livre trois onces ; un pied sept pouces de long (≈ 48 cm) sur deux pouces et demi de large. L’auteur pense que dents et encoches servaient à saisir et briser les lances de l’ennemi. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-59",
+      "source": "hedley-1897",
+      "pagePdf": 375,
+      "zoom": 4,
+      "cadre": [200, 400, 618, 586],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Appui-tête",
+        "ile": "Funafuti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "59",
+          "page": 294,
+          "contexte": "Hedley (1897), figure 59 : « a characteristic specimen of a Funafuti head-rest » (un appui-tête caractéristique de Funafuti). Planche grossièrement taillée, asymétrique, légèrement arquée, portée par deux pieds rugueux et tordus, le tout d’une seule pièce ; bois dur et lourd, poli par l’usage par endroits ; trois livres ; vingt pouces de long (≈ 51 cm), trois et demi de large, cinq de haut. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "tv-hedley-64",
+      "source": "hedley-1897",
+      "pagePdf": 378,
+      "zoom": 4,
+      "cadre": [702, 1182, 1008, 1458],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Tourouma",
+        "ile": "Funafuti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "64",
+          "page": 297,
+          "contexte": "Hedley (1897), figure 64 : boîte-baquet à couvercle, « tourouma ». Les gens de Funafuti emploient ces boîtes de bois sculptées pour garder nourriture, hameçons, tabac et menus objets en pirogue ; le couvercle, attaché par une cordelette, ferme assez bien pour garder le contenu au sec même si la pirogue est submergée. Cette troisième forme a un taquet central sur le couvercle et des taquets à mi-hauteur sur la boîte ; fond plat, sans pieds ; huit pouces de haut jusqu’au taquet (≈ 20 cm). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-65",
+      "source": "hedley-1897",
+      "pagePdf": 379,
+      "zoom": 4,
+      "cadre": [200, 460, 390, 575],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Babanak",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "65",
+          "page": 298,
+          "contexte": "Hedley (1897), figure 65 : plat de bois d’un modèle peu commun, le « babanak », dont le nom, selon l’auteur, suggère une origine micronésienne. Grossièrement circulaire, à paroi évasée finissant en lèvre ; quatre pouces et demi de haut, douze et demi de diamètre en haut (≈ 32 cm), sept à la base. L’auteur note que les bols des Ellice sont sans aucun décor sculpté. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-66",
+      "source": "hedley-1897",
+      "pagePdf": 379,
+      "zoom": 4,
+      "cadre": [510, 475, 725, 545],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Kumiti",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "66",
+          "page": 298,
+          "contexte": "Hedley (1897), figure 66 : le bol à nourriture ordinaire, appelé ici « kumiti ». Auge elliptique s’effilant vers des tenons à chaque bout, sur une base plate de la moitié de la longueur ; deux livres neuf onces ; trois pouces un quart de haut, dix-neuf et demi de long (≈ 50 cm), neuf un quart de large. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-67",
+      "source": "hedley-1897",
+      "pagePdf": 379,
+      "zoom": 4,
+      "cadre": [865, 425, 1035, 565],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 235,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 4,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Kumiti tuki",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "67",
+          "page": 298,
+          "contexte": "Hedley (1897), figure 67 : mortier de bois où l’on pile le taro ou le coco, appelé « kumiti tuki » ; elliptique plutôt que rond, apparemment de bois de Calophyllum ; six livres ; huit pouces de haut (≈ 20 cm), creusé sur six pouces. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-68",
+      "source": "hedley-1897",
+      "pagePdf": 379,
+      "zoom": 4,
+      "cadre": [200, 1485, 315, 1695],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Jini",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "68",
+          "page": 298,
+          "contexte": "Hedley (1897), figure 68 : pilon à écraser le taro et le coco, du modèle appelé « jini » ; ovale asymétrique, tronqué au gros bout, surmonté à l’autre d’un bouton ; bois dur et lourd, poli, peut-être Thespesia ; trois livres six onces ; dix pouces de long (≈ 25 cm). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-69",
+      "source": "hedley-1897",
+      "pagePdf": 380,
+      "zoom": 4,
+      "cadre": [875, 365, 945, 665],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Pilon à manche en pagode",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "69",
+          "page": 299,
+          "contexte": "Hedley (1897), figure 69 : autre pilon, droit, de dix-huit pouces de long (≈ 46 cm), s’effilant de deux pouces et demi à un demi-pouce ; un manche en forme de pagode est formé par une sculpture incisée des quatre derniers pouces. Bois de Pemphis, selon l’auteur. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "tv-hedley-70",
+      "source": "hedley-1897",
+      "pagePdf": 380,
+      "zoom": 4,
+      "cadre": [815, 245, 875, 675],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Tuki tuki",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "70",
+          "page": 299,
+          "contexte": "Hedley (1897), figure 70 : troisième forme de pilon, « tuki tuki », en forme de massue, de deux pieds sept pouces et demi (≈ 80 cm) ; diamètre de trois pouces trois quarts à un bout et d’un pouce et demi à l’autre ; cinq livres huit onces. On s’en servait debout, les petits pilons s’employant assis. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-71",
+      "source": "hedley-1897",
+      "pagePdf": 380,
+      "zoom": 4,
+      "cadre": [695, 1038, 955, 1115],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Batti",
+        "ile": "Funafuti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "71",
+          "page": 299,
+          "contexte": "Hedley (1897), figure 71 : le tambour de Funafuti, « batti », du type polynésien : un simple tronc creusé en forme de bateau, frappé à l’extérieur. Il servait autrefois aux danses et aux fêtes ; il ne sert plus qu’à appeler les fidèles au temple. L’exemplaire usé obtenu par l’auteur pesait quatre livres quatre onces et mesurait dix-neuf pouces de long (≈ 48 cm) ; la baguette, « kouta », dix pouces. Dans un autre exemplaire, le tambour était de bois de Thespesia et la baguette de Pemphis. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-pl15-1",
+      "source": "hedley-1897",
+      "pagePdf": 396,
+      "zoom": 4,
+      "cadre": [412, 68, 768, 1915],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 5000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Vaka",
+        "ile": "Funafuti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XV",
+          "figure": "1",
+          "contexte": "Hedley (1897), planche XV, figure 1 : « A canoe from Funafuti » (une pirogue de Funafuti), dessinée par C. Hedley. Dans le texte : des grands navires anciens ne subsiste que la petite pirogue de pêche à balancier, « vaka ». Les pirogues de Funafuti ne sont que de petites embarcations, bonnes pour la pêche ou la traversée du lagon ; elles vont à la voile et à la pagaie, la voile, autrefois de nattes de palme ou de pandanus, étant hissée sur deux mâts convergents. Elles calent environ six pouces et pèsent environ un quintal et demi. La plate-forme du balancier ne sert qu’à porter pagaies, mâts, perches et cannes à pêche ; on ne s’y assied jamais. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "tv-hedley-pl15-8",
+      "source": "hedley-1897",
+      "pagePdf": 396,
+      "zoom": 4,
+      "cadre": [780, 865, 905, 1115],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 242,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 5,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Écope",
+        "ile": "Funafuti",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XV",
+          "figure": "8",
+          "contexte": "Hedley (1897), planche XV, figure 8 : « Bailer » (écope), dessinée par C. Hedley. Dans le texte : « The Funafuti bailer » (l’écope de Funafuti) est une pelle simple, étroite et profonde, sans doute de bois de Calophyllum ; une livre cinq onces ; un pied de long (≈ 30 cm), deux pouces et demi de profondeur, cinq pouces et demi de large à l’arrière et deux et demi à l’avant. Les côtés sont à angle droit du dos et du fond ; la poignée est une languette médiane attachée au dos et au fond, de sept pouces de long ; le dessous est arrondi pour épouser le fond de la pirogue. Comme la plupart des objets de Funafuti, les écopes se distinguent par leur aspect brut, inachevé, sans le décor sculpté des écopes d’autres archipels. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "tv-hedley-pl15-9",
+      "source": "hedley-1897",
+      "pagePdf": 396,
+      "zoom": 4,
+      "cadre": [1005, 845, 1075, 1210],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 220,
+      "tailleMini": 2000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pagaie",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XV",
+          "figure": "9",
+          "contexte": "Hedley (1897), planche XV, figure 9 : « Paddle » (pagaie), dessinée par C. Hedley. Dans le texte : les pagaies sont faites strictement pour l’usage, nullement pour la montre. L’exemplaire décrit pèse deux livres deux onces et mesure quatre pieds six pouces (≈ 1,37 m), moitié manche, moitié pale ; le manche fait un pouce et demi de côté, la pale cinq pouces et demi de large, amincie jusqu’à un bord fin, à épaules obliques, côtés parallèles et pointe lancéolée. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    }
+  ]
+}

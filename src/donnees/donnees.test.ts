@@ -10,7 +10,7 @@ import essencesJson from "./essences.json";
 import { AIRES, TOUTES_AIRES } from "../corpus";
 import { ZONES } from "../vues/carte-aires";
 
-const parFichier = import.meta.glob<Motif[]>("./{marquises,polynesie,nouvelle-caledonie,vanuatu,nouvelle-zelande,fidji,tonga,samoa,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
+const parFichier = import.meta.glob<Motif[]>("./{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
 const parAire = Object.fromEntries(Object.entries(parFichier).map(([f, l]) => [f.replace(/^\.\/|\.json$/g, ""), l]));
 const SOURCES = sources as Record<string, Source>;
 const tous = Object.values(parAire).flat();
@@ -134,6 +134,7 @@ interface Essence {
   usages?: (Ref & { texte: string })[] | null;
   protection?: (Ref | null) | Ref[];
   sources: { n: number; titre: string; url?: string }[];
+  images?: { vue: string; fichier: string; auteur: string; licence: string; source: string }[];
 }
 
 describe("essences", () => {
@@ -146,5 +147,19 @@ describe("essences", () => {
     for (const r of refs) expect(n.has(r.source), `${e.id} : référence ${r.source}`).toBe(true);
     for (const s of e.sources) expect(s.titre).toBeTruthy();
     expect(e.nomLatin).toBeTruthy();
+  });
+  // Spec 024 : au plus une image par vue, fichier présent, licence libre (jamais NC ni ND), auteur et page d’origine.
+  const fichiersEssences = new Set(Object.keys(import.meta.glob("../../public/essences/*.webp")).map((f) => f.split("/").pop()));
+  it.each(essences.map((e) => [e.id, e] as const))("%s : images libres, une par vue", (_id, e) => {
+    const vues = new Set<string>();
+    for (const i of e.images ?? []) {
+      expect(["arbre", "feuille", "ecorce", "bois"]).toContain(i.vue);
+      expect(vues.has(i.vue), `${e.id} : deux images pour ${i.vue}`).toBe(false);
+      vues.add(i.vue);
+      expect(fichiersEssences.has(i.fichier), `${e.id} : ${i.fichier} absent de public/essences/`).toBe(true);
+      expect(i.licence).toMatch(/^(Domaine public|CC0( 1\.0)?|CC BY(-SA)? [0-9.]+( [A-Za-z]+)?)$/);
+      expect(i.auteur).toBeTruthy();
+      expect(i.source).toMatch(/^https:\/\//);
+    }
   });
 });

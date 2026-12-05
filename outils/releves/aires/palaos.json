@@ -1,0 +1,914 @@
+{
+  "aire": "palaos",
+  "prefixe": "pw-",
+  "sources": {
+    "kubary-1895": {
+      "fichier": "kubary-1895.pdf",
+      "telechargement": "https://archive.org/download/ethnographischeb00kuba/ethnographischeb00kuba.pdf"
+    },
+    "kramer-1926": {
+      "fichier": "kramer-1926-palau3.pdf",
+      "telechargement": "https://archive.org/download/ergebnissedersud0003prof/ergebnissedersud0003prof.pdf"
+    },
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    }
+  },
+  "communs": {
+    "aire": "palaos",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "pw-kubary-41-8",
+      "source": "kubary-1895",
+      "pagePdf": 414,
+      "zoom": 4,
+      "cadre": [206, 1998, 1500, 2440],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Golik",
+        "sansNom": false,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "Représente le Pteropus keraudrenii (roussette)",
+            "original": "den Pteropus Keraudrenii vorstellend",
+            "source": "kubary-1895",
+            "page": 303
+          }
+        ],
+        "releve": {
+          "planche": "XLI",
+          "figure": "8",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XLI, fig. 8 : partie d’une poutre golik d’une maison commune (bay), sculptée et peinte ; Kubary dit qu’elle représente le Pteropus keraudrenii (roussette)."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-41-9",
+      "source": "kubary-1895",
+      "pagePdf": 414,
+      "zoom": 4,
+      "cadre": [100, 1271, 745, 1405],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Frise de bécasseaux, bay",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "XLI",
+          "figure": "9",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XLI, fig. 9 : frise d’oiseaux de rivage (« Strandläufer ») pour les corniches orsogókl d’une maison commune (bay)."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-41-2",
+      "source": "kubary-1895",
+      "pagePdf": 414,
+      "zoom": 4,
+      "cadre": [968, 335, 1154, 625],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Ogúl a galábat",
+        "sansNom": false,
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "XLI",
+          "figure": "2",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XLI, fig. 2 : vue de face d’un ogúl a galábat (ornement de maison commune), orné de blelék."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-41-4",
+      "source": "kubary-1895",
+      "pagePdf": 414,
+      "zoom": 4,
+      "cadre": [383, 560, 575, 1115],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Ogúl a galábat",
+        "sansNom": false,
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "XLI",
+          "figure": "4",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XLI, fig. 4 : vue de face d’un ogúl a galábat (ornement de maison commune), orné de blelék."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-42-2",
+      "source": "kubary-1895",
+      "pagePdf": 416,
+      "zoom": 4,
+      "cadre": [511, 266, 720, 2310],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Omgúuk",
+        "sansNom": false,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "Représente le poisson sogós (Belone sp.)",
+            "original": "den Fisch Sogós (Belone sp.) vorstellend",
+            "source": "kubary-1895",
+            "page": 303
+          }
+        ],
+        "releve": {
+          "planche": "XLII",
+          "figure": "2a",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XLII, fig. 2a : face inférieure d’une poutre omgúuk de maison commune, qui figure le poisson sogós (Belone sp.)."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-40-13",
+      "source": "kubary-1895",
+      "pagePdf": 412,
+      "zoom": 4,
+      "cadre": [1225, 166, 1600, 500],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Manidap",
+        "sansNom": false,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "Représente le manidap (l’araignée)",
+            "original": "den Manidap (Spinne) vorstellend",
+            "source": "kubary-1895",
+            "page": 303
+          }
+        ],
+        "releve": {
+          "planche": "XL",
+          "figure": "13",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XL, fig. 13 : face inférieure d’un argoy (poutre de maison commune) ; Kubary dit que les fig. 13 à 15 représentent le manidap (l’araignée)."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-40-14",
+      "source": "kubary-1895",
+      "pagePdf": 412,
+      "zoom": 4,
+      "cadre": [1290, 570, 1600, 918],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Manidap",
+        "sansNom": false,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "Représente le manidap (l’araignée)",
+            "original": "den Manidap (Spinne) vorstellend",
+            "source": "kubary-1895",
+            "page": 303
+          }
+        ],
+        "releve": {
+          "planche": "XL",
+          "figure": "14",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XL, fig. 14 : face inférieure d’un argoy ; Kubary dit que les fig. 13 à 15 représentent le manidap (l’araignée)."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-40-15",
+      "source": "kubary-1895",
+      "pagePdf": 412,
+      "zoom": 4,
+      "cadre": [1240, 996, 1600, 1376],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Manidap",
+        "sansNom": false,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "Représente le manidap (l’araignée)",
+            "original": "den Manidap (Spinne) vorstellend",
+            "source": "kubary-1895",
+            "page": 303
+          }
+        ],
+        "releve": {
+          "planche": "XL",
+          "figure": "15",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XL, fig. 15 : face inférieure d’un argoy ; Kubary dit que les fig. 13 à 15 représentent le manidap (l’araignée)."
+        }
+      }
+    },
+    {
+      "id": "pw-kubary-40-18",
+      "source": "kubary-1895",
+      "pagePdf": 412,
+      "zoom": 4,
+      "cadre": [801, 1607, 1128, 2000],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 350,
+      "fiche": {
+        "nom": "Tañatañ",
+        "sansNom": false,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["gravure", "peinture"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "Représente les tañatañ (étoiles de mer)",
+            "original": "Taftatan (Seesterne)",
+            "source": "kubary-1895",
+            "page": 303
+          }
+        ],
+        "releve": {
+          "planche": "XL",
+          "figure": "18",
+          "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XL, fig. 18 : face inférieure d’un argoy ; Kubary dit que les fig. 16 et 18 représentent les tañatañ (étoiles de mer)."
+        }
+      }
+    },
+    {
+      "id": "pw-edge-181",
+      "source": "edge-partington-1890",
+      "pagePdf": 400,
+      "zoom": 4,
+      "cadre": [370, 190, 2215, 1460],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Récipient à boisson incrusté de nacre, bay de Wilson",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "181",
+          "figure": "unique",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 181 (British Museum, « Pelew Islands »), n° unique : « récipient de bois incrusté de coquillage, qui a servi à contenir une boisson, donné par le roi Abba Thulle au capitaine Wilson, 1783 » (renvoi à l’ouvrage de Keate sur les îles Pelew, 1788, pl. 1). Longueur 36 pouces (environ 91 cm), hauteur 21 pouces (environ 53 cm). Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pw-edge-182-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 402,
+      "zoom": 4,
+      "cadre": [505, 175, 650, 1575],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 2500,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Poignard à manche sculpté de visages",
+        "sansNom": true,
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": ["bois", "os"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "182",
+          "figure": "1",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 182 (British Museum, « Pelew Islands »), n° 1 : « poignard fait de l’aiguillon d’une raie, à manche de bois sculpté » (renvoi à Wilson, pl. 5, fig. 1). Longueur environ 32 pouces et quart (environ 82 cm). Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pw-edge-182-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 402,
+      "zoom": 4,
+      "cadre": [690, 720, 1075, 1310],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Boîte à bétel incrustée de nacre",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "182",
+          "figure": "2",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 182 (British Museum, « Pelew Islands »), n° 2 : « boîte à bétel faite de bois de palmier incrusté de coquille de Conus ». Diamètre environ 2 pouces et quart, hauteur 4 pouces et demi. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pw-edge-182-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 402,
+      "zoom": 4,
+      "cadre": [1000, 270, 1535, 800],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Panier à couvercle incrusté de coquillages, à figures",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "182",
+          "figure": "3",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 182 (British Museum, « Pelew Islands »), n° 3 : « panier de bois à couvercle, incrusté de coquillages ; les habitants le suspendent dans leurs maisons pour l’usage et la décoration » (renvoi à Wilson, p. 510, pl. 5, fig. 3). Diamètre 7 pouces, hauteur 9 pouces. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pw-edge-182-9",
+      "source": "edge-partington-1890",
+      "pagePdf": 402,
+      "zoom": 4,
+      "cadre": [700, 1385, 2380, 1555],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Épée de bois d’un rubak, incrustée de coquillage",
+        "sansNom": true,
+        "ile": null,
+        "type": "animal",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "182",
+          "figure": "9",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 182 (British Museum, « Pelew Islands »), n° 9 : « épée de bois d’un rubak (chef), incrustée de coquillage » (renvoi à Wilson, pl. 2, fig. 1). Longueur 3 pieds 1 pouce et demi (environ 95 cm). Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26b",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [159, 566, 343, 606],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Blásak",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "zigzag, de omásăg « croiser »",
+            "original": "»Zickzack« von omásăg »kreuzen«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, b",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « b ». "
+        },
+        "autresNoms": ["blásăg"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26d",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [156, 738, 338, 786],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Kibelgúyus",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "griffe d’oiseau",
+            "original": "»Vogelklaue«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, d",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « d ». Krämer ajoute que Kubary ne comprenait pas ce nom et que le sens est peut-être lié à nguiës « serpent » ; ce motif se tatoue le plus souvent à la cheville."
+        },
+        "autresNoms": ["guklăgarm", "geibĕlgúiës"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26g",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [155, 1112, 344, 1152],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Deloékel",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "entaille",
+            "original": "»Einschnitt«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, g",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « g ». "
+        },
+        "autresNoms": ["delebégĕl"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26h",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [155, 1197, 345, 1239],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Pilsik",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "fourmis",
+            "original": "»Ameisen«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, h",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « h ». "
+        },
+        "autresNoms": ["blsisk"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26l",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [155, 1443, 344, 1479],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Klikoi",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "coquille de cardium au bord denté",
+            "original": "Cardium-Muschel mit gezähntem Rand",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, l",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « l ». "
+        },
+        "autresNoms": ["klikói"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26n",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [155, 1623, 339, 1658],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Bombátel",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "chaîne",
+            "original": "»Kette«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, n",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « n ». "
+        },
+        "autresNoms": ["bombátĕl"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26o",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [158, 1705, 339, 1747],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Tangatáng",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "étoile de mer",
+            "original": "»Seestern«",
+            "source": "kramer-1926",
+            "page": 39
+          },
+          {
+            "nature": "traduction",
+            "texte": "chauve-souris",
+            "original": "»Fledermaus«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, o",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « o ». "
+        },
+        "autresNoms": ["tangătang", "gasisualik"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26s",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [156, 1990, 210, 2039],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Butangteléu",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "croix ouverte",
+            "original": "»Kreuz offen«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, s",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « s ». "
+        },
+        "autresNoms": ["blútal teléu"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26t",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [151, 2060, 212, 2119],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "But. Klewídel",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "croix fermée",
+            "original": "»Kreuz geschlossen«",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, t",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « t ». "
+        },
+        "autresNoms": ["blútal klevídĕl"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26u",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [156, 2147, 206, 2195],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Goálek",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "oursin ; aussi klerdéu, un petit poisson",
+            "original": "Seeigel; auch klerdéu ein kleiner Fisch",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, u",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « u ». "
+        },
+        "autresNoms": ["goalăg"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-26v",
+      "source": "kramer-1926",
+      "pagePdf": 118,
+      "zoom": 4,
+      "cadre": [160, 2243, 205, 2287],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Kalebúkub",
+        "sansNom": false,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pièce de monnaie (voir ce mot)",
+            "original": "Geldstück s. d.",
+            "source": "kramer-1926",
+            "page": 39
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 26, v",
+          "page": 39,
+          "contexte": "Tableau des motifs de tatouage de Palau dans Krämer, Palau, vol. 3 (Abb. 26, p. 39) : la colonne « Kub. » donne l’orthographe de Kubary, la colonne « Kr. » celle de Krämer ; motif relevé : ligne « v ». "
+        },
+        "autresNoms": ["galebúgĕp"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-35",
+      "source": "kramer-1926",
+      "pagePdf": 134,
+      "zoom": 4,
+      "cadre": [930, 650, 1305, 2225],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Girt",
+        "sansNom": false,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "louche (cuiller à puiser)",
+            "original": "Schöpflöffel girt oder gongirt",
+            "source": "kramer-1926",
+            "page": 47
+          }
+        ],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 35",
+          "page": 47,
+          "contexte": "Krämer, Palau, vol. 3, Abb. 35 : louche (« Schöpflöffel girt oder gongirt ») pour l’éloge du sirop de coco et des boissons ; Krämer dit que le manche porte en général un couple, un homme et une femme superposés, taillé dans la masse, avec un lézard et un rat au sommet. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": ["gongirt"]
+      }
+    },
+    {
+      "id": "pw-kramer-1926-36",
+      "source": "kramer-1926",
+      "pagePdf": 134,
+      "zoom": 4,
+      "cadre": [1390, 560, 1730, 2235],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Louche à manche sculpté de trois femmes",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": null,
+          "figure": "Abb. 36",
+          "page": 47,
+          "contexte": "Krämer, Palau, vol. 3, Abb. 36 : louche à manche sculpté ; Krämer précise que, sur cette pièce, la figure représentée est celle de trois femmes (les manches portent d’ordinaire un couple, un homme et une femme, un lézard et un rat). Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

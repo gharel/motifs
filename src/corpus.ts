@@ -4,10 +4,10 @@
 import type { Aire, AireOuAutre, Motif, MonMotif, Source, Support, Technique, TypeMotif, Usage } from "./types";
 import usagesJson from "./donnees/usages.json";
 
-const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu,nouvelle-zelande,fidji,tonga,samoa,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
+const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
 const sourcesJson = import.meta.glob<Record<string, Source>>("./donnees/sources.json", { eager: true, import: "default" });
 
-const ORDRE_FICHIERS = ["marquises", "polynesie", "nouvelle-caledonie", "vanuatu", "nouvelle-zelande", "fidji", "tonga", "samoa", "iles-cook", "hawai", "rapa-nui"];
+const ORDRE_FICHIERS = ["marquises", "polynesie", "nouvelle-caledonie", "vanuatu", "palaos", "carolines", "papouasie-nouvelle-guinee", "detroit-de-torres", "salomon", "iles-marshall", "nouvelle-zelande", "rotuma", "fidji", "tuvalu", "kiribati", "tonga", "samoa", "tokelau", "niue", "iles-cook", "hawai", "rapa-nui"];
 /** Motifs dans l’ordre des aires (premières aires d’abord), pas dans l’ordre alphabétique des fichiers. */
 export const CORPUS: Motif[] = ORDRE_FICHIERS.flatMap((a) => aires[`./donnees/${a}.json`] ?? []);
 export const SOURCES: Record<string, Source> = Object.values(sourcesJson)[0] ?? {};
@@ -50,6 +50,17 @@ export const AIRES: Record<AireOuAutre, { nom: string; adjectif: string; lieu: s
   "iles-cook": { nom: "Îles Cook", adjectif: "des îles Cook", lieu: "aux îles Cook", couleur: "var(--aire-iles-cook)" },
   hawai: { nom: "Hawaï", adjectif: "hawaïens", lieu: "à Hawaï", couleur: "var(--aire-hawai)" },
   "rapa-nui": { nom: "Rapa Nui", adjectif: "de Rapa Nui", lieu: "à Rapa Nui", couleur: "var(--aire-rapa-nui)" },
+  "palaos": { nom: "Palaos", adjectif: "des Palaos", lieu: "aux Palaos", couleur: "var(--aire-palaos)" },
+  "carolines": { nom: "Carolines", adjectif: "des Carolines", lieu: "aux Carolines", couleur: "var(--aire-carolines)" },
+  "papouasie-nouvelle-guinee": { nom: "Papouasie-Nouvelle-Guinée", adjectif: "de Papouasie-Nouvelle-Guinée", lieu: "en Papouasie-Nouvelle-Guinée", couleur: "var(--aire-papouasie-nouvelle-guinee)" },
+  "detroit-de-torres": { nom: "Détroit de Torres", adjectif: "du détroit de Torres", lieu: "dans le détroit de Torres", couleur: "var(--aire-detroit-de-torres)" },
+  "iles-marshall": { nom: "Îles Marshall", adjectif: "des îles Marshall", lieu: "aux îles Marshall", couleur: "var(--aire-iles-marshall)" },
+  "rotuma": { nom: "Rotuma", adjectif: "de Rotuma", lieu: "à Rotuma", couleur: "var(--aire-rotuma)" },
+  "tuvalu": { nom: "Tuvalu", adjectif: "des Tuvalu", lieu: "aux Tuvalu", couleur: "var(--aire-tuvalu)" },
+  "kiribati": { nom: "Kiribati", adjectif: "des Kiribati", lieu: "aux Kiribati", couleur: "var(--aire-kiribati)" },
+  "tokelau": { nom: "Tokelau", adjectif: "des Tokelau", lieu: "aux Tokelau", couleur: "var(--aire-tokelau)" },
+  "niue": { nom: "Niue", adjectif: "de Niue", lieu: "à Niue", couleur: "var(--aire-niue)" },
+  "salomon": { nom: "Îles Salomon", adjectif: "des îles Salomon", lieu: "aux îles Salomon", couleur: "var(--aire-salomon)" },
   autre: { nom: "Autre", adjectif: "d’une autre aire", lieu: "ailleurs", couleur: "var(--muted-foreground)" },
 };
 
