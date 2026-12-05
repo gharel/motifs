@@ -81,9 +81,9 @@ function contenu(m: Motif): string {
           <button class="ui-btn" type="button" id="vers-frise">${icone("plus")}Ajouter à une frise</button>
           <a class="ui-btn ui-btn--outline" href="#/gabarit/motif/${encodeURIComponent(m.id)}">Gabarit à l’échelle</a>
           <a class="ui-btn ui-btn--outline" href="#/calque/motif/${encodeURIComponent(m.id)}">Calque</a>
-          <button class="ui-btn ui-btn--ghost" type="button" id="vers-carnet">Ajouter au carnet</button>
         </div>
-        <div class="rangee">
+        <div class="rangee outils-motif">
+          <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" id="vers-carnet">${icone("carnet")}Ajouter au carnet</button>
           <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/${encodeURIComponent(m.id)}">${icone("couches")}Niveaux de profondeur</a>
           <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/apercu/motif/${encodeURIComponent(m.id)}">${icone("oeil")}Aperçu sur la pièce</a>
           ${m.ordreTrace ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/motif/${encodeURIComponent(m.id)}?trace=1">${icone("lecture")}Tracé animé</a>` : ""}
@@ -124,7 +124,7 @@ function contenu(m: Motif): string {
         ${
           v.length
             ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Voisins ${esc(aire.lieu)}</h2><p class="ui-card__description">Même planche ou même type, dans la même aire.</p></div>
-              <div class="voisins">${v.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"><span class="v">${svgMotif(x)}</span>${esc(x.nom)}</a>`).join("")}</div></div>`
+              <div class="voisins">${v.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"><span class="v">${svgMotif(x)}</span><span class="n">${esc(x.nom)}</span></a>`).join("")}</div></div>`
             : ""
         }
         ${perso ? "" : `<p class="petit"><a href="${esc(lienSignalement(m))}" target="_blank" rel="noopener">${icone("drapeau")} Signaler une erreur sur ce motif</a></p>`}

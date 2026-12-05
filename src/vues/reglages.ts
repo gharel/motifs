@@ -36,7 +36,7 @@ function contenu(): string {
   const c = calibrage();
   const largeur = c?.largeurPx ?? Math.round((CARTE.l * 96) / 25.4);
   return `
-    <div class="tete-vue"><div><h1 id="t-reglages">Réglages</h1></div></div>
+    <div class="tete-vue"><div><h1 id="t-reglages">Réglages</h1><p class="ui-note">Taille réelle à l’écran et copie de vos données.</p></div></div>
     <div class="reperes">
       <div class="ui-card pile" id="calibrer">
         <h2>Calibrer l’écran</h2>

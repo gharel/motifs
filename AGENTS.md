@@ -54,6 +54,7 @@ docs/                     PLAN.md, BENCHMARK.md, adr/, specs/, captures/
 - Icône de l’appli : n° 5 « Quatre aires » (triangle, cercles, chevrons, losange), choisie le 5 décembre 2026 parmi les dix de `docs/identite/propositions.html` (`outils/identite/planche.py`). Même dessin dans `public/icones/`, la barre de `index.html` et la carte de la page perso.
 - Thème commun : `skazy-outils:theme`, bouton `#bouton-theme` à trois états, `darkreader-lock`.
 - Textes en français, typographie française (’, « », espaces insécables avant `: ; ! ? »` et entre nombre et unité : « 50 mm »). Pas d’emoji ; icônes Lucide au trait.
+- Hiérarchie des actions : une action principale pleine, les autres en contour ; les outils secondaires (carnet, profondeurs, aperçu, calque) en boutons fantômes petits, toujours avec leur icône. Sur téléphone, filtres et puces d’aire sur une ligne qu’on fait glisser (`.defilant`) ; quatre choix exclusifs sur deux lignes de deux.
 - Vérifier à 320, 390, 820 et 1440 px, clair et sombre, axe-core sans violation, aucun débordement horizontal.
 
 ## Git et publication

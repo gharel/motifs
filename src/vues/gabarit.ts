@@ -116,7 +116,7 @@ async function dessiner() {
         ${base.naturel ? `<p class="ui-note">Taille de la frise${FINE}: ${mm(base.d.largeur, 0)}${FINE}×${FINE}${mm(base.d.hauteur, 0)}. Changez-la dans l’atelier, ou appliquez une échelle.</p>` : radio("mode", [["hauteur", "Hauteur"], ["largeur", "Largeur"], ["echelle", "Échelle"]], r.mode, "Taille voulue")}
         ${
           base.naturel && r.mode !== "echelle"
-            ? `<button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-radio-simple="mode" data-v="echelle" style="justify-self:start">Appliquer une échelle</button>`
+            ? `<button class="ui-btn ui-btn--outline ui-btn--sm" type="button" data-radio-simple="mode" data-v="echelle" style="justify-self:start">Appliquer une échelle</button>`
             : `<label class="ui-field"><span class="ui-label">${valeurLibelle}</span><span class="unite"><input class="ui-input" id="valeur" type="number" inputmode="decimal" min="1" step="1" value="${r.valeur}" /><span>${r.mode === "echelle" ? "%" : "mm"}</span></span></label>`
         }
         <div class="champ-ligne">
@@ -135,9 +135,9 @@ async function dessiner() {
           <button class="ui-btn ui-btn--outline" type="button" id="svg">SVG à l’échelle</button>
           <button class="ui-btn ui-btn--outline" type="button" id="png">PNG 300${NBSP}ppp</button>
         </div>
-        <div class="rangee">
-          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="${source.type === "motif" ? `#/calque/motif/${encodeURIComponent(source.id ?? "")}` : `#/calque/${source.type}`}">${icone("couches")}Calque à l’écran</a>
-          ${source.type !== "developpe" ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/${source.type === "motif" ? encodeURIComponent(source.id ?? "") : "frise"}">Niveaux de profondeur</a>` : ""}
+        <div class="rangee outils-motif">
+          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="${source.type === "motif" ? `#/calque/motif/${encodeURIComponent(source.id ?? "")}` : `#/calque/${source.type}`}">${icone("pleinecran")}Calque à l’écran</a>
+          ${source.type !== "developpe" ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/${source.type === "motif" ? encodeURIComponent(source.id ?? "") : "frise"}">${icone("couches")}Niveaux de profondeur</a>` : ""}
         </div>
       </div>
       <div class="pile">

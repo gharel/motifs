@@ -58,15 +58,15 @@ function dessiner(focusSur?: string) {
   const n = filtresActifs(filtres);
 
   section.querySelector(".zone-filtres")!.innerHTML = `
-    <div class="rangee">
+    <div class="rangee barre-filtres">
       <label class="recherche"><span class="sr-only">Rechercher un motif</span>${icone("recherche")}
         <input class="ui-input" type="search" id="recherche" placeholder="Nom, traduction, île${FINE}: crabe, poii…" value="${esc(filtres.texte)}" autocomplete="off" enterkeyhint="search" /></label>
-      <select class="ui-select" id="f-ile" aria-label="Île">${options(iles.map((i) => [i, i]), filtres.ile, "Toutes les îles")}</select>
+      <div class="defilant selecteurs"><select class="ui-select" id="f-ile" aria-label="Île">${options(iles.map((i) => [i, i]), filtres.ile, "Toutes les îles")}</select>
       <select class="ui-select" id="f-type" aria-label="Type">${options(Object.entries(TYPES), filtres.type, "Tous les types")}</select>
       <select class="ui-select" id="f-support" aria-label="Support">${options(Object.entries(SUPPORTS).filter(([k]) => k !== "autre"), filtres.support, "Tous les supports")}</select>
-      ${aMesMotifs ? `<select class="ui-select" id="f-bibliotheque" aria-label="Bibliothèque">${options([["publique", "Bibliothèque publique"], ["mienne", "Mes motifs"]], filtres.bibliotheque, "Toutes les bibliothèques")}</select>` : ""}
+      ${aMesMotifs ? `<select class="ui-select" id="f-bibliotheque" aria-label="Bibliothèque">${options([["publique", "Bibliothèque publique"], ["mienne", "Mes motifs"]], filtres.bibliotheque, "Toutes les bibliothèques")}</select>` : ""}</div>
     </div>
-    <div class="filtres" role="group" aria-label="Aire culturelle">
+    <div class="filtres defilant" role="group" aria-label="Aire culturelle">
       <button class="puce" type="button" aria-pressed="${!filtres.aire}" data-aire="">Toutes les aires</button>
       ${ORDRE_AIRES.map((a) => `<button class="puce" type="button" aria-pressed="${filtres.aire === a}" data-aire="${a}"><span class="pastille-aire" style="background:${AIRES[a].couleur}"></span>${AIRES[a].nom} <span class="discret">(${parAire(a)})</span></button>`).join("")}
     </div>`;

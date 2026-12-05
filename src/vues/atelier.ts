@@ -98,7 +98,7 @@ function contenu(): string {
         <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="mes-frises">${icone("livre")}Mes frises</button>
         <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="enregistrer">${icone("enregistrer")}Enregistrer</button>
         <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="partager">${icone("lien")}Partager le lien</button>
-        <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" id="nouvelle">Nouvelle frise</button>
+        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="nouvelle">${icone("plus")}Nouvelle frise</button>
       </div></div>
     <div class="atelier">
       <div class="ui-card champs" id="panneau-frise"></div>
@@ -110,8 +110,10 @@ function contenu(): string {
         <div class="rangee">
           <a class="ui-btn" href="#/gabarit/frise">${icone("telecharger")}Gabarit à l’échelle</a>
           <a class="ui-btn ui-btn--outline" href="#/calque/frise">Calque</a>
-          <a class="ui-btn ui-btn--ghost" href="#/apercu/frise">${icone("oeil")}Aperçu sur la pièce</a>
-          <a class="ui-btn ui-btn--ghost" href="#/profondeurs/frise">${icone("couches")}Profondeurs</a>
+        </div>
+        <div class="rangee outils-motif">
+          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/frise">${icone("couches")}Niveaux de profondeur</a>
+          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/apercu/frise">${icone("oeil")}Aperçu sur la pièce</a>
         </div>
         <div class="ui-card pile" id="panneau-enroulement"></div>
       </div>

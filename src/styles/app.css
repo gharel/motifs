@@ -308,9 +308,22 @@ main {
 .rangee.fin {
   justify-content: flex-end;
 }
-.rangee > .ui-select {
+.rangee > .ui-select,
+.selecteurs > .ui-select {
   width: auto;
   flex: 0 1 auto;
+}
+.selecteurs {
+  display: contents;
+}
+/* Le titre reçoit le focus à chaque changement d’écran (lecteurs d’écran) : pas de cadre visible. */
+h1[tabindex="-1"]:focus {
+  outline: none;
+}
+/* Outils secondaires sous les actions principales : discrets, alignés, chacun avec son icône. */
+.outils-motif {
+  gap: 4px;
+  margin-left: -10px;
 }
 .ui-card {
   min-width: 0;
@@ -513,6 +526,21 @@ input[type="range"] {
   font-size: 13px;
   color: var(--muted-foreground);
 }
+/* Cartes de hauteur régulière : le texte complet est sur la fiche. */
+.carte-motif .nom,
+.carte-motif .trad {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+/* 325 cartes : le navigateur ne dessine que celles qui approchent de l’écran. */
+.grille > .carte-motif,
+.grille > .choix-planche {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
+}
 .carte-motif .aire {
   display: flex;
   align-items: center;
@@ -643,6 +671,8 @@ input[type="range"] {
 }
 .voisins a {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
   gap: 4px;
   text-decoration: none;
   color: inherit;
@@ -662,6 +692,13 @@ input[type="range"] {
 .voisins svg {
   width: 100%;
   height: 100%;
+}
+.voisins .n {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
 }
 
 /* ---------- Atelier ---------- */
@@ -1425,6 +1462,13 @@ a.puce {
   display: grid;
   gap: 4px;
 }
+/* La pastille de l’aire tient lieu de puce. */
+.liste-essence li:has(> .pastille-aire:first-child) {
+  list-style: none;
+}
+.liste-essence li > .pastille-aire:first-child {
+  margin-left: -15px;
+}
 .essences .pastille-aire {
   margin-right: 6px;
 }
@@ -1568,5 +1612,61 @@ a.puce {
   .onglets-bas,
   .pied-app {
     display: none !important;
+  }
+}
+
+/* ---------- Téléphone : contrôles sur une ligne qu’on fait glisser ---------- */
+/* Quatre choix exclusifs : deux par ligne plutôt qu’un dernier orphelin. */
+.ui-tabs:has(> :nth-child(4)) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 639px) {
+  .barre-filtres {
+    display: grid;
+    gap: 8px;
+  }
+  .defilant {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    margin-inline: -16px;
+    padding: 4px 16px;
+    scrollbar-width: none;
+  }
+  .defilant::-webkit-scrollbar {
+    display: none;
+  }
+  .defilant > *,
+  .defilant.selecteurs > .ui-select {
+    flex: 0 0 auto;
+  }
+  .filtres.defilant {
+    margin-block: 8px;
+  }
+  .barre-filtres .defilant {
+    margin-block: -4px;
+  }
+  .champ-ligne.repliable {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* Choisir parmi tout le corpus : trois vignettes par ligne. */
+  .grille-planche {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .grille-planche .choix-planche {
+    padding: 6px;
+  }
+  .grille-planche .choix-planche .vignette {
+    padding: 6px;
+  }
+  .grille-planche .choix-planche .nom {
+    font-size: 13px;
+  }
+  .grille-planche .choix-planche .ui-note {
+    font-size: 12px;
   }
 }

@@ -58,7 +58,7 @@ export const vuePlanches: Vue = {
       <a class="ui-btn ui-btn--link retour" href="#/catalogue">${icone("retour")}Catalogue</a>
       <div class="tete-vue"><div><h1 id="t-planches">Planches d’atelier</h1><p class="ui-note">Une feuille à punaiser au-dessus de l’établi : chaque motif avec son nom, son aire et sa source.</p></div></div>
       <div class="ui-card champs" style="margin-bottom:16px">
-        <div class="champ-ligne">
+        <div class="champ-ligne repliable">
           <label class="ui-field"><span class="ui-label">Titre</span><input class="ui-input" id="titre-planche" maxlength="80" value="${esc(titre)}" /></label>
           <div class="ui-field"><span class="ui-label">Format</span><div class="ui-tabs" role="radiogroup" aria-label="Format">${(["a4", "a3"] as const).map((f) => `<button class="ui-tabs__trigger" type="button" role="radio" aria-checked="${f === format}" data-format="${f}">${f.toUpperCase()} (${f === "a4" ? 6 : 9} par page)</button>`).join("")}</div></div>
         </div>

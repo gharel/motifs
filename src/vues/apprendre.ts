@@ -2,7 +2,7 @@
 
 import { aReviser, jour, repondre, type EtatCarte } from "../coeur/divers";
 import { AIRES, CORPUS, citationCourte, ORDRE_AIRES, referenceReleve, svgMotif } from "../corpus";
-import { dateCourte, esc, icone, pluriel } from "../outils";
+import { dateCourte, esc, FINE, icone, pluriel } from "../outils";
 import { ecrireReglage, reglage } from "../stockage";
 import type { Aire, Motif } from "../types";
 import type { Vue } from "./vue";
@@ -74,8 +74,8 @@ export const vueApprendre: Vue = {
     section.innerHTML = `
       <a class="ui-btn ui-btn--link retour" href="#/catalogue">${icone("retour")}Catalogue</a>
       <div class="tete-vue"><div><h1 id="t-apprendre">Apprendre les noms</h1><p class="ui-note">Le motif d’abord, puis son nom et sa traduction telle que la source la donne. Les cartes sues reviennent de plus en plus tard (1, 3, 7, puis 16 jours).</p></div></div>
-      <div class="filtres" role="group" aria-label="Aire">${presentes.map((a) => `<a class="puce" href="#/apprendre/${a}"${a === aire ? ' aria-current="page"' : ""}><span class="pastille-aire" style="background:${AIRES[a].couleur}"></span>${AIRES[a].nom} (${motifsDe(a).length})</a>`).join("")}</div>
-      ${presentes.length < ORDRE_AIRES.length ? `<p class="ui-note" style="margin-top:8px">Les autres aires viendront avec leurs relevés.</p>` : ""}
+      <div class="filtres defilant" role="group" aria-label="Aire">${presentes.map((a) => `<a class="puce" href="#/apprendre/${a}"${a === aire ? ' aria-current="page"' : ""}><span class="pastille-aire" style="background:${AIRES[a].couleur}"></span>${AIRES[a].nom} (${motifsDe(a).length})</a>`).join("")}</div>
+      ${presentes.length < ORDRE_AIRES.length ? `<p class="ui-note" style="margin-top:8px">${ORDRE_AIRES.filter((a) => !presentes.includes(a)).map((a) => AIRES[a].nom).join(", ")}${FINE}: aucun motif nommé par sa source pour l’instant, donc pas de carte.</p>` : ""}
       <div class="apprendre">
         <div id="zone-carte"></div>
         <div class="ui-card pile"><h2>Progrès ${esc(AIRES[aire].lieu)}</h2><div id="bilan"></div><p class="ui-note">Gardé sur cet appareil, inclus dans la sauvegarde.</p></div>
