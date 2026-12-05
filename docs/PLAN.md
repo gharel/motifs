@@ -89,7 +89,7 @@ Chaîne de relevé (`outils/releves/`, hors application) : télécharger la num�
 
 ## 9. Technique
 
-Vite et TypeScript sans framework, comme Horizon (ADR 0001) ; PWA avec service worker produit à la construction ; Inter auto-hébergée ; socle shadcn des applis perso, copié sans modification. Logique pure dans `src/coeur/` (géométrie des frises, développés, tuilage, écriture PDF, recherche), testée avec Vitest. PDF écrit par un petit module maison, sans dépendance (ADR 0005). Vectorisation : imagetracerjs (domaine public, Unlicense). Publication sur GitHub Pages par Actions à chaque push sur `main`.
+Vite et TypeScript sans framework, comme Horizon (ADR 0001) ; PWA avec service worker produit à la construction ; Inter auto-hébergée ; socle shadcn des applis perso, copié sans modification. Logique pure dans `src/coeur/` (géométrie des frises, développés, tuilage, écriture PDF, recherche), testée avec Vitest. PDF écrit par un petit module maison, sans dépendance (ADR 0005). Tracés du corpus réécrits en commandes relatives à la construction, sans perte ; listes longues affichées par lots (spec 022). Vectorisation : imagetracerjs (domaine public, Unlicense). Publication sur GitHub Pages par Actions à chaque push sur `main`.
 
 ## 10. Lots
 

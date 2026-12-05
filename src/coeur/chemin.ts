@@ -31,6 +31,56 @@ export function appliquer(m: Matrice, x: number, y: number): [number, number] {
 const JETON = /([MmLlHhVvCcSsQqTtAaZz])|(-?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?)/g;
 const ARGUMENTS: Record<string, number> = { m: 2, l: 2, h: 1, v: 1, c: 6, s: 4, q: 4, t: 2, a: 7, z: 0 };
 
+/**
+ * Réécrit un chemin absolu M, L, Q, Z à coordonnées entières en commandes relatives : même tracé au point près,
+ * un tiers de caractères en moins (spec 022, appliqué au corpus à la construction). Tout autre chemin est rendu tel quel.
+ */
+export function versRelatif(d: string): string {
+  const jetons: (string | number)[] = [...d.matchAll(JETON)].map((j) => j[1] ?? Number(j[2]));
+  if (jetons[0] !== "M" || jetons.some((j) => (typeof j === "number" ? !Number.isInteger(j) : !"MLQZ".includes(j)))) return d;
+  let sortie = "";
+  let derniere = "";
+  let commande = "";
+  let x = 0, y = 0, debutX = 0, debutY = 0, i = 0;
+  const ecrire = (cmd: string, valeurs: number[]) => {
+    const nombres = valeurs.map((v, k) => (k > 0 && v >= 0 ? " " : "") + v).join("");
+    // Même commande que la précédente : on l’omet (répétition implicite), sauf m qui deviendrait l.
+    sortie += cmd === derniere && cmd !== "m" ? (valeurs[0] >= 0 ? " " : "") + nombres : cmd + nombres;
+    derniere = cmd;
+  };
+  while (i < jetons.length) {
+    const j = jetons[i];
+    if (typeof j === "string") {
+      commande = j;
+      i++;
+      if (j === "Z") {
+        sortie += "z";
+        derniere = "z";
+        x = debutX;
+        y = debutY;
+      }
+      continue;
+    }
+    const n = commande === "Q" ? 4 : 2;
+    const v = jetons.slice(i, i + n);
+    if (!commande || commande === "Z" || v.length < n || v.some((e) => typeof e !== "number")) return d;
+    const [a, b, c, e] = v as number[];
+    if (commande === "M") {
+      ecrire("m", [a - x, b - y]);
+      [x, y, debutX, debutY] = [a, b, a, b];
+      commande = "L"; // des paires après M sont des L
+    } else if (commande === "L") {
+      ecrire("l", [a - x, b - y]);
+      [x, y] = [a, b];
+    } else {
+      ecrire("q", [a - x, b - y, c - x, e - y]);
+      [x, y] = [c, e];
+    }
+    i += n;
+  }
+  return sortie;
+}
+
 /** Lit un attribut d SVG et rend des commandes absolues M, L, C, Z. */
 export function analyser(d: string): Commande[] {
   const jetons: (string | number)[] = [];

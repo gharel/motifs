@@ -8,8 +8,9 @@ import { composerFrise, dessinFrise, enrouler, ENROULEMENT_PAR_DEFAUT, svgDessin
 import { ecrireFriseCourante, friseCourante, FRISE_VIDE, MAX_SEQUENCE, type FriseCourante } from "../etat-atelier";
 import { annoncer, confirmer, dateCourte, demanderNom, dialogue, esc, FINE, icone, identifiant, lireNombre, mm, pluriel } from "../outils";
 import { ecrire, ecrireReglage, lire, lister, reglage, supprimer } from "../stockage";
-import type { Frise, Symetrie } from "../types";
+import type { Frise, Motif, Symetrie } from "../types";
 import { ajouterAuCarnet } from "./carnet";
+import { remplirParLots } from "./lots";
 import type { Vue } from "./vue";
 
 let section: HTMLElement;
@@ -209,20 +210,21 @@ function dessinerApercus() {
 
 async function choisirMotif() {
   const liste = tous();
-  const grille = (q: string) =>
-    liste
-      .filter((m) => !q || normaliser(`${m.nom} ${traduction(m) ?? ""} ${m.ile ?? ""} ${AIRES[m.aire].nom}`).includes(normaliser(q)))
-      .slice(0, 120)
-      .map((m) => `<button type="submit" value="${esc(m.id)}"><span class="v">${svgMotif(m)}</span>${esc(m.nom)}<span class="cite">${esc(AIRES[m.aire].nom)}</span></button>`)
-      .join("");
+  const bouton = (m: Motif) => `<button type="submit" value="${esc(m.id)}"><span class="v">${svgMotif(m)}</span>${esc(m.nom)}<span class="cite">${esc(AIRES[m.aire].nom)}</span></button>`;
+  // Tous les motifs, par lots dans la boîte qui défile (spec 022) ; elle s’arrêtait aux 120 premiers.
+  const remplir = (d: Element, q: string) => {
+    const g = d.querySelector("#choix-grille")!;
+    remplirParLots(g, liste.filter((m) => !q || normaliser(`${m.nom} ${traduction(m) ?? ""} ${m.ile ?? ""} ${AIRES[m.aire].nom}`).includes(normaliser(q))), bouton, g);
+  };
   const id = await dialogue(
     `<h2>Ajouter un motif</h2>
      <label class="recherche"><span class="sr-only">Rechercher</span>${icone("recherche")}<input class="ui-input" type="search" id="choix-q" placeholder="Nom, traduction, aire…" /></label>
-     <div class="choix-motifs" id="choix-grille">${grille("")}</div>
+     <div class="choix-motifs" id="choix-grille"></div>
      <div class="rangee fin"><button class="ui-btn ui-btn--outline" value="">Annuler</button></div>`,
     (d) => {
       const q = d.querySelector<HTMLInputElement>("#choix-q")!;
-      q.addEventListener("input", () => (d.querySelector("#choix-grille")!.innerHTML = grille(q.value)));
+      remplir(d, "");
+      q.addEventListener("input", () => remplir(d, q.value));
       q.addEventListener("keydown", (ev) => ev.key === "Enter" && ev.preventDefault());
     },
   );

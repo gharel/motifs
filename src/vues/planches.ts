@@ -6,7 +6,9 @@ import { AIRES, motif, referenceReleve, svgMotif, tous } from "../corpus";
 import { dessinMotif } from "../dessin";
 import { annoncer, esc, icone, nomDeFichier, telecharger } from "../outils";
 import { ecrireReglage, reglage } from "../stockage";
+import type { Motif } from "../types";
 import { avertirAvantExport } from "./gabarit";
+import { remplirParLots } from "./lots";
 import type { Vue } from "./vue";
 
 const MAX = 12;
@@ -20,15 +22,26 @@ function sauver() {
   ecrireReglage("planches", { choisis, format, titre });
 }
 
-function grille(): string {
+function caseMotif(m: Motif): string {
+  const pris = choisis.includes(m.id);
+  return `<label class="choix-planche${pris ? " pris" : ""}"><input type="checkbox" value="${esc(m.id)}"${pris ? " checked" : ""}${!pris && choisis.length >= MAX ? " disabled" : ""} /><span class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}</span><span class="nom">${esc(m.nom)}</span><span class="ui-note">${esc(AIRES[m.aire].nom)}</span></label>`;
+}
+
+/** Liste filtrée, affichée par lots (spec 022) ; les lots suivants lisent `choisis` au moment où ils arrivent. */
+function dessinerGrille() {
   const q = normaliser(filtre);
   const liste = tous().filter((m) => !q || normaliser(`${m.nom} ${m.autresNoms.join(" ")} ${AIRES[m.aire].nom} ${m.ile ?? ""} ${m.dires.map((d) => d.texte).join(" ")}`).includes(q));
-  return liste
-    .map((m) => {
-      const pris = choisis.includes(m.id);
-      return `<label class="choix-planche${pris ? " pris" : ""}"><input type="checkbox" value="${esc(m.id)}"${pris ? " checked" : ""}${!pris && choisis.length >= MAX ? " disabled" : ""} /><span class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}</span><span class="nom">${esc(m.nom)}</span><span class="ui-note">${esc(AIRES[m.aire].nom)}</span></label>`;
-    })
-    .join("");
+  remplirParLots(section.querySelector("#grille-planche")!, liste, caseMotif);
+}
+
+/** Coches, états « pris » et cases bloquées (maximum atteint) mis à jour sur place, sans redessiner la grille. */
+function majCoches() {
+  section.querySelectorAll<HTMLInputElement>("#grille-planche input[type=checkbox]").forEach((c) => {
+    const pris = choisis.includes(c.value);
+    c.checked = pris;
+    c.disabled = !pris && choisis.length >= MAX;
+    c.closest(".choix-planche")?.classList.toggle("pris", pris);
+  });
 }
 
 function resume(): string {
@@ -40,7 +53,6 @@ function resume(): string {
 }
 
 function rafraichir() {
-  section.querySelector("#grille-planche")!.innerHTML = grille();
   section.querySelector("#resume-planche")!.textContent = resume();
   section.querySelector<HTMLButtonElement>("#pdf-planche")!.disabled = !choisis.length;
 }
@@ -69,12 +81,13 @@ export const vuePlanches: Vue = {
       </div>
       <label class="recherche" style="max-width:420px;display:block;margin-bottom:12px"><span class="sr-only">Chercher un motif</span>${icone("recherche")}<input class="ui-input" type="search" id="filtre-planche" placeholder="Nom, traduction, île…" value="${esc(filtre)}" /></label>
       <div class="grille grille-planche" id="grille-planche"></div>`;
+    dessinerGrille();
     rafraichir();
     section.oninput = (e) => {
       const c = e.target as HTMLInputElement;
       if (c.id === "filtre-planche") {
         filtre = c.value;
-        section.querySelector("#grille-planche")!.innerHTML = grille();
+        dessinerGrille();
       } else if (c.id === "titre-planche") {
         titre = c.value.trim() || "Planche d’atelier";
         sauver();
@@ -86,8 +99,8 @@ export const vuePlanches: Vue = {
       if (c.checked && choisis.length < MAX) choisis.push(c.value);
       else choisis = choisis.filter((id) => id !== c.value);
       sauver();
+      majCoches();
       rafraichir();
-      section.querySelector<HTMLInputElement>(`input[value="${CSS.escape(c.value)}"]`)?.focus();
     };
     section.onclick = async (e) => {
       const b = (e.target as Element).closest<HTMLElement>("button");
@@ -100,6 +113,7 @@ export const vuePlanches: Vue = {
       } else if (b.id === "vider-planche") {
         choisis = [];
         sauver();
+        majCoches();
         rafraichir();
       } else if (b.id === "pdf-planche") {
         if (!choisis.length || !(await avertirAvantExport(choisis))) return;

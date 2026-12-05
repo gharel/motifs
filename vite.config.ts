@@ -3,6 +3,7 @@ import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import type { Plugin } from "vite";
 import { defineConfig } from "vitest/config";
+import { versRelatif } from "./src/coeur/chemin.ts";
 
 function lister(dossier: string): string[] {
   return readdirSync(dossier).flatMap((nom) => {
@@ -37,11 +38,29 @@ function serviceWorker(): Plugin {
   };
 }
 
+// Tracés du corpus réécrits en commandes relatives au moment de l’import (spec 022) : même tracé au point près,
+// paquet allégé d’un tiers (moitié une fois compressé). Les fichiers de src/donnees/ et la chaîne de relevé ne changent pas.
+function tracesRelatifs(): Plugin {
+  const AIRE = /[\\/]src[\\/]donnees[\\/](?!sources|usages|organisations|essences)[a-z-]+\.json$/;
+  return {
+    name: "motifs-traces-relatifs",
+    enforce: "pre",
+    transform(code, id) {
+      const [chemin, requete = ""] = id.split("?");
+      // ?raw (texte brut, lu par les tests) et les autres variantes restent tels quels.
+      if (!AIRE.test(chemin) || (requete && requete !== "import")) return null;
+      const motifs = JSON.parse(code) as { trace?: { d?: string } }[];
+      for (const m of motifs) if (m.trace?.d) m.trace.d = versRelatif(m.trace.d);
+      return { code: JSON.stringify(motifs), map: null };
+    },
+  };
+}
+
 export default defineConfig({
   base: "./",
-  plugins: [serviceWorker()],
+  plugins: [tracesRelatifs(), serviceWorker()],
   // Le corpus (JSON) tient dans le paquet principal : l’appli entière est gardée hors ligne.
-  // 683 motifs au 5 décembre 2026 : 5,1 Mo, 2 Mo compressé ; le seuil suit le corpus.
-  build: { target: "es2022", assetsInlineLimit: 0, chunkSizeWarningLimit: 5600 },
+  // 683 motifs au 5 décembre 2026 : 3,4 Mo, 1,1 Mo compressé (tracés relatifs) ; le seuil suit le corpus.
+  build: { target: "es2022", assetsInlineLimit: 0, chunkSizeWarningLimit: 3800 },
   test: { include: ["src/**/*.test.ts"] },
 });

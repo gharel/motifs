@@ -3,6 +3,7 @@
 import { AIRES, MATIERES, ORDRE_AIRES, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
 import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/recherche";
 import { esc, FINE, icone, pluriel } from "../outils";
+import { remplirParLots } from "./lots";
 import type { Motif, Technique } from "../types";
 import type { Vue } from "./vue";
 import { ZONES } from "./carte-aires";
@@ -79,7 +80,7 @@ function dessiner(focusSur?: string) {
   section.querySelector(".compteur")!.innerHTML = `<span>${pluriel(resultats.length, "motif")}</span>${n ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="effacer">Effacer les filtres</button>` : ""}`;
 
   const grille = section.querySelector(".grille")!;
-  grille.innerHTML = resultats.map(carte).join("");
+  remplirParLots(grille, resultats, carte);
   const vide = section.querySelector<HTMLElement>(".vide")!;
   vide.hidden = resultats.length > 0;
   if (!resultats.length) {
