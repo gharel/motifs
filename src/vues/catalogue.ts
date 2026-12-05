@@ -1,6 +1,6 @@
 // Catalogue (spec 002) : recherche, filtres combinables, carte des aires, grille de cartes.
 
-import { AIRES, MATIERES, ORDRE_AIRES, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
+import { AIRES, ileDistincte, MATIERES, ORDRE_AIRES, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
 import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/recherche";
 import { esc, FINE, icone, pluriel } from "../outils";
 import { remplirParLots } from "./lots";
@@ -39,7 +39,7 @@ export function carte(m: Motif): string {
   return `<a class="carte-motif" href="#/motif/${encodeURIComponent(m.id)}">
     <div class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}${m.personnel ? '<span class="ui-badge">Mon motif</span>' : ""}</div>
     <div class="texte"><span class="nom">${esc(m.nom)}</span>${trad ? `<span class="trad">${esc(trad)}</span>` : ""}
-    <span class="aire"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}${m.ile ? ` · ${esc(m.ile)}` : ""}</span></div>
+    <span class="aire"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}${ileDistincte(m) ? ` · ${esc(ileDistincte(m)!)}` : ""}</span></div>
   </a>`;
 }
 
@@ -55,7 +55,7 @@ function dessiner(focusSur?: string) {
   const motifs = tous();
   const resultats = filtrer(motifs, filtres);
   const baseIles = filtrer(motifs, { ...filtres, ile: "", texte: "" });
-  const iles = [...new Set(baseIles.map((m) => m.ile).filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b, "fr"));
+  const iles = [...new Set(baseIles.map(ileDistincte).filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b, "fr"));
   const parAire = (a: string) => filtrer(motifs, { ...filtres, aire: a, ile: "" }).length;
   const aMesMotifs = motifs.some((m) => m.personnel);
   const n = filtresActifs(filtres);

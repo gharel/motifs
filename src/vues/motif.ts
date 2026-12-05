@@ -1,7 +1,7 @@
 // Fiche motif (spec 003) : tracé en grand, ce que disent les sources, relevé, statut d’usage,
 // actions vers l’atelier, le gabarit et le calque, voisins de la même aire.
 
-import { AIRES, alerteUsage, citationCourte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
+import { AIRES, alerteUsage, citationCourte, ileDistincte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
 import type { Dire, Motif, MonMotif, Source } from "../types";
@@ -66,7 +66,7 @@ function contenu(m: Motif): string {
       ${m.autresNoms.length ? `<p class="discret">Autres noms${FINE}: ${m.autresNoms.map(esc).join(", ")}</p>` : ""}
       <div class="badges">
         <span class="ui-badge ui-badge--outline"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}</span>
-        ${m.ile ? `<span class="ui-badge ui-badge--secondary">${esc(m.ile)}</span>` : ""}
+        ${ileDistincte(m) ? `<span class="ui-badge ui-badge--secondary">${esc(ileDistincte(m)!)}</span>` : ""}
         ${(m.techniques ?? []).map((t) => `<span class="ui-badge">${esc(TECHNIQUES[t] ?? t)}</span>`).join("")}
         <span class="ui-badge ui-badge--secondary">${esc(TYPES[m.type])}</span>
         ${m.supports

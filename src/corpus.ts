@@ -144,6 +144,11 @@ export function lienReleve(m: Motif): string | null {
 }
 
 /** Première traduction sourcée du nom, pour les cartes du catalogue. */
+/** Île du motif, sauf quand elle porte le nom de son aire (Rapa Nui) : « Rapa Nui · Rapa Nui » ne dit rien de plus. */
+export function ileDistincte(m: Motif): string | null {
+  return m.ile && m.ile !== AIRES[m.aire]?.nom ? m.ile : null;
+}
+
 export function traduction(m: Motif): string | null {
   return m.dires.find((d) => d.nature === "traduction")?.texte ?? null;
 }

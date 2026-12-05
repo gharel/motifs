@@ -1,7 +1,7 @@
 // Apprendre les noms (proposition 016) : cartes à retourner par aire, boîtes de Leitner, progrès sur l’appareil.
 
 import { aReviser, jour, repondre, type EtatCarte } from "../coeur/divers";
-import { AIRES, CORPUS, citationCourte, ORDRE_AIRES, referenceReleve, svgMotif } from "../corpus";
+import { AIRES, CORPUS, citationCourte, ileDistincte, ORDRE_AIRES, referenceReleve, svgMotif } from "../corpus";
 import { dateCourte, esc, FINE, icone, pluriel } from "../outils";
 import { ecrireReglage, reglage } from "../stockage";
 import type { Aire, Motif } from "../types";
@@ -44,7 +44,7 @@ function carte(): string {
       retournee
         ? `<div class="verso pile-serree" aria-live="polite"><h2>${esc(m.nom)}${m.graphieActuelle ? ` <span class="ui-note">(${esc(m.graphieActuelle)})</span>` : ""}</h2>
             ${trad.length ? trad.map((d) => `<p>« ${esc(d.texte)} »<span class="ui-note"> · ${esc(citationCourte(d.source))}${d.page ? `, p. ${esc(d.page)}` : ""}</span></p>`).join("") : `<p class="ui-note">Sens non documenté</p>`}
-            <p class="ui-note">${esc(referenceReleve(m))}${m.ile ? ` · ${esc(m.ile)}` : ""} · <a href="#/motif/${encodeURIComponent(m.id)}">fiche</a></p></div>
+            <p class="ui-note">${esc(referenceReleve(m))}${ileDistincte(m) ? ` · ${esc(ileDistincte(m)!)}` : ""} · <a href="#/motif/${encodeURIComponent(m.id)}">fiche</a></p></div>
            <div class="rangee"><button class="ui-btn ui-btn--outline" type="button" data-su="0">À revoir</button><button class="ui-btn" type="button" data-su="1">${icone("coche")}Je savais</button></div>`
         : `<div class="rangee"><button class="ui-btn" type="button" id="retourner">${icone("tourner")}Retourner la carte</button></div>`
     }
