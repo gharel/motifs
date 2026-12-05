@@ -17,7 +17,7 @@ function carteEssences(): string {
     .slice(0, 4);
   return `<a class="ui-card carte-essences" href="#/essences">
     <div class="carte-essences__images" aria-hidden="true">${bois.map((e) => `<img src="./essences/${esc(e.img!.fichier)}" alt="" loading="lazy" decoding="async">`).join("")}</div>
-    <div><span class="ui-card__title">Essences du Pacifique ${icone("droite")}</span><span class="ui-card__description">Treize bois sculptés : noms, densité, usages anciens, protection, et l’arbre, la feuille, l’écorce et le bois en photos.</span></div>
+    <div><span class="ui-card__title">Essences du Pacifique ${icone("droite")}</span><span class="ui-card__description">${essencesJson.length} bois sculptés : noms, densité, usages anciens, protection, et l’arbre, la feuille, l’écorce et le bois en photos.</span></div>
   </a>`;
 }
 

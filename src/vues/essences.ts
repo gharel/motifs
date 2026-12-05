@@ -101,7 +101,7 @@ export const vueEssences: Vue = {
   afficher(section, _p, requete) {
     section.innerHTML = `
       <a class="ui-btn ui-btn--link retour" href="#/carnet">${icone("retour")}Carnet</a>
-      <div class="tete-vue"><div><h1 id="t-essences">Essences du Pacifique</h1><p class="ui-note">Bois sculptés aux Marquises, en Polynésie, en Nouvelle-Calédonie et au Vanuatu. Chaque donnée renvoie à sa référence ; ce qu’aucune source ne donne n’est pas écrit.</p></div></div>
+      <div class="tete-vue"><div><h1 id="t-essences">Essences du Pacifique</h1><p class="ui-note">Bois sculptés dans le Pacifique, de la Nouvelle-Zélande à Hawaï et de la Papouasie-Nouvelle-Guinée à Rapa Nui. Chaque donnée renvoie à sa référence ; ce qu’aucune source ne donne n’est pas écrit.</p></div></div>
       <div class="filtres defilant" role="group" aria-label="Aire">
         <button class="puce" type="button" data-aire="">Toutes les aires</button>
         ${AIRES_ESSENCES.map((a) => `<button class="puce" type="button" data-aire="${a}">${pastille(a)}${AIRES[a].nom}</button>`).join("")}

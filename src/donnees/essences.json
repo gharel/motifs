@@ -1597,5 +1597,2775 @@
         "hauteur": 1000
       }
     ]
+  },
+  {
+    "id": "metrosideros-polymorpha",
+    "nomLatin": "Metrosideros polymorpha",
+    "famille": "Myrtaceae",
+    "noms": [
+      {
+        "nom": "‘ōhi‘a",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "‘ōhi‘a lehua",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "lehua",
+        "aire": "hawai",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "hawai"
+    ],
+    "densite": {
+      "valeur": "0,91 g/cm³, soit 910 kg/m³ (bois sec au four ; 1,17 g/cm³ à l’état vert)",
+      "source": 1
+    },
+    "durete": {
+      "texte": "Bois très dur et dense, mais moins résistant que sa densité le laisserait croire, à cause de son fil spiralé.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "La majorité des grandes images sculptées (ki‘i) de l’ancien Hawaï étaient faites en bois d’‘ōhi‘a.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Bois utilisé pour sculpter des images (ki‘i ou tikis), des lances, des maillets et des objets domestiques comme les planches à poi.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Les traverses de coque de pirogue étaient sculptées dans des racines-échasses naturellement courbes d’‘ōhi‘a ; une fois la coque taillée dans un tronc de koa, l’‘ōhi‘a servait souvent pour le pont, les plats-bords et les sièges.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Sur 135 sculptures de personnages hawaïennes dont le bois a été identifié, 13 % étaient en Metrosideros (17 échantillons, dont de grandes figures debout et des images de temple) ; les auteurs jugent confirmée l’importance de ce bois à Hawaï.",
+        "aire": "hawai",
+        "source": 2,
+        "reserve": "L’étude identifie le genre Metrosideros, pas l’espèce ; elle indique que M. polymorpha est l’espèce la plus répandue de l’archipel."
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le bois n’était pas employé pour les calebasses sculptées (‘umeke lā‘au) : il tend à gauchir et à se fendre.",
+        "source": 1
+      },
+      {
+        "texte": "L’‘ōhi‘a n’était pas utilisé pour les coques de pirogue ; elles étaient taillées dans le koa.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Metrosideros polymorpha (‘ōhi‘a lehua), Species Profiles for Pacific Island Agroforestry, version 3.2, 2006",
+        "auteur": "J. B. Friday et Darrell A. Herbert",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Metrosideros-ohia.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l’Université du Nord-Texas."
+      },
+      {
+        "n": 2,
+        "titre": "Ethnobotany of Hawaiian figure sculpture",
+        "auteur": "Paula J. Rudall et Caroline R. Cartwright",
+        "annee": 2020,
+        "url": "https://link.springer.com/article/10.1007/s12520-019-00958-6",
+        "note": "Archaeological and Anthropological Sciences 12, article 1 (en ligne le 28 décembre 2019, accès libre). Identification du bois de 135 sculptures de personnages hawaïennes (collections de musées), comparées à 23 autres de Polynésie."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "metrosideros-polymorpha-arbre.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Metrosideros_polymorpha_(5373608757).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "feuille",
+        "fichier": "metrosideros-polymorpha-feuille.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Metrosideros_polymorpha_(5112703837)_(2).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "metrosideros-polymorpha-ecorce.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-110713-7131-Metrosideros_polymorpha-bark-Koolau_Gap-Maui_(24468453334).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "acacia-koa",
+    "nomLatin": "Acacia koa",
+    "famille": "Fabaceae",
+    "noms": [
+      {
+        "nom": "koa",
+        "aire": "hawai",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "hawai"
+    ],
+    "densite": {
+      "valeur": "609 kg/m³ (bois séché à l’air, à 12 % d’humidité)",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Les troncs de koa servaient aux pirogues (wa‘a), des pirogues de pêche d’une personne jusqu’aux grandes pirogues de voyage capables de franchir l’océan ; la sculpture de pirogues reste une tradition vivante à Hawaï.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Les anciens Hawaïens employaient le koa pour des calebasses (‘umeke lā‘au), des pagaies, des lances et des planches de surf ; ce n’était pas le bois préféré des calebasses à nourriture, car il donnait un goût amer.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Cinq sculptures de personnages hawaïennes (sur 135 identifiées) sont en bois d’Acacia, dont une figure de divinité en deux pièces du British Museum ; aucune des 23 sculptures d’ailleurs en Polynésie.",
+        "aire": "hawai",
+        "source": 2,
+        "reserve": "L’étude identifie le genre Acacia ; selon elle, le koa et le koa‘ia sont probablement tous deux représentés."
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil traite aussi Acacia koaia (koa‘ia), parent plus petit dont le bois, beaucoup plus dur, servait aux outils, hameçons, lances et pièces de pirogue ; ne pas confondre les deux bois.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Acacia koa (koa) et Acacia koaia (koa‘ia), Species Profiles for Pacific Island Agroforestry, version 3, 2006",
+        "auteur": "Craig R. Elevitch, Kim M. Wilkinson et J. B. Friday",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Acacia-koa.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l’Université du Nord-Texas."
+      },
+      {
+        "n": 2,
+        "titre": "Ethnobotany of Hawaiian figure sculpture",
+        "auteur": "Paula J. Rudall et Caroline R. Cartwright",
+        "annee": 2020,
+        "url": "https://link.springer.com/article/10.1007/s12520-019-00958-6",
+        "note": "Archaeological and Anthropological Sciences 12, article 1 (en ligne le 28 décembre 2019, accès libre). Identification du bois de 135 sculptures de personnages hawaïennes (collections de musées), comparées à 23 autres de Polynésie."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "acacia-koa-arbre.webp",
+        "auteur": "Sanba38",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mature_koa.jpg",
+        "largeur": 550,
+        "hauteur": 413
+      },
+      {
+        "vue": "feuille",
+        "fichier": "acacia-koa-feuille.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Acacia_koa_(5187357067).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "acacia-koa-ecorce.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-180709-4361-Acacia_koa-large_trunk_and_bark-Kipahulu_Forest_Reserve-Maui_(43791764655).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "acacia-koa-bois.webp",
+        "auteur": "Stephen Ondich",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hawaiian_Koa_Micro_Slab.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      }
+    ]
+  },
+  {
+    "id": "alphitonia-ponderosa",
+    "nomLatin": "Alphitonia ponderosa",
+    "famille": "Rhamnaceae",
+    "noms": [
+      {
+        "nom": "kauila",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "o‘a",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "kauwila",
+        "aire": "hawai",
+        "source": 3
+      }
+    ],
+    "aires": [
+      "hawai"
+    ],
+    "durete": {
+      "texte": "Bois très dur, résistant et durable, à grain fin ; l’un des bois indigènes les plus lourds, il coule dans l’eau.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Bois précieux pour les outils en l’absence de métaux : poutres de case, battoirs à tapa, lances de 4 à 6 m, javelots, bâton à fouir (‘o‘o) ; des tiges arrondies et polies servaient d’épingles à cheveux.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Le bois du kauila était façonné en objets utiles et cérémoniels : manches de ciseaux de pierre, bâtons à fouir, battoirs à kapa, poutres, lances, javelots, poignards, massues à dents de requin, bannières de plumes, images, bâtons de hula, patins de traîneau, leurres de pêche et instruments de musique.",
+        "aire": "hawai",
+        "source": 3,
+        "reserve": "La page porte sur A. ponderosa mais écrit que le nom kauila s’applique à deux espèces rares (l’autre est Colubrina oppositifolia) ; elle ne dit pas laquelle fournit chaque objet."
+      },
+      {
+        "texte": "Six échantillons hawaïens de sculptures de personnages sont en bois de kauila, dont une petite image en bâton de style kona du Pitt-Rivers Museum ; ce bois est jugé traditionnellement important pour les images hawaïennes.",
+        "aire": "hawai",
+        "source": 2,
+        "reserve": "L’étude ne distingue pas Alphitonia ponderosa de Colubrina oppositifolia, deux espèces appelées kauila dont le bois ne se distingue pas par l’anatomie."
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Little et Skolmen ne mentionnent pas de sculpture pour cette espèce : ils citent des outils, des armes et des poutres ; la sculpture ne repose ici que sur l’étude de Rudall et Cartwright et sur la page des Maui Nui Botanical Gardens, qui ne séparent pas les deux kauila.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Kauila, Alphitonia ponderosa, dans Common Forest Trees of Hawaii (Native and Introduced)",
+        "auteur": "Elbert L. Little Jr. et Roger G. Skolmen",
+        "annee": 1989,
+        "url": "https://www.ctahr.hawaii.edu/gsp/doc/Forestry/Little_Skolmen_CFT/CFT_Alphitonia_ponderosa.pdf",
+        "note": "Agriculture Handbook n° 679 du Service des forêts des États-Unis (1989) ; réimpression de l’Université d’Hawaï à Mānoa (2003)."
+      },
+      {
+        "n": 2,
+        "titre": "Ethnobotany of Hawaiian figure sculpture",
+        "auteur": "Paula J. Rudall et Caroline R. Cartwright",
+        "annee": 2020,
+        "url": "https://link.springer.com/article/10.1007/s12520-019-00958-6",
+        "note": "Archaeological and Anthropological Sciences 12, article 1 (en ligne le 28 décembre 2019, accès libre). Identification du bois de 135 sculptures de personnages hawaïennes (collections de musées), comparées à 23 autres de Polynésie."
+      },
+      {
+        "n": 3,
+        "titre": "Kauila (O‘a) (Alphitonia ponderosa)",
+        "auteur": "Maui Nui Botanical Gardens",
+        "url": "https://mnbg.org/hawaiian-native-plant-collection/kauila-oa-alphitonia-ponderosa/",
+        "note": "Page de la collection de plantes indigènes hawaïennes ; aucun auteur ni cote de conservation indiqués."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "alphitonia-ponderosa-arbre.webp",
+        "auteur": "Forest and Kim Starr",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Alphitoniaponderosa1web.jpg",
+        "largeur": 450,
+        "hauteur": 600
+      },
+      {
+        "vue": "feuille",
+        "fichier": "alphitonia-ponderosa-feuille.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Alphitonia_ponderosa_(6691195369).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      }
+    ]
+  },
+  {
+    "id": "aleurites-moluccana",
+    "nomLatin": "Aleurites moluccana",
+    "famille": "Euphorbiaceae",
+    "noms": [
+      {
+        "nom": "kukui",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "kuikui",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "‘ama",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "lama",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "tuitui",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "tuitui",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "tuitui",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "rama",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "tutui",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "lauci",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "sikeli",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "waiwai",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "raguar",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "sakan",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "sakan",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "shakan",
+        "aire": "carolines",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "hawai",
+      "marquises",
+      "polynesie",
+      "iles-cook",
+      "niue",
+      "tonga",
+      "samoa",
+      "fidji",
+      "palaos",
+      "carolines"
+    ],
+    "densite": {
+      "valeur": "poids spécifique de 0,35",
+      "source": 1
+    },
+    "durete": {
+      "texte": "Bois couleur paille, très léger, facile à travailler, peu durable : sensible à la pourriture et aux insectes.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "L’image d’une tête de cochon sculptée dans le bois de kukui est placée sur un autel pour la fête hawaïenne du Makahiki.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Les Hawaïens employaient ce bois, facile à travailler, pour des pirogues légères et de courte durée et pour des flotteurs de filet.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Deux échantillons hawaïens de sculptures de personnages (sur 135) sont en bois d’Aleurites ; aucun parmi les 23 sculptures d’ailleurs en Polynésie.",
+        "aire": "hawai",
+        "source": 2,
+        "reserve": "L’étude identifie le genre Aleurites ; elle discute A. moluccanus comme l’espèce courante de Hawaï."
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Les auteurs de l’étude supposent que la rareté du kukui dans les sculptures de personnages vient de son manque de durabilité, ou du choix de bois plus durables pour les images rituelles.",
+        "source": 2
+      },
+      {
+        "texte": "Les racines des noms polynésiens signifient « lumière », en rapport avec l’emploi des noix et de leur huile pour l’éclairage.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Aleurites moluccana (kukui), Species Profiles for Pacific Island Agroforestry, version 2.1, 2006",
+        "auteur": "Craig R. Elevitch et Harley I. Manner",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Aleurites-kukui.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l’Université du Nord-Texas."
+      },
+      {
+        "n": 2,
+        "titre": "Ethnobotany of Hawaiian figure sculpture",
+        "auteur": "Paula J. Rudall et Caroline R. Cartwright",
+        "annee": 2020,
+        "url": "https://link.springer.com/article/10.1007/s12520-019-00958-6",
+        "note": "Archaeological and Anthropological Sciences 12, article 1 (en ligne le 28 décembre 2019, accès libre). Identification du bois de 135 sculptures de personnages hawaïennes (collections de musées), comparées à 23 autres de Polynésie."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "aleurites-moluccana-arbre.webp",
+        "auteur": "Wmpearl",
+        "licence": "CC0",
+        "lienLicence": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Stand_of_kukui_nut_trees,_Spalding_House,_(Honolulu).JPG",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "aleurites-moluccana-feuille.webp",
+        "auteur": "Geographer",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:The_young_leaves_of_Aleurites_moluccana.JPG",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "aleurites-moluccana-ecorce.webp",
+        "auteur": "Craig Franklin",
+        "licence": "CC BY-SA 3.0 au",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/au/",
+        "source": "https://commons.wikimedia.org/wiki/File:BCBG_Aleurites_moluccana_bark.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "aleurites-moluccana-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Aleurites_moluccana_(Syn._Aleurites_triloba)_-_bancoulier_-_Famille_des_Euphorbiacées_(Polynésie_française)_-_btv1b101103206_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "sophora-toromiro",
+    "nomLatin": "Sophora toromiro",
+    "famille": "Fabaceae",
+    "noms": [
+      {
+        "nom": "toromiro",
+        "aire": "rapa-nui",
+        "source": 2
+      }
+    ],
+    "aires": [
+      "rapa-nui"
+    ],
+    "usages": [
+      {
+        "texte": "De nombreuses sculptures de personnages de l’île de Pâques sont taillées dans le bois de Sophora toromiro, arbre endémique de l’île, dont la main en bois conservée au British Museum.",
+        "aire": "rapa-nui",
+        "source": 1
+      },
+      {
+        "texte": "Le bois a servi de matière première pour fabriquer des objets rituels, en plus du bois de feu.",
+        "aire": "rapa-nui",
+        "source": 2
+      },
+      {
+        "texte": "Bois très apprécié pour la sculpture ; l’espèce a été surexploitée pour cet usage.",
+        "aire": "rapa-nui",
+        "source": 3
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Espèce reconnue éteinte à l’état sauvage depuis plus de cinquante ans ; des individus survivent dans des collections de jardins botaniques.",
+        "source": 2
+      },
+      {
+        "texte": "La page des Endemic Plants of Chile indique « Extinct » pour cette espèce, sans nommer l’organisme qui l’a évaluée.",
+        "source": 3
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Ethnobotany of Hawaiian figure sculpture",
+        "auteur": "Paula J. Rudall et Caroline R. Cartwright",
+        "annee": 2020,
+        "url": "https://link.springer.com/article/10.1007/s12520-019-00958-6",
+        "note": "Archaeological and Anthropological Sciences 12, article 1 (accès libre). Pour Rapa Nui, l’article ne fait que citer des travaux antérieurs (Attenborough 1990, Orliac 1990a, Orliac et Orliac 2017) ; ces références n’ont pas été lues."
+      },
+      {
+        "n": 2,
+        "titre": "Analysing the Floral Elements of the Lost Tree of Easter Island: A Morphometric Comparison between the Remaining Ex-Situ Lines of the Endemic Extinct Species Sophora toromiro",
+        "auteur": "Tomás A. Püschel, Jaime Espejo, María-José Sanzana et Hugo A. Benítez",
+        "annee": 2014,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4272316",
+        "note": "PLoS ONE 9(12), e115548, accès libre."
+      },
+      {
+        "n": 3,
+        "titre": "Sophora toromiro (Phil.) Skotts",
+        "auteur": "Royal Botanic Garden Edinburgh, The Endemic Plants of Chile",
+        "url": "https://chileanendemics.rbge.org.uk/taxa/sophora-toromiro-phil-skotts",
+        "note": "Page de la base de données des plantes endémiques du Chili ; aucun auteur individuel indiqué."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "sophora-toromiro-arbre.webp",
+        "auteur": "Jamesuc2010",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ejemplar_adulto_de_toromiro.jpg",
+        "largeur": 640,
+        "hauteur": 427
+      },
+      {
+        "vue": "feuille",
+        "fichier": "sophora-toromiro-feuille.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sophora_toromiro_(4976907867).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      }
+    ]
+  },
+  {
+    "id": "santalum-freycinetianum",
+    "nomLatin": "Santalum freycinetianum",
+    "famille": "Santalaceae",
+    "noms": [
+      {
+        "nom": "‘iliahi",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "lā‘au ‘ala",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "‘a‘ahi",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "‘aoa",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "wahie ‘ala",
+        "aire": "hawai",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "hawai"
+    ],
+    "durete": {
+      "texte": "Bois dur, jaune et parfumé, à fibres épaisses.",
+      "source": 2
+    },
+    "usages": [
+      {
+        "texte": "À Hawaï, le santal servait parfois à fabriquer des instruments de musique, comme l’arc musical (‘ūkēkē).",
+        "aire": "hawai",
+        "source": 1,
+        "reserve": "Le profil traite ensemble quatre santals hawaïens (S. ellipticum, S. freycinetianum, S. haleakalae, S. paniculatum) sans distinguer l’espèce pour cet usage."
+      },
+      {
+        "texte": "Le bois de santal était traditionnellement utilisé dans les îles du Pacifique pour des sculptures, des usages culturels et la médecine ; le santal de plus haute valeur sert à sculpter des statues religieuses et des objets, les grosses pièces de base et les racines étant préférées pour la sculpture.",
+        "source": 1,
+        "reserve": "Le profil parle des santals du Pacifique en général : il ne dit ni l’espèce ni l’archipel pour la sculpture."
+      },
+      {
+        "texte": "Trois échantillons hawaïens de sculptures de personnages sont en bois de Santalum ; les auteurs notent qu’aucun emploi du santal pour des sculptures rituelles hawaïennes n’avait été relevé avant leur étude.",
+        "aire": "hawai",
+        "source": 2,
+        "reserve": "L’étude identifie le genre Santalum, il y aurait probablement quatre espèces dans l’archipel ; elle ne dit pas laquelle fournit ces échantillons."
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Les noms ‘iliahi, ‘a‘ahi, ‘aoa, lā‘au ‘ala et wahie ‘ala sont donnés par le profil pour S. freycinetianum, S. haleakalae et S. paniculatum ensemble ; Rudall et Cartwright écrivent que S. freycinetianum est connu sous les noms ‘ili-ahi et la’au ‘ala (bois parfumé).",
+        "source": 2
+      },
+      {
+        "texte": "Le profil décrit les santals hawaïens comme encore rares dans la plupart de leurs anciennes aires ; la variété lanaiense de S. freycinetianum y est dite presque éteinte, menacée par les rats et les ongulés introduits.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Santalum ellipticum, S. freycinetianum, S. haleakalae et S. paniculatum (santal hawaïen), Species Profiles for Pacific Island Agroforestry, version 4.1, 2006",
+        "auteur": "Mark D. Merlin, Lex A. J. Thomson et Craig R. Elevitch",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Santalum-Haw-sandalwood.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l’Université du Nord-Texas."
+      },
+      {
+        "n": 2,
+        "titre": "Ethnobotany of Hawaiian figure sculpture",
+        "auteur": "Paula J. Rudall et Caroline R. Cartwright",
+        "annee": 2020,
+        "url": "https://link.springer.com/article/10.1007/s12520-019-00958-6",
+        "note": "Archaeological and Anthropological Sciences 12, article 1 (en ligne le 28 décembre 2019, accès libre). Identification du bois de 135 sculptures de personnages hawaïennes (collections de musées), comparées à 23 autres de Polynésie."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "santalum-freycinetianum-arbre.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Santalum_freycinetianum_(5210104956).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "feuille",
+        "fichier": "santalum-freycinetianum-feuille.webp",
+        "auteur": "David Eickhoff",
+        "licence": "CC BY 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Santalum_freycinetianum_(5209506919).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      }
+    ]
+  },
+  {
+    "id": "podocarpus-totara",
+    "nomLatin": "Podocarpus totara",
+    "famille": "Podocarpaceae",
+    "noms": [
+      {
+        "nom": "tōtara",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-zelande"
+    ],
+    "densite": {
+      "valeur": "400 à 600 kg/m³ (classe « moyenne », à 12 % d’humidité)",
+      "source": 5
+    },
+    "durete": {
+      "texte": "Moins de 4 kN selon le tableau de Scion (classe la plus basse de ce tableau ; méthode d’essai non précisée).",
+      "source": 5
+    },
+    "usages": [
+      {
+        "texte": "Bois rouge, un peu huileux, choisi de préférence par les Māori pour construire des waka (pirogues) et pour les sculptures.",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      },
+      {
+        "texte": "Duramen très durable ; les Māori trouvaient qu’on pouvait le fendre et le façonner avec des outils de pierre pour les pirogues, la construction et la sculpture.",
+        "aire": "nouvelle-zelande",
+        "source": 2
+      },
+      {
+        "texte": "Arbre favori des Māori : il fournissait un bon bois pour les pirogues, les maisons et les sculptures.",
+        "aire": "nouvelle-zelande",
+        "source": 3
+      },
+      {
+        "texte": "De grands arbres comme le tōtara et le kauri étaient sculptés en pirogues.",
+        "aire": "nouvelle-zelande",
+        "source": 4
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Pour abattre un arbre comme le tōtara en vue de la sculpture, des rituels particuliers étaient requis.",
+        "source": 6
+      },
+      {
+        "texte": "Le NZPCN indique « Not Threatened » (statut néo-zélandais, pas celui de l’UICN), tout en notant que le tōtara, comme type de végétation, a presque disparu de la plus grande partie de son ancienne aire.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Podocarpus totara var. totara, fiche du NZ Plant Conservation Network",
+        "auteur": "New Zealand Plant Conservation Network (NZPCN)",
+        "url": "https://www.nzpcn.org.nz/flora/species/podocarpus-totara-var-totara/"
+      },
+      {
+        "n": 2,
+        "titre": "Totara, An Encyclopaedia of New Zealand (1966), Te Ara",
+        "auteur": "Alec Lindsay Poole, dans An Encyclopaedia of New Zealand, éd. A. H. McLintock",
+        "annee": 1966,
+        "url": "https://teara.govt.nz/en/1966/totara",
+        "note": "Notice de 1966, que Te Ara signale comme non corrigée et non mise à jour."
+      },
+      {
+        "n": 3,
+        "titre": "Logging native forests – Centuries of change, Te Ara",
+        "auteur": "Nancy Swarbrick",
+        "annee": 2009,
+        "url": "https://teara.govt.nz/en/logging-native-forests/page-1"
+      },
+      {
+        "n": 4,
+        "titre": "Te ngahere – forest lore, Te Ara",
+        "auteur": "Rāwiri Taonui",
+        "annee": 2009,
+        "url": "https://teara.govt.nz/en/te-ngahere-forest-lore"
+      },
+      {
+        "n": 5,
+        "titre": "Wood properties and uses for indigenous tree species",
+        "auteur": "Scion",
+        "annee": 2025,
+        "url": "https://www.scionresearch.com/__data/assets/pdf_file/0017/128042/Wood-Properties-Indigenous-Species.pdf",
+        "note": "Brochure de Scion (institut néo-zélandais de recherche forestière) ; tableaux des propriétés du bois (densités à 12 % d’humidité) et des usages des essences indigènes."
+      },
+      {
+        "n": 6,
+        "titre": "Whakairo – Māori carving – Carving materials and techniques, Te Ara",
+        "auteur": "Brett Graham",
+        "annee": 2017,
+        "url": "https://teara.govt.nz/en/whakairo-maori-carving/page-2"
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "podocarpus-totara-arbre.webp",
+        "auteur": "Tomas Sobek",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Giant_lowland_totara.jpg",
+        "largeur": 667,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "podocarpus-totara-feuille.webp",
+        "auteur": "Prosperosity",
+        "licence": "CC0",
+        "lienLicence": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_leaves_20250716_123114_06.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "podocarpus-totara-ecorce.webp",
+        "auteur": "Kahuroa",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:PodocarpusTotaraBark.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "agathis-australis",
+    "nomLatin": "Agathis australis",
+    "famille": "Araucariaceae",
+    "noms": [
+      {
+        "nom": "kauri",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-zelande"
+    ],
+    "densite": {
+      "valeur": "400 à 600 kg/m³ (classe « moyenne », à 12 % d’humidité)",
+      "source": 5
+    },
+    "durete": {
+      "texte": "Moins de 4 kN selon le tableau de Scion (classe la plus basse de ce tableau ; méthode d’essai non précisée).",
+      "source": 5
+    },
+    "usages": [
+      {
+        "texte": "Le bois flottant, des troncs étaient creusés pour faire des waka (pirogues).",
+        "aire": "nouvelle-zelande",
+        "source": 2
+      },
+      {
+        "texte": "Bois droit-fil et flottant, « idéal » pour les pirogues ; jugé par les Māori moins utile que le tōtara et le miro, dont le bois était supérieur pour les bâtiments et la sculpture.",
+        "aire": "nouvelle-zelande",
+        "source": 3
+      },
+      {
+        "texte": "De grands arbres comme le tōtara et le kauri étaient sculptés en pirogues.",
+        "aire": "nouvelle-zelande",
+        "source": 4
+      },
+      {
+        "texte": "Le tableau de Scion note une aptitude « élevée » à la sculpture (rubrique « Carving/Whakairo »), avec pour exemples d’usage les waka et les outils.",
+        "aire": "nouvelle-zelande",
+        "source": 5
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Des arbres sont encore prélevés, seulement avec un permis ou une autorisation, pour des usages culturels comme la construction de waka ou d’autres bâtiments et structures māori.",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le NZPCN classe le kauri « At Risk – Declining » (système néo-zélandais de classement des menaces, 2023 ; ce n’est pas le statut de l’UICN), surtout à cause du dépérissement dû à Phytophthora agathidicida, pour lequel il n’existe pas de traitement connu.",
+        "source": 1
+      },
+      {
+        "texte": "Te Ara note que la gomme du kauri était plus appréciée que son bois.",
+        "source": 3
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Agathis australis, fiche du NZ Plant Conservation Network",
+        "auteur": "New Zealand Plant Conservation Network (NZPCN)",
+        "url": "https://www.nzpcn.org.nz/flora/species/agathis-australis/"
+      },
+      {
+        "n": 2,
+        "titre": "Kauri forest, Te Ara",
+        "auteur": "Joanna Orwin",
+        "annee": 2009,
+        "url": "https://teara.govt.nz/en/kauri-forest"
+      },
+      {
+        "n": 3,
+        "titre": "Kauri forest – Using kauri, Te Ara",
+        "auteur": "Joanna Orwin",
+        "annee": 2009,
+        "url": "https://teara.govt.nz/en/kauri-forest/page-3"
+      },
+      {
+        "n": 4,
+        "titre": "Te ngahere – forest lore, Te Ara",
+        "auteur": "Rāwiri Taonui",
+        "annee": 2009,
+        "url": "https://teara.govt.nz/en/te-ngahere-forest-lore"
+      },
+      {
+        "n": 5,
+        "titre": "Wood properties and uses for indigenous tree species",
+        "auteur": "Scion",
+        "annee": 2025,
+        "url": "https://www.scionresearch.com/__data/assets/pdf_file/0017/128042/Wood-Properties-Indigenous-Species.pdf",
+        "note": "Brochure de Scion (institut néo-zélandais de recherche forestière) ; tableaux des propriétés du bois (densités à 12 % d’humidité) et des usages des essences indigènes."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "agathis-australis-arbre.webp",
+        "auteur": "J Brew",
+        "licence": "CC BY-SA 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Agathis_australis_Waipoua_Forest_1.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "agathis-australis-feuille.webp",
+        "auteur": "Awinch1001",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Agathis_australis_UC_Berkeley_Botanical_Garden_03.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "agathis-australis-ecorce.webp",
+        "auteur": "MurielBendel",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Agathis_australis_bark_Waiau_Kauri_Grove_Coromandel.JPG",
+        "largeur": 747,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "agathis-australis-bois.webp",
+        "auteur": "Sailko",
+        "licence": "CC BY 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Museo_di_botanica,_sezione_di_tronco_di_agathis_australis.JPG",
+        "largeur": 950,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "prumnopitys-ferruginea",
+    "nomLatin": "Prumnopitys ferruginea",
+    "famille": "Podocarpaceae",
+    "noms": [
+      {
+        "nom": "miro",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-zelande"
+    ],
+    "densite": {
+      "valeur": "400 à 600 kg/m³ (classe « moyenne », à 12 % d’humidité)",
+      "source": 3
+    },
+    "durete": {
+      "texte": "Moins de 4 kN selon le tableau de Scion (classe la plus basse de ce tableau ; méthode d’essai non précisée).",
+      "source": 3
+    },
+    "usages": [
+      {
+        "texte": "Avec le tōtara, bois jugé supérieur au kauri pour les bâtiments et la sculpture ; la source ne décrit pas de pièce sculptée précise.",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "La notice de 1966 de Te Ara nomme l’espèce Podocarpus ferrugineus et dit que les Māori la connaissaient et l’appréciaient pour son fruit charnu, dont se nourrit le pigeon indigène ; elle ne parle pas de sculpture.",
+        "source": 2
+      },
+      {
+        "texte": "Le tableau de Scion donne l’aptitude du miro à la sculpture (rubrique « Carving/Whakairo ») comme « inconnue ».",
+        "source": 3
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Kauri forest – Using kauri, Te Ara",
+        "auteur": "Joanna Orwin",
+        "annee": 2009,
+        "url": "https://teara.govt.nz/en/kauri-forest/page-3"
+      },
+      {
+        "n": 2,
+        "titre": "Miro, An Encyclopaedia of New Zealand (1966), Te Ara",
+        "auteur": "Alec Lindsay Poole, dans An Encyclopaedia of New Zealand, éd. A. H. McLintock",
+        "annee": 1966,
+        "url": "https://teara.govt.nz/en/1966/miro",
+        "note": "Notice de 1966, que Te Ara signale comme non corrigée et non mise à jour."
+      },
+      {
+        "n": 3,
+        "titre": "Wood properties and uses for indigenous tree species",
+        "auteur": "Scion",
+        "annee": 2025,
+        "url": "https://www.scionresearch.com/__data/assets/pdf_file/0017/128042/Wood-Properties-Indigenous-Species.pdf",
+        "note": "Brochure de Scion (institut néo-zélandais de recherche forestière) ; tableaux des propriétés du bois (densités à 12 % d’humidité) et des usages des essences indigènes."
+      }
+    ],
+    "images": [
+      {
+        "vue": "feuille",
+        "fichier": "prumnopitys-ferruginea-feuille.webp",
+        "auteur": "Kahuroa",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:PrumnopitysFerruginea.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "prumnopitys-ferruginea-ecorce.webp",
+        "auteur": "Alexeyevitch",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Trunk_of_miro_(Pectinopitys_ferruginea)_-_Christchurch_Botanic_Gardens.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "prumnopitys-taxifolia",
+    "nomLatin": "Prumnopitys taxifolia",
+    "famille": "Podocarpaceae",
+    "noms": [
+      {
+        "nom": "mataī",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      },
+      {
+        "nom": "black pine",
+        "langue": "anglais",
+        "aire": "nouvelle-zelande",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-zelande"
+    ],
+    "densite": {
+      "valeur": "plus de 600 kg/m³ (classe « haute », à 12 % d’humidité)",
+      "source": 2
+    },
+    "durete": {
+      "texte": "Moins de 4 kN selon le tableau de Scion (classe la plus basse de ce tableau ; méthode d’essai non précisée).",
+      "source": 2
+    },
+    "usages": [
+      {
+        "texte": "Le tableau de Scion note une aptitude « élevée » à la sculpture (rubrique « Carving/Whakairo »), avec pour exemples d’usage les waka et les instruments.",
+        "aire": "nouvelle-zelande",
+        "source": 2
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le NZPCN décrit un bois sombre, dur et durable, très recherché pour les planchers et les meubles, et indique « Not Threatened » (statut néo-zélandais, pas celui de l’UICN) ; la forêt à mataī a toutefois beaucoup reculé à cause des coupes.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Prumnopitys taxifolia, fiche du NZ Plant Conservation Network",
+        "auteur": "New Zealand Plant Conservation Network (NZPCN)",
+        "url": "https://www.nzpcn.org.nz/flora/species/prumnopitys-taxifolia/"
+      },
+      {
+        "n": 2,
+        "titre": "Wood properties and uses for indigenous tree species",
+        "auteur": "Scion",
+        "annee": 2025,
+        "url": "https://www.scionresearch.com/__data/assets/pdf_file/0017/128042/Wood-Properties-Indigenous-Species.pdf",
+        "note": "Brochure de Scion (institut néo-zélandais de recherche forestière) ; tableaux des propriétés du bois (densités à 12 % d’humidité) et des usages des essences indigènes."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "prumnopitys-taxifolia-arbre.webp",
+        "auteur": "Kahuroa",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:MataiTree877.jpg",
+        "largeur": 517,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "prumnopitys-taxifolia-feuille.webp",
+        "auteur": "Kahuroa",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:MataiLeaves267.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "prumnopitys-taxifolia-ecorce.webp",
+        "auteur": "Kahuroa",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:MataiBark877.jpg",
+        "largeur": 667,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "alphitonia-zizyphoides",
+    "nomLatin": "Alphitonia zizyphoides",
+    "famille": "Rhamnaceae",
+    "noms": [
+      {
+        "nom": "doi",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "doi damu",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "doi selawa",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "navasvas",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "toi",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "toi",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "toi",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "toi",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "manee",
+        "aire": "polynesie",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "vanuatu",
+      "fidji",
+      "tonga",
+      "samoa",
+      "niue",
+      "iles-cook",
+      "polynesie"
+    ],
+    "densite": {
+      "valeur": "610 kg/m³ (bois sec à l’air)",
+      "source": 1
+    },
+    "durete": {
+      "texte": "Bois dur de densité moyenne, brun rougeâtre, facile à scier, à finir et à sécher ; le bois de cœur n’est pas durable et ne convient pas au contact du sol.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Employé dans toute la Polynésie pour faire des outils (maillets à tapa, bâtons à fouir), des manches d’outils, des armes (massues et lances) et des objets sculptés, dont des bols à kava.",
+        "source": 1
+      },
+      {
+        "texte": "Le bois servait à faire des pirogues et des pagaies.",
+        "source": 1
+      },
+      {
+        "texte": "Bois de construction (éléments de charpente, poteaux, planchers, moulures, lambris) et de mobilier.",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "À Tonga, l’écorce, récoltée pour la médecine traditionnelle, est prélevée sur les îles périphériques comme ʻEua parce que l’arbre a presque disparu de Tongatapu par surexploitation.",
+        "source": 1
+      },
+      {
+        "texte": "Le profil dit l’espèce rare et dispersée aux îles Cook.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Alphitonia zizyphoides (toi), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Lex A. J. Thomson et Randolph R. Thaman",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Alphitonia-toi.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 2.1, révisée en 2008."
+      }
+    ],
+    "images": [
+      {
+        "vue": "feuille",
+        "fichier": "alphitonia-zizyphoides-feuille.webp",
+        "auteur": "Art Whistler",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Alphitonia_zizyphoides_(Solander)_A.Gray_(AM_AK28134).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "alphitonia-zizyphoides-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Alphitonia_zizyphoides_(Syn._Alphitonia_excelsa,_Rhamnus_zizyphoides,_Colubrina_excelsa,_Pomaderris_zizyphoides)_-_Famille_des_Rhamnacées..._-_btv1b101103240_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "fagraea-berteroana",
+    "nomLatin": "Fagraea berteroana",
+    "famille": "Gentianaceae",
+    "noms": [
+      {
+        "nom": "ksid",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "mbua",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "mbua ndina",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "mbua ni Viti",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "mbua ni veikua",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "kandisa",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "peengas",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "seewur peengas",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "pua",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "pua",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "pua",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "pua",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "pua",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "pua Tonga",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "pua kenikeni",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "pualulu",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "pwur",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "seir pwur",
+        "aire": "carolines",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "palaos",
+      "carolines",
+      "fidji",
+      "tonga",
+      "samoa",
+      "niue",
+      "iles-cook",
+      "polynesie",
+      "marquises",
+      "hawai"
+    ],
+    "durete": {
+      "texte": "Bois brun clair, durable, à grain fin mais le plus souvent tordu, qui se polit bien.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "À Tahiti, l’arbre était consacré au dieu Tane, et les images du dieu étaient toujours faites avec son bois (le profil cite Neal 1965).",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "texte": "À Tahiti, bois estimé pour faire du mobilier, des tambours et des pièces de pirogue.",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "texte": "Bois apprécié pour les manches d’outils, les outils et, de nos jours, l’artisanat.",
+        "source": 1
+      },
+      {
+        "texte": "Outil pour fendre les fruits à pain et poteaux de maison.",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "texte": "Poteaux de maison.",
+        "aire": "fidji",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil juge l’arbre petit (le plus souvent un arbuste jusqu’à 5 m), donc peu intéressant comme bois d’œuvre en plantation ; il est surtout cultivé pour ses fleurs parfumées, en colliers.",
+        "source": 1
+      },
+      {
+        "texte": "Aux îles Cook, l’arbre était tenu pour sacré : ses branches étaient regardées comme les chemins des esprits des morts descendant vers le monde souterrain.",
+        "source": 1
+      },
+      {
+        "texte": "À Hawaï, l’arbre est cultivé mais non naturalisé.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Fagraea berteroana (pua kenikeni), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "W. Arthur Whistler et Craig R. Elevitch",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Fagraea-puakenikeni.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 3.2."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "fagraea-berteroana-arbre.webp",
+        "auteur": "Forest & Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-090721-3269-Fagraea_berteroana-habit-Wailuku-Maui_(24339904014).jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "feuille",
+        "fichier": "fagraea-berteroana-feuille.webp",
+        "auteur": "Steve Fitzgerald",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fagraea-berteroana-SF25244-02.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "bois",
+        "fichier": "fagraea-berteroana-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Fagraea_berteroana_(Syn._Carissa_grandis,_Fagraea_tahitensis,_Fagrea_pua_;_souvent_mal_ortographié_Fagraea_berteriana)_-_Famille_des..._-_btv1b10110279x_(1_of_2).jpg",
+        "largeur": 500,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "terminalia-catappa",
+    "nomLatin": "Terminalia catappa",
+    "famille": "Combretaceae",
+    "noms": [
+      {
+        "nom": "alite",
+        "langue": "pidgin",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "‘autara‘a",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "‘aua",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "‘auari‘i",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "‘auari‘iroa",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "kamani haole",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "kamani ‘ula",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "kauariki",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "kaukauariki",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "taraire",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "ma‘i‘i",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "koa‘i‘i",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "koua‘i‘i",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "ta‘ie",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "natapoa",
+        "langue": "bislama",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "talie",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "talise",
+        "langue": "tok pisin",
+        "aire": "papouasie-nouvelle-guinee",
+        "source": 1
+      },
+      {
+        "nom": "tavola",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "tivi",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "telie",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "telie",
+        "aire": "tokelau",
+        "source": 1
+      },
+      {
+        "nom": "telie",
+        "aire": "tuvalu",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "salomon",
+      "polynesie",
+      "hawai",
+      "iles-cook",
+      "marquises",
+      "vanuatu",
+      "samoa",
+      "papouasie-nouvelle-guinee",
+      "fidji",
+      "tonga",
+      "tokelau",
+      "tuvalu"
+    ],
+    "densite": {
+      "valeur": "530 à 540 kg/m³ (à 12 % d’humidité)",
+      "source": 1
+    },
+    "durete": {
+      "texte": "Bois moyennement dur, lisse, lustré, élastique et tenace, à grain moyen à grossier, souvent irrégulier ou tordu.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Le bois sert traditionnellement à faire divers objets, dont des pirogues et des tambours.",
+        "source": 1
+      },
+      {
+        "texte": "Usages traditionnels du bois dans le Pacifique Sud : bols à kava, manches d’outils, massues, cannes et tambours.",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil précise que le bois ne convient pas à un contact durable avec le sol.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Terminalia catappa (tropical almond), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Lex A. J. Thomson et Barry Evans",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/T.catappa-tropical-almond.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 2.2."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "terminalia-catappa-arbre.webp",
+        "auteur": "Tournasol7",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_at_Plage_de_l'Anse_de_Nogent_(1).jpg",
+        "largeur": 1000,
+        "hauteur": 649
+      },
+      {
+        "vue": "feuille",
+        "fichier": "terminalia-catappa-feuille.webp",
+        "auteur": "Steve Fitzgerald",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_SF25155-01.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "terminalia-catappa-ecorce.webp",
+        "auteur": "Forest & Kim Starr",
+        "licence": "CC BY 3.0 US",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr-150326-0782-Terminalia_catappa-trunk_bases_and_bark-Town_Sand_Island-Midway_Atoll_(24899199089).jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "terminalia-catappa-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Terminalia_catappa_-_badamier_-_Famille_des_Combrétacées_(Polynésie_française)_-_btv1b10110222q_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "hibiscus-tiliaceus",
+    "nomLatin": "Hibiscus tiliaceus",
+    "famille": "Malvaceae",
+    "noms": [
+      {
+        "nom": "‘au",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "ayiwo",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "fa‘alo",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "fa‘ola",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "fakasu",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "kwara‘ae",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "burao",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "ermall",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "fau",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "fau",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "fau",
+        "aire": "tuvalu",
+        "source": 1
+      },
+      {
+        "nom": "fautu‘u",
+        "aire": "tuvalu",
+        "source": 1
+      },
+      {
+        "nom": "fou",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "gaal‘",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "hau",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "kalau",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "kilife",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "lo",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "lo",
+        "aire": "iles-marshall",
+        "source": 1
+      },
+      {
+        "nom": "purau",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "te kiaiai",
+        "aire": "kiribati",
+        "source": 1
+      },
+      {
+        "nom": "te rau",
+        "aire": "kiribati",
+        "source": 1
+      },
+      {
+        "nom": "vau",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "vau ndamu",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "vau ndamundamu",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "vau ndina",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "vauleka",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "vaundra",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "vo",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "vole",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "iles-cook",
+      "salomon",
+      "vanuatu",
+      "palaos",
+      "samoa",
+      "tonga",
+      "tuvalu",
+      "niue",
+      "carolines",
+      "hawai",
+      "iles-marshall",
+      "polynesie",
+      "kiribati",
+      "fidji",
+      "nouvelle-caledonie"
+    ],
+    "densite": {
+      "valeur": "0,6 (densité relative ; le profil ne précise pas l’humidité)",
+      "source": 1
+    },
+    "durete": {
+      "texte": "Bois moyennement tendre et poreux ; aubier blanc, bois de cœur brun verdâtre foncé.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Le bois a servi à l’occasion à faire des bols sculptés et tournés, des bracelets et d’autres petits objets ; sculptés dans des branches surtout faites d’aubier, ces objets prennent un aspect marbré, par les inclusions de bois de cœur dans l’aubier blanc.",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le bois frais sent légèrement le coco, selon le profil. L’arbre sert surtout pour le cordage, tiré des lanières de l’écorce interne.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Hibiscus tiliaceus (beach hibiscus), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Craig R. Elevitch et Lex A. J. Thomson",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/H.tiliaceus-beach-hibiscus.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 1.2."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "hibiscus-tiliaceus-arbre.webp",
+        "auteur": "Forest & Kim Starr",
+        "licence": "CC BY 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr_061106-9598_Hibiscus_tiliaceus.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "hibiscus-tiliaceus-feuille.webp",
+        "auteur": "Pseudopanax at English Wikipedia",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fou_-_sea_hibiscus_(Hibiscus_tiliaceus)_flower_and_leaf_(Niue).jpg",
+        "largeur": 667,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "hibiscus-tiliaceus-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Hibiscus_tiliaceus_(Syn._Pariti_tiliaceum,_Talipariti_tiliaceum)_-_Famille_des_Malvacées_(Polynésie_française)_-_btv1b10110272s_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "inocarpus-fagifer",
+    "nomLatin": "Inocarpus fagifer",
+    "famille": "Fabaceae",
+    "noms": [
+      {
+        "nom": "aila",
+        "aire": "papouasie-nouvelle-guinee",
+        "source": 1
+      },
+      {
+        "nom": "ifi",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "ifi",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "ifi",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "ihi",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "i‘i",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "ivi",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "mape",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "mworopw",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "namambe",
+        "langue": "bislama",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "nom": "naqi",
+        "langue": "nduke",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "te ibi",
+        "aire": "kiribati",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "papouasie-nouvelle-guinee",
+      "samoa",
+      "tonga",
+      "niue",
+      "marquises",
+      "iles-cook",
+      "fidji",
+      "polynesie",
+      "carolines",
+      "vanuatu",
+      "salomon",
+      "kiribati"
+    ],
+    "usages": [
+      {
+        "texte": "Bois utilisé pour des sculptures et des manches d’outils.",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "texte": "Bois utilisé pour des sculptures et des manches d’outils.",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "texte": "Bois utilisé pour des sculptures et des manches d’outils.",
+        "aire": "vanuatu",
+        "source": 1
+      },
+      {
+        "texte": "Bois utilisé pour des sculptures et des manches d’outils.",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "texte": "Bois utilisé pour faire des pirogues à Rennell et Bellona.",
+        "aire": "salomon",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil juge le bois de qualité moyenne ; il sert de plancher à Temotu (îles Salomon). L’arbre est surtout apprécié pour ses amandes comestibles.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Inocarpus fagifer (Tahitian chestnut), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Richard L. Pauku",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Inocarpus-Tahitianchestnut.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 2.1."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "inocarpus-fagifer-arbre.webp",
+        "auteur": "Jake Gross",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Inocarpus_fagifer_29048846.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "inocarpus-fagifer-feuille.webp",
+        "auteur": "wlcutler",
+        "licence": "CC BY-SA 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:20121130_FosterBG_InocarpusFagifer_Cutler_P1370721.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "inocarpus-fagifer-ecorce.webp",
+        "auteur": "Jon Sullivan",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Inocarpus_fagifer_200204163.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "inocarpus-fagifer-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Inocarpus_fagifer_(Syn._Inocarpus_edulis)_-_châtaignier_tahitien_-_Famille_des_Fabacées_(Papilionacées)_(Polynésie_française)_-_btv1b10110269h_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "morinda-citrifolia",
+    "nomLatin": "Morinda citrifolia",
+    "famille": "Rubiaceae",
+    "noms": [
+      {
+        "nom": "i",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "kesengel",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "lel",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "ngel",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "kikiri",
+        "aire": "salomon",
+        "source": 1
+      },
+      {
+        "nom": "kura",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "mangal‘wag",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "nen",
+        "aire": "iles-marshall",
+        "source": 1
+      },
+      {
+        "nom": "nin",
+        "aire": "iles-marshall",
+        "source": 1
+      },
+      {
+        "nom": "nen",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "nin",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "non",
+        "aire": "kiribati",
+        "source": 1
+      },
+      {
+        "nom": "noni",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "nono",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "nono",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "nonu",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "nonu atoni",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "gogu atoni",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "nonu",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "nonu atoni",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "gogu atoni",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "nonu",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "nonu atoni",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "gogu atoni",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "weipwul",
+        "aire": "carolines",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "carolines",
+      "palaos",
+      "salomon",
+      "fidji",
+      "iles-marshall",
+      "kiribati",
+      "hawai",
+      "iles-cook",
+      "polynesie",
+      "niue",
+      "samoa",
+      "tonga"
+    ],
+    "usages": [
+      {
+        "texte": "Les racines servent à sculpter.",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "texte": "Le bois peut servir à des constructions légères, des pièces de pirogue et des pagaies, des manches de hache et d’herminette et des bâtons à fouir.",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil présente l’arbre surtout comme une plante médicinale (produit principal : le fruit) ; le bois est un usage secondaire.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Morinda citrifolia (noni), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Scot C. Nelson",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Morinda-noni.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 4."
+      }
+    ],
+    "images": [
+      {
+        "vue": "feuille",
+        "fichier": "morinda-citrifolia-feuille.webp",
+        "auteur": "Pseudopanax at English Wikipedia",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Leaves_and_flowers_of_noni_(Morinda_citrifolia)_(Niue).jpg",
+        "largeur": 1000,
+        "hauteur": 695
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "morinda-citrifolia-ecorce.webp",
+        "auteur": "Dinesh Valke",
+        "licence": "CC BY-SA 2.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Morinda_citrifolia_L._(52262777606).jpg",
+        "largeur": 1000,
+        "hauteur": 666
+      },
+      {
+        "vue": "bois",
+        "fichier": "morinda-citrifolia-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Morinda_citrifolia_-_Famille_des_Rubiacées_(Polynésie_française)_-_btv1b10110265q_(1_of_2).jpg",
+        "largeur": 550,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "santalum-yasi",
+    "nomLatin": "Santalum yasi",
+    "famille": "Santalaceae",
+    "noms": [
+      {
+        "nom": "ahi",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "yasi",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "asi manogi",
+        "aire": "samoa",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "fidji",
+      "tonga",
+      "niue"
+    ],
+    "usages": [
+      {
+        "texte": "Le bois de santal servait traditionnellement dans le Pacifique Sud à des sculptures, à des usages culturels, à la médecine, et brûlé comme répulsif contre les insectes.",
+        "source": 1,
+        "reserve": "Le profil l’écrit pour les santals du Pacifique Sud en général (Santalum austrocaledonicum et S. yasi), sans l’attacher à S. yasi seul."
+      },
+      {
+        "texte": "Le santal de plus grande valeur sert à sculpter des statues et objets religieux, de l’artisanat, de l’art et du mobilier décoratif ; les grosses pièces de base et les racines sont préférées pour la sculpture.",
+        "source": 1,
+        "reserve": "Le profil l’écrit pour les santals du Pacifique Sud en général (Santalum austrocaledonicum et S. yasi), sans l’attacher à S. yasi seul."
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil dit le bois de cœur de S. yasi grand produit d’exportation au début du XIXe siècle, et encore exporté en petites quantités depuis Fidji et Tonga ; il décrit des populations appauvries qu’il faut aider à se régénérer.",
+        "source": 1
+      },
+      {
+        "texte": "Le profil donne l’espèce à Fidji, Niue et Tonga ; la population de Niue pourrait venir d’une introduction ancienne, et un seul signalement à Samoa (Savaiʻi) paraît relever d’une introduction non naturalisée.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Santalum austrocaledonicum et S. yasi (sandalwood), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Lex A. J. Thomson",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Santalum-a-y-sandalwood.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 2.1."
+      }
+    ],
+    "images": [
+      {
+        "vue": "feuille",
+        "fichier": "santalum-yasi-feuille.webp",
+        "auteur": "Tauʻolunga",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Santalum_yasi.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "syzygium-malaccense",
+    "nomLatin": "Syzygium malaccense",
+    "famille": "Myrtaceae",
+    "noms": [
+      {
+        "nom": "acpuhl",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "‘ahi‘a",
+        "langue": "îles de la Société",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "apel",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "arfatlh",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "harafath",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "faliap",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "faliyap",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "faariyap",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "fasniyaap",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "feniyap",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "fekakai",
+        "aire": "niue",
+        "source": 1
+      },
+      {
+        "nom": "fekika kai",
+        "aire": "tonga",
+        "source": 1
+      },
+      {
+        "nom": "ka‘ika",
+        "aire": "iles-cook",
+        "source": 1
+      },
+      {
+        "nom": "kavika",
+        "aire": "fidji",
+        "source": 1
+      },
+      {
+        "nom": "ke‘ika",
+        "langue": "Mangareva",
+        "aire": "polynesie",
+        "source": 1
+      },
+      {
+        "nom": "kehi‘a",
+        "langue": "Marquises du Sud",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "kehika",
+        "langue": "Marquises du Nord",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "kehika inana",
+        "langue": "Marquises du Nord",
+        "aire": "marquises",
+        "source": 1
+      },
+      {
+        "nom": "kidel",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "nonu fi‘afi‘a",
+        "aire": "samoa",
+        "source": 1
+      },
+      {
+        "nom": "‘ohi‘a ‘ai",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "nom": "‘ohi‘a",
+        "aire": "hawai",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "carolines",
+      "polynesie",
+      "niue",
+      "tonga",
+      "iles-cook",
+      "fidji",
+      "marquises",
+      "palaos",
+      "samoa",
+      "hawai"
+    ],
+    "durete": {
+      "texte": "Bois rougeâtre, tendre à dur, tenace et lourd, difficile à travailler parce qu’il a tendance à gauchir.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Le bois était tenu pour sacré et sculpté en images religieuses.",
+        "aire": "hawai",
+        "source": 1
+      },
+      {
+        "texte": "Le bois sert à faire des poteaux de maison et de clôture, des chevrons, des traverses de chemin de fer et à sculpter des bols.",
+        "source": 1
+      },
+      {
+        "texte": "Le bois sert à faire des bras de balancier de pirogue.",
+        "aire": "carolines",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil dit les poteaux, chevrons et bols à propos du bois en général, sans nommer le lieu ; le bras de balancier est signalé à Chuuk.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Syzygium malaccense (Malay apple), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "W. Arthur Whistler et Craig R. Elevitch",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/Syzygium-Malayapple.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas. Version 2.1."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "syzygium-malaccense-arbre.webp",
+        "auteur": "Alamus15",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pomarrosa_en_la_Universidad_del_Valle.jpg",
+        "largeur": 1000,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "syzygium-malaccense-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "lienLicence": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xylothèque_du_Cirad._Bois_de_Polynésie._Syzygium_malaccense_-_btv1b101102252_(1_of_2).jpg",
+        "largeur": 500,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "artocarpus-mariannensis",
+    "nomLatin": "Artocarpus mariannensis",
+    "famille": "Moraceae",
+    "noms": [
+      {
+        "nom": "chebiei",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "ebiei",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "meduuliou",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "mai",
+        "aire": "palaos",
+        "source": 1
+      },
+      {
+        "nom": "mei chocho",
+        "langue": "Chuuk",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "mei kole",
+        "langue": "Pohnpei",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "maiyah",
+        "langue": "Puluwat, Yap",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "mos en kosrae",
+        "langue": "Kosrae",
+        "aire": "carolines",
+        "source": 1
+      },
+      {
+        "nom": "mejwaan",
+        "aire": "iles-marshall",
+        "source": 1
+      },
+      {
+        "nom": "te mai",
+        "aire": "kiribati",
+        "source": 1
+      },
+      {
+        "nom": "ulu elihe",
+        "aire": "tokelau",
+        "source": 1
+      },
+      {
+        "nom": "ulu elise",
+        "aire": "tokelau",
+        "source": 1
+      },
+      {
+        "nom": "dugdug",
+        "langue": "chamorro",
+        "source": 1
+      },
+      {
+        "nom": "dokdok",
+        "langue": "chamorro",
+        "source": 1
+      },
+      {
+        "nom": "Marianas breadfruit",
+        "langue": "anglais",
+        "source": 1
+      },
+      {
+        "nom": "seeded breadfruit",
+        "langue": "anglais",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "palaos",
+      "carolines",
+      "iles-marshall",
+      "kiribati",
+      "tokelau",
+      "tuvalu",
+      "nauru"
+    ],
+    "durete": {
+      "texte": "Bois léger et souple, facile à travailler ; tendre et relativement faible.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Bois facile à travailler et à sculpter en statues, bols, flotteurs de pêche et autres objets.",
+        "source": 1
+      },
+      {
+        "texte": "Bois léger employé pour faire de petits canoës ; les canoës en dugdug sont souvent gardés à l’ombre pour éviter de les abîmer.",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le profil la dit originaire des Mariannes et de Palaos, et proche de l’arbre à pain (Artocarpus altilis), avec lequel elle s’hybride naturellement ; les hybrides sont nombreux en Micronésie. Le profil ne localise pas l’usage de sculpture : il ne cite pas d’île où l’on sculpte ce bois.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Artocarpus mariannensis (dugdug), Species Profiles for Pacific Island Agroforestry, version 2006",
+        "auteur": "Diane Ragone et Harley I. Manner",
+        "annee": 2006,
+        "url": "https://webarchive.library.unt.edu/web/20090116105445/http://www.agroforestry.net/tti/A.mariannensis-dugdug.pdf",
+        "note": "Profil du site traditionaltree.org (Permanent Agriculture Resources), lu dans la copie archivée par la bibliothèque de l'Université du Nord-Texas."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "artocarpus-mariannensis-arbre.webp",
+        "auteur": "Halenhardy",
+        "licence": "CC0",
+        "lienLicence": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Artocarpus_mariannensis,_Anderson_Air_Force_Base,_Guam.jpg",
+        "largeur": 960,
+        "hauteur": 720
+      },
+      {
+        "vue": "feuille",
+        "fichier": "artocarpus-mariannensis-feuille.webp",
+        "auteur": "Origamikid",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Artocarpus_mariannensis_leaf.jpg",
+        "largeur": 665,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "diospyros-samoensis",
+    "nomLatin": "Diospyros samoensis",
+    "famille": "Ebenaceae",
+    "noms": [
+      {
+        "nom": "rihe",
+        "aire": "salomon",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "salomon"
+    ],
+    "usages": [
+      {
+        "texte": "Principale source de bois d’ébène (cœur noir du bois) à Vangunu : la vente de sculptures en ébène contribue de façon importante aux revenus des sculpteurs.",
+        "aire": "salomon",
+        "source": 1
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "À Vangunu, Diospyros vera est parfois aussi récolté, mais donne un bois de moindre qualité.",
+        "source": 1
+      },
+      {
+        "texte": "Selon l’étude, l’arbre est commun dans la zone étudiée, mais les arbres à cœur d’ébène récoltable y sont rares ; la récolte abîme fortement le tronc et semble modifier la structure des populations (moins de semis là où la récolte est plus intense). Les auteurs recommandent de récolter avec moins de dégâts et de protéger les arbres grands et âgés.",
+        "source": 1
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "The impact of ebony wood harvesting on Diospyros samoensis (Ebenaceae) on Vangunu Island, Western Solomon Islands",
+        "auteur": "Ramokasa Anisi, Alyse de Souza, Gilianne Brodie, Randy Thaman, Stefan Peters, Laurence W. Jessop et Gunnar Keppel",
+        "annee": 2020,
+        "url": "https://doi.org/10.1071/PC19052",
+        "note": "Pacific Conservation Biology, vol. 27, p. 177-185. Résumé lu par l’API Crossref ; le texte intégral n’a pas été consulté."
+      }
+    ],
+    "images": [
+      {
+        "vue": "feuille",
+        "fichier": "diospyros-samoensis-feuille.webp",
+        "auteur": "Tom Ackroyd",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Diospyros_samoensis,_Vailima_Botanical_Garden_Nursery,_2026-10-14_03.jpg",
+        "largeur": 786,
+        "hauteur": 1000
+      }
+    ]
   }
 ]

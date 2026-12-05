@@ -28,7 +28,12 @@ self.addEventListener("fetch", (e) => {
     (async () => {
       const cache = await caches.open(CACHE);
       if (requete.mode === "navigate") return (await cache.match("./")) || fetch(requete);
-      return (await cache.match(requete, { ignoreSearch: true })) || fetch(requete);
+      const garde = await cache.match(requete, { ignoreSearch: true });
+      if (garde) return garde;
+      const reponse = await fetch(requete);
+      // Photos d'essences : hors de l'installation, gardées pour le hors-ligne dès leur première vue.
+      if (reponse.ok && new URL(requete.url).pathname.includes("/essences/")) cache.put(requete, reponse.clone());
+      return reponse;
     })(),
   );
 });
