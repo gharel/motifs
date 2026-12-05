@@ -1,0 +1,666 @@
+{
+  "aire": "tonga",
+  "prefixe": "to-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    }
+  },
+  "communs": {
+    "aire": "tonga",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "to-edge-81-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 190,
+      "zoom": 4,
+      "cadre": [1710, 170, 1860, 1120],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue sculptée",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "81",
+          "figure": "5",
+          "contexte": "Planche de la collection Heape : « Clubs from Tonga (Friendly Is.) » pour les nos 5 et 6 (les nos 1, 3, 4 et 7 sont donnés comme fidjiens). L’auteur note qu’entre Tonga et Fidji les échanges sont continuels et qu’une importante colonie de Tongiens est installée sur l’île la plus orientale du groupe fidjien, si bien qu’il est difficile de classer certaines armes avec certitude ; il peut y avoir des cas où la massue est fidjienne et le décor tongien. À propos des massues les plus richement sculptées, il se demande si elles étaient faites pour la guerre ou si elles étaient des dieux domestiques ou des dieux de village : à Tonga, on lui a montré une telle massue en l’assurant que c’était un dieu de guerre, gardée enveloppée dans du tapa et censée bouger à l’approche d’un ennemi. Longueur 38 pouces (≈ 97 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-81-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 190,
+      "zoom": 4,
+      "cadre": [1950, 160, 2130, 1300],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue sculptée",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "81",
+          "figure": "6",
+          "contexte": "Planche de la collection Heape : « Clubs from Tonga (Friendly Is.) » pour les nos 5 et 6 (les nos 1, 3, 4 et 7 sont donnés comme fidjiens). L’auteur note qu’entre Tonga et Fidji les échanges sont continuels et qu’une importante colonie de Tongiens est installée sur l’île la plus orientale du groupe fidjien, si bien qu’il est difficile de classer certaines armes avec certitude ; il peut y avoir des cas où la massue est fidjienne et le décor tongien. À propos des massues les plus richement sculptées, il se demande si elles étaient faites pour la guerre ou si elles étaient des dieux domestiques ou des dieux de village : à Tonga, on lui a montré une telle massue en l’assurant que c’était un dieu de guerre, gardée enveloppée dans du tapa et censée bouger à l’approche d’un ennemi. Longueur 45 pouces (≈ 114 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-82-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 192,
+      "zoom": 4,
+      "cadre": [870, 190, 1050, 1170],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à lame en feuille",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "82",
+          "figure": "2",
+          "contexte": "Planche du British Museum, rubrique « Tonga », « Clubs » (le no 1 est donné comme venant de Rotuma et n’est pas relevé). Note de la planche, attribuée à von Hügel : les massues faites de racines d’arbre, même élaborées, sont fidjiennes ; quand la racine a été copiée ou conventionnalisée, les massues viennent de Tonga. Longueur 36½ pouces (≈ 93 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-82-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 192,
+      "zoom": 4,
+      "cadre": [1045, 190, 1260, 1460],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à lame en losange",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "82",
+          "figure": "3",
+          "contexte": "Planche du British Museum, rubrique « Tonga », « Clubs » (le no 1 est donné comme venant de Rotuma et n’est pas relevé). Note de la planche, attribuée à von Hügel : les massues faites de racines d’arbre, même élaborées, sont fidjiennes ; quand la racine a été copiée ou conventionnalisée, les massues viennent de Tonga. Longueur 53 pouces (≈ 135 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-82-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 192,
+      "zoom": 4,
+      "cadre": [1380, 140, 1550, 1370],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à tête pointue",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "82",
+          "figure": "4",
+          "contexte": "Planche du British Museum, rubrique « Tonga », « Clubs » (le no 1 est donné comme venant de Rotuma et n’est pas relevé). Note de la planche, attribuée à von Hügel : les massues faites de racines d’arbre, même élaborées, sont fidjiennes ; quand la racine a été copiée ou conventionnalisée, les massues viennent de Tonga. Longueur 47 pouces (≈ 119 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-82-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 192,
+      "zoom": 4,
+      "cadre": [2180, 220, 2330, 1250],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à panneaux incisés",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "82",
+          "figure": "7",
+          "contexte": "Planche du British Museum, rubrique « Tonga », « Clubs » (le no 1 est donné comme venant de Rotuma et n’est pas relevé). Note de la planche, attribuée à von Hügel : les massues faites de racines d’arbre, même élaborées, sont fidjiennes ; quand la racine a été copiée ou conventionnalisée, les massues viennent de Tonga. Longueur 39 pouces (≈ 99 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-83-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 194,
+      "zoom": 4,
+      "cadre": [695, 185, 925, 1150],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à tête à pans",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "83",
+          "figure": "5",
+          "contexte": "Planche du British Museum, rubrique « Tonga » : « Nos 1 à 6 Clubs » (massues) ; les nos 7 et 8 sont des massues de jet dont la tête a été transformée en pipe à tabac. Longueur 31 pouces (≈ 79 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-83-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 194,
+      "zoom": 4,
+      "cadre": [1230, 300, 2460, 450],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à lame évasée",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "83",
+          "figure": "1",
+          "contexte": "Planche du British Museum, rubrique « Tonga » : « Nos 1 à 6 Clubs » (massues) ; les nos 7 et 8 sont des massues de jet dont la tête a été transformée en pipe à tabac. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-83-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 194,
+      "zoom": 4,
+      "cadre": [1280, 1170, 2440, 1310],
+      "rotation": 90,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à pan sculpté",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "83",
+          "figure": "4",
+          "contexte": "Planche du British Museum, rubrique « Tonga » : « Nos 1 à 6 Clubs » (massues) ; les nos 7 et 8 sont des massues de jet dont la tête a été transformée en pipe à tabac. Longueur 30½ pouces (≈ 77 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-84-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 196,
+      "zoom": 4,
+      "cadre": [560, 320, 2390, 1280],
+      "rotation": 0,
+      "masques": [[40, 0, 1495, 155], [430, 820, 800, 960], [800, 780, 1100, 960], [1100, 735, 1400, 960], [1400, 685, 1830, 960], [1395, 358, 1495, 415]],
+      "seuil": 183,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue en os de baleine",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "84",
+          "figure": "1",
+          "contexte": "Planche du British Museum, rubrique « Tonga » : « Club made from a whale’s bone. Carved with patterns & figures of men and dogs » (massue faite d’un os de baleine, sculptée de motifs et de figures d’hommes et de chiens). Longueur 34½ pouces (≈ 88 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-85-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 198,
+      "zoom": 4,
+      "cadre": [800, 240, 1027, 1280],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à tête évasée",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "85",
+          "figure": "1",
+          "contexte": "Planche de la collection Pitt Rivers (Oxford), rubrique « Tonga », « Clubs » (massues) ; le no 5 est au musée Blackmore, à Salisbury. Longueur 40 pouces (≈ 102 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-85-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 198,
+      "zoom": 4,
+      "cadre": [1320, 120, 1480, 1600],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à dents",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "85",
+          "figure": "2",
+          "contexte": "Planche de la collection Pitt Rivers (Oxford), rubrique « Tonga », « Clubs » (massues) ; le no 5 est au musée Blackmore, à Salisbury. Longueur 44 pouces (≈ 112 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-85-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 198,
+      "zoom": 4,
+      "cadre": [2093, 253, 2293, 1453],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue en lame",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "85",
+          "figure": "4",
+          "contexte": "Planche de la collection Pitt Rivers (Oxford), rubrique « Tonga », « Clubs » (massues) ; le no 5 est au musée Blackmore, à Salisbury. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-86-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 200,
+      "zoom": 4,
+      "cadre": [1250, 735, 1500, 1405],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Figure en bois",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "86",
+          "figure": "2",
+          "contexte": "Planche du British Museum, rubrique « Tonga » : « Wooden figure. Eyes of white shell » (figure en bois, yeux en coquille blanche). Note de la planche : « Probably a memorial to a dead chief » (probablement un mémorial à un chef mort), avec renvoi au troisième voyage de Cook (éd. 1784, t. I, p. 313). Hauteur 18½ pouces (≈ 47 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-87-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 202,
+      "zoom": 4,
+      "cadre": [1270, 175, 1707, 830],
+      "rotation": 0,
+      "masques": [[323, 0, 437, 107]],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Bol à kava",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "87",
+          "figure": "1",
+          "contexte": "Planche de la collection Edge-Partington, rubrique « Tonga, The Friendly Islands » : « Kava Bowl » (bol à kava). La légende précise que les objets 1 à 7 de la planche viennent tous de Nukualofa (Nuku’alofa). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-70-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [720, 320, 893, 1480],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue en pagaie",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "70",
+          "figure": "2",
+          "contexte": "La planche est titrée « Clubs from Samoa (Navigator Group) » (collection Heape), mais une note imprimée sous la légende précise, pour les nos 2 à 6 (« Paddle shaped clubs », massues en forme de pagaie) : « These are all Tongan » (elles sont toutes tongiennes). Relevé classé à Tonga sur la foi de cette note. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-70-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [1280, 360, 1453, 1480],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue en pagaie à tête losangée",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "70",
+          "figure": "4",
+          "contexte": "La planche est titrée « Clubs from Samoa (Navigator Group) » (collection Heape), mais une note imprimée sous la légende précise, pour les nos 2 à 6 (« Paddle shaped clubs », massues en forme de pagaie) : « These are all Tongan » (elles sont toutes tongiennes). Relevé classé à Tonga sur la foi de cette note. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-70-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [1947, 227, 2133, 1520],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue en pagaie à tête losangée",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "70",
+          "figure": "5",
+          "contexte": "La planche est titrée « Clubs from Samoa (Navigator Group) » (collection Heape), mais une note imprimée sous la légende précise, pour les nos 2 à 6 (« Paddle shaped clubs », massues en forme de pagaie) : « These are all Tongan » (elles sont toutes tongiennes). Relevé classé à Tonga sur la foi de cette note. Le dos de la lame (« obverse of No 5 ») est dessiné à part sur la planche. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-70-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [2200, 213, 2347, 1520],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue en pagaie",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "70",
+          "figure": "6",
+          "contexte": "La planche est titrée « Clubs from Samoa (Navigator Group) » (collection Heape), mais une note imprimée sous la légende précise, pour les nos 2 à 6 (« Paddle shaped clubs », massues en forme de pagaie) : « These are all Tongan » (elles sont toutes tongiennes). Relevé classé à Tonga sur la foi de cette note. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-70-decor",
+      "source": "edge-partington-1890",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [1520, 1013, 1973, 1430],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Décor sculpté d’une massue en pagaie",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "70",
+          "figure": "croquis du no 5, dos",
+          "contexte": "Croquis légendé « full size sketch of curious carving on above » (croquis grandeur nature de la curieuse sculpture ci-dessus), pour le dos de la massue no 5 de la planche. La planche est titrée « Clubs from Samoa (Navigator Group) » (collection Heape), mais une note imprimée sous la légende précise, pour les nos 2 à 6 (« Paddle shaped clubs », massues en forme de pagaie) : « These are all Tongan » (elles sont toutes tongiennes). Décor classé à Tonga sur la foi de cette note."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "to-edge-78-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 184,
+      "zoom": 4,
+      "cadre": [1853, 107, 2347, 1080],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Vase à instruments de tatouage, décor tongien",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "78",
+          "figure": "1",
+          "contexte": "Planche du British Museum, rubrique « Samoa » : « Vase for holding tattooing instruments » (vase pour ranger les instruments de tatouage), prêt de la London Missionary Society. Note de la planche : « The carving on this is Tongan » (la sculpture de celui-ci est tongienne). La légende ne donne pas la matière. Hauteur 7¼ pouces (≈ 18 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    }
+  ]
+}

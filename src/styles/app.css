@@ -9,6 +9,13 @@
   --aire-polynesie: oklch(0.55 0.1 200);
   --aire-nouvelle-caledonie: oklch(0.55 0.1 150);
   --aire-vanuatu: oklch(0.55 0.1 95);
+  --aire-nouvelle-zelande: oklch(0.55 0.12 20);
+  --aire-fidji: oklch(0.55 0.1 255);
+  --aire-tonga: oklch(0.55 0.1 325);
+  --aire-samoa: oklch(0.55 0.1 290);
+  --aire-iles-cook: oklch(0.55 0.1 175);
+  --aire-hawai: oklch(0.55 0.1 125);
+  --aire-rapa-nui: oklch(0.45 0.03 60);
   /* Papier et encre : les tracés restent noir sur clair, même en thème sombre (ce sont des relevés). */
   --papier: oklch(0.985 0.004 80);
   --encre: oklch(0.18 0 0);
@@ -561,6 +568,9 @@ input[type="range"] {
 }
 .carte-pacifique .ile {
   fill: var(--muted-foreground);
+  stroke: var(--muted-foreground);
+  stroke-width: 0.3;
+  stroke-linejoin: round;
 }
 .carte-pacifique .zone {
   fill: transparent;
@@ -579,7 +589,7 @@ input[type="range"] {
   text-decoration: underline;
 }
 .carte-pacifique text {
-  font: 500 11px var(--font-sans);
+  font: 500 12px var(--font-sans);
   fill: var(--foreground);
 }
 .carte-pacifique .ocean {

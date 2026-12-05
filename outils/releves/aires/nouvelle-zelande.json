@@ -1,0 +1,1193 @@
+{
+  "aire": "nouvelle-zelande",
+  "prefixe": "nz-",
+  "sources": {
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "hamilton-1896": {
+      "fichier": "hamilton-1896.pdf",
+      "telechargement": "https://archive.org/download/cu31924029890153/cu31924029890153.pdf"
+    },
+    "parkinson-1773": {
+      "fichier": "parkinson-1773.pdf",
+      "telechargement": "https://archive.org/download/b20663699/b20663699.pdf"
+    }
+  },
+  "communs": {
+    "aire": "nouvelle-zelande",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "nz-bm1910-8",
+      "source": "british-museum-1910",
+      "pagePdf": 37,
+      "zoom": 4,
+      "cadre": [155, 528, 1261, 1669],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Toki",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "hache de guerre",
+            "original": "War-adze (Toki) with jade blade, New Zealand",
+            "source": "british-museum-1910",
+            "page": 16
+          }
+        ],
+        "releve": {
+          "figure": "8",
+          "page": 16,
+          "contexte": "Légende : « Hache de guerre (Toki) à lame de jade, Nouvelle-Zélande » (introduction, p. 16). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-11",
+      "source": "british-museum-1910",
+      "pagePdf": 40,
+      "zoom": 4,
+      "cadre": [22, 532, 1366, 1660],
+      "rotation": 0,
+      "masques": [[200, 690, 290, 1070]],
+      "seuil": 120,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-ihu",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "figure de proue sculptée d’une pirogue",
+            "original": "Carved figure-head (tau-ihu) of a canoe. N. New Zealand.",
+            "source": "british-museum-1910",
+            "page": 19
+          }
+        ],
+        "releve": {
+          "figure": "11",
+          "page": 19,
+          "contexte": "Légende : « Figure de proue sculptée (tau-ihu) d’une pirogue. Nouvelle-Zélande du Nord » (introduction, p. 19). L’auteur la cite à la page 16 (figs 9 et 11) comme exemple de ce que l’on peut réaliser avec des outils de pierre, d’os et de dents. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-28",
+      "source": "british-museum-1910",
+      "pagePdf": 52,
+      "zoom": 4,
+      "cadre": [606, 765, 1231, 1470],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 15000
+      },
+      "fiche": {
+        "nom": "Entonnoir sculpté pour nourrir un chef",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "28",
+          "page": 31,
+          "contexte": "Légende : « Entonnoir en bois sculpté servant à nourrir un chef pendant qu’on le tatoue. Nouvelle-Zélande » (introduction, p. 31). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-pl9-a",
+      "source": "british-museum-1910",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [105, 265, 455, 830],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 900
+      },
+      "fiche": {
+        "nom": "Tiki",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornements de cou en jade",
+            "original": "Jade neck-ornaments (Tiki) from New Zealand",
+            "source": "british-museum-1910",
+            "page": 172
+          }
+        ],
+        "releve": {
+          "planche": "IX",
+          "figure": "en haut à gauche",
+          "page": 172,
+          "contexte": "Légende de la planche IX : « Ornements de cou en jade (Tiki) de Nouvelle-Zélande. Le plus grand exemplaire portait le nom Ko-Wakatere Kahu Koha et appartenait au chef Honi Heke. » La légende ne dit pas lequel des exemplaires est le plus grand. Le texte (p. 173) parle d’une « figure grotesque (tiki) de jade ou de dent de baleine » portée autour du cou, « particulièrement caractéristique », très estimée comme héritage dans la famille qui la possède. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-pl9-b",
+      "source": "british-museum-1910",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [480, 250, 950, 985],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tiki",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornements de cou en jade",
+            "original": "Jade neck-ornaments (Tiki) from New Zealand",
+            "source": "british-museum-1910",
+            "page": 172
+          }
+        ],
+        "releve": {
+          "planche": "IX",
+          "figure": "en haut au centre",
+          "page": 172,
+          "contexte": "Légende de la planche IX : « Ornements de cou en jade (Tiki) de Nouvelle-Zélande. Le plus grand exemplaire portait le nom Ko-Wakatere Kahu Koha et appartenait au chef Honi Heke. » La légende ne dit pas lequel des exemplaires est le plus grand. Le texte (p. 173) parle d’une « figure grotesque (tiki) de jade ou de dent de baleine » portée autour du cou, « particulièrement caractéristique », très estimée comme héritage dans la famille qui la possède. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-pl9-f",
+      "source": "british-museum-1910",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [125, 1310, 455, 1885],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 900
+      },
+      "fiche": {
+        "nom": "Tiki",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornements de cou en jade",
+            "original": "Jade neck-ornaments (Tiki) from New Zealand",
+            "source": "british-museum-1910",
+            "page": 172
+          }
+        ],
+        "releve": {
+          "planche": "IX",
+          "figure": "en bas à gauche",
+          "page": 172,
+          "contexte": "Légende de la planche IX : « Ornements de cou en jade (Tiki) de Nouvelle-Zélande. Le plus grand exemplaire portait le nom Ko-Wakatere Kahu Koha et appartenait au chef Honi Heke. » La légende ne dit pas lequel des exemplaires est le plus grand. Le texte (p. 173) parle d’une « figure grotesque (tiki) de jade ou de dent de baleine » portée autour du cou, « particulièrement caractéristique », très estimée comme héritage dans la famille qui la possède. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-pl9-g",
+      "source": "british-museum-1910",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [490, 1030, 950, 1895],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 900
+      },
+      "fiche": {
+        "nom": "Tiki",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornements de cou en jade",
+            "original": "Jade neck-ornaments (Tiki) from New Zealand",
+            "source": "british-museum-1910",
+            "page": 172
+          }
+        ],
+        "releve": {
+          "planche": "IX",
+          "figure": "en bas au centre",
+          "page": 172,
+          "contexte": "Légende de la planche IX : « Ornements de cou en jade (Tiki) de Nouvelle-Zélande. Le plus grand exemplaire portait le nom Ko-Wakatere Kahu Koha et appartenait au chef Honi Heke. » La légende ne dit pas lequel des exemplaires est le plus grand. Le texte (p. 173) parle d’une « figure grotesque (tiki) de jade ou de dent de baleine » portée autour du cou, « particulièrement caractéristique », très estimée comme héritage dans la famille qui la possède. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-pl9-h",
+      "source": "british-museum-1910",
+      "pagePdf": 208,
+      "zoom": 4,
+      "cadre": [995, 1320, 1320, 1865],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 900
+      },
+      "fiche": {
+        "nom": "Tiki",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornements de cou en jade",
+            "original": "Jade neck-ornaments (Tiki) from New Zealand",
+            "source": "british-museum-1910",
+            "page": 172
+          }
+        ],
+        "releve": {
+          "planche": "IX",
+          "figure": "en bas à droite",
+          "page": 172,
+          "contexte": "Légende de la planche IX : « Ornements de cou en jade (Tiki) de Nouvelle-Zélande. Le plus grand exemplaire portait le nom Ko-Wakatere Kahu Koha et appartenait au chef Honi Heke. » La légende ne dit pas lequel des exemplaires est le plus grand. Le texte (p. 173) parle d’une « figure grotesque (tiki) de jade ou de dent de baleine » portée autour du cou, « particulièrement caractéristique », très estimée comme héritage dans la famille qui la possède. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-153",
+      "source": "british-museum-1910",
+      "pagePdf": 212,
+      "zoom": 4,
+      "cadre": [85, 880, 1360, 1275],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 60000
+      },
+      "fiche": {
+        "nom": "Boîte à plumes de chef",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "153",
+          "page": 175,
+          "contexte": "Légende : « Boîte en bois pour les plumes que portent les chefs dans les cheveux. Nouvelle-Zélande » (p. 175). Le texte (p. 173) dit que les plumes de queue de l’oiseau huia, portées dans les cheveux par les chefs, étaient conservées dans de belles boîtes en bois sculpté (figs 153, 154). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-154-g",
+      "source": "british-museum-1910",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [362, 250, 722, 1378],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Boîte à plumes de chef",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "154, à gauche",
+          "page": 176,
+          "contexte": "Légende : « Boîte en bois pour les plumes portées par les chefs. Nouvelle-Zélande » (p. 176) ; la figure montre deux pièces côte à côte ; ce relevé est celle qui est à gauche. Le texte (p. 173) dit que les plumes de queue de l’oiseau huia, portées dans les cheveux par les chefs, étaient conservées dans de belles boîtes en bois sculpté (figs 153, 154). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-154-d",
+      "source": "british-museum-1910",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [780, 250, 1070, 1342],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Boîte à plumes de chef",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "154, à droite",
+          "page": 176,
+          "contexte": "Légende : « Boîte en bois pour les plumes portées par les chefs. Nouvelle-Zélande » (p. 176) ; la figure montre deux pièces côte à côte ; ce relevé est celle qui est à droite. Le texte (p. 173) dit que les plumes de queue de l’oiseau huia, portées dans les cheveux par les chefs, étaient conservées dans de belles boîtes en bois sculpté (figs 153, 154). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-155",
+      "source": "british-museum-1910",
+      "pagePdf": 213,
+      "zoom": 4,
+      "cadre": [165, 1548, 1285, 1975],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 6000
+      },
+      "fiche": {
+        "nom": "Linteau de porte",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "155",
+          "page": 176,
+          "contexte": "Légende : « Linteau de porte montrant un ornement en spirales et grotesque. Nouvelle-Zélande » (p. 176). Le texte (p. 173) dit que, dans les meilleurs exemples de maisons, les linteaux, les poteaux et les pignons étaient richement sculptés (fig. 155) et peints. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-158",
+      "source": "british-museum-1910",
+      "pagePdf": 215,
+      "zoom": 4,
+      "cadre": [190, 340, 830, 1820],
+      "rotation": 0,
+      "masques": [[424, 660, 640, 1480]],
+      "seuil": 215,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 4,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue en bois de type rare",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "158",
+          "page": 178,
+          "contexte": "Légende : « Massue en bois de type rare. Nouvelle-Zélande » (p. 178). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-159",
+      "source": "british-museum-1910",
+      "pagePdf": 216,
+      "zoom": 4,
+      "cadre": [850, 630, 1275, 1540],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Couteau de sacrifice bordé de dents de requin",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "159",
+          "page": 179,
+          "contexte": "Légende : « Couteau de sacrifice bordé de dents de requin. Nouvelle-Zélande » (p. 179). Le texte (p. 181) dit que des sacrifices humains étaient parfois faits lors d’occasions importantes (fig. 159). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-160",
+      "source": "british-museum-1910",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [385, 245, 482, 1915],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Whakapapa",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bâton généalogique",
+            "original": "Genealogical staff (whakapapa) of the Ngati-Rangi tribe. New Zealand.",
+            "source": "british-museum-1910",
+            "page": 180
+          }
+        ],
+        "releve": {
+          "figure": "160",
+          "page": 180,
+          "contexte": "Légende : « Bâton généalogique (whakapapa) de la tribu des Ngati-Rangi. Nouvelle-Zélande » (p. 180). Le texte (p. 178) dit que l’éducation des enfants de haut rang consistait surtout à apprendre par cœur de longues généalogies (fig. 160) et les traditions de leur tribu. La figure montre aussi, à droite du bâton, une petite figure sculptée que la légende ne mentionne pas ; elle est écartée du relevé. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-161",
+      "source": "british-museum-1910",
+      "pagePdf": 217,
+      "zoom": 4,
+      "cadre": [835, 355, 1130, 1910],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 20000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Pu-kaea",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "trompette de guerre",
+            "original": "War-trumpet (pu-kaea). New Zealand.",
+            "source": "british-museum-1910",
+            "page": 180
+          }
+        ],
+        "releve": {
+          "figure": "161",
+          "page": 180,
+          "contexte": "Légende : « Trompette de guerre (pu-kaea). Nouvelle-Zélande » (p. 180). Le texte (p. 179) cite les longues trompettes de bois (fig. 161) parmi les instruments de musique des Maori. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-bm1910-162-1",
+      "source": "british-museum-1910",
+      "pagePdf": 218,
+      "zoom": 4,
+      "cadre": [385, 620, 505, 1435],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flûte en bois sculptée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "162, à gauche",
+          "page": 181,
+          "contexte": "Légende : « « Flûtes » en bois. Nouvelle-Zélande » (p. 181) ; la figure en montre quatre. Le texte (p. 179) cite les flûtes en bois finement sculptées (fig. 162) parmi les instruments de musique des Maori. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-162-2",
+      "source": "british-museum-1910",
+      "pagePdf": 218,
+      "zoom": 4,
+      "cadre": [545, 445, 655, 1580],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flûte en bois sculptée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "162, deuxième en partant de la gauche",
+          "page": 181,
+          "contexte": "Légende : « « Flûtes » en bois. Nouvelle-Zélande » (p. 181) ; la figure en montre quatre. Le texte (p. 179) cite les flûtes en bois finement sculptées (fig. 162) parmi les instruments de musique des Maori. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-bm1910-162-3",
+      "source": "british-museum-1910",
+      "pagePdf": 218,
+      "zoom": 4,
+      "cadre": [695, 610, 835, 1420],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Flûte en bois sculptée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "162, troisième en partant de la gauche",
+          "page": 181,
+          "contexte": "Légende : « « Flûtes » en bois. Nouvelle-Zélande » (p. 181) ; la figure en montre quatre. Le texte (p. 179) cite les flûtes en bois finement sculptées (fig. 162) parmi les instruments de musique des Maori. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-2",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [640, 650, 2845, 860],
+      "rotation": 270,
+      "masques": [[2135, 65, 2205, 190], [2040, 155, 2160, 210], [310, 95, 750, 215], [0, 200, 300, 215]],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Pagaie",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "2",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 128) : « Une de leurs pagaies ordinaires ; en service, on la tient d’une main en haut du manche, où il y a un trou, et de l’autre en bas, où elle est sculptée très proprement ; elle mesure cinq pieds neuf pouces et demi. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-15",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [2180, 3005, 2635, 3220],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Pièce de bois sculptée, partie d’une proue de pirogue",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "15",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 129) : « Un morceau de bois, partie de la proue d’une pirogue, sculpté de façon singulière ; neuf pouces un quart de longueur. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-17",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [1862, 2590, 2330, 3565],
+      "rotation": 0,
+      "masques": [[350, 0, 470, 420], [388, 420, 470, 640]],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Patta-pattoo",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "massues de guerre",
+            "original": "Patta-pattoos, or War-bludgeons",
+            "source": "parkinson-1773",
+            "page": 130
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "17",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 130) : n°s 17, 18 et 19 : « figures de Patta-pattoos, ou massues de guerre ; elles ont des trous dans les manches, par lesquels on passe une cordelette nouée autour du poignet quand on s’en sert. Les n°s 17 et 19 sont en bois ; le premier mesure environ quatorze pouces, le dernier douze. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-18",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [1520, 2505, 1868, 3565],
+      "rotation": 0,
+      "masques": [[0, 580, 75, 945], [0, 880, 110, 1060]],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Patta-pattoo",
+        "ile": null,
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "massues de guerre",
+            "original": "Patta-pattoos, or War-bludgeons",
+            "source": "parkinson-1773",
+            "page": 130
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "18",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 130) : n°s 17, 18 et 19 : « figures de Patta-pattoos, ou massues de guerre ; elles ont des trous dans les manches, par lesquels on passe une cordelette nouée autour du poignet. [...] Le n° 18 mesure environ quatorze pouces, en une pierre noire dure, une sorte de basalte, semblable à la pierre dont les Otaïtiens font leurs battoirs et leurs hachettes. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-19",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [1030, 2575, 1525, 3565],
+      "rotation": 0,
+      "masques": [[0, 100, 115, 230], [420, 480, 495, 900]],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Patta-pattoo",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "massues de guerre",
+            "original": "Patta-pattoos, or War-bludgeons",
+            "source": "parkinson-1773",
+            "page": 130
+          }
+        ],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "19",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 130) : n°s 17, 18 et 19 : « figures de Patta-pattoos, ou massues de guerre ; elles ont des trous dans les manches, par lesquels on passe une cordelette nouée autour du poignet. Les n°s 17 et 19 sont en bois ; [...] le dernier [le n° 19] mesure douze pouces. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-20",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [770, 3215, 2715, 3640],
+      "rotation": 0,
+      "masques": [[0, 0, 90, 230], [0, 0, 1550, 375]],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Hache de bataille",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "20",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 130) : « Une sorte de hache de bataille [« battle-axe »], utilisée soit comme lance, soit comme patta-pattoo. La longueur de ces armes va de cinq à six pieds. La partie médiane en est très ingénieusement sculptée. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-24",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [520, 845, 915, 1040],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Sifflet en bois sculpté",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "24",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 130-131) : « Un sifflet, en bois, dont l’extérieur est curieusement sculpté. Outre le trou d’embouchure, il en a plusieurs pour les doigts. Ces sifflets, qu’on porte autour du cou, mesurent trois pouces et demi de long et rendent un son strident. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-25",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [525, 1160, 745, 3065],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Trompette sculptée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "25",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 131) : « Une trompette de dix-neuf pouces et demi de long, faite d’un bois brun dur qu’ils fendent et creusent soigneusement de chaque côté pour que les deux moitiés s’ajustent bien, en laissant un bord de chaque côté ; ils les joignent et les lient serré avec des liens de rotin. [...] Au milieu, un grand trou représente la bouche d’une figure ressemblant à une figure humaine, avec mains et pieds, dont les parties sont sculptées autour de l’instrument [...]. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-parkinson-xxvi-27",
+      "source": "parkinson-1773",
+      "pagePdf": 210,
+      "zoom": 4,
+      "cadre": [940, 740, 1400, 1000],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 30000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Écope à main sculptée",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "XXVI",
+          "figure": "27",
+          "contexte": "Légende de la planche XXVI : « Divers instruments, ustensiles, etc., des habitants de la Nouvelle-Zélande, avec quelques ornements, etc., des peuples de la Terre de Feu et de la Nouvelle-Hollande » (dessinée par S. H. Grimm, gravée par T. Chambers). Texte (p. 131) : « Une singulière sorte d’écope à main, ou écope à eau, faite d’une seule pièce de bois : la poignée part du bord et pend au-dessus du milieu, et la poignée comme le bord sont très ingénieusement sculptés. Elle mesure environ onze pouces de long, huit de large et près de six de profondeur sous la poignée. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true
+      }
+    },
+    {
+      "id": "nz-hamilton-13",
+      "source": "hamilton-1896",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [385, 420, 935, 3130],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-rapa",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornement de poupe de pirogue de guerre",
+            "original": "Stern Ornament (tau-rapa) of a War Canoe",
+            "source": "hamilton-1896",
+            "page": 56
+          }
+        ],
+        "releve": {
+          "planche": "VII",
+          "figure": "13, à gauche",
+          "contexte": "Légende : « Ornement de poupe (tau-rapa) de pirogue de guerre » ; Hamilton dit que ce tau-rapa fut acheté en 1861 par James Mackay aux Ngati-toa, qui tenaient la côte de la province de Wellington face à l’île de Kapiti ; il aurait fait partie de la pirogue Kahutia-te-Rangi, l’une de la flotte avec laquelle Te Rauparaha et les siens firent la guerre aux habitants de l’île du Sud en 1831-1832. La tradition disait alors la sculpture vieille de 130 à 150 ans, donc exécutée avec des outils de pierre. Il ne sait pas où elle se trouve. La figure est reproduite d’un négatif pris à Auckland quelque temps auparavant. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-hamilton-14",
+      "source": "hamilton-1896",
+      "pagePdf": 76,
+      "zoom": 4,
+      "cadre": [1200, 430, 1860, 3060],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-rapa",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornement de poupe de pirogue de guerre",
+            "original": "Stern Ornament (tau-rapa) of a War Canoe",
+            "source": "hamilton-1896",
+            "page": 56
+          }
+        ],
+        "releve": {
+          "planche": "VII",
+          "figure": "14, à droite",
+          "contexte": "Légende : « Ornement de poupe (tau-rapa) de pirogue de guerre ». Hauteur : 6 pieds. Colonial Museum, Wellington. Hamilton estime que ce tau-rapa appartenait à la même pirogue que le tau-ihu de la planche I, figure 2. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-hamilton-15",
+      "source": "hamilton-1896",
+      "pagePdf": 80,
+      "zoom": 4,
+      "cadre": [50, 900, 560, 2500],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-rapa",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornement de poupe de pirogue de guerre",
+            "original": "Stern Ornament (tau-rapa) of a War Canoe",
+            "source": "hamilton-1896",
+            "page": 58
+          }
+        ],
+        "releve": {
+          "planche": "VIII",
+          "figure": "15, à gauche",
+          "contexte": "Légende : « Ornement de poupe (tau-rapa) de pirogue de guerre ». Hauteur : 5 pieds 2 pouces. Collection du Dr T. M. Hocken, Dunedin. Hamilton y voit un exemple très typique, non pleinement achevé ; le personnage assis à la base, qui regarde vers l’intérieur de la pirogue, est parfois réduit à une tête (fig. 17). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-hamilton-16",
+      "source": "hamilton-1896",
+      "pagePdf": 80,
+      "zoom": 4,
+      "cadre": [790, 990, 1480, 2450],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-rapa",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornement de poupe de pirogue de guerre",
+            "original": "Stern Ornament (tau-rapa) of a War Canoe",
+            "source": "hamilton-1896",
+            "page": 58
+          }
+        ],
+        "releve": {
+          "planche": "VIII",
+          "figure": "16, au centre",
+          "contexte": "Légende : « Ornement de poupe (tau-rapa) de pirogue de guerre ». Hauteur : 4 pieds 3 pouces. Un exemplaire très soigné, au Museum de l’université d’Otago, Dunedin ; avec le tau-ihu de la fin de la liste des illustrations, il appartenait à une même pirogue. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-hamilton-17",
+      "source": "hamilton-1896",
+      "pagePdf": 80,
+      "zoom": 4,
+      "cadre": [1720, 980, 2090, 2500],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-rapa",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "ornement de poupe de pirogue de guerre",
+            "original": "Stern Ornament (tau-rapa) of a War Canoe",
+            "source": "hamilton-1896",
+            "page": 58
+          }
+        ],
+        "releve": {
+          "planche": "VIII",
+          "figure": "17, à droite",
+          "contexte": "Légende : « Ornement de poupe (tau-rapa) de pirogue de guerre ». Hauteur : 6 pieds 6 pouces. Pièce belle mais inachevée, en possession d’un monsieur de Poverty Bay (île du Nord). Elle est plus récente que la précédente, mais garde dans son dessin et son style les anciennes traditions. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-hamilton-21",
+      "source": "hamilton-1896",
+      "pagePdf": 88,
+      "zoom": 4,
+      "cadre": [480, 285, 1730, 1240],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-ihu",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "figure de proue de pirogue de guerre",
+            "original": "Figure-head (tau-ihu) of a War Canoe",
+            "source": "hamilton-1896",
+            "page": 62
+          }
+        ],
+        "releve": {
+          "planche": "X",
+          "figure": "21, en haut",
+          "contexte": "Légende : « Figure de proue (tau-ihu) de pirogue de guerre » ; Auckland. Hamilton y voit la forme nordique du tau-ihu, toutes parties assemblées ; moins achevée que les pièces de la planche V, elle porte la même idée autrement. La partie transversale est donnée en cul-de-lampe à la page 24, la tête à la page 16, et la base vue de dessus à la figure 23. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nz-hamilton-24",
+      "source": "hamilton-1896",
+      "pagePdf": 88,
+      "zoom": 4,
+      "cadre": [1555, 1495, 2125, 2895],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "fiche": {
+        "nom": "Tau-ihu",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "proue de pirogue",
+            "original": "a very large canoe-head or tau-ihu",
+            "source": "hamilton-1896",
+            "page": 62
+          }
+        ],
+        "releve": {
+          "planche": "X",
+          "figure": "24, en bas à droite",
+          "contexte": "Légende : « Figure de proue de pirogue de guerre (vue de dessus) ». Vue de dessus d’une très grande proue de pirogue (« canoe-head or tau-ihu »), figurée à la page 25 ; longueur totale : 6 pieds 3 pouces. Canterbury Museum, Christchurch. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

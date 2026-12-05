@@ -5,26 +5,28 @@ import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/re
 import { esc, FINE, icone, pluriel } from "../outils";
 import type { Motif, Technique } from "../types";
 import type { Vue } from "./vue";
+import { ZONES } from "./carte-aires";
 
 let filtres: Filtres = { ...FILTRES_VIDES };
 let section: HTMLElement;
 
-const CARTE = `
-<svg viewBox="0 0 320 170" role="group" aria-label="Carte du Pacifique sud-ouest : cliquez une aire pour filtrer">
-  <rect class="ocean" x="0" y="0" width="320" height="170" rx="10"/>
-  <g data-zone="vanuatu" role="button" tabindex="0"><title>Vanuatu</title><rect class="zone" x="20" y="45" width="38" height="62" rx="8"/>
-    <circle class="ile" cx="40" cy="62" r="2.4"/><circle class="ile" cx="37" cy="70" r="2.6"/><circle class="ile" cx="43" cy="80" r="2.2"/><circle class="ile" cx="46" cy="90" r="2"/><circle class="ile" cx="48" cy="98" r="2"/>
-    <text x="20" y="40">Vanuatu</text></g>
-  <g data-zone="nouvelle-caledonie" role="button" tabindex="0"><title>Nouvelle-Calédonie</title><rect class="zone" x="4" y="104" width="62" height="40" rx="8"/>
-    <path class="ile" d="M12 116 L44 136 L46 132 L16 113Z"/><circle class="ile" cx="50" cy="120" r="2"/><circle class="ile" cx="56" cy="127" r="2.4"/>
-    <text x="4" y="158">Nouvelle-Calédonie</text></g>
-  <g data-zone="polynesie" role="button" tabindex="0"><title>Polynésie</title><rect class="zone" x="200" y="88" width="92" height="64" rx="8"/>
-    <circle class="ile" cx="218" cy="102" r="2.6"/><circle class="ile" cx="224" cy="104" r="1.8"/><circle class="ile" cx="246" cy="96" r="1.4"/><circle class="ile" cx="256" cy="100" r="1.4"/><circle class="ile" cx="266" cy="106" r="1.4"/><circle class="ile" cx="230" cy="138" r="1.6"/><circle class="ile" cx="270" cy="134" r="1.4"/>
-    <text x="204" y="165">Polynésie</text></g>
-  <g data-zone="marquises" role="button" tabindex="0"><title>Marquises</title><rect class="zone" x="244" y="18" width="52" height="40" rx="8"/>
-    <circle class="ile" cx="258" cy="31" r="2.4"/><circle class="ile" cx="264" cy="34" r="1.6"/><circle class="ile" cx="261" cy="39" r="1.8"/><circle class="ile" cx="276" cy="42" r="2.4"/><circle class="ile" cx="274" cy="46" r="1.4"/><circle class="ile" cx="281" cy="50" r="1.6"/>
-    <text x="244" y="13">Marquises</text></g>
-</svg>`;
+/** Carte des aires (spec 021) : contours réels, îles grossies, une zone ovale par aire du corpus. */
+function carteAires(): string {
+  const zones = ORDRE_AIRES.filter((a) => ZONES[a]).map((a) => {
+    const z = ZONES[a];
+    const [x, y, ancre] = z.etiquette;
+    return `<g data-zone="${a}" role="button" tabindex="0"><title>${esc(AIRES[a].nom)}</title>${z.ovale}${z.iles}<text x="${x}" y="${y}"${ancre === "end" ? ' text-anchor="end"' : ""}>${esc(AIRES[a].nom)}</text></g>`;
+  });
+  // Cadre : les aires présentes seulement, avec une marge (une carte de quatre aires n’a pas à montrer Hawaï).
+  const boites = ORDRE_AIRES.filter((a) => ZONES[a]).map((a) => ZONES[a].boite);
+  const x0 = Math.min(...boites.map((b) => b[0])) - 8;
+  const y0 = Math.min(...boites.map((b) => b[1])) - 8;
+  const x1 = Math.max(...boites.map((b) => b[2])) + 8;
+  const y1 = Math.max(...boites.map((b) => b[3])) + 8;
+  const [l, h] = [Math.round(x1 - x0), Math.round(y1 - y0)];
+  return `<svg viewBox="${Math.round(x0)} ${Math.round(y0)} ${l} ${h}" role="group" aria-label="Carte du Pacifique : touchez une aire pour filtrer">
+  <rect class="ocean" x="${Math.round(x0)}" y="${Math.round(y0)}" width="${l}" height="${h}" rx="10"/>${zones.join("")}</svg>`;
+}
 
 function options(valeurs: [string, string][], courant: string, tous: string): string {
   return `<option value="">${esc(tous)}</option>${valeurs.map(([v, l]) => `<option value="${esc(v)}"${v === courant ? " selected" : ""}>${esc(l)}</option>`).join("")}`;
@@ -125,7 +127,7 @@ function preparer() {
       <aside class="ui-card carte-pacifique" aria-labelledby="titre-carte">
         <div class="ui-card__header"><h2 class="ui-card__title" id="titre-carte">Carte des aires</h2>
           <p class="ui-card__description">Touchez une aire pour filtrer. Îles grossies, positions réelles.</p></div>
-        ${CARTE}
+        ${carteAires()}
       </aside>
     </div>`;
   section.addEventListener("input", (e) => {

@@ -1,6 +1,17 @@
 // Types partagés : corpus (ADR 0002) et données de l’utilisateur (IndexedDB).
 
-export type Aire = "marquises" | "polynesie" | "nouvelle-caledonie" | "vanuatu";
+export type Aire =
+  | "marquises"
+  | "polynesie"
+  | "nouvelle-caledonie"
+  | "vanuatu"
+  | "nouvelle-zelande"
+  | "fidji"
+  | "tonga"
+  | "samoa"
+  | "iles-cook"
+  | "hawai"
+  | "rapa-nui";
 export type AireOuAutre = Aire | "autre";
 export type TypeMotif = "figure-humaine" | "visage-yeux" | "animal" | "vegetal" | "objet" | "geometrique";
 export type Support = "tatouage" | "bois" | "pierre" | "bambou" | "tapa" | "sable" | "os" | "autre";

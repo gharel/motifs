@@ -4,7 +4,7 @@ Version du 4 décembre 2026, validée le même jour (avec les sept propositions 
 
 ## 1. Le produit en une phrase
 
-Une application web installable, utilisable hors ligne, qui réunit des **motifs du Pacifique relevés dans des sources anciennes du domaine public** (Marquises, Polynésie, Nouvelle-Calédonie, Vanuatu), chacun avec sa fiche sourcée, et qui aide à les **porter sur le bois** : frises, enroulement sur une pièce ronde ou conique, gabarit à l’échelle imprimé en feuilles A4, calque sur tablette.
+Une application web installable, utilisable hors ligne, qui réunit des **motifs du Pacifique relevés dans des sources anciennes du domaine public** (Marquises, Polynésie française, Nouvelle-Calédonie, Vanuatu au départ ; Nouvelle-Zélande, Fidji, Tonga, Samoa, îles Cook, Hawaï et Rapa Nui depuis la spec 021), chacun avec sa fiche sourcée, et qui aide à les **porter sur le bois** : frises, enroulement sur une pièce ronde ou conique, gabarit à l’échelle imprimé en feuilles A4, calque sur tablette.
 
 ## 2. Pour qui
 
@@ -14,7 +14,7 @@ Un sculpteur sur bois en Nouvelle-Calédonie qui travaille l’art marquisien, p
 
 1. **Aucun motif sans relevé source** : ouvrage, planche, figure, page, lien vers la numérisation. Le tracé est vectorisé depuis ce relevé, jamais dessiné de mémoire.
 2. **Aucun sens inventé.** Un sens s’affiche avec sa source et sa nature : *traduction du nom* (ce que dit la source), *sens rapporté* (source secondaire nommée) ; sinon « sens non documenté ». Jamais les sens qui circulent sur les sites de tatouage.
-3. **Cultures séparées** : chaque motif appartient à une aire (Marquises, Polynésie, Nouvelle-Calédonie, Vanuatu) et, si la source le dit, à une île. L’atelier signale toute frise qui mélange plusieurs aires. Jamais le mot « tribal ».
+3. **Cultures séparées** : chaque motif appartient à une seule aire (une par culture : Marquises, Polynésie française, Nouvelle-Calédonie, Vanuatu, Nouvelle-Zélande, Fidji, Tonga, Samoa, îles Cook, Hawaï, Rapa Nui ; ADR 0006) et, si la source le dit, à une île. L’atelier signale toute frise qui mélange plusieurs aires. Jamais le mot « tribal ».
 4. **L’origine voyage avec le motif** : chaque gabarit imprimé porte en pied le nom du motif, son aire et sa source.
 5. **Avertir sans bloquer** (décision du 4 décembre 2026) : tout est exportable ; un motif dont l’usage relève d’un accord coutumier affiche un avertissement avant l’export (ADR 0003).
 6. **Vos données restent sur cet appareil** : aucun compte, aucun envoi, aucune mesure d’audience.
@@ -66,12 +66,19 @@ Objectif, sous réserve des sources exploitables (principe 1) :
 
 | Aire | Cible | Source principale | Relevés au 5 décembre 2026 |
 |---|---|---|---|
-| Marquises | 40 motifs au moins | Handy 1922 (planches III à XXXVIII, noms par planche, traductions p. 25) ; von den Steinen 1925-1928 | 237 (Handy 1922, von den Steinen 1925 et 1928, Linton 1923, Handy 1923) |
-| Polynésie (Australes, Société…) | 10 au moins | Bishop Museum Bulletins 1922-1930, objets de musées en domaine public | 35 (Stolpe 1892, Aitken 1930, Edge-Partington 1890, British Museum 1910, Parkinson et Hawkesworth 1773, Ling Roth 1905) |
-| Nouvelle-Calédonie | 10 au moins | Sarasin 1929, Leenhardt | 78 (Archambault 1909, Sarasin 1917, Sarasin 1929) |
-| Vanuatu | 6 au moins | Deacon 1934 | 24 (Codrington 1891, Deacon 1929, British Museum 1910, Rivers 1914, Edge-Partington 1890) |
+| Marquises | 40 motifs au moins | Handy 1922 (planches III à XXXVIII, noms par planche, traductions p. 25) ; von den Steinen 1925-1928 | 269 (Handy 1922, von den Steinen 1925 et 1928, Linton 1923, Handy 1923, Edge-Partington 1890, British Museum 1910) |
+| Polynésie française (Australes, Société…) | 10 au moins | Bishop Museum Bulletins 1922-1930, objets de musées en domaine public | 45 (Stolpe 1892, Aitken 1930, Edge-Partington 1890, British Museum 1910, Parkinson et Hawkesworth 1773, Ling Roth 1905) |
+| Nouvelle-Calédonie | 10 au moins | Sarasin 1929, Leenhardt | 126 (Archambault 1909, Sarasin 1917, Sarasin 1929 : flèches faîtières, chambranles, masques ; British Museum 1910, Edge-Partington 1890) |
+| Vanuatu | 6 au moins | Deacon 1934 | 34 (Codrington 1891, Deacon 1929, British Museum 1910, Rivers 1914, Edge-Partington 1890, Sarasin 1929) |
+| Nouvelle-Zélande (spec 021) | selon les sources | British Museum 1910, Hamilton 1896 | 35 (British Museum 1910, Parkinson 1773, Hamilton 1896) |
+| Fidji (spec 021) | selon les sources | Edge-Partington 1890 | 33 (Edge-Partington 1890, British Museum 1910, Brigham 1911) |
+| Tonga (spec 021) | selon les sources | Edge-Partington 1890 | 21 (Edge-Partington 1890) |
+| Samoa (spec 021) | selon les sources | Hiroa 1930 | 39 (Hiroa 1930, Edge-Partington 1890) |
+| Îles Cook (spec 021) | selon les sources | Edge-Partington 1890 | 15 (Edge-Partington 1890, Williams 1837, British Museum 1910) |
+| Hawaï (spec 021) | selon les sources | Brigham 1911 | 38 (Edge-Partington 1890, Brigham 1911, British Museum 1910) |
+| Rapa Nui (spec 021) | selon les sources | Thomson 1891 | 28 (Thomson 1891, Edge-Partington 1890, British Museum 1910) |
 
-Polynésie et Vanuatu dépassent la cible depuis l’élargissement du 5 décembre 2026 (sculptures entières : A’a, ti’i, tambours, massues, couteaux *igot*). Greiner 1923 (HathiTrust), Deacon 1934 (JSTOR) et Leenhardt 1930 ne sont toujours pas accessibles automatiquement ; aucune source libre ne montre de tambour de Tanna ; le détail des sources retenues et écartées est dans `outils/releves/README.md`.
+Polynésie et Vanuatu dépassent la cible depuis l’élargissement du 5 décembre 2026 (sculptures entières : A’a, ti’i, tambours, massues, couteaux *igot*). Le même jour, la spec 021 ouvre sept aires nouvelles (683 motifs en tout) et écarte par principe le moko maori, tout reste humain et les signes rongorongo. Greiner 1923 (HathiTrust), Deacon 1934 (JSTOR) et Leenhardt 1930 ne sont toujours pas accessibles automatiquement ; aucune source libre ne montre de tambour de Tanna ; le détail des sources retenues et écartées est dans `outils/releves/README.md`.
 
 Chaîne de relevé (`outils/releves/`, hors application) : télécharger la numérisation (jamais versionnée), rendre la page en niveaux de gris, découper la figure, binariser, retirer lettres et poussières, vectoriser (imagetracerjs, ADR 0004), produire une planche de contrôle (relevé à côté du tracé) vérifiée à l’œil avant d’entrer dans le corpus. Essai du 4 décembre 2026 : cinq motifs de la planche XX de Handy (pakiei, kaka’a, honu, po’i’i, vai me’ama), fidèles au relevé.
 

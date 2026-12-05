@@ -1,0 +1,485 @@
+{
+  "aire": "iles-cook",
+  "prefixe": "ck-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "williams-1837": {
+      "fichier": "williams-1837.pdf",
+      "telechargement": "https://archive.org/download/b29348171_0001/b29348171_0001.pdf"
+    }
+  },
+  "communs": {
+    "aire": "iles-cook",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "ck-edge-13-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 52,
+      "zoom": 4,
+      "cadre": [700, 170, 2240, 1220],
+      "masques": [[1520, 381, 1542, 389], [1503, 389, 1542, 397], [1485, 397, 1542, 405], [1466, 405, 1542, 413], [1449, 413, 1542, 421], [1430, 421, 1542, 429], [1411, 429, 1542, 437], [1394, 437, 1542, 445], [1375, 445, 1542, 453], [1354, 453, 1542, 461], [1337, 461, 1542, 469], [1317, 469, 1542, 477], [1298, 477, 1542, 485], [1280, 485, 1542, 493], [1262, 493, 1523, 501], [1244, 501, 1505, 509], [1226, 509, 1483, 517], [1206, 517, 1464, 525], [1186, 525, 1444, 533], [1168, 533, 1424, 541], [1151, 541, 1407, 549], [1132, 549, 1390, 557], [1114, 557, 1369, 565], [1097, 565, 1348, 573], [1081, 573, 1327, 581], [1060, 581, 1307, 589], [1041, 589, 1287, 597], [1022, 597, 1269, 605], [1006, 605, 1250, 613], [988, 613, 1229, 621], [970, 621, 1211, 629], [952, 629, 1192, 637], [934, 637, 1167, 645], [915, 645, 1148, 653], [897, 653, 1129, 661], [878, 661, 1108, 669], [859, 669, 1088, 677], [841, 677, 1069, 685], [820, 685, 1048, 693], [803, 693, 1026, 701], [786, 701, 1007, 709], [764, 709, 989, 717], [745, 717, 972, 725], [725, 725, 948, 733], [706, 733, 930, 741], [687, 741, 910, 749], [525, 749, 888, 757], [509, 757, 869, 765], [506, 765, 847, 773], [505, 773, 826, 781], [504, 781, 806, 789], [504, 789, 785, 797], [504, 797, 766, 805], [504, 805, 747, 813], [505, 813, 727, 821], [507, 821, 678, 829], [507, 829, 672, 837], [509, 837, 666, 845], [510, 845, 661, 853], [513, 853, 659, 861], [515, 861, 656, 869], [517, 869, 655, 877], [520, 877, 654, 885], [522, 885, 652, 893], [525, 893, 650, 901], [528, 901, 649, 909], [531, 909, 649, 917], [535, 917, 649, 925], [539, 925, 649, 933], [543, 933, 647, 941], [548, 941, 646, 949], [555, 949, 644, 957], [560, 957, 640, 965], [566, 965, 648, 973], [576, 973, 654, 981], [586, 981, 657, 989], [592, 989, 661, 997], [590, 997, 668, 1005], [590, 1005, 673, 1013], [590, 1013, 678, 1021], [592, 1021, 682, 1029], [594, 1029, 690, 1037], [597, 1037, 699, 1045], [600, 1045, 702, 1050]],
+      "seuil": 165,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Herminette à manche sculpté, Mangaia",
+        "sansNom": true,
+        "ile": "Mangaia",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "13",
+          "figure": "1",
+          "contexte": "Planche « Hervey or Cook Islands » (collection Heape) : « Adzes from Mangaia I. according to Gen. Pitt Rivers for official use only » (herminettes de l’île de Mangaia, selon le général Pitt Rivers « à usage officiel seulement »). Figure n° 1 de la planche. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-13-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 52,
+      "zoom": 4,
+      "cadre": [1190, 470, 2460, 1340],
+      "masques": [[185, 0, 708, 8], [171, 8, 688, 16], [157, 16, 670, 24], [145, 24, 656, 32], [131, 32, 640, 40], [116, 40, 623, 48], [102, 48, 602, 56], [81, 56, 585, 64], [65, 64, 563, 72], [52, 72, 548, 80], [38, 80, 522, 88], [17, 88, 511, 96], [11, 96, 495, 104], [0, 104, 469, 112], [0, 112, 461, 120], [0, 120, 443, 128], [0, 128, 425, 136], [0, 136, 408, 144], [0, 144, 391, 152], [0, 152, 371, 160], [0, 160, 350, 168], [0, 168, 336, 176], [0, 176, 317, 184], [0, 184, 304, 192], [0, 192, 281, 200], [0, 200, 257, 208], [0, 208, 243, 216], [0, 216, 228, 224], [0, 224, 211, 232], [0, 232, 198, 240], [0, 240, 174, 248], [0, 248, 156, 256], [0, 256, 137, 264], [0, 264, 121, 272], [0, 272, 106, 280], [0, 280, 85, 288], [0, 288, 70, 296], [0, 296, 54, 304], [0, 304, 37, 312], [0, 312, 13, 320]],
+      "seuil": 165,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Herminette à manche sculpté, Mangaia",
+        "sansNom": true,
+        "ile": "Mangaia",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "13",
+          "figure": "2",
+          "contexte": "Planche « Hervey or Cook Islands » (collection Heape) : « Adzes from Mangaia I. according to Gen. Pitt Rivers for official use only » (herminettes de l’île de Mangaia, selon le général Pitt Rivers « à usage officiel seulement »). Figure n° 2 de la planche. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-12-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 50,
+      "zoom": 4,
+      "cadre": [1730, 140, 2130, 1350],
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Herminette, Mangaia",
+        "sansNom": true,
+        "ile": "Mangaia",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "12",
+          "figure": "3",
+          "contexte": "Planche « South East Pacific » (Rosehill Collection, Winchester) : « N° 1. Axe. Mangaia. N° 2, 3. Adzes. do. » (n° 1, hache ; n° 2 et 3, herminettes, de même de Mangaia) ; « the ornament on N° 2 is stencilled in black » (l’ornement du n° 2 est peint au pochoir en noir). Figure n° 3 de la planche. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-6-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 38,
+      "zoom": 4,
+      "cadre": [380, 300, 2420, 430],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Longue massue en forme de pagaie, Mangaia",
+        "sansNom": true,
+        "ile": "Mangaia",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "6",
+          "figure": "2",
+          "contexte": "Planche « South East Pacific » (British Museum) : « N° 1-4 [écriture du manuscrit : « 1 & 4 »]. Long paddle shaped Clubs. Mangaia. » (longues massues en forme de pagaie, Mangaia). Figure n° 2 de la planche. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-6-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 38,
+      "zoom": 4,
+      "cadre": [380, 430, 2420, 590],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Longue massue en forme de pagaie, Mangaia",
+        "sansNom": true,
+        "ile": "Mangaia",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "6",
+          "figure": "3",
+          "contexte": "Planche « South East Pacific » (British Museum) : « N° 1-4 [écriture du manuscrit : « 1 & 4 »]. Long paddle shaped Clubs. Mangaia. » (longues massues en forme de pagaie, Mangaia). Figure n° 3 de la planche. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-6-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 38,
+      "zoom": 4,
+      "cadre": [370, 650, 2420, 940],
+      "masques": [[903, 0, 1436, 8], [987, 8, 1436, 16], [1418, 16, 1434, 24], [168, 232, 1442, 240], [168, 240, 1450, 248], [270, 248, 1454, 256], [668, 256, 1456, 264], [1143, 264, 1456, 272], [1296, 272, 1455, 280], [1340, 280, 1452, 288], [1382, 288, 1437, 290], [0, 0, 14, 290]],
+      "seuil": 170,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Massue en forme de pagaie à lame festonnée, Mangaia",
+        "sansNom": true,
+        "ile": "Mangaia",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "6",
+          "figure": "4",
+          "contexte": "Planche « South East Pacific » (British Museum) : « N° 1-4 [écriture du manuscrit : « 1 & 4 »]. Long paddle shaped Clubs. Mangaia. » (longues massues en forme de pagaie, Mangaia). Figure n° 4 de la planche. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-20-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [640, 650, 900, 1110],
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Taria-nui",
+        "ile": "Rarotonga",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Grandes-Oreilles",
+            "original": "Great-Ears",
+            "source": "edge-partington-1890",
+            "page": 20
+          }
+        ],
+        "releve": {
+          "planche": "20",
+          "figure": "1",
+          "contexte": "Planche « South East Pacific » (British Museum) : « N° 1. Taria-nui or “Great-Ears”, the fisherman’s god. Rarotonga » (Taria-nui ou « Grandes-Oreilles », le dieu des pêcheurs, Rarotonga), avec renvoi à Williams, Missionary Enterprises, pp. 88-118, et à Ellis, Polynesian Researches, t. II, p. 221. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-21-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [1060, 195, 1310, 880],
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Idole à trois petites figures sur la poitrine, Rarotonga",
+        "sansNom": true,
+        "ile": "Rarotonga",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "21",
+          "figure": "3",
+          "contexte": "Planche « South East Pacific » (British Museum) : « N° 3. Idol of wood with three small figures attached to breast. Rarotonga » (idole de bois portant trois petites figures fixées à la poitrine, Rarotonga). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-21-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 70,
+      "zoom": 4,
+      "cadre": [2000, 120, 2370, 1670],
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Dieu national de Rarotonga, enveloppé de tapa",
+        "sansNom": true,
+        "ile": "Rarotonga",
+        "type": "objet",
+        "supports": ["bois", "tapa"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "21",
+          "figure": "6",
+          "contexte": "Planche « South East Pacific » (British Museum) : « N° 6. The national god of Rarotonga composed of a piece of wood rudely carved & wrapped round with tapa » (le dieu national de Rarotonga, fait d’un morceau de bois grossièrement sculpté et enveloppé de tapa), avec renvoi à la planche 23, n° 6, de l’album, et à Williams, Missionary Enterprises, pp. 116-118. Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-edge-23-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 74,
+      "zoom": 4,
+      "cadre": [1800, 100, 2060, 1520],
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "dessin",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Dieu de bois sans enveloppe de tapa, Rarotonga",
+        "sansNom": true,
+        "ile": "Rarotonga",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "23",
+          "figure": "6",
+          "contexte": "Planche « South East Pacific » (British Museum) : « N° 6. This is a god of the same form as is figured in Williams Missionary Enterprises p. 100 but without the binding of bark cloth. Rarotonga » (c’est un dieu de la même forme que celui figuré dans Williams, Missionary Enterprises, p. 100, mais sans l’enveloppe d’étoffe d’écorce, Rarotonga). Dessin de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-bm1910-129-9",
+      "source": "british-museum-1910",
+      "pagePdf": 181,
+      "zoom": 4,
+      "cadre": [1025, 1335, 1265, 1775],
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "gravure",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Pilon à poi, Mangaia",
+        "sansNom": true,
+        "ile": "Mangaia",
+        "type": "objet",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "129, n° 9",
+          "page": 148,
+          "contexte": "Fig. 129 : « Poi pounders from Polynesia. […] 9. Mangaia, Hervey Islands » (pilons à poi de Polynésie ; n° 9, Mangaia, îles Hervey). Le texte (p. 147) explique que la racine de taro était pilée (fig. 129) en une sorte de farine, délayée dans l’eau puis laissée fermenter ; la pâte obtenue, le poi, se faisait dans toutes les îles. La matière n’est pas dite ; la pierre est déduite de l’image. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-williams-118-nationale",
+      "source": "williams-1837",
+      "pagePdf": 147,
+      "zoom": 4,
+      "cadre": [305, 285, 690, 1960],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "gravure",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Idole nationale de Rarotonga",
+        "sansNom": true,
+        "ile": "Rarotonga",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "A plate of the idols, « One of the national idols »",
+          "page": 118,
+          "contexte": "Planche de la p. 118 (« A plate of the idols ») : « One of the national idols » (l’une des idoles nationales). Texte (pp. 116-117), à Rarotonga : « quatorze immenses idoles, dont la plus petite mesurait environ cinq yards de long. Chacune était faite d’un morceau d’aito, ou bois de fer, d’environ quatre pouces de diamètre, sculpté de grossières imitations de la tête humaine à une extrémité et d’une figure obscène à l’autre, enveloppé d’étoffe indigène jusqu’à atteindre deux ou trois yards de circonférence ». Près du bois se trouvaient des plumes rouges et un collier de petits morceaux de nacre polie, dit être le manava, ou âme du dieu. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-williams-118-pecheur",
+      "source": "williams-1837",
+      "pagePdf": 147,
+      "zoom": 4,
+      "cadre": [850, 1150, 1200, 1670],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "gravure",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Dieu des pêcheurs, Rarotonga",
+        "sansNom": true,
+        "ile": "Rarotonga",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "A plate of the idols, « The Fisherman’s god »",
+          "page": 118,
+          "contexte": "Planche de la p. 118 (« A plate of the idols ») : « The Fisherman’s god » (le dieu des pêcheurs). Texte (p. 117), à propos des Rarotongiens : « Une idole, dont la figure de la page en regard est une représentation exacte, était placée sur l’avant de chaque pirogue de pêche ; et lorsque les indigènes partaient pêcher, ils présentaient toujours des offrandes au dieu avant le départ et l’invoquaient pour qu’il leur accorde le succès. » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-williams-264-1",
+      "source": "williams-1837",
+      "pagePdf": 293,
+      "zoom": 4,
+      "cadre": [230, 580, 1245, 1630],
+      "masques": [[716, 520, 743, 528], [715, 528, 755, 536], [713, 536, 764, 544], [710, 544, 773, 552], [706, 552, 780, 560], [702, 560, 787, 568], [697, 568, 793, 576], [693, 576, 800, 584], [686, 584, 806, 592], [680, 592, 810, 600], [672, 600, 813, 608], [662, 608, 816, 616], [652, 616, 819, 624], [643, 624, 821, 632], [633, 632, 824, 640], [625, 640, 826, 648], [614, 648, 828, 656], [606, 656, 830, 664], [597, 664, 832, 672], [586, 672, 834, 680], [575, 680, 836, 688], [565, 688, 839, 696], [555, 696, 841, 704], [546, 704, 843, 712], [537, 712, 845, 720], [526, 720, 846, 728], [518, 728, 848, 736], [507, 736, 849, 744], [497, 744, 852, 752], [487, 752, 854, 760], [478, 760, 856, 768], [468, 768, 857, 776], [457, 776, 858, 784], [447, 784, 858, 792], [439, 792, 845, 800], [427, 800, 544, 808], [416, 808, 534, 816], [406, 816, 524, 824], [398, 824, 514, 832], [389, 832, 505, 840], [378, 840, 494, 848], [368, 848, 483, 856], [357, 856, 473, 864], [349, 864, 465, 872], [339, 872, 455, 880], [329, 880, 446, 888], [321, 888, 436, 896], [310, 896, 425, 904], [299, 904, 415, 912], [288, 912, 405, 920], [279, 920, 394, 928], [269, 928, 386, 936], [258, 936, 376, 944], [249, 944, 366, 952], [245, 952, 356, 960], [233, 960, 347, 968], [221, 968, 337, 976], [212, 976, 327, 984], [204, 984, 318, 992], [191, 992, 309, 1000], [180, 1000, 299, 1008], [172, 1008, 289, 1016], [161, 1016, 278, 1024], [152, 1024, 268, 1032], [142, 1032, 259, 1040], [132, 1040, 249, 1048], [131, 1048, 240, 1050]],
+      "seuil": 135,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "gravure",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Hache à manche sculpté",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "haches sculptées, la plus grande",
+          "page": 264,
+          "contexte": "Planche de la p. 264 (« the accompanying plate of the carved axes », la planche ci-jointe des haches sculptées) : « Perhaps the accompanying plate of the carved axes may give the reader a correct idea of their skill » (la planche ci-jointe donnera peut-être au lecteur une juste idée de leur habileté). Texte (p. 263), à propos de l’île décrite dans ce chapitre (la page 265 commence par « Leaving Mangaia ») : l’ingéniosité des habitants se montre « plus particulièrement dans la sculpture exquise des manches de leurs haches de pierre », faite avec régularité, goût et beauté alors que leurs seuls outils étaient autrefois des dents de requin et des coquillages. Figure : la plus grande des deux haches. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "ck-williams-264-2",
+      "source": "williams-1837",
+      "pagePdf": 293,
+      "zoom": 4,
+      "cadre": [255, 1070, 1110, 1780],
+      "masques": [[326, 0, 439, 8], [320, 8, 434, 16], [313, 16, 429, 24], [308, 24, 425, 32], [303, 32, 420, 40], [297, 40, 415, 48], [292, 48, 409, 56], [287, 56, 404, 64], [281, 64, 397, 72], [276, 72, 391, 80], [271, 80, 387, 88], [265, 88, 381, 96], [259, 96, 376, 104], [253, 104, 370, 112], [248, 112, 364, 120], [242, 120, 359, 128], [235, 128, 353, 136], [231, 136, 348, 144], [226, 144, 341, 152], [220, 152, 337, 160], [214, 160, 332, 168], [208, 168, 326, 176], [202, 176, 320, 184], [197, 184, 315, 192], [191, 192, 309, 200], [186, 200, 305, 208], [180, 208, 299, 216], [175, 216, 294, 224], [169, 224, 287, 232], [164, 232, 281, 240], [158, 240, 275, 248], [153, 248, 270, 256], [147, 256, 265, 264], [143, 264, 260, 272], [137, 272, 254, 280], [132, 280, 248, 288], [127, 288, 241, 296], [120, 296, 236, 304], [115, 304, 231, 312], [109, 312, 225, 320], [103, 320, 220, 328], [97, 328, 214, 336], [92, 336, 208, 344], [88, 344, 203, 352], [82, 352, 198, 360], [76, 360, 192, 368], [70, 368, 186, 376], [64, 376, 181, 384], [58, 384, 175, 392], [53, 392, 170, 400], [47, 400, 165, 408], [41, 408, 158, 416], [36, 416, 153, 424], [31, 424, 147, 432], [26, 432, 143, 440], [19, 440, 136, 448], [15, 448, 132, 456], [11, 456, 126, 464], [8, 464, 120, 472], [0, 472, 114, 480], [0, 480, 109, 488], [3, 488, 104, 496], [7, 496, 100, 504], [10, 504, 94, 512], [17, 512, 88, 520], [29, 520, 82, 528], [47, 528, 76, 536]],
+      "seuil": 135,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 100000
+      },
+      "image": "gravure",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Hache à manche sculpté",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "haches sculptées, la plus petite",
+          "page": 264,
+          "contexte": "Planche de la p. 264 (« the accompanying plate of the carved axes », la planche ci-jointe des haches sculptées) : « Perhaps the accompanying plate of the carved axes may give the reader a correct idea of their skill » (la planche ci-jointe donnera peut-être au lecteur une juste idée de leur habileté). Texte (p. 263), à propos de l’île décrite dans ce chapitre (la page 265 commence par « Leaving Mangaia ») : l’ingéniosité des habitants se montre « plus particulièrement dans la sculpture exquise des manches de leurs haches de pierre », faite avec régularité, goût et beauté alors que leurs seuls outils étaient autrefois des dents de requin et des coquillages. Figure : la plus petite des deux haches. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

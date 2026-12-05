@@ -1,0 +1,960 @@
+{
+  "aire": "hawai",
+  "prefixe": "hi-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "brigham-1911": {
+      "fichier": "brigham-1911.pdf",
+      "telechargement": "https://archive.org/download/memoirsofbernice31911bern/memoirsofbernice31911bern.pdf"
+    }
+  },
+  "communs": {
+    "aire": "hawai",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "hi-edge-55-17",
+      "source": "edge-partington-1890",
+      "pagePdf": 138,
+      "zoom": 4,
+      "cadre": [1818, 82, 2227, 996],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Grande figure de bois d’un marai",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "17",
+          "contexte": "Planche « The British Museum, Sandwich Islands » (Hawaii), planche 55. N° 17 : figure colossale de bois provenant d’un marai ; hauteur 79 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-55-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 138,
+      "zoom": 4,
+      "cadre": [1287, 145, 1440, 1055],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Arme de bois bordée de dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "3",
+          "contexte": "Planche « The British Museum, Sandwich Islands » (Hawaii), planche 55. Instruments ou armes de bois bordés de dents de requin (n° 2, 3, 4, 5, 7, 8, 9), renvoi : troisième voyage de Cook, vol. 2, p. 239-248 ; Portlock, p. 294, pl. fig. 6. N° 3 : longueur 19 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-55-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 138,
+      "zoom": 4,
+      "cadre": [1495, 100, 1651, 984],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Arme de bois bordée de dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "55",
+          "figure": "4",
+          "contexte": "Planche « The British Museum, Sandwich Islands » (Hawaii), planche 55. Instruments ou armes de bois bordés de dents de requin (n° 2, 3, 4, 5, 7, 8, 9), renvoi : troisième voyage de Cook, vol. 2, p. 239-248 ; Portlock, p. 294, pl. fig. 6. N° 4 : longueur 13 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-54-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 136,
+      "zoom": 4,
+      "cadre": [676, 113, 804, 818],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Épée-massue à deux poignées bordée de dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "54",
+          "figure": "1",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 54. Collection Charles Longuet-Higgins, Turvey Abbey. N° 1 : épée-massue à deux poignées, de bois dur brun, garnie de dents de requin dont quelques-unes seulement subsistent, fixées avec de la ficelle ; chaque dent est placée dans une rainure séparée. Longueur 60 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-54-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 136,
+      "zoom": 4,
+      "cadre": [840, 105, 949, 955],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Épée-massue à deux poignées bordée de dents de requin",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "54",
+          "figure": "2",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 54. Collection Charles Longuet-Higgins, Turvey Abbey. N° 2 : de même, en bois jaune brunâtre, garnie à l’origine de dents de requin dont il ne reste aucune ; elles étaient attachées par une ficelle fine et les trous sont bouchés. Longueur 62 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [545, 173, 818, 591],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Tête de figure casquée",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "58",
+          "figure": "1",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 1 : tête d’une figure portant un casque ; bois couvert de tissu d’écorce et de corde bigarrée, yeux de nacre, dents de requin. Hauteur 11 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [455, 655, 1036, 1455],
+      "masques": [[490, 0, 585, 145]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Figure casquée",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "58",
+          "figure": "2",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 2 : figure portant un casque ; armature de bois couverte de tissu d’écorce noir, doigts en dents de chien. Hauteur 20 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [909, 273, 1458, 773],
+      "masques": [[473, 136, 549, 258]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Bol soutenu par deux figures",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "58",
+          "figure": "3",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 3 : bol soutenu par deux figures, dont l’une n’a que des bras ; des trous passent du bol à travers les figures. Longueur 20 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [1036, 755, 1473, 1382],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Bol à poi sur figures",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "58",
+          "figure": "4",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 4 : bol dans lequel on sert le poi, en bois de kou."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [1473, 591, 1800, 1045],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Pa inamona",
+        "sansNom": false,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "plat à sel",
+            "original": "Salt dish (pa inamona)",
+            "source": "edge-partington-1890",
+            "page": 58
+          }
+        ],
+        "releve": {
+          "planche": "58",
+          "figure": "5",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 5 : plat à sel (pa inamona)."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [1582, 918, 2255, 1445],
+      "masques": [[0, 0, 191, 78]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Siège en forme de figure féminine",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "58",
+          "figure": "6",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 6 : siège en forme de figure féminine dans l’une des attitudes de la danse. Longueur 27 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [1827, 482, 2373, 873],
+      "masques": [[0, 0, 158, 74]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Bol à condiment avec figure",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "58",
+          "figure": "7",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 7 : bol pour condiment de sel et de noix de bancoul cuite. Longueur 11 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-58-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [1373, 200, 2045, 527],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Figure féminine de bois",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "58",
+          "figure": "8",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 58 (récipients et figures de bois). N° 8 : figure féminine, probablement pour être amarrée à une pirogue. Longueur 10 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-60-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 148,
+      "zoom": 4,
+      "cadre": [505, 142, 1113, 251],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 250,
+      "fiche": {
+        "nom": "Estampille de bambou pour tissu d’écorce",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "60",
+          "figure": "1",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 60. Nos 1 à 6 : estampilles pour imprimer le tissu d’écorce, en bambou (le n° 6 est en écaille de tortue). N° 1 : 10 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-60-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 148,
+      "zoom": 4,
+      "cadre": [505, 287, 1209, 378],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 250,
+      "fiche": {
+        "nom": "Estampille de bambou pour tissu d’écorce",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "60",
+          "figure": "2",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 60. Nos 1 à 6 : estampilles pour imprimer le tissu d’écorce, en bambou (le n° 6 est en écaille de tortue). N° 2 : longueur totale 12 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-60-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 148,
+      "zoom": 4,
+      "cadre": [509, 422, 1264, 524],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 250,
+      "fiche": {
+        "nom": "Estampille de bambou pour tissu d’écorce",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "60",
+          "figure": "3",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 60. Nos 1 à 6 : estampilles pour imprimer le tissu d’écorce, en bambou (le n° 6 est en écaille de tortue). N° 3 : longueur totale 19 pouces 1/4."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-60-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 148,
+      "zoom": 4,
+      "cadre": [509, 578, 1427, 687],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 250,
+      "fiche": {
+        "nom": "Estampille de bambou pour tissu d’écorce",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "60",
+          "figure": "4",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 60. Nos 1 à 6 : estampilles pour imprimer le tissu d’écorce, en bambou (le n° 6 est en écaille de tortue). N° 4 : longueur totale 16 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-60-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 148,
+      "zoom": 4,
+      "cadre": [509, 724, 1173, 833],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 250,
+      "fiche": {
+        "nom": "Estampille de bambou pour tissu d’écorce",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "60",
+          "figure": "5",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 60. Nos 1 à 6 : estampilles pour imprimer le tissu d’écorce, en bambou (le n° 6 est en écaille de tortue). N° 5 : longueur totale 17 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-60-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 148,
+      "zoom": 4,
+      "cadre": [691, 996, 2000, 1222],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Battoir à tissu d’écorce",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "60",
+          "figure": "7",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 60. Nos 7 et 8 : battoirs à tissu d’écorce. N° 7 : longueur 16 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-edge-60-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 148,
+      "zoom": 4,
+      "cadre": [764, 1233, 2000, 1411],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Battoir à tissu d’écorce",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "60",
+          "figure": "8",
+          "contexte": "Planche « The British Museum, Sandwich Islands », planche 60. Nos 7 et 8 : battoirs à tissu d’écorce. N° 8 : longueur 15 pouces."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-1",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [489, 444, 1116, 589],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 1",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 1",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-2",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [744, 627, 989, 769],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 2",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 2",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-3",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [480, 756, 878, 853],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 3",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 3",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-6",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [493, 1071, 1062, 1151],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 6",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 6",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-9",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [484, 1344, 1067, 1516],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 9",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 9",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-10",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [462, 1502, 960, 1656],
+      "masques": [[0, 131, 71, 209]],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 10",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 10",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-14",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [520, 2049, 944, 2138],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 14",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 14",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-16",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [471, 2256, 982, 2418],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 16",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 16",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-24",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1200, 1227, 1338, 1360],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 24",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 24",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-35",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1156, 540, 2049, 604],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 35",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 35",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-36",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1211, 644, 1967, 729],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 36",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 36",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-47",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1151, 1684, 1960, 1760],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 47",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 47",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-52",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1404, 2160, 1996, 2249],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 52",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 52",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-54",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1520, 2387, 1982, 2471],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 54",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 54",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-brigham-9-67",
+      "source": "brigham-1911",
+      "pagePdf": 310,
+      "zoom": 4,
+      "cadre": [1160, 2738, 2004, 2840],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Motif de kapa imprimé à l’estampille de bambou, n° 67",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "9",
+          "figure": "n° 67",
+          "contexte": "Planche 9 de Ka Hana Kapa (Brigham, 1911), « Impressions of bambu stamps in the Bishop Museum » (empreintes d’estampilles de bambou du Bishop Museum, Honolulu). Le texte dit que ces empreintes sont photographiées d’après les empreintes réelles : certaines (nos 2, 10, 12, 18, 24, 27) servaient à des dessins isolés ; d’autres (nos 4, 5, 6, 32, 47, 54) à des lignes de longueur variable ; d’autres (nos 9, 16, 44, 51) donnaient par répétition latérale des bandes ou bordures de longueur quelconque."
+        }
+      }
+    },
+    {
+      "id": "hi-bm1910-36",
+      "source": "british-museum-1910",
+      "pagePdf": 62,
+      "zoom": 4,
+      "cadre": [646, 600, 1231, 1554],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 8000
+      },
+      "fiche": {
+        "nom": "Figure de bois à coiffure caractéristique",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "36",
+          "page": 41,
+          "contexte": "Fig. 36 : figure de bois à coiffure caractéristique des îles Hawaï (légende : « Wooden figure with characteristic head-dress from the Hawaiian Islands »). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "hi-bm1910-140",
+      "source": "british-museum-1910",
+      "pagePdf": 191,
+      "zoom": 4,
+      "cadre": [677, 462, 1243, 1646],
+      "masques": [[55, 861, 111, 1076]],
+      "seuil": 170,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 8000
+      },
+      "fiche": {
+        "nom": "Figure de bois d’une enceinte sacrée (heiau)",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "140",
+          "page": 158,
+          "contexte": "Fig. 140 : figure de bois provenant d’une enceinte sacrée (heiau), Hawaï. Le texte dit que les figures des grands dieux étaient d’ordinaire gardées dans de vastes enceintes de temple (morai, heiau). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "hi-bm1910-143",
+      "source": "british-museum-1910",
+      "pagePdf": 197,
+      "zoom": 4,
+      "cadre": [240, 754, 1323, 1378],
+      "masques": [],
+      "seuil": 110,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 8000
+      },
+      "fiche": {
+        "nom": "Bol de bois incrusté de nacre et d’os, soutenu par deux figures",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "143",
+          "page": 162,
+          "contexte": "Fig. 143 : bol à nourriture en bois incrusté de coquillage et d’os, îles Hawaï ; le texte dit qu’il a probablement appartenu à l’un des rois hawaïens. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

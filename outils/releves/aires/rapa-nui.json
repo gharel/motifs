@@ -1,0 +1,764 @@
+{
+  "aire": "rapa-nui",
+  "prefixe": "rn-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "thomson-1891": {
+      "fichier": "thomson-1891.pdf",
+      "telechargement": "https://archive.org/download/cu31924105726222/cu31924105726222.pdf"
+    }
+  },
+  "communs": {
+    "aire": "rapa-nui",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "rn-edge-2-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [482, 173, 827, 500],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Tête de figure en bois",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "2",
+          "figure": "1",
+          "contexte": "Planche « The British Museum, Easter Island » ; n° 1 : hauteur 3 pouces, longueur 9 pouces. Idoles domestiques en bois de forme grotesque (« lares », lecture du manuscrit incertaine), généralement de sexe masculin, représentant la figure humaine, des lézards, des requins, des volailles, etc. Quand la figure féminine est représentée, elle est généralement plus fruste et plus plate, et plus grande. Elles sont faites d’un bois sombre et compact ; le profil est fortement aquilin, les lèvres écartées de façon à donner un rictus, les globes des yeux en obsidienne, une petite touffe au menton, les oreilles longues aux lobes dilatés, la figure un peu penchée, les bras le long du corps ; sur la tête des figures masculines sont sculptées des figures mythiques. Ces figures n’étaient pas adorées (renvoi : Proc. Geogr. Soc. XIV, p. 111)."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-2-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [436, 609, 773, 1409],
+      "masques": [[0, 246, 82, 309], [0, 464, 109, 527]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Figure de bois à tête inclinée",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "2",
+          "figure": "2",
+          "contexte": "Planche « The British Museum, Easter Island » ; n° 2 : hauteur 11 pouces. Idoles domestiques en bois de forme grotesque (« lares », lecture du manuscrit incertaine), généralement de sexe masculin, représentant la figure humaine, des lézards, des requins, des volailles, etc. Quand la figure féminine est représentée, elle est généralement plus fruste et plus plate, et plus grande. Elles sont faites d’un bois sombre et compact ; le profil est fortement aquilin, les lèvres écartées de façon à donner un rictus, les globes des yeux en obsidienne, une petite touffe au menton, les oreilles longues aux lobes dilatés, la figure un peu penchée, les bras le long du corps ; sur la tête des figures masculines sont sculptées des figures mythiques. Ces figures n’étaient pas adorées (renvoi : Proc. Geogr. Soc. XIV, p. 111)."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-2-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [800, 182, 1082, 1427],
+      "masques": [[245, 0, 291, 36], [255, 91, 327, 182]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Figure de bois debout",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "2",
+          "figure": "3",
+          "contexte": "Planche « The British Museum, Easter Island » ; n° 3 : hauteur 18 pouces. Idoles domestiques en bois de forme grotesque (« lares », lecture du manuscrit incertaine), généralement de sexe masculin, représentant la figure humaine, des lézards, des requins, des volailles, etc. Quand la figure féminine est représentée, elle est généralement plus fruste et plus plate, et plus grande. Elles sont faites d’un bois sombre et compact ; le profil est fortement aquilin, les lèvres écartées de façon à donner un rictus, les globes des yeux en obsidienne, une petite touffe au menton, les oreilles longues aux lobes dilatés, la figure un peu penchée, les bras le long du corps ; sur la tête des figures masculines sont sculptées des figures mythiques. Ces figures n’étaient pas adorées (renvoi : Proc. Geogr. Soc. XIV, p. 111)."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-2-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [1191, 418, 1445, 1427],
+      "masques": [[245, 200, 264, 255]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Figure de bois debout",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "2",
+          "figure": "4",
+          "contexte": "Planche « The British Museum, Easter Island » ; n° 4 : hauteur 14 pouces 3/4. Idoles domestiques en bois de forme grotesque (« lares », lecture du manuscrit incertaine), généralement de sexe masculin, représentant la figure humaine, des lézards, des requins, des volailles, etc. Quand la figure féminine est représentée, elle est généralement plus fruste et plus plate, et plus grande. Elles sont faites d’un bois sombre et compact ; le profil est fortement aquilin, les lèvres écartées de façon à donner un rictus, les globes des yeux en obsidienne, une petite touffe au menton, les oreilles longues aux lobes dilatés, la figure un peu penchée, les bras le long du corps ; sur la tête des figures masculines sont sculptées des figures mythiques. Ces figures n’étaient pas adorées (renvoi : Proc. Geogr. Soc. XIV, p. 111)."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-2-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [1555, 273, 1909, 1409],
+      "masques": [[236, 136, 300, 172]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Figure de bois de profil, aux côtes apparentes",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "2",
+          "figure": "5",
+          "contexte": "Planche « The British Museum, Easter Island » ; n° 5 : hauteur 17 pouces. Idoles domestiques en bois de forme grotesque (« lares », lecture du manuscrit incertaine), généralement de sexe masculin, représentant la figure humaine, des lézards, des requins, des volailles, etc. Quand la figure féminine est représentée, elle est généralement plus fruste et plus plate, et plus grande. Elles sont faites d’un bois sombre et compact ; le profil est fortement aquilin, les lèvres écartées de façon à donner un rictus, les globes des yeux en obsidienne, une petite touffe au menton, les oreilles longues aux lobes dilatés, la figure un peu penchée, les bras le long du corps ; sur la tête des figures masculines sont sculptées des figures mythiques. Ces figures n’étaient pas adorées (renvoi : Proc. Geogr. Soc. XIV, p. 111)."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-2-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [1973, 236, 2245, 773],
+      "masques": [[282, 128, 391, 191]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Figure de bois accroupie",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "2",
+          "figure": "6",
+          "contexte": "Planche « The British Museum, Easter Island » ; n° 6 : hauteur 6 pouces 1/2. Idoles domestiques en bois de forme grotesque (« lares », lecture du manuscrit incertaine), généralement de sexe masculin, représentant la figure humaine, des lézards, des requins, des volailles, etc. Quand la figure féminine est représentée, elle est généralement plus fruste et plus plate, et plus grande. Elles sont faites d’un bois sombre et compact ; le profil est fortement aquilin, les lèvres écartées de façon à donner un rictus, les globes des yeux en obsidienne, une petite touffe au menton, les oreilles longues aux lobes dilatés, la figure un peu penchée, les bras le long du corps ; sur la tête des figures masculines sont sculptées des figures mythiques. Ces figures n’étaient pas adorées (renvoi : Proc. Geogr. Soc. XIV, p. 111)."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-3-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 30,
+      "zoom": 4,
+      "cadre": [2073, 145, 2427, 1255],
+      "masques": [[254, 55, 345, 110], [163, 500, 254, 537], [0, 555, 82, 619]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Pagaie de danse en bois dur",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "3",
+          "figure": "3",
+          "contexte": "Planche « The British Museum, South East Pacific, Easter Island » (pagaies et gorgerins). N° 3 : pagaie de danse en bois dur, « dispositif semblable à celui-ci » qui forme une partie de l’inscription du n° 1 et se trouve aussi sculpté au dos de la plus grande figure sous le portique du musée. Longueur 23 pouces."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-3-4-tete",
+      "source": "edge-partington-1890",
+      "pagePdf": 30,
+      "zoom": 4,
+      "cadre": [600, 873, 836, 1209],
+      "masques": [],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Tête à deux visages d’une massue",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "3",
+          "figure": "4, tête grossie",
+          "contexte": "Planche « The British Museum, South East Pacific, Easter Island » (pagaies et gorgerins). Tête de la massue n° 4 grossie : bout sculpté en tête humaine à deux faces, yeux en disques d’obsidienne. Longueur du détail 4 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "rn-edge-3-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 30,
+      "zoom": 4,
+      "cadre": [782, 173, 2027, 709],
+      "masques": [[551, 316, 629, 394], [0, 427, 309, 540], [1063, 242, 1254, 540]],
+      "seuil": 135,
+      "tailleMini": 500,
+      "fiche": {
+        "nom": "Gorgerin de bois dur à têtes humaines",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "3",
+          "figure": "1",
+          "contexte": "Planche « The British Museum, South East Pacific, Easter Island » (pagaies et gorgerins). N° 1 : gorgerin de bois dur et brun, sculpté de têtes humaines aux deux extrémités ; près du milieu se trouvent deux trous de suspension. Au dos, suivant le contour de l’objet, est une dépression peu profonde. Longueur 27 pouces 1/2."
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-23-a",
+      "source": "thomson-1891",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [264, 532, 632, 774],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 2500,
+      "rotation": 90,
+      "fiche": {
+        "nom": "Figure d’oiseau gravée sur dalle, Orongo",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "animal",
+        "supports": ["pierre"],
+        "techniques": ["petroglyphe"],
+        "dires": [],
+        "releve": {
+          "figure": "XXIII, dalle supérieure",
+          "contexte": "Planche XXIII, « Pictured slabs taken from the ancient stone-houses at Orongo » (dalles ornées prises dans les anciennes maisons de pierre d’Orongo ; n° de catalogue U.S.N.M. 128573 à 128576, île de Pâques, collectées par le commandant B. F. Day, U.S.N.). Le texte dit que la roche dure y est couverte de gravures figurant des visages humains, des oiseaux, des poissons et des animaux mythiques, et que la figure la plus courante est un animal mythique de forme à demi humaine, au dos courbé et aux jambes et bras en longues griffes ; selon les indigènes, ce symbole représentait le dieu « Meke-Meke », le grand esprit de la mer.",
+          "planche": "XXIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-23-b",
+      "source": "thomson-1891",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [301, 836, 766, 1078],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 2500,
+      "rotation": 90,
+      "fiche": {
+        "nom": "Figure d’oiseau à croissant gravée sur dalle, Orongo",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "animal",
+        "supports": ["pierre"],
+        "techniques": ["petroglyphe"],
+        "dires": [],
+        "releve": {
+          "figure": "XXIII, deuxième dalle",
+          "contexte": "Planche XXIII, « Pictured slabs taken from the ancient stone-houses at Orongo » (dalles ornées prises dans les anciennes maisons de pierre d’Orongo ; n° de catalogue U.S.N.M. 128573 à 128576, île de Pâques, collectées par le commandant B. F. Day, U.S.N.). Le texte dit que la roche dure y est couverte de gravures figurant des visages humains, des oiseaux, des poissons et des animaux mythiques, et que la figure la plus courante est un animal mythique de forme à demi humaine, au dos courbé et aux jambes et bras en longues griffes ; selon les indigènes, ce symbole représentait le dieu « Meke-Meke », le grand esprit de la mer.",
+          "planche": "XXIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-23-f",
+      "source": "thomson-1891",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [196, 1496, 736, 1801],
+      "masques": [[63, 296, 71, 308], [71, 292, 79, 305], [79, 289, 87, 301], [87, 287, 95, 297], [95, 287, 103, 296], [103, 286, 111, 295], [111, 284, 119, 294], [119, 284, 127, 293], [127, 283, 135, 292], [135, 282, 143, 291], [143, 273, 151, 290], [151, 274, 159, 289], [159, 276, 167, 287], [167, 273, 175, 287], [175, 272, 183, 287], [183, 270, 191, 288], [191, 271, 199, 291], [199, 280, 207, 292], [207, 282, 215, 293], [215, 278, 223, 295], [223, 276, 231, 294], [231, 275, 239, 293], [239, 271, 247, 290], [247, 270, 255, 287], [255, 264, 263, 284], [263, 264, 271, 282], [271, 266, 279, 282], [279, 269, 287, 282], [287, 269, 295, 284], [295, 272, 303, 287], [303, 275, 311, 292], [311, 276, 319, 295], [319, 277, 327, 297], [327, 272, 335, 296], [335, 266, 343, 293], [343, 263, 351, 289], [351, 263, 359, 287], [359, 259, 367, 284], [367, 257, 375, 281], [375, 256, 383, 279], [383, 256, 391, 277], [391, 257, 399, 273], [399, 255, 407, 268], [407, 252, 415, 263], [415, 243, 423, 261], [423, 241, 431, 260], [431, 241, 439, 258], [439, 238, 447, 256], [447, 235, 455, 254], [455, 234, 463, 253], [463, 234, 471, 252], [471, 237, 479, 250], [479, 236, 487, 250], [487, 235, 495, 249], [495, 238, 503, 249], [503, 240, 511, 249], [511, 239, 519, 250], [519, 240, 527, 251], [527, 234, 535, 251], [535, 236, 540, 251]],
+      "seuil": 185,
+      "tailleMini": 2500,
+      "rotation": 90,
+      "fiche": {
+        "nom": "Grand oiseau au long bec gravé sur dalle, Orongo",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "animal",
+        "supports": ["pierre"],
+        "techniques": ["petroglyphe"],
+        "dires": [],
+        "releve": {
+          "figure": "XXIII, grand oiseau",
+          "contexte": "Planche XXIII, « Pictured slabs taken from the ancient stone-houses at Orongo » (dalles ornées prises dans les anciennes maisons de pierre d’Orongo ; n° de catalogue U.S.N.M. 128573 à 128576, île de Pâques, collectées par le commandant B. F. Day, U.S.N.). Le texte dit que la roche dure y est couverte de gravures figurant des visages humains, des oiseaux, des poissons et des animaux mythiques, et que la figure la plus courante est un animal mythique de forme à demi humaine, au dos courbé et aux jambes et bras en longues griffes ; selon les indigènes, ce symbole représentait le dieu « Meke-Meke », le grand esprit de la mer.",
+          "planche": "XXIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-23-g",
+      "source": "thomson-1891",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [265, 1806, 769, 2002],
+      "masques": [],
+      "seuil": 185,
+      "tailleMini": 2500,
+      "rotation": 90,
+      "fiche": {
+        "nom": "Figure à peigne gravée sur dalle, Orongo",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "techniques": ["petroglyphe"],
+        "dires": [],
+        "releve": {
+          "figure": "XXIII, dalle allongée",
+          "contexte": "Planche XXIII, « Pictured slabs taken from the ancient stone-houses at Orongo » (dalles ornées prises dans les anciennes maisons de pierre d’Orongo ; n° de catalogue U.S.N.M. 128573 à 128576, île de Pâques, collectées par le commandant B. F. Day, U.S.N.). Le texte dit que la roche dure y est couverte de gravures figurant des visages humains, des oiseaux, des poissons et des animaux mythiques, et que la figure la plus courante est un animal mythique de forme à demi humaine, au dos courbé et aux jambes et bras en longues griffes ; selon les indigènes, ce symbole représentait le dieu « Meke-Meke », le grand esprit de la mer.",
+          "planche": "XXIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-23-h",
+      "source": "thomson-1891",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [997, 1587, 1221, 1972],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 1000,
+      "rotation": 90,
+      "fiche": {
+        "nom": "Visage à grands yeux gravé sur dalle, Orongo",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "visage-yeux",
+        "supports": ["pierre"],
+        "techniques": ["petroglyphe"],
+        "dires": [],
+        "releve": {
+          "figure": "XXIII, dalle au visage",
+          "contexte": "Planche XXIII, « Pictured slabs taken from the ancient stone-houses at Orongo » (dalles ornées prises dans les anciennes maisons de pierre d’Orongo ; n° de catalogue U.S.N.M. 128573 à 128576, île de Pâques, collectées par le commandant B. F. Day, U.S.N.). Le texte dit que la roche dure y est couverte de gravures figurant des visages humains, des oiseaux, des poissons et des animaux mythiques, et que la figure la plus courante est un animal mythique de forme à demi humaine, au dos courbé et aux jambes et bras en longues griffes ; selon les indigènes, ce symbole représentait le dieu « Meke-Meke », le grand esprit de la mer.",
+          "planche": "XXIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-23-c",
+      "source": "thomson-1891",
+      "pagePdf": 68,
+      "zoom": 4,
+      "cadre": [844, 730, 1325, 1256],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 2500,
+      "rotation": 90,
+      "fiche": {
+        "nom": "Figure composée de personnage-oiseau et d’animaux gravée sur dalle, Orongo",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["petroglyphe"],
+        "dires": [],
+        "releve": {
+          "figure": "XXIII, grande dalle de droite",
+          "contexte": "Planche XXIII, « Pictured slabs taken from the ancient stone-houses at Orongo » (dalles ornées prises dans les anciennes maisons de pierre d’Orongo ; n° de catalogue U.S.N.M. 128573 à 128576, île de Pâques, collectées par le commandant B. F. Day, U.S.N.). Le texte dit que la roche dure y est couverte de gravures figurant des visages humains, des oiseaux, des poissons et des animaux mythiques, et que la figure la plus courante est un animal mythique de forme à demi humaine, au dos courbé et aux jambes et bras en longues griffes ; selon les indigènes, ce symbole représentait le dieu « Meke-Meke », le grand esprit de la mer.",
+          "planche": "XXIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-L-1",
+      "source": "thomson-1891",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [183, 533, 1350, 833],
+      "masques": [],
+      "seuil": 120,
+      "tailleMini": 15000,
+      "rotation": 90,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 12000
+      },
+      "fiche": {
+        "nom": "Moai Tangata",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "L, fig. 1",
+          "contexte": "Planche L, « Wooden images and human skulls » (images en bois et crânes humains) : figures 1 à 3, images en bois (n° de catalogue U.S.N.M. 129743 à 129745, île de Pâques), collectées par le payeur W. J. Thomson, U.S. Navy. Image de bois appelée Moai Tangata : figure masculine faite de bois de toromiro, aux yeux d’os et d’obsidienne. Ces figures ont été appelées dieux domestiques ; elles n’étaient jamais adorées, bien qu’on les regardât comme les représentations de certains esprits. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "L"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-L-2",
+      "source": "thomson-1891",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [183, 817, 1333, 1073],
+      "masques": [],
+      "seuil": 105,
+      "tailleMini": 15000,
+      "rotation": 90,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 12000
+      },
+      "fiche": {
+        "nom": "Moai Kva-kva",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "L, fig. 2",
+          "contexte": "Planche L, « Wooden images and human skulls » (images en bois et crânes humains) : figures 1 à 3, images en bois (n° de catalogue U.S.N.M. 129743 à 129745, île de Pâques), collectées par le payeur W. J. Thomson, U.S. Navy. Image de bois appelée Moai Kva-kva : figure masculine faite de bois de toromiro, aux yeux d’os et d’obsidienne, au sternum et aux côtes nettement marqués. Ces figures ont été appelées dieux domestiques ; elles n’étaient jamais adorées, bien qu’on les regardât comme les représentations de certains esprits. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "L"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-L-3",
+      "source": "thomson-1891",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [167, 1073, 1333, 1350],
+      "masques": [],
+      "seuil": 105,
+      "tailleMini": 15000,
+      "rotation": 90,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 12000
+      },
+      "fiche": {
+        "nom": "Moai Papaa",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "L, fig. 3",
+          "contexte": "Planche L, « Wooden images and human skulls » (images en bois et crânes humains) : figures 1 à 3, images en bois (n° de catalogue U.S.N.M. 129743 à 129745, île de Pâques), collectées par le payeur W. J. Thomson, U.S. Navy. Image de bois appelée Moai Papaa : figure féminine faite de bois de toromiro, aux yeux d’os et d’obsidienne. Ces figures ont été appelées dieux domestiques ; elles n’étaient jamais adorées, bien qu’on les regardât comme les représentations de certains esprits. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "L"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-LII-3-pale",
+      "source": "thomson-1891",
+      "pagePdf": 179,
+      "zoom": 4,
+      "cadre": [500, 327, 850, 800],
+      "masques": [],
+      "seuil": 110,
+      "tailleMini": 1200,
+      "fiche": {
+        "nom": "Mata Kao-kao",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "peinture"],
+        "dires": [],
+        "releve": {
+          "figure": "LII, fig. 3, pale ornée d’un visage",
+          "contexte": "Planche LII, « Wooden clubs and paddle » : figure 3, pagaie double appelée Mata Kao-kao, de bois lourd, équilibrée par de larges pales ornées de visages cernés d’un trait ; utilisée dans les anciennes pirogues (n° de catalogue U.S.N.M. 129749, île de Pâques, collectée par le payeur W. J. Thomson, U.S. Navy). Le relevé montre la pale supérieure et son visage.",
+          "planche": "LII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-LII-1",
+      "source": "thomson-1891",
+      "pagePdf": 179,
+      "zoom": 4,
+      "cadre": [883, 650, 1007, 1867],
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 3000
+      },
+      "fiche": {
+        "nom": "Ua",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "LII, fig. 1",
+          "contexte": "Massues de bois appelées Ua : en bois de toromiro, longues de 6 pieds, à la pointe légèrement élargie et au manche orné d’une tête à deux faces aux yeux d’os et d’obsidienne ; ces massues ne servaient que de bâtons de commandement aux chefs, et le manche était censé représenter l’effigie du propriétaire. Planche LII, « Wooden clubs and paddle » (massues et pagaie de bois ; figures 1 et 2 massues, n° de catalogue U.S.N.M. 129761 ; figure 3 pagaie, n° 129749 ; île de Pâques ; collectées par le payeur W. J. Thomson, U.S. Navy). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "LII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-LII-2",
+      "source": "thomson-1891",
+      "pagePdf": 179,
+      "zoom": 4,
+      "cadre": [1017, 750, 1140, 1867],
+      "masques": [],
+      "seuil": 130,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 30000
+      },
+      "fiche": {
+        "nom": "Ua",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "LII, fig. 2",
+          "contexte": "Massues de bois appelées Ua : en bois de toromiro, longues de 6 pieds, à la pointe légèrement élargie et au manche orné d’une tête à deux faces aux yeux d’os et d’obsidienne ; ces massues ne servaient que de bâtons de commandement aux chefs, et le manche était censé représenter l’effigie du propriétaire. Planche LII, « Wooden clubs and paddle » (massues et pagaie de bois ; figures 1 et 2 massues, n° de catalogue U.S.N.M. 129761 ; figure 3 pagaie, n° 129749 ; île de Pâques ; collectées par le payeur W. J. Thomson, U.S. Navy). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "LII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-LIII-1",
+      "source": "thomson-1891",
+      "pagePdf": 181,
+      "zoom": 4,
+      "cadre": [250, 1800, 1520, 2030],
+      "masques": [],
+      "seuil": 232,
+      "tailleMini": 2500,
+      "rotation": 90,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 60000
+      },
+      "fiche": {
+        "nom": "Ao",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "LIII, fig. 1",
+          "contexte": "Planche LIII, « Dancing wands and fetish boards » (baguettes de danse et planches-fétiches ; île de Pâques ; collectées par le payeur W. J. Thomson, U.S. Navy). Massue de bois léger appelée Ao, servant de baguette dans la danse ; les bouts aplatis sont parfois ornés de têtes censées représenter des femmes réputées pour leur adresse et leur grâce dans cet exercice (le texte renvoie aux figures 1 et 2). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "LIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-LIII-2",
+      "source": "thomson-1891",
+      "pagePdf": 181,
+      "zoom": 4,
+      "cadre": [273, 1537, 1510, 1760],
+      "masques": [],
+      "seuil": 232,
+      "tailleMini": 2500,
+      "rotation": 90,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 60000
+      },
+      "fiche": {
+        "nom": "Ao",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "LIII, fig. 2",
+          "contexte": "Planche LIII, « Dancing wands and fetish boards » (baguettes de danse et planches-fétiches ; île de Pâques ; collectées par le payeur W. J. Thomson, U.S. Navy). Massue de bois léger appelée Ao, servant de baguette dans la danse ; les bouts aplatis sont parfois ornés de têtes censées représenter des femmes réputées pour leur adresse et leur grâce dans cet exercice (le texte renvoie aux figures 1 et 2). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "LIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-LIII-4",
+      "source": "thomson-1891",
+      "pagePdf": 181,
+      "zoom": 4,
+      "cadre": [317, 450, 1533, 930],
+      "masques": [],
+      "seuil": 225,
+      "tailleMini": 20000,
+      "rotation": 90,
+      "silhouette": {
+        "flou": 3.5,
+        "trouMaxi": 60000
+      },
+      "fiche": {
+        "nom": "Planche sculptée au bord cousu",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "LIII, fig. 4",
+          "contexte": "Planche LIII, « Dancing wands and fetish boards » (baguettes de danse et planches-fétiches ; île de Pâques ; collectées par le payeur W. J. Thomson, U.S. Navy). Planche-fétiche (la légende de la planche appelle les figures 3 et 4 « fetish boards »), pagaie plate au bord cousu. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "planche": "LIII"
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-fig15",
+      "source": "thomson-1891",
+      "pagePdf": 84,
+      "zoom": 4,
+      "cadre": [122, 522, 744, 1511],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 20000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Statue de pierre à la tête de travers, Rana Roraka",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "15",
+          "contexte": "Figure du texte p. 495 ; image de pierre (moai) de la carrière de Rana Roraka. Le texte dit que beaucoup d’images des ateliers sont de taille énorme et que certaines statues dressées sont aussi parfaites que le jour de leur achèvement. Fig. 15 : image « wry-neck » (cou de travers) de Rana Roraka ; la tête, légèrement tournée d’un côté, est dite « wry-neck », sans qu’on ait pu déterminer si c’est un accident ou un dessein. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "page": 495
+        }
+      }
+    },
+    {
+      "id": "rn-thomson-fig16",
+      "source": "thomson-1891",
+      "pagePdf": 84,
+      "zoom": 4,
+      "cadre": [756, 544, 1389, 1411],
+      "masques": [],
+      "seuil": 232,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 6,
+        "trouMaxi": 80000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Hiara",
+        "sansNom": false,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "16",
+          "contexte": "Figure du texte p. 495 ; image de pierre (moai) de la carrière de Rana Roraka. Le texte dit que beaucoup d’images des ateliers sont de taille énorme et que certaines statues dressées sont aussi parfaites que le jour de leur achèvement. Fig. 16 : l’image mutilée « Hiara », à l’extérieur du cratère de Rana Roraka ; des marques d’outils autour du cou donnent à penser qu’on a voulu couper la tête ; les indigènes l’appellent « hiara » et disent qu’elle appartenait à un clan puissant finalement vaincu. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté.",
+          "page": 495
+        }
+      }
+    },
+    {
+      "id": "rn-bm1910-147-profil",
+      "source": "british-museum-1910",
+      "pagePdf": 203,
+      "zoom": 4,
+      "cadre": [292, 200, 615, 2031],
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 8000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Figure de bois, de profil",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "147, de profil",
+          "page": 168,
+          "contexte": "Fig. 147 : figure de bois de Rapa Nui (île de Pâques), à l’échelle 1/8 environ (renvoi 1/8 sur la figure). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "rn-bm1910-147-face",
+      "source": "british-museum-1910",
+      "pagePdf": 203,
+      "zoom": 4,
+      "cadre": [714, 231, 1185, 2031],
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 15000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 8000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Figure de bois, de face",
+        "sansNom": true,
+        "ile": "Rapa Nui",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "147, de face",
+          "page": 168,
+          "contexte": "Fig. 147 : figure de bois de Rapa Nui (île de Pâques), à l’échelle 1/8 environ (renvoi 1/8 sur la figure). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    }
+  ]
+}

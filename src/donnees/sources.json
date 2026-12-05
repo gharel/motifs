@@ -163,5 +163,52 @@
     "lieu": "Londres, Mills & Boon",
     "statut": "Domaine public (auteur mort en 1949 ; photographies sans autre auteur nommé)",
     "lien": "https://archive.org/details/twoyearswithnati00spei"
+  },
+  "brigham-1911": {
+    "auteur": "William T. Brigham",
+    "titre": "Ka Hana Kapa: the making of bark-cloth in Hawaii",
+    "annee": 1911,
+    "collection": "Memoirs of the Bernice Pauahi Bishop Museum, vol. III",
+    "lieu": "Honolulu, Bishop Museum Press",
+    "statut": "Domaine public (publié aux États-Unis en 1911 ; auteur mort en 1926 ; photographies de musées sans auteur nommé)",
+    "lien": "https://archive.org/details/memoirsofbernice31911bern"
+  },
+  "thomson-1891": {
+    "auteur": "William J. Thomson",
+    "court": "Thomson 1891",
+    "titre": "Te Pito te Henua, or Easter Island",
+    "annee": 1891,
+    "collection": "Report of the U.S. National Museum for 1888-89, p. 447-552, pl. XII-LX",
+    "lieu": "Washington, Government Printing Office (Smithsonian Institution)",
+    "statut": "Domaine public (publication du gouvernement fédéral des États-Unis, 1891)",
+    "lien": "https://archive.org/details/cu31924105726222"
+  },
+  "hamilton-1896": {
+    "auteur": "Augustus Hamilton",
+    "court": "Hamilton 1896",
+    "titre": "The Art Workmanship of the Maori Race in New Zealand",
+    "annee": 1896,
+    "lieu": "Dunedin, Fergusson & Mitchell, pour le New Zealand Institute (Wellington)",
+    "statut": "Domaine public (auteur mort en 1913 ; planches de la première partie, photographies d’objets de musées publiées en 1896 sans photographe nommé)",
+    "lien": "https://archive.org/details/cu31924029890153"
+  },
+  "williams-1837": {
+    "auteur": "John Williams",
+    "court": "Williams 1837",
+    "titre": "A Narrative of Missionary Enterprises in the South Sea Islands",
+    "annee": 1837,
+    "lieu": "Londres, J. Snow (pour l’auteur)",
+    "statut": "Domaine public (auteur mort en 1839 ; gravures sur bois de George Baxter, mort en 1867 ; éditeur J. Snow, actif à Londres en 1837)",
+    "lien": "https://archive.org/details/b29348171_0001"
+  },
+  "hiroa-1930": {
+    "auteur": "Te Rangi Hiroa (Peter H. Buck)",
+    "court": "Hiroa 1930",
+    "titre": "Samoan Material Culture",
+    "annee": 1930,
+    "collection": "Bernice P. Bishop Museum Bulletin 75",
+    "lieu": "Honolulu",
+    "statut": "Domaine public (publié aux États-Unis en 1930, à Honolulu ; auteur mort en 1951)",
+    "lien": "https://archive.org/details/hiroa-1930-samoan-material-culture"
   }
 }

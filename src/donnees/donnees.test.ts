@@ -7,8 +7,10 @@ import type { Motif, Source } from "../types";
 import sources from "./sources.json";
 import usages from "./usages.json";
 import essencesJson from "./essences.json";
+import { AIRES, TOUTES_AIRES } from "../corpus";
+import { ZONES } from "../vues/carte-aires";
 
-const parFichier = import.meta.glob<Motif[]>("./{marquises,polynesie,nouvelle-caledonie,vanuatu}.json", { eager: true, import: "default" });
+const parFichier = import.meta.glob<Motif[]>("./{marquises,polynesie,nouvelle-caledonie,vanuatu,nouvelle-zelande,fidji,tonga,samoa,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
 const parAire = Object.fromEntries(Object.entries(parFichier).map(([f, l]) => [f.replace(/^\.\/|\.json$/g, ""), l]));
 const SOURCES = sources as Record<string, Source>;
 const tous = Object.values(parAire).flat();
@@ -43,6 +45,15 @@ describe("corpus", () => {
     expect(tous.length).toBeGreaterThan(0);
   });
 
+  it("chaque aire prévue a sa place : zone de carte, nom, couleur (spec 021)", () => {
+    for (const a of TOUTES_AIRES) {
+      expect(ZONES[a], `zone de carte ${a}`).toBeDefined();
+      expect(AIRES[a].nom).toBeTruthy();
+      expect(AIRES[a].couleur).toBe(`var(--aire-${a})`);
+    }
+    for (const a of Object.keys(parAire)) expect(TOUTES_AIRES).toContain(a);
+  });
+
   it("identifiants uniques", () => {
     const ids = tous.map((m) => m.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -72,6 +83,10 @@ describe("corpus", () => {
         }
         expect(Object.keys(usages)).toContain(m.usage);
         expect(m.usage).not.toBe("personnel");
+        // Chaque aire a son propre texte d’usage (spec 021), pas celui d’une autre aire par défaut.
+        const u = (usages as Record<string, { titres: Record<string, string>; textes: Record<string, string> }>)[m.usage];
+        expect(u.titres[m.aire], `titre d’usage ${m.usage} pour ${m.aire}`).toBeTruthy();
+        expect(u.textes[m.aire], `texte d’usage ${m.usage} pour ${m.aire}`).toBeTruthy();
         expect(m.licenceTrace).toBe("CC BY 4.0");
         // Relevé : une source connue et une référence précise.
         expect(SOURCES[m.releve.source], `source ${m.releve.source}`).toBeDefined();

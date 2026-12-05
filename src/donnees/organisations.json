@@ -148,5 +148,93 @@
       "https://mjcs.gov.vu/index.php/news/174-national-cultural-council-urged-to-restructure-its-role-for-better-alignment"
     ],
     "verifie": "2026-12-04"
+  },
+  {
+    "id": "te-papa",
+    "nom": "Museum of New Zealand Te Papa Tongarewa",
+    "aire": "nouvelle-zelande",
+    "role": "Musée national de Nouvelle-Zélande. Son service Media Sales and Licensing répond aux demandes de reproduction ; certaines images de taonga ne sont pas montrées en ligne à la demande des iwi.",
+    "url": "https://www.tepapa.govt.nz/about/media-sales-and-licensing",
+    "sourcesRole": [
+      "https://www.tepapa.govt.nz/about/media-sales-and-licensing"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "nzmaci",
+    "nom": "New Zealand Māori Arts and Crafts Institute (Te Puia, Rotorua)",
+    "aire": "nouvelle-zelande",
+    "role": "Institut qui forme depuis 1963 des générations d’élèves à la sculpture sur bois maorie (whakairo rākau).",
+    "url": "https://www.tepuia.com/nz-maori-arts-crafts/",
+    "sourcesRole": [
+      "https://www.tepuia.com/nz-maori-arts-crafts/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "toi-maori",
+    "nom": "Toi Māori Aotearoa (Māori Arts New Zealand)",
+    "aire": "nouvelle-zelande",
+    "role": "Fondation des arts maoris, créée en 1996.",
+    "url": "https://www.maoriart.org.nz/about-toi-maori.html",
+    "sourcesRole": [
+      "https://www.maoriart.org.nz/about-toi-maori.html"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "fiji-museum",
+    "nom": "Fiji Museum",
+    "aire": "fidji",
+    "role": "Musée national des Fidji, à Suva, établissement public qui conserve les objets culturels des peuples autochtones (dont une galerie du masi).",
+    "url": "https://fijimuseum.org.fj/about/",
+    "sourcesRole": [
+      "https://fijimuseum.org.fj/about/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "oha",
+    "nom": "Office of Hawaiian Affairs",
+    "aire": "hawai",
+    "role": "Agence de l’État d’Hawaï au service des Hawaïens autochtones, culture comprise.",
+    "url": "https://www.oha.org/culture/",
+    "sourcesRole": [
+      "https://www.oha.org/culture/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "museo-rapa-nui",
+    "nom": "Museo Antropológico Padre Sebastián Englert (Museo Rapa Nui)",
+    "aire": "rapa-nui",
+    "role": "Musée de Rapa Nui, rattaché au Servicio Nacional del Patrimonio Cultural du Chili.",
+    "url": "https://www.museorapanui.gob.cl/",
+    "sourcesRole": [
+      "https://www.museorapanui.gob.cl/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "mesc-samoa",
+    "nom": "Ministry of Education, Sports and Culture (Samoa Culture and Arts Centre)",
+    "aire": "samoa",
+    "role": "Ministère samoan de l’Éducation, des Sports et de la Culture ; son centre des cultures et des arts présente notamment la sculpture et le tatouage.",
+    "url": "https://www.mesc.gov.ws/samoa-culture-and-arts-centre/",
+    "sourcesRole": [
+      "https://www.mesc.gov.ws/samoa-culture-and-arts-centre/"
+    ],
+    "verifie": "2026-12-05"
+  },
+  {
+    "id": "tauranga-vananga",
+    "nom": "Tauranga Vananga, Ministry of Cultural Development",
+    "aire": "iles-cook",
+    "role": "Ministère du Développement culturel des îles Cook (musée, bibliothèque et archives nationales), qui protège et promeut la culture et les savoirs des îles Cook, à Rarotonga.",
+    "url": "https://taurangavananga.com/national-museum/",
+    "sourcesRole": [
+      "https://taurangavananga.com/national-museum/"
+    ],
+    "verifie": "2026-12-05"
   }
 ]

@@ -1,0 +1,1213 @@
+{
+  "aire": "samoa",
+  "prefixe": "sa-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "hiroa-1930": {
+      "fichier": "hiroa-1930.pdf",
+      "telechargement": "https://archive.org/download/hiroa-1930-samoan-material-culture/Hiroa%201930%20Samoan%20Material%20Culture_text.pdf"
+    }
+  },
+  "communs": {
+    "aire": "samoa",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "accord-coutumier",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "sa-edge-73-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [907, 227, 1120, 1467],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à tête évidée et disques",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "73",
+          "figure": "3",
+          "contexte": "Planche : « Samoa, Nos 1, 2, 3. Clubs » (massues), de la collection de Charles Longuet-Higgins, Turvey Abbey. Longueur 44 pouces (≈ 112 cm). Le manche est dessiné rompu : seule sa partie haute est relevée. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-edge-73-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [1173, 253, 1520, 1547],
+      "rotation": 0,
+      "masques": [[322, 365, 347, 400], [0, 1250, 165, 1294], [240, 1250, 347, 1294]],
+      "seuil": 183,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 5,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue en forme d’oreille",
+        "ile": "Tutuila",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "73",
+          "figure": "5",
+          "contexte": "Planche : « The British Museum. Nos 4, 5. Clubs. Pango-pango harbour, Tutuila » (massues, port de Pango-pango, Tutuila). Longueur 24½ pouces (≈ 62 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-edge-74-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 176,
+      "zoom": 4,
+      "cadre": [1280, 373, 2133, 1013],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 180,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.5,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à crochet et dents",
+        "ile": "Tutuila",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "74",
+          "figure": "2",
+          "contexte": "Planche de la collection Heape, no 2 : « Probably Samoan. The carving has been entirely filled in with some composition » (probablement samoane ; la sculpture a été entièrement remplie d’un enduit). Note : le no 2 vient du port de Pago-pago, dans l’île de Tutuila. Longueur 31 pouces (≈ 79 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-edge-71-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 170,
+      "zoom": 4,
+      "cadre": [1280, 345, 1430, 1520],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à dents",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "71",
+          "figure": "3",
+          "contexte": "Planche de la collection Heape : « Clubs from Samoa » (massues de Samoa). Les notes de la planche portent sur les nos 1 et 2, pas sur celui-ci. Longueur 43 pouces (≈ 109 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-edge-93-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 214,
+      "zoom": 4,
+      "cadre": [1650, 490, 1860, 1330],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à lame sculptée",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "93",
+          "figure": "3",
+          "contexte": "Planche de la collection Heape : « No 3 Club from Samoa » (massue de Samoa). Longueur 25 pouces (≈ 64 cm). Le haut de la lame est redessiné à part, agrandi, sur la planche. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-edge-93-3-decor",
+      "source": "edge-partington-1890",
+      "pagePdf": 214,
+      "zoom": 4,
+      "cadre": [686, 215, 860, 815],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 100,
+      "tailleMini": 300,
+      "fiche": {
+        "nom": "Décor sculpté d’une massue",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "93",
+          "figure": "agrandissement du no 3",
+          "contexte": "Agrandissement légendé « Enlargement of obverse side of No 3 » (agrandissement de la face avant du no 3) : bandes de triangles et de chevrons sur la lame de la massue de Samoa du no 3. Planche de la collection Heape."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-d",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [1305, 972, 1625, 1030],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Aso fa’atala",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "courtes lignes obliques parallèles figurant des tala (épines), ajoutées d’un côté de la ligne",
+            "original": "short parallel oblique lines representing tala (thorns)",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, d",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Ligne à laquelle on ajoute d’un seul côté de courtes lignes obliques parallèles, tracées avec l’outil étroit au fa’atala, fait pour cet usage. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-f",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [1305, 1100, 1640, 1160],
+      "rotation": 0,
+      "masques": [[197, 0, 222, 24]],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Fa’alaupaongo",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "fait comme les feuilles du pandanus",
+            "original": "made like the leaves of the pandanus",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, f",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Grands triangles ajoutés à une ligne ou à un bord, qui donnent un bord en dents de scie bien marqué ; plus grands que ceux de l’aso tongitongi. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-g1",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [1347, 1180, 1450, 1285],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Fa’asingano",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "fait comme la fleur mâle du pandanus",
+            "original": "made like the male pandanus flower",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, g",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Triangles à base étroite et à côtés plus longs, comparés aux pétales longs et pointus de la fleur ; Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-h",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [1805, 990, 2095, 1175],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Fa’amuli’ali’ao",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "fait comme les tours apicaux du Trochus niloticus",
+            "original": "made like the apical whorls of the Trochus niloticus",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, h",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Très grands triangles, caractéristiques de l’arrière de la cuisse : ils demandent de la place et ne servent pas à orner de petites surfaces. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-i",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [1805, 1210, 2065, 1328],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Fa’a’upenga",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "fait comme un filet",
+            "original": "made like a net",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, i",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Hachures croisées en diagonale, qui ressemblent aux mailles d’un filet ; en tatouage, ce motif n’apparaît que sur l’unité puni’alo au-dessus du pubis. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-j",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [2220, 985, 2600, 1045],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Vaetuli",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "le genou de la jambe (vae, jambe ; tuli, genou) ; se rapporte au pli du genou",
+            "original": "Vae is leg, and tuli, the knee. Vaetuli is thus the knee of the leg and refers to the bend of the knee",
+            "source": "hiroa-1930",
+            "page": 642
+          },
+          {
+            "nature": "traduction",
+            "texte": "les pieds d’un oreiller de bambou (autre nom, vae’ali)",
+            "original": "Vae’ali is an alternative name for the same motive and means the legs of a bamboo pillow",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, j",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Petits chevrons isolés, disposés en rangées, tous orientés dans le même sens. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": ["Vae’ali"]
+      }
+    },
+    {
+      "id": "sa-hiroa-329-l",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [2245, 1150, 2570, 1202],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Anufe",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "chenille",
+            "original": "caterpillar",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, l",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Ligne en zigzag, ici en tronçons courts avec un petit trait ajouté à chaque bout ; l’anufe est l’un des trois zoomorphes très employés pour enrichir les panneaux. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-m",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [2245, 1203, 2570, 1256],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Anufe",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "chenille",
+            "original": "caterpillar",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, m",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Ligne en zigzag, ici en longue ligne continue ; dans les larges bandes sombres, on fait un anufe clair en traçant des zigzags parallèles et en noircissant le champ extérieur. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-n",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [2760, 985, 3090, 1050],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Atualoa",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "mille-pattes",
+            "original": "centipede",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, n",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Comme l’aso fa’atala, mais avec des lignes tala ajoutées des deux côtés : les courts traits figurent les pattes du mille-pattes ; ici, une ligne simple pour le corps. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-o",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [2750, 1050, 3110, 1125],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Atualoa",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "mille-pattes",
+            "original": "centipede",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, o",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Le mille-pattes avec un corps formé de deux lignes, auquel on ajoute un ou deux traits courts à un bout ou aux deux pour figurer la tête ou la tête et la queue. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-329-p",
+      "source": "hiroa-1930",
+      "pagePdf": 655,
+      "zoom": 8,
+      "cadre": [2770, 1170, 3085, 1240],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Ngongo",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "sterne",
+            "original": "tern",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "329, p",
+          "page": 642,
+          "contexte": "Motif du tatouage des hommes samoans (Hiroa 1930, fig. 329). Motif de la sterne, très employé pour enrichir panneaux et triangles : un M dont les jambages latéraux s’écartent vers l’extérieur et dont le point du milieu se prolonge ; il peut faire face dans n’importe quelle direction. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-337-a",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [885, 955, 1280, 1050],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Atualoa",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "mille-pattes",
+            "original": "Atualoa (centipede)",
+            "source": "hiroa-1930",
+            "page": 642
+          }
+        ],
+        "releve": {
+          "figure": "337, a",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Le mille-pattes, d’après la légende de la figure : corps large formé de deux lignes parallèles, extrémités formées de « genoux pliés » dirigés de côté, avec les pattes latérales (forme a, la plus nette des trois formes b et c qui en sont dérivées). Le jeune tatoueur donnait aux formes dérivées le nom de fa’atala (à pointes). Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-337-g",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [2005, 960, 2430, 1025],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Ngongo",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "sterne",
+            "original": "tern",
+            "source": "hiroa-1930",
+            "page": 657
+          }
+        ],
+        "releve": {
+          "figure": "337, g",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Le vrai motif de la sterne persiste et reste très employé ; les jeunes tatoueurs tendent à couper la queue et à le confondre avec la lettre M. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-337-k",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [2675, 940, 2995, 1015],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Aveau",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "étoile de mer",
+            "original": "star fish",
+            "source": "hiroa-1930",
+            "page": 657
+          }
+        ],
+        "releve": {
+          "figure": "337, k",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Deux lignes croisées en oblique ou quatre courts traits rayonnants donnent trois formes d’un motif comparé à une étoile de mer ; on l’appelle fa’aaveau, ou simplement aveau. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": ["Fa’aaveau"]
+      }
+    },
+    {
+      "id": "sa-hiroa-337-m",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [2670, 1020, 2960, 1120],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Toluse",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "337, m",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Deux longues lignes croisées en croix droite, et une autre forme en croix oblique ; Hiroa précise que Marquardt a figuré ces croix et leur a donné le nom de toluse. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-337-n",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [2670, 1130, 3075, 1220],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Fa’afetu",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "comme une étoile",
+            "original": "like a star",
+            "source": "hiroa-1930",
+            "page": 658
+          }
+        ],
+        "releve": {
+          "figure": "337, n",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Motif d’étoile à quatre branches, puis à quatre pointes supplémentaires, et une forme carrée à lignes obliques aux angles, appelée aussi fa’afetu ; Hiroa le juge de développement plus récent. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-337-o",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [945, 1265, 1030, 1320],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "’Alu’alu",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "méduse (le nom se rapporte aux tentacules frangés de la méduse)",
+            "original": "’Alu’alu (jelly-fish) … refers to the fringing tentacles of the jelly fish",
+            "source": "hiroa-1930",
+            "page": 658
+          }
+        ],
+        "releve": {
+          "figure": "337, o",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Quatre lignes croisées faisant huit pointes, fréquentes dans les tatouages de femmes figurés par Marquardt ; ce motif occupait dans les anciens dessins la place des étoiles plus récentes. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-337-p2",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [1620, 1235, 1840, 1360],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Malu",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "337, p, 2e forme",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Le malu a pour base un losange dont le grand axe est horizontal ; il peut être simple ou enrichi à l’intérieur de diverses façons (hachures croisées, fa’a’upenga) ; la sterne, le genou plié et les autres motifs placés à l’extérieur n’appartiennent pas au malu lui-même, qui est un centre d’où rayonnent des lignes de motifs plus petits. L’une des formes figurées. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-337-p4",
+      "source": "hiroa-1930",
+      "pagePdf": 670,
+      "zoom": 8,
+      "cadre": [2215, 1235, 2445, 1385],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Malu",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tatouage"],
+        "techniques": ["tatouage"],
+        "dires": [],
+        "releve": {
+          "figure": "337, p, 4e forme",
+          "page": 657,
+          "contexte": "Motif du tatouage des femmes samoanes (Hiroa 1930, fig. 337) ; les noms ont été donnés par le jeune tatoueur qui a fourni le dessin, et Hiroa note qu’ils ne sont pas tout à fait fiables. Le malu a pour base un losange dont le grand axe est horizontal ; il peut être simple ou enrichi à l’intérieur de diverses façons (hachures croisées, fa’a’upenga) ; la sterne, le genou plié et les autres motifs placés à l’extérieur n’appartiennent pas au malu lui-même, qui est un centre d’où rayonnent des lignes de motifs plus petits. L’une des formes figurées. Tracé du dessin de l’ouvrage."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl9-a",
+      "source": "hiroa-1930",
+      "pagePdf": 720,
+      "zoom": 4,
+      "cadre": [332, 958, 803, 1310],
+      "rotation": 0,
+      "masques": [[175, 170, 235, 352]],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Tanoa ’ava",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "A",
+          "contexte": "Bol à kava (tanoa ’ava) de Samoa, vue de dos, photographie de la planche de Hiroa (1930). Planche IX, « Round kava bowls (tanoa ’ava) with wide rim surfaces directed upwards provided with legs and suspensory lugs » (bols à kava ronds, au large bord tourné vers le haut, avec pieds et anses de suspension). Pièce no 2145 : diamètre extérieur 16¼ pouces (≈ 41 cm), profondeur extérieure 7½ pouces ; anse en T. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl9-b",
+      "source": "hiroa-1930",
+      "pagePdf": 720,
+      "zoom": 4,
+      "cadre": [1029, 1050, 1663, 1357],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Tanoa ’ava",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "B",
+          "contexte": "Bol à kava (tanoa ’ava) de Samoa, vue de dos, photographie de la planche de Hiroa (1930). Planche IX (voir A). Pièce C880 : diamètre extérieur 20¼ pouces (≈ 51 cm) ; le bord extérieur étroit porte des lignes obliques parallèles pour l’ornement ; il y avait à l’origine cinq pieds, dont un a été coupé en face de l’anse. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl9-c",
+      "source": "hiroa-1930",
+      "pagePdf": 720,
+      "zoom": 4,
+      "cadre": [272, 1691, 897, 2001],
+      "rotation": 0,
+      "masques": [[300, 222, 380, 330]],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Tanoa ’ava",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "C",
+          "contexte": "Bol à kava (tanoa ’ava) de Samoa, vue de dos, photographie de la planche de Hiroa (1930). Planche IX (voir A). Pièce no 2151 : diamètre extérieur 20½ et 19½ pouces (≈ 52 cm) ; surfaces intérieure et extérieure inclinées l’une vers l’autre, formant un bord étroit ; anse pleine. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl9-d",
+      "source": "hiroa-1930",
+      "pagePdf": 720,
+      "zoom": 4,
+      "cadre": [1139, 1802, 1634, 2071],
+      "rotation": 0,
+      "masques": [[192, 195, 225, 290]],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Tanoa ’ava",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "IX",
+          "figure": "D",
+          "contexte": "Bol à kava (tanoa ’ava) de Samoa, vue de dos, photographie de la planche de Hiroa (1930). Planche IX (voir A). Pièce no 8186 : diamètre extérieur 16¼ pouces (≈ 41 cm) ; douze pieds de section quadrangulaire, à 0,25 pouce du bord biseauté. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl10-a",
+      "source": "hiroa-1930",
+      "pagePdf": 721,
+      "zoom": 4,
+      "cadre": [371, 921, 884, 1187],
+      "rotation": 0,
+      "masques": [[105, 205, 215, 280]],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Bol à kava elliptique",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "A",
+          "contexte": "Bol à kava elliptique de Samoa, vue de dos, photographie de la planche de Hiroa (1930). Planche X, « elliptical kava bowls, rim at ends prolonged, with four legs, and suspensory lug » (bols à kava elliptiques, bord prolongé aux extrémités, quatre pieds et une anse de suspension). Pièce no 6000 : grand diamètre intérieur 13½ pouces (≈ 34 cm), profondeur extérieure 5 pouces. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl10-d",
+      "source": "hiroa-1930",
+      "pagePdf": 721,
+      "zoom": 4,
+      "cadre": [452, 1907, 1496, 2327],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Masoa",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "X",
+          "figure": "D",
+          "contexte": "Grand bol rond masoa pour préparer l’arrow-root, vue de dos, photographie de la planche de Hiroa (1930). Planche X, D : « Large, round masoa bowl for preparing arrowroot » ; ouverture de 2 pieds 3¾ pouces (≈ 70 cm), quatre anses taillées dans la masse et quatre pieds. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl52-3",
+      "source": "hiroa-1930",
+      "pagePdf": 763,
+      "zoom": 4,
+      "cadre": [679, 484, 809, 1187],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 225,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Massue de forme intermédiaire",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "LII",
+          "figure": "A, 3",
+          "contexte": "Planche LII, A : « intermediate form club » no 2109, longueur 24½ pouces (≈ 62 cm) : ressemble à une massue en tige de cocotier avec une extrémité en forme d’oreille du côté droit ; massue à une main bien faite. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl52-4",
+      "source": "hiroa-1930",
+      "pagePdf": 763,
+      "zoom": 4,
+      "cadre": [850, 466, 1008, 1186],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 225,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Fa’alautalinga",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "LII",
+          "figure": "A, 4",
+          "contexte": "Planche LII, A : « ear-shaped club (fa’alautalinga) » (massue en forme d’oreille) no B.2895, longueur 24 pouces (≈ 61 cm) ; poignée évasée à ergot courbe ; sculptée sur la tête et le manche ; massue à une main bien faite. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl52-5",
+      "source": "hiroa-1930",
+      "pagePdf": 763,
+      "zoom": 4,
+      "cadre": [1015, 377, 1317, 1193],
+      "rotation": 0,
+      "masques": [[262, 200, 302, 310]],
+      "seuil": 225,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Massue en forme d’oreille",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "LII",
+          "figure": "A, 5",
+          "contexte": "Planche LII, A : « ear-shaped club » (massue en forme d’oreille) no B.2898, longueur 26½ pouces (≈ 67 cm) ; poignée bien évasée à ergot courbe ; tête et manche sculptés ; massue soignée utilisée par Malietoa. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-pl52-6",
+      "source": "hiroa-1930",
+      "pagePdf": 763,
+      "zoom": 4,
+      "cadre": [1296, 537, 1635, 1214],
+      "rotation": 0,
+      "masques": [[0, 0, 30, 45], [235, 560, 339, 677]],
+      "seuil": 225,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 2000
+      },
+      "fiche": {
+        "nom": "Massue en forme d’oreille",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "LII",
+          "figure": "A, 6",
+          "contexte": "Planche LII, A : « ear-shaped club » (massue en forme d’oreille) no 2129, longueur 22½ pouces (≈ 57 cm) ; poignée bien évasée à ergot triangulaire ; la courbe de l’extrémité est aplatie et les arêtes médianes longitudinales très marquées. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-317-a",
+      "source": "hiroa-1930",
+      "pagePdf": 623,
+      "zoom": 8,
+      "cadre": [802, 2835, 1036, 2985],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Rangées de petits triangles de massue",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "317, a",
+          "page": 610,
+          "contexte": "Motif de décor de massue samoane relevé par Hiroa (1930, fig. 317), qui l’attribue à Samoa. Il précise que les motifs sont taillés en creux sous la surface (technique appelée vane), à la dent de requin, et que le motif principal est le petit triangle fa’amuli’ali’ao (plus petit qu’en tatouage). Légende : « Small triangles cut in rows, with bases separate but on same line (1) ; two rows (2, 3) with apices facing and alternating to form zigzag line (4) between » (petits triangles taillés en rangées, bases séparées mais sur une même ligne ; deux rangées aux sommets alternés qui forment un zigzag entre elles). Tracé du dessin de l’ouvrage."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-317-b",
+      "source": "hiroa-1930",
+      "pagePdf": 623,
+      "zoom": 8,
+      "cadre": [1140, 2835, 1358, 3042],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Triangles allongés de massue",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "317, b",
+          "page": 610,
+          "contexte": "Motif de décor de massue samoane relevé par Hiroa (1930, fig. 317), qui l’attribue à Samoa. Il précise que les motifs sont taillés en creux sous la surface (technique appelée vane), à la dent de requin, et que le motif principal est le petit triangle fa’amuli’ali’ao (plus petit qu’en tatouage). Légende : « Longer, narrower triangles (1) with bases coalescing ; two rows (2, 3) with alternating apices facing and forming zigzag line (4) » (triangles plus longs et plus étroits, bases confondues ; deux rangées aux sommets alternés formant un zigzag). Tracé du dessin de l’ouvrage."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-317-c",
+      "source": "hiroa-1930",
+      "pagePdf": 623,
+      "zoom": 8,
+      "cadre": [1420, 2740, 1812, 3100],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Combinaison de triangles sur une tête de massue en forme d’oreille",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "317, c",
+          "page": 610,
+          "contexte": "Motif de décor de massue samoane relevé par Hiroa (1930, fig. 317), qui l’attribue à Samoa. Il précise que les motifs sont taillés en creux sous la surface (technique appelée vane), à la dent de requin, et que le motif principal est le petit triangle fa’amuli’ali’ao (plus petit qu’en tatouage). Légende : « Combinations of triangle motif on head of ear-shaped club » (combinaisons du motif du triangle sur la tête d’une massue en forme d’oreille). Tracé du dessin de l’ouvrage."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    },
+    {
+      "id": "sa-hiroa-317-d",
+      "source": "hiroa-1930",
+      "pagePdf": 623,
+      "zoom": 8,
+      "cadre": [1840, 2745, 2100, 2960],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 175,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Losanges et triangles de massue",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "317, d",
+          "page": 610,
+          "contexte": "Motif de décor de massue samoane relevé par Hiroa (1930, fig. 317), qui l’attribue à Samoa. Il précise que les motifs sont taillés en creux sous la surface (technique appelée vane), à la dent de requin, et que le motif principal est le petit triangle fa’amuli’ali’ao (plus petit qu’en tatouage). Légende : « More advanced use of triangle motif ; two triangles (1) placed base to base to form a lozenge, with spaces between lozenges filled by triangles placed apex to apex » (emploi plus avancé du triangle : deux triangles base contre base forment un losange, les espaces entre losanges étant remplis de triangles sommet contre sommet). Tracé du dessin de l’ouvrage."
+        },
+        "sansNom": true,
+        "autresNoms": []
+      }
+    }
+  ]
+}

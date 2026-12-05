@@ -4,27 +4,47 @@
     "ton": "warning",
     "titres": {
       "marquises": "Patrimoine vivant des Marquises",
-      "polynesie": "Patrimoine vivant de Polynésie"
+      "polynesie": "Patrimoine vivant de Polynésie française",
+      "nouvelle-zelande": "Patrimoine vivant maori",
+      "fidji": "Patrimoine vivant des Fidji",
+      "tonga": "Patrimoine vivant des Tonga",
+      "samoa": "Patrimoine vivant des Samoa",
+      "iles-cook": "Patrimoine vivant des îles Cook",
+      "hawai": "Patrimoine vivant hawaïen",
+      "rapa-nui": "Patrimoine vivant de Rapa Nui"
     },
     "textes": {
       "marquises": "Ce motif appartient au matatiki, l’art graphique marquisien décrit par la fiche d’inventaire du patrimoine culturel immatériel de 2020. Citez son origine : le gabarit l’imprime en pied de page.",
-      "polynesie": "Ce motif appartient au patrimoine vivant d’un peuple de Polynésie. Citez son origine : le gabarit l’imprime en pied de page."
+      "polynesie": "Ce motif appartient au patrimoine vivant d’un peuple de Polynésie française. Citez son origine : le gabarit l’imprime en pied de page.",
+      "nouvelle-zelande": "Ce motif appartient au patrimoine vivant des Maoris de Nouvelle-Zélande (Aotearoa). Citez son origine : le gabarit l’imprime en pied de page.",
+      "fidji": "Ce motif appartient au patrimoine vivant des Fidjiens. Citez son origine : le gabarit l’imprime en pied de page.",
+      "tonga": "Ce motif appartient au patrimoine vivant des Tongiens. Citez son origine : le gabarit l’imprime en pied de page.",
+      "samoa": "Ce motif appartient au patrimoine vivant des Samoans. Citez son origine : le gabarit l’imprime en pied de page.",
+      "iles-cook": "Ce motif appartient au patrimoine vivant des Maoris des îles Cook. Aux îles Cook, la loi de 2013 sur les savoirs traditionnels demande l’autorisation écrite des détenteurs pour copier ou vendre un savoir enregistré, dessins traditionnels compris : renseignez-vous auprès du ministère du Développement culturel (Tauranga Vananga). Citez son origine : le gabarit l’imprime en pied de page.",
+      "hawai": "Ce motif appartient au patrimoine vivant des Hawaïens (Kānaka Maoli). Citez son origine : le gabarit l’imprime en pied de page.",
+      "rapa-nui": "Ce motif appartient au patrimoine vivant du peuple rapanui. Citez son origine : le gabarit l’imprime en pied de page."
     },
-    "explication": "Marquises et Polynésie : motifs relevés dans un ouvrage du domaine public, mais toujours portés par un peuple. Citer l’origine, ne pas leur prêter de sens."
+    "explication": "Marquises, Polynésie française et autres aires polynésiennes, Fidji : motifs relevés dans un ouvrage du domaine public, mais toujours portés par un peuple. Citer l’origine, ne pas leur prêter de sens."
   },
   "accord-coutumier": {
     "badge": "Accord coutumier",
     "ton": "destructive",
     "titres": {
       "vanuatu": "Accord des détenteurs coutumiers",
-      "nouvelle-caledonie": "Motif lié à un clan ou à une chefferie"
+      "nouvelle-caledonie": "Motif lié à un clan ou à une chefferie",
+      "samoa": "Autorisation demandée par la loi samoane"
     },
     "textes": {
       "vanuatu": "Au Vanuatu, reproduire ce dessin demande l’accord de ses détenteurs coutumiers (Copyright and Related Rights Act de 2000, partie 7), même sans le vendre. Pour une œuvre montrée ou vendue, demandez cet accord ; le Vanuatu Kaljoral Senta peut orienter.",
-      "nouvelle-caledonie": "La source rattache ce motif à un clan ou à une chefferie kanak. Avant de le reproduire sur une œuvre montrée ou vendue, demandez l’accord de ses détenteurs ; le Sénat coutumier et l’ADCK peuvent orienter."
+      "nouvelle-caledonie": "La source rattache ce motif à un clan ou à une chefferie kanak. Avant de le reproduire sur une œuvre montrée ou vendue, demandez l’accord de ses détenteurs ; le Sénat coutumier et l’ADCK peuvent orienter.",
+      "samoa": "Aux Samoa, la loi sur le droit d’auteur (Copyright Act 1998, article 29, modifié en 2011) protège les expressions culturelles traditionnelles : les reproduire ou les adapter dans un but commercial, ou hors de leur contexte coutumier, demande l’autorisation de l’autorité désignée par le ministre, et la source doit être citée."
     },
-    "avantExport": "Avant d’exporter ce motif : reproduire un dessin traditionnel sans l’accord de ses détenteurs coutumiers peut engager votre responsabilité au Vanuatu, même sans but lucratif. Le gabarit reste pour votre étude personnelle tant que cet accord n’est pas obtenu.",
-    "explication": "Vanuatu (loi de 2000, partie 7) et motifs kanak qu’une source rattache à un clan : avertissement avant le premier export de la session."
+    "avantExport": {
+      "vanuatu": "Avant d’exporter ce motif : reproduire un dessin traditionnel sans l’accord de ses détenteurs coutumiers peut engager votre responsabilité au Vanuatu, même sans but lucratif. Le gabarit reste pour votre étude personnelle tant que cet accord n’est pas obtenu.",
+      "nouvelle-caledonie": "Avant d’exporter ce motif : la source le rattache à un clan ou à une chefferie kanak. Le gabarit reste pour votre étude personnelle tant que l’accord de ses détenteurs n’est pas obtenu.",
+      "samoa": "Avant d’exporter ce motif : aux Samoa, reproduire ou adapter une expression culturelle traditionnelle dans un but commercial, ou hors de son contexte coutumier, demande l’autorisation de l’autorité désignée par le ministre (Copyright Act 1998, article 29). Le gabarit reste pour votre étude personnelle tant que cette autorisation n’est pas obtenue."
+    },
+    "explication": "Vanuatu (loi de 2000, partie 7), Samoa (loi de 1998, article 29) et motifs kanak qu’une source rattache à un clan : avertissement avant le premier export de la session."
   },
   "kanak": {
     "badge": "Kanak",

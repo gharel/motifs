@@ -4,10 +4,12 @@
 import type { Aire, AireOuAutre, Motif, MonMotif, Source, Support, Technique, TypeMotif, Usage } from "./types";
 import usagesJson from "./donnees/usages.json";
 
-const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu}.json", { eager: true, import: "default" });
+const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu,nouvelle-zelande,fidji,tonga,samoa,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
 const sourcesJson = import.meta.glob<Record<string, Source>>("./donnees/sources.json", { eager: true, import: "default" });
 
-export const CORPUS: Motif[] = Object.values(aires).flat();
+const ORDRE_FICHIERS = ["marquises", "polynesie", "nouvelle-caledonie", "vanuatu", "nouvelle-zelande", "fidji", "tonga", "samoa", "iles-cook", "hawai", "rapa-nui"];
+/** Motifs dans l’ordre des aires (premières aires d’abord), pas dans l’ordre alphabétique des fichiers. */
+export const CORPUS: Motif[] = ORDRE_FICHIERS.flatMap((a) => aires[`./donnees/${a}.json`] ?? []);
 export const SOURCES: Record<string, Source> = Object.values(sourcesJson)[0] ?? {};
 
 const parId = new Map(CORPUS.map((m) => [m.id, m]));
@@ -38,13 +40,24 @@ export function estDuCorpus(id: string): boolean {
 
 export const AIRES: Record<AireOuAutre, { nom: string; adjectif: string; lieu: string; couleur: string }> = {
   marquises: { nom: "Marquises", adjectif: "marquisiens", lieu: "aux Marquises", couleur: "var(--aire-marquises)" },
-  polynesie: { nom: "Polynésie", adjectif: "polynésiens", lieu: "en Polynésie", couleur: "var(--aire-polynesie)" },
+  polynesie: { nom: "Polynésie française", adjectif: "de Polynésie française", lieu: "en Polynésie française", couleur: "var(--aire-polynesie)" },
   "nouvelle-caledonie": { nom: "Nouvelle-Calédonie", adjectif: "kanak", lieu: "en Nouvelle-Calédonie", couleur: "var(--aire-nouvelle-caledonie)" },
   vanuatu: { nom: "Vanuatu", adjectif: "du Vanuatu", lieu: "au Vanuatu", couleur: "var(--aire-vanuatu)" },
+  "nouvelle-zelande": { nom: "Nouvelle-Zélande", adjectif: "maoris", lieu: "en Nouvelle-Zélande", couleur: "var(--aire-nouvelle-zelande)" },
+  fidji: { nom: "Fidji", adjectif: "fidjiens", lieu: "aux Fidji", couleur: "var(--aire-fidji)" },
+  tonga: { nom: "Tonga", adjectif: "tongiens", lieu: "aux Tonga", couleur: "var(--aire-tonga)" },
+  samoa: { nom: "Samoa", adjectif: "samoans", lieu: "aux Samoa", couleur: "var(--aire-samoa)" },
+  "iles-cook": { nom: "Îles Cook", adjectif: "des îles Cook", lieu: "aux îles Cook", couleur: "var(--aire-iles-cook)" },
+  hawai: { nom: "Hawaï", adjectif: "hawaïens", lieu: "à Hawaï", couleur: "var(--aire-hawai)" },
+  "rapa-nui": { nom: "Rapa Nui", adjectif: "de Rapa Nui", lieu: "à Rapa Nui", couleur: "var(--aire-rapa-nui)" },
   autre: { nom: "Autre", adjectif: "d’une autre aire", lieu: "ailleurs", couleur: "var(--muted-foreground)" },
 };
 
-export const ORDRE_AIRES: Aire[] = ["marquises", "polynesie", "nouvelle-caledonie", "vanuatu"];
+/** Toutes les aires prévues, dans l’ordre d’affichage : les quatre premières, puis d’ouest en est (ADR 0006). */
+export const TOUTES_AIRES = ORDRE_FICHIERS as Aire[];
+
+/** Aires affichées : celles qui ont au moins un motif dans le corpus (spec 021 : pas de puce vide). */
+export const ORDRE_AIRES: Aire[] = TOUTES_AIRES.filter((a) => CORPUS.some((m) => m.aire === a));
 
 export const TYPES: Record<TypeMotif, string> = {
   "figure-humaine": "Figure humaine",
@@ -83,7 +96,8 @@ interface TexteUsage {
   ton: string;
   titres: Record<string, string>;
   textes: Record<string, string>;
-  avantExport?: string;
+  /** Texte affiché avant le premier export, par aire (ADR 0003). */
+  avantExport?: Record<string, string>;
   explication: string;
 }
 export const USAGES = usagesJson as Record<Usage, TexteUsage>;

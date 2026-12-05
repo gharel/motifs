@@ -62,13 +62,19 @@ function motifsAAvertir(ids: string[]): Motif[] {
   return [...new Set(ids)].map((id) => motif(id)).filter((m): m is Motif => !!m && m.usage === "accord-coutumier" && !vus.has(m.id));
 }
 
+/** Textes d’avertissement des aires concernées, sans doublon (Vanuatu, Samoa, clans kanak…). */
+function textesAvantExport(motifs: Motif[]): string[] {
+  const textes = USAGES["accord-coutumier"].avantExport ?? {};
+  return [...new Set(motifs.map((m) => textes[m.aire] ?? Object.values(textes)[0]).filter(Boolean))];
+}
+
 /** Avertissement avant le premier export de la session pour un motif à accord coutumier (ADR 0003). */
 export async function avertirAvantExport(ids: string[]): Promise<boolean> {
   const liste = motifsAAvertir(ids);
   if (!liste.length) return true;
-  const texte = USAGES["accord-coutumier"].avantExport ?? "";
+  const textes = textesAvantExport(liste);
   const ok = await dialogue(
-    `<h2>Avant d’exporter</h2><p>${esc(texte)}</p><p class="cite">${liste.map((m) => `${esc(m.nom)} (${esc(AIRES[m.aire].nom)})`).join(", ")}</p>
+    `<h2>Avant d’exporter</h2>${textes.map((t) => `<p>${esc(t)}</p>`).join("")}<p class="cite">${liste.map((m) => `${esc(m.nom)} (${esc(AIRES[m.aire].nom)})`).join(", ")}</p>
      <div class="rangee fin"><button class="ui-btn ui-btn--outline" value="">Annuler</button><button class="ui-btn" value="ok">J’ai compris</button></div>`,
   );
   if (ok !== "ok") return false;
@@ -154,7 +160,7 @@ let courant: { d: Dessin; titre: string; orientation: Orientation; pied: string 
 
 async function exporterPdf() {
   if (!courant || !(await avertirAvantExport(courant.d.motifs))) return;
-  const aAccord = courant.d.motifs.some((id) => motif(id)?.usage === "accord-coutumier");
+  const accords = courant.d.motifs.map((id) => motif(id)).filter((m): m is Motif => m?.usage === "accord-coutumier");
   const o: OptionsGabarit = {
     format: r.format,
     orientation: courant.orientation,
@@ -164,7 +170,7 @@ async function exporterPdf() {
     negatif: r.negatif,
     axes: r.axes,
     pied: courant.pied,
-    avertissement: aAccord ? USAGES["accord-coutumier"].avantExport : undefined,
+    avertissement: accords.length ? textesAvantExport(accords).join(" ") : undefined,
   };
   const { octets } = gabaritPdf(courant.d, o, courant.titre);
   telecharger(new Blob([octets as BlobPart], { type: "application/pdf" }), `gabarit-${nomDeFichier(courant.titre)}.pdf`);

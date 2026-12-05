@@ -1,0 +1,921 @@
+{
+  "aire": "fidji",
+  "prefixe": "fj-",
+  "sources": {
+    "edge-partington-1890": {
+      "fichier": "edge-partington-1890.pdf",
+      "telechargement": "https://archive.org/download/albumofweaponsto04edge/albumofweaponsto04edge.pdf"
+    },
+    "british-museum-1910": {
+      "fichier": "british-museum-handbook-1910.pdf",
+      "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "brigham-1911": {
+      "fichier": "brigham-1911.pdf",
+      "telechargement": "https://archive.org/download/memoirsofbernice31911bern/memoirsofbernice31911bern.pdf"
+    }
+  },
+  "communs": {
+    "aire": "fidji",
+    "supports": ["bois"],
+    "objets": [],
+    "usage": "patrimoine-vivant",
+    "licenceTrace": "CC BY 4.0",
+    "techniques": ["sculpture"]
+  },
+  "releves": [
+    {
+      "id": "fj-edge-98-9",
+      "source": "edge-partington-1890",
+      "pagePdf": 226,
+      "zoom": 4,
+      "cadre": [1422, 289, 1565, 1372],
+      "rotation": 0,
+      "masques": [[78, 697, 143, 751]],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Malomo",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "98",
+          "figure": "n° 9",
+          "contexte": "Planche 98 de l’album (collection Edge-Partington) : « Fiji. Massues de guerre. » Note de l’album : les massues dont la tête est formée de la racine naturelle de l’arbre sont fidjiennes, celles où la racine est copiée de façon conventionnelle sont tongiennes (von Hügel). Pour les n° 8, 9 et 10 : les massues de racine s’appellent « Malomo » et sont les plus prisées (Wilkes, 1845, III, p. 362). N° 9 : longueur 43 pouces (109 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-99-a",
+      "source": "edge-partington-1890",
+      "pagePdf": 228,
+      "zoom": 4,
+      "cadre": [433, 62, 854, 912],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue brisée à lame hachurée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "99",
+          "figure": "en haut à gauche",
+          "contexte": "Planche 99 de l’album (collection Heape) : « Fiji. Massues de guerre. » Massue du haut à gauche, 39 pouces (99 cm), dont l’extrémité est brisée. Pas d’autre note. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-99-b",
+      "source": "edge-partington-1890",
+      "pagePdf": 228,
+      "zoom": 4,
+      "cadre": [473, 75, 1172, 1425],
+      "rotation": 0,
+      "masques": [[0, 0, 431, 635], [0, 635, 280, 840]],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Massue à lame quadrillée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "99",
+          "figure": "à gauche, au centre",
+          "contexte": "Planche 99 de l’album (collection Heape) : « Fiji. Massues de guerre. » Massue à lame quadrillée et ornée de trois clous, 43 pouces (109 cm). Pas d’autre note."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-100-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 230,
+      "zoom": 4,
+      "cadre": [512, 331, 2038, 1419],
+      "rotation": 0,
+      "masques": [[821, 0, 1301, 384], [1269, 352, 1526, 736]],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Toka",
+        "autresNoms": ["Airou"],
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "100",
+          "figure": "n° 1",
+          "contexte": "Planche 100 de l’album (collection Heape) : « Fiji Islands. Massues. » Note : les massues de cette forme s’appellent « Toka » ; Wilkes (1845, III, p. 362) dit que cette forme s’appelle « Airou » et qu’elle est réservée à un chef. N° 1 : longueur 42 pouces (107 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-101-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 232,
+      "zoom": 4,
+      "cadre": [1152, 231, 1553, 1260],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à tête en ananas",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "101",
+          "figure": "n° 2",
+          "contexte": "Planche 101 de l’album (collection Edge-Partington) : « Fiji. » N° 2 : massue « ananas » (« Pine apple club »), 35 pouces (89 cm), « utilisée surtout pour achever les blessés après la bataille et les victimes pour le festin ». Notes : von Hügel dit qu’elle fut jadis ainsi mais sert aujourd’hui de massue de guerre ordinaire ; Wilkes (1845, III, p. 362) dit que cette forme est plus faite pour la parade que pour l’usage. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-101-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 232,
+      "zoom": 4,
+      "cadre": [1616, 158, 2065, 1423],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à tête évasée décorée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "101",
+          "figure": "n° 4",
+          "contexte": "Planche 101 de l’album (collection Edge-Partington) : « Fiji. » N° 4 : massue, 40 pouces (102 cm). Pas d’autre note. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-102-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 234,
+      "zoom": 4,
+      "cadre": [779, 198, 1301, 1127],
+      "rotation": 0,
+      "masques": [[64, 506, 299, 929]],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue à large tête décorée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "102",
+          "figure": "n° 2",
+          "contexte": "Planche 102 de l’album (British Museum) : « Fiji. N° 1, 1A, 2, 3, 4, 5, 6 : massues. » N° 2 : 50 pouces (127 cm). Pas d’autre note pour cette massue. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-104-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 238,
+      "zoom": 4,
+      "cadre": [1951, 240, 2329, 1535],
+      "rotation": 0,
+      "masques": [[260, 608, 378, 1087], [0, 683, 146, 1295]],
+      "seuil": 150,
+      "tailleMini": 1200,
+      "fiche": {
+        "nom": "Massue à tête ornée de spirales",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "104",
+          "figure": "n° 1",
+          "contexte": "Planche 104 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 1 à 14 : massues de guerre. » N° 1 : longueur 43 pouces (109 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-104-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 238,
+      "zoom": 4,
+      "cadre": [1502, 153, 1785, 1399],
+      "rotation": 0,
+      "masques": [[0, 330, 142, 1246]],
+      "seuil": 150,
+      "tailleMini": 1200,
+      "fiche": {
+        "nom": "Massue à tête évasée quadrillée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "104",
+          "figure": "n° 3",
+          "contexte": "Planche 104 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 1 à 14 : massues de guerre. » N° 3 : longueur 42 pouces (107 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-104-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 238,
+      "zoom": 4,
+      "cadre": [1084, 891, 1156, 1378],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Massue à bossages sculptés",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "104",
+          "figure": "n° 7",
+          "contexte": "Planche 104 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 1 à 14 : massues de guerre. » N° 7 : pas d’autre note."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-104-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 238,
+      "zoom": 4,
+      "cadre": [1095, 283, 1164, 880],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Massue à décor en dents de scie",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "104",
+          "figure": "n° 8",
+          "contexte": "Planche 104 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 1 à 14 : massues de guerre. » N° 8 : pas d’autre note."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-107-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 244,
+      "zoom": 4,
+      "cadre": [498, 238, 600, 1249],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Lance à tête sculptée de barbes",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "107",
+          "figure": "n° 1",
+          "contexte": "Planche 107 de l’album (British Museum) : « Fiji. Lances de bois dur à têtes sculptées, en beaucoup de cas liées de sinnet. La tête du n° 10 est enveloppée de tapa. » N° 1 : la planche porte « 54 pouces » (137 cm) près de la tête et « longueur de la lance : 117 pouces » (297 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-107-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 244,
+      "zoom": 4,
+      "cadre": [1808, 215, 1874, 1340],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Lance à tête sculptée en renflements",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "107",
+          "figure": "n° 7",
+          "contexte": "Planche 107 de l’album (British Museum) : « Fiji. Lances de bois dur à têtes sculptées, en beaucoup de cas liées de sinnet. La tête du n° 10 est enveloppée de tapa. » N° 7 : lance dessinée raccourcie ; la longueur de la lance et celle de la partie dessinée sont portées sur la planche."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-81-7",
+      "source": "edge-partington-1890",
+      "pagePdf": 190,
+      "zoom": 4,
+      "cadre": [2162, 178, 2290, 1136],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Massue sculptée à pointe",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "81",
+          "figure": "n° 7",
+          "contexte": "Planche 81 de l’album (collection Heape) : « N° 1, 3, 4, 7 : massues de Fidji ; n° 5 et 6 : massues de Tonga (îles de l’Amitié). » La note dit que, vu les échanges continus entre Tonga et Fidji et la grande colonie de Tongiens à Vanua Balavu (le point le plus oriental du groupe de Fidji), il est difficile de classer avec certitude certaines armes ; que, pour les massues les plus finement sculptées, se pose la question de savoir si elles étaient faites pour la guerre ou si c’étaient des biens de ménage ou des dieux de village. N° 7 : 40 pouces (102 cm). Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-109-bol",
+      "source": "edge-partington-1890",
+      "pagePdf": 248,
+      "zoom": 4,
+      "cadre": [763, 305, 2157, 884],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 5000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Tanoa",
+        "ile": "Viti Levu",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "109",
+          "figure": "vue de dessus",
+          "contexte": "Planche 109 de l’album (collection Edge-Partington) : « Fiji. Bol à kava, obtenu par feu un officier de marine (« Esq., R.N. ») lors d’un recrutement de main-d’œuvre chez les Kai Colo de Viti Levu. Les bols à kava s’appellent Tanoa. » Diamètre 36 pouces (91 cm) ; vue de dessus et vue de côté. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-111-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 252,
+      "zoom": 4,
+      "cadre": [683, 558, 1106, 1112],
+      "rotation": 0,
+      "masques": [[0, 0, 137, 69], [380, 515, 423, 554]],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Plat en forme de figure humaine",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "111",
+          "figure": "n° 8",
+          "contexte": "Planche 111 de l’album (British Museum) : « Fiji. N° 8 : petit plat. » Longueur 10½ pouces (27 cm). Pas d’autre note pour ce plat."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-112-3",
+      "source": "edge-partington-1890",
+      "pagePdf": 254,
+      "zoom": 4,
+      "cadre": [483, 912, 987, 1198],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Plat à huile rectangulaire à bord incisé",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "112",
+          "figure": "n° 3",
+          "contexte": "Planche 112 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 1 à 5 : plats à huile ; n° 6 à 11 : bols à kava ; n° 12, 13, 14 : plats à huile ; n° 15 : bol de terre cuite. » N° 3 : longueur 18 pouces (46 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-112-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 254,
+      "zoom": 4,
+      "cadre": [1921, 120, 2309, 633],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 120,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Plat à huile en goutte à bord incisé",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "112",
+          "figure": "n° 4",
+          "contexte": "Planche 112 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 1 à 5 : plats à huile ; n° 6 à 11 : bols à kava ; n° 12, 13, 14 : plats à huile. » N° 4 : longueur 17 pouces (43 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-112-6",
+      "source": "edge-partington-1890",
+      "pagePdf": 254,
+      "zoom": 4,
+      "cadre": [410, 1191, 1115, 1481],
+      "rotation": 0,
+      "masques": [[0, 0, 705, 37]],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Bol à kava allongé à bord incisé",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "112",
+          "figure": "n° 6",
+          "contexte": "Planche 112 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 6 à 11 : bols à kava. » N° 6 : longueur 26 pouces (66 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-112-11",
+      "source": "edge-partington-1890",
+      "pagePdf": 254,
+      "zoom": 4,
+      "cadre": [1181, 106, 1520, 526],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Bol à kava à pieds",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "112",
+          "figure": "n° 11",
+          "contexte": "Planche 112 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 6 à 11 : bols à kava. » N° 11 : longueur 13 pouces (33 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-112-13",
+      "source": "edge-partington-1890",
+      "pagePdf": 254,
+      "zoom": 4,
+      "cadre": [1621, 558, 1868, 1084],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Plat à huile à manche fourchu",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "112",
+          "figure": "n° 13",
+          "contexte": "Planche 112 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 12, 13, 14 : plats à huile. » N° 13 : longueur 18 pouces (46 cm)."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-121-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 272,
+      "zoom": 4,
+      "cadre": [429, 146, 1122, 569],
+      "rotation": 0,
+      "masques": [[183, 176, 247, 245]],
+      "seuil": 150,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "Bloc à imprimer le tapa",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "121",
+          "figure": "n° 1",
+          "contexte": "Planche 121 de l’album (collection von Hügel, Cambridge) : « Fiji. N° 1 : bloc à imprimer le tapa, fait d’une feuille sur laquelle sont cousues des nervures de feuille de palmier. »"
+        }
+      }
+    },
+    {
+      "id": "fj-edge-123",
+      "source": "edge-partington-1890",
+      "pagePdf": 276,
+      "zoom": 4,
+      "cadre": [793, 288, 1872, 1378],
+      "rotation": 0,
+      "masques": [[688, 553, 849, 639]],
+      "seuil": 125,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Fourchette sculptée, Viti Levu",
+        "sansNom": true,
+        "ile": "Viti Levu",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "123",
+          "figure": "la fourchette",
+          "contexte": "Planche 123 de l’album (collection Edge-Partington) : « Fiji. Fourchette de festin cannibale. » Longueur 10 pouces (25 cm). Selon la note, ces fourchettes ne servent que pour la chair humaine ; celle-ci fut donnée à l’auteur par un défunt qui l’avait obtenue d’un chef des montagnes de Viti Levu. L’auteur prévient qu’en en achetant, il faut être très prudent : quand il était à Fidji, des Blancs en fabriquaient pour les vendre aux voyageurs."
+        }
+      }
+    },
+    {
+      "id": "fj-edge-124-2",
+      "source": "edge-partington-1890",
+      "pagePdf": 278,
+      "zoom": 4,
+      "cadre": [1460, 83, 2230, 863],
+      "rotation": 0,
+      "masques": [[386, 587, 770, 780]],
+      "seuil": 150,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Bloc de feuille de palmier à imprimer le tapa",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["autre"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "124",
+          "figure": "n° 2",
+          "contexte": "Planche 124 de l’album (British Museum) : « Fiji. N° 2 : bloc de feuille de palmier [à imprimer le tapa] » (même légende que le n° 1)."
+        }
+      }
+    },
+    {
+      "id": "fj-bm1910-4-milieu",
+      "source": "british-museum-1910",
+      "pagePdf": 33,
+      "zoom": 4,
+      "cadre": [323, 265, 555, 1747],
+      "rotation": 0,
+      "masques": [[0, 1106, 63, 1264], [221, 1437, 232, 1482], [79, 1476, 166, 1482]],
+      "seuil": 200,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à lame incrustée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "4, au milieu",
+          "page": 12,
+          "contexte": "Fig. 4, p. 12 : « Massues de bois de Fidji. » (massue du milieu). Le texte de l’ouvrage dit (p. 127) : « Les massues de Fidji sont massives, les meilleurs spécimens incrustés d’ivoire de cachalot, tandis qu’un type plus petit sert de projectile (fig. 4 et 106). » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-bm1910-106-b",
+      "source": "british-museum-1910",
+      "pagePdf": 159,
+      "zoom": 4,
+      "cadre": [221, 411, 630, 1757],
+      "rotation": 0,
+      "masques": [[0, 416, 245, 1346], [0, 148, 82, 377]],
+      "seuil": 200,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue incrustée à tête évasée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "106, en haut à gauche",
+          "page": 128,
+          "contexte": "Fig. 106, p. 128 : « Massues de Fidji ; les deux plus petites servent de projectiles. » Le texte (p. 127) dit : « Les massues de Fidji sont massives, les meilleurs spécimens incrustés d’ivoire de cachalot, tandis qu’un type plus petit sert de projectile (fig. 4 et 106). » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-bm1910-106-c",
+      "source": "british-museum-1910",
+      "pagePdf": 159,
+      "zoom": 4,
+      "cadre": [117, 827, 485, 1923],
+      "rotation": 0,
+      "masques": [[0, 331, 182, 962], [0, 174, 64, 394]],
+      "seuil": 200,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à tête évasée et manche ligaturé",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "106, en bas à gauche",
+          "page": 128,
+          "contexte": "Fig. 106, p. 128 : « Massues de Fidji ; les deux plus petites servent de projectiles. » Le texte (p. 127) dit : « Les massues de Fidji sont massives, les meilleurs spécimens incrustés d’ivoire de cachalot, tandis qu’un type plus petit sert de projectile (fig. 4 et 106). » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-bm1910-106-d",
+      "source": "british-museum-1910",
+      "pagePdf": 159,
+      "zoom": 4,
+      "cadre": [827, 407, 1332, 1671],
+      "rotation": 0,
+      "masques": [[0, 0, 8, 1106], [8, 0, 284, 137], [276, 491, 505, 728], [190, 728, 505, 1011], [134, 1011, 505, 1264]],
+      "seuil": 200,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue à lame hachurée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "106, à droite en haut",
+          "page": 128,
+          "contexte": "Fig. 106, p. 128 : « Massues de Fidji ; les deux plus petites servent de projectiles. » Le texte (p. 127) dit : « Les massues de Fidji sont massives, les meilleurs spécimens incrustés d’ivoire de cachalot, tandis qu’un type plus petit sert de projectile (fig. 4 et 106). » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-bm1910-106-e",
+      "source": "british-museum-1910",
+      "pagePdf": 159,
+      "zoom": 4,
+      "cadre": [981, 906, 1374, 1978],
+      "rotation": 0,
+      "masques": [[157, 292, 288, 946]],
+      "seuil": 200,
+      "tailleMini": 8000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue coudée à tête bosselée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "106, à droite en bas",
+          "page": 128,
+          "contexte": "Fig. 106, p. 128 : « Massues de Fidji ; les deux plus petites servent de projectiles. » Le texte (p. 127) dit : « Les massues de Fidji sont massives, les meilleurs spécimens incrustés d’ivoire de cachalot, tandis qu’un type plus petit sert de projectile (fig. 4 et 106). » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-bm1910-106-f",
+      "source": "british-museum-1910",
+      "pagePdf": 159,
+      "zoom": 4,
+      "cadre": [1139, 1198, 1269, 1852],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue de jet à tête côtelée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "106, petite massue de droite",
+          "page": 128,
+          "contexte": "Fig. 106, p. 128 : « Massues de Fidji ; les deux plus petites servent de projectiles. » Le texte (p. 127) dit : « Les massues de Fidji sont massives, les meilleurs spécimens incrustés d’ivoire de cachalot, tandis qu’un type plus petit sert de projectile (fig. 4 et 106). » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-bm1910-106-g",
+      "source": "british-museum-1910",
+      "pagePdf": 159,
+      "zoom": 4,
+      "cadre": [129, 1172, 293, 1783],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Massue de jet à tête bosselée",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "106, petite massue de gauche",
+          "page": 128,
+          "contexte": "Fig. 106, p. 128 : « Massues de Fidji ; les deux plus petites servent de projectiles. » Le texte (p. 127) dit : « Les massues de Fidji sont massives, les meilleurs spécimens incrustés d’ivoire de cachalot, tandis qu’un type plus petit sert de projectile (fig. 4 et 106). » Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "fj-brigham-15-bas",
+      "source": "brigham-1911",
+      "pagePdf": 322,
+      "zoom": 4,
+      "cadre": [237, 1775, 2162, 2955],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 120,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Masi à carrés de triangles, Taveuni",
+        "sansNom": true,
+        "ile": "Taveuni",
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "15",
+          "figure": "en bas",
+          "contexte": "Planche 15, « Masi fidjien de Taviuni, British Museum » : « Ces motifs hardis tiennent leur effet surtout des triangles. Dans l’échantillon du haut ils sont noirs et rouges ; dans celui du bas, noirs et bruns. Je n’ai pas l’échelle exacte, mais sur la planche le motif est fortement réduit. »"
+        }
+      }
+    },
+    {
+      "id": "fj-brigham-16-haut",
+      "source": "brigham-1911",
+      "pagePdf": 324,
+      "zoom": 4,
+      "cadre": [209, 387, 2116, 1678],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 110,
+      "tailleMini": 400,
+      "fiche": {
+        "nom": "Masi à étoiles et lignes torsadées",
+        "sansNom": true,
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["tapa"],
+        "techniques": ["peinture"],
+        "dires": [],
+        "releve": {
+          "planche": "16",
+          "figure": "en haut",
+          "contexte": "Planche 16, « Motifs fidjiens au British Museum » : « La figure du haut, avec des étoiles sur des lignes estampées irrégulièrement, fait bon effet sur la feuille. Les étoiles n’ont pas pu être estampées d’un seul coup, car il n’y en a pas deux pareilles. »"
+        }
+      }
+    }
+  ]
+}

@@ -52,6 +52,7 @@ function contenu(): string {
           <li>Un sens ne s’affiche qu’avec sa source et sa nature (traduction du nom, sens rapporté). Les sens qui circulent sur les sites de tatouage n’y figurent pas.</li>
           <li>Les noms gardent l’orthographe de la source ; la graphie actuelle est donnée à côté quand une source la connaît.</li>
           <li>Le relevé d’origine est cité sur chaque fiche et imprimé au pied de chaque gabarit : citez-le à votre tour.</li>
+          <li>Aucun reste humain, aucun moko maori (un tatouage facial propre à une personne et à sa généalogie), aucun signe rongorongo (une écriture).</li>
           <li>Un motif retiré à la demande d’une communauté ne revient pas.</li>
         </ul>
         <p>La <a href="${MATATIKI}" target="_blank" rel="noopener">fiche d’inventaire du matatiki</a> (ministère de la Culture, 2020) nomme deux menaces : l’appropriation «${FINE}anonyme et esthétique${FINE}» de motifs séculaires sans reconnaître leur origine, et l’amalgame de tout ce qui est «${FINE}polynésien${FINE}» avec des sens réinventés. Elle rappelle que les noms et les sens relient les Marquisiens à leurs ancêtres.</p>
@@ -63,6 +64,12 @@ function contenu(): string {
           <li><strong>Vanuatu</strong> : <a href="https://www.wipo.int/wipolex/en/text/475492" target="_blank" rel="noopener">Copyright and Related Rights Act n°${" "}42 de 2000</a>, en vigueur depuis le 8 février 2011, partie 7 (<a href="https://wipo.int/tk/en/databases/tklaws/articles/article_0113.html" target="_blank" rel="noopener">article 41</a>) : reproduire une expression de la culture autochtone, dessins compris, sans l’accord des détenteurs coutumiers engage la responsabilité, même sans but lucratif. Une loi de 2019 sur les savoirs traditionnels et les expressions culturelles s’y ajoute.</li>
           <li><strong>Nouvelle-Calédonie</strong> : projet de loi du pays sur la reconnaissance et la protection des savoirs traditionnels (<a href="https://gouv.nc/sites/default/files/atoms/files/2026.04.29_cp_reconnaitre_proteger_et_valoriser_les_savoirs_traditionnels.pdf" target="_blank" rel="noopener">communiqué du 29 avril 2026</a>, <a href="https://cese.nc/sites/default/files/avis-et-voeux/2026/4%20-%20AVIS%20N%C2%B011_2026%20-%20SAVOIRS%20TRADITIONNELS.pdf" target="_blank" rel="noopener">avis du CESE n°${" "}11/2026</a>) : droit collectif et perpétuel sur les savoirs inscrits à un registre. Statut au 4 décembre 2026 : projet.</li>
           <li><strong>Polynésie française</strong> : rien d’équivalent trouvé pour les expressions culturelles.</li>
+          <li><strong>Nouvelle-Zélande</strong> : aucune loi trouvée qui demande un accord pour reproduire un motif maori. La <a href="https://www.iponz.govt.nz/get-ip/trade-marks/practice-guidelines/current/maori-advisory-committee-and-maori-trade-marks/" target="_blank" rel="noopener">Trade Marks Act 2002</a> refuse seulement d’enregistrer une marque qui offenserait vraisemblablement les Maoris (article 17, avec l’avis d’un comité consultatif maori).</li>
+          <li><strong>Fidji</strong> : aucune loi en vigueur trouvée ; un projet de loi sur les savoirs traditionnels et les expressions culturelles est en consultation depuis septembre 2023, selon le ministère de l’Information relayé par la presse.</li>
+          <li><strong>Samoa</strong> : <a href="https://www.wipo.int/edocs/lexdocs/laws/en/ws/ws019en.pdf" target="_blank" rel="noopener">Copyright Act 1998</a>, modifié en 2011, partie IV (article 29) : reproduire ou adapter une expression culturelle traditionnelle dans un but commercial, ou hors de son contexte coutumier, demande l’autorisation d’une autorité désignée par le ministre ; la source doit être indiquée (communauté ou lieu d’origine).</li>
+          <li><strong>Îles Cook</strong> : <a href="https://www.icnl.org/wp-content/uploads/TraditionalKnowledgeAct2013.pdf" target="_blank" rel="noopener">Traditional Knowledge Act 2013</a> : pour un savoir enregistré (sculptures, dessins traditionnels compris), copier, vendre ou en tirer une œuvre dérivée demande l’autorisation écrite d’un détenteur (article 8). Le registre n’a pas pu être consulté.</li>
+          <li><strong>Tonga</strong> : la loi sur le droit d’auteur cite le folklore sans régime d’autorisation ; rien trouvé qui demande un accord.</li>
+          <li><strong>Hawaï, Rapa Nui</strong> : rien trouvé de propre aux motifs.</li>
         </ul>
         <p class="cite">Repères informe, ne conseille pas : pour une œuvre vendue ou montrée, renseignez-vous auprès des organisations ci-dessous.</p>
       </div>
@@ -82,7 +89,7 @@ function contenu(): string {
             .map((o) => `<li>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.nom)}</a>` : `<strong>${esc(o.nom)}</strong>`} : ${esc(o.role)}${o.url ? "" : ` <span class="cite">(pas d’adresse web officielle trouvée)</span>`}</li>`)
             .join("")}</ul></div>`;
         }).join("")}
-        <p class="cite">Adresses vérifiées le 4 décembre 2026.</p>
+        <p class="cite">Adresses vérifiées les 4 et 5 décembre 2026.</p>
       </div>
       <div class="ui-card pile"><h2>Glossaire</h2>
         <dl class="glossaire">${GLOSSAIRE.map((g) => `<div><dt>${esc(g.terme)}</dt><dd>${esc(g.definition)} <span class="cite">(<a href="${esc(g.lien)}" target="_blank" rel="noopener">${esc(g.source)}</a>)</span></dd></div>`).join("")}</dl>
