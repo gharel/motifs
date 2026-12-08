@@ -29,6 +29,18 @@
     "british-museum-1910": {
       "fichier": "british-museum-handbook-1910.pdf",
       "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "vondensteinen-1928-bodleian": {
+      "fichier": "vondensteinen-1928-2-bodleian.pdf",
+      "telechargement": "https://dbooks.bodleian.ox.ac.uk/books/PDFs/N10416421.pdf"
+    },
+    "porter-1815": {
+      "fichier": "porter-1815.pdf",
+      "telechargement": "https://archive.org/download/journalofcruise121815port/journalofcruise121815port.pdf"
+    },
+    "vondensteinen-1925-bodleian": {
+      "fichier": "vondensteinen-1925-1-bodleian.pdf",
+      "telechargement": "https://dbooks.bodleian.ox.ac.uk/books/PDFs/N10416422.pdf"
     }
   },
   "communs": {
@@ -8049,6 +8061,3003 @@
           "figure": "146",
           "page": 166,
           "contexte": "Fig. 146 : « Head of wooden club. Marquesas Islands » (tête de massue de bois, îles Marquises). L’image s’estompe vers le bas, là où le manche se poursuit. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-42-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 66,
+      "zoom": 4,
+      "cadre": [
+        1825,
+        395,
+        2005,
+        1735
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "parahua",
+        "autresNoms": [],
+        "ile": null,
+        "type": "objet",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 42, b",
+          "page": 54,
+          "contexte": "Abb. 42 : « Ruderkeulen » (massues-pagaies), n° b : exemplaire du Musée d’ethnologie de Berlin (VI 17610), reproduit au 1/17. Von den Steinen (p. 54) nomme la massue-pagaie « parahua » : lame ovale, relativement épaisse, étirée en une longue pointe comme un goulot de bouteille ; les plus grandes pièces dépassent 2,50 m de long. Ici : la massue entière. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-42-c",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 66,
+      "zoom": 4,
+      "cadre": [
+        2095,
+        395,
+        2300,
+        2440
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "parahua",
+        "autresNoms": [],
+        "ile": "Tahu Ata",
+        "type": "visage-yeux",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 42, c",
+          "page": 54,
+          "contexte": "Abb. 42 : « Ruderkeulen » (massues-pagaies), n° c : « Oben graviertes Gesicht » (visage gravé en haut), Vaitahu (Tahu Ata), longueur 164 cm, lame de 85 cm de long sur 12 de large et 11 mm d’épaisseur, pièce de von den Steinen. Il la dit rapportée de Vaitahu « avec un visage gravé » (p. 54) et nomme la massue-pagaie « parahua ». Ici : la massue entière. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-43-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 67,
+      "zoom": 4,
+      "cadre": [
+        625,
+        1215,
+        855,
+        2780
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "úú",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 43, b",
+          "page": 55,
+          "contexte": "Abb. 43 : « úú-Keulen » (massues úú, à tête en massue), n° b : « ohne feinere Gravierung » (sans la gravure fine), pièce de von den Steinen. Von den Steinen (p. 55) cite Krusenstern : massue de guerre massive, un visage « de Janus » (« Januskopf ») sculpté à une extrémité ; le coup se portait avec le côté étroit, et les arêtes vives de la tête et l’épaule en cône dessous devaient fracasser le crâne de l’ennemi. Ici : la massue entière. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-43-c",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 67,
+      "zoom": 4,
+      "cadre": [
+        850,
+        1215,
+        1145,
+        2790
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "úú",
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 43, c",
+          "page": 55,
+          "contexte": "Abb. 43 : « úú-Keulen » (massues úú, à tête en massue), n° c : « Cook 1774 », « ohne feinere Gravierung » (sans la gravure fine). Même massue que la précédente, vue de face (von den Steinen, p. 55, citant Krusenstern : un visage « de Janus » sculpté à une extrémité). Ici : la massue entière. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-porter-1815-massue",
+      "source": "porter-1815",
+      "pagePdf": 326,
+      "zoom": 4,
+      "cadre": [
+        300,
+        70,
+        700,
+        1780
+      ],
+      "masques": [
+        [
+          232,
+          520,
+          400,
+          830
+        ],
+        [
+          300,
+          820,
+          400,
+          1250
+        ],
+        [
+          0,
+          700,
+          168,
+          1710
+        ],
+        [
+          272,
+          1400,
+          400,
+          1710
+        ]
+      ],
+      "seuil": 165,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 3,
+        "trouMaxi": 1000000
+      },
+      "image": "gravure",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Massue de guerre",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "planche en regard de la p. 36 du vol. 2, « War Club »",
+          "page": 36,
+          "contexte": "Planche gravée par W. Strickland (« W. Strickland del. & sc. »), légendée « War Club » (massue de guerre), dans le Journal de Porter, vol. 2 ; elle montre aussi une fronde, une dent de baleine, un ornement d’oreille, une conque de guerre, un gorgerin et un ornement de cheveux. Porter y décrit son séjour aux îles Washington (les Marquises du Nord) ; la planche ne nomme pas d’île. Ici : la massue seule, tête à deux grands yeux circulaires et petit visage, manche cerclé de fibres en bas. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-porter-1815-ornement-oreille",
+      "source": "porter-1815",
+      "pagePdf": 326,
+      "zoom": 4,
+      "cadre": [
+        705,
+        120,
+        945,
+        425
+      ],
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 1500,
+      "silhouette": {
+        "flou": 2.5,
+        "trouMaxi": 1000000
+      },
+      "image": "gravure",
+      "rotation": 0,
+      "fiche": {
+        "nom": "Ornement d’oreille",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "objet",
+        "supports": [
+          "autre"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "planche en regard de la p. 36 du vol. 2, « Ear Ornament »",
+          "page": 36,
+          "contexte": "Planche gravée par W. Strickland, légendée « Ear Ornament » (ornement d’oreille), dans le Journal de Porter, vol. 2 ; l’objet est un plateau courbe prolongé de trois pointes. Ici : l’ornement seul. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-79",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 121,
+      "zoom": 4,
+      "cadre": [
+        1325,
+        450,
+        2115,
+        720
+      ],
+      "masques": [],
+      "seuil": 225,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 800
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Fiche d’oreille à tiki, lézard et visages (« Ohrpflock »)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "os"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 79",
+          "page": 109,
+          "contexte": "Abb. 79, légendée : « Gruppe : Ecktiki mit Huckepack u. Stegeidechse (mit 4zehigen Füßen). Seitentiki als doppelter Kinnstützer mit Haarknoten. — Rechter Ohrpflock außen. (Pottwalzahn, vorn Muschel.) Angeblich “Cook”! Trocadéro. » (groupe : tiki d’angle avec petit tiki sur le dos et lézard de liaison à quatre doigts ; tiki latéral en double appui-menton avec chignon ; fiche de l’oreille droite, côté extérieur ; dent de cachalot, coquille sur le devant ; prétendument « Cook » ; Trocadéro). Von den Steinen (p. 108) y voit en perfection la triade sculptée en ronde-bosse : un grand tiki en tête, un plus petit assis sur son dos et, en bas, un long lézard mince. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-80-a",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 121,
+      "zoom": 4,
+      "cadre": [
+        315,
+        1085,
+        580,
+        2215
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 60,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Repose-pied d’échasse à tiki, figure de poitrine « etua »",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 80, a",
+          "page": 109,
+          "contexte": "Abb. 80 : « Substitution von Etua (a) und Eidechse (b), Brustfiguren. a Berlin VI 259 ; alt. b Porter p. 125 ; 1813. Stelzentritte » (substitution d’un etua (a) et d’un lézard (b) en figures de poitrine ; a : Musée de Berlin ; b : d’après Porter, p. 125, 1813 ; repose-pieds d’échasses). Ici : a, le repose-pied de Berlin, dessiné,, avec la figure de poitrine que la légende nomme « etua »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-80-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 121,
+      "zoom": 4,
+      "cadre": [
+        625,
+        1085,
+        855,
+        2215
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 60,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Repose-pied d’échasse à tiki et lézard",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 80, b",
+          "page": 109,
+          "contexte": "Abb. 80 : « Substitution von Etua (a) und Eidechse (b), Brustfiguren. a Berlin VI 259 ; alt. b Porter p. 125 ; 1813. Stelzentritte » (substitution d’un etua (a) et d’un lézard (b) en figures de poitrine ; repose-pieds d’échasses). Ici : b, d’après Porter (1813, p. 125), dessiné, avec un lézard sur la poitrine du tiki."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-83-2",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 125,
+      "zoom": 4,
+      "cadre": [
+        1280,
+        450,
+        1565,
+        1430
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Repose-pied d’échasse à tiki grimpant (« Klettertiki »)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 83, n° 2",
+          "page": 113,
+          "contexte": "Abb. 83 : « Gruppe II. Klettertiki der Stelzentritte » (groupe II : tiki grimpants des repose-pieds d’échasses), n° 2 : « Cherbourg. Tricot, 1842 » (pièce de la collection de Cherbourg, don de Tricot, 1842). Un seul tiki, accroché au bec du repose-pied. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-83-3",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 125,
+      "zoom": 4,
+      "cadre": [
+        1680,
+        450,
+        2070,
+        1755
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Repose-pied d’échasse à tiki grimpant (« Klettertiki »)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 83, n° 3",
+          "page": 113,
+          "contexte": "Abb. 83 : « Gruppe II. Klettertiki der Stelzentritte » (groupe II : tiki grimpants des repose-pieds d’échasses), n° 3 : « München. Langsdorff, 1804. Vierfingerhand » (Munich ; rapporté par Langsdorff en 1804 ; main à quatre doigts). Von den Steinen (p. 113) : repose-pied recueilli à Nuku Hiva en 1804 par Langsdorff, avec un seul tiki qui semble avoir fui son père et grimpe en « chevauchée » sur le repose-pied. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-85-1",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 126,
+      "zoom": 4,
+      "cadre": [
+        1050,
+        1410,
+        1850,
+        1815
+      ],
+      "masques": [],
+      "seuil": 235,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 800
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Fiche d’oreille à tiki sur le dos (« Ohrpflock »)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "os"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 85, n° 1",
+          "page": 114,
+          "contexte": "Abb. 85 : « Frei gewordene Huckepacke : Rodlerpaar » (tikis « sur le dos » devenus libres : paire de lugeurs), n° 1 : « Ohrpflock, Pottwalzahn, rechts innen. Angeblich “Cook”, Trocadéro » (fiche d’oreille, dent de cachalot, côté intérieur droit ; prétendument « Cook » ; Trocadéro). Un petit tiki est assis derrière le grand tiki, les mains sur ses épaules. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-101-a",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 136,
+      "zoom": 4,
+      "cadre": [
+        1490,
+        640,
+        1850,
+        1640
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Repose-pied d’échasse à tiki (Neuchâtel)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 101, a",
+          "page": 124,
+          "contexte": "Abb. 101 : « Plektogene Verzierung : Schaft und Trittstücke der Stelzen » (décor « plectogène » : fût et repose-pieds des échasses), n° a, légendé « Lager Neuchâtel » (pièce de Neuchâtel). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-101-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 136,
+      "zoom": 4,
+      "cadre": [
+        1860,
+        670,
+        2250,
+        1990
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Repose-pied d’échasse à tiki (Munich C)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 101, b",
+          "page": 124,
+          "contexte": "Abb. 101 : « Plektogene Verzierung : Schaft und Trittstücke der Stelzen » (décor « plectogène » : fût et repose-pieds des échasses), n° b : « Schnabel, München-C » (bec ; pièce de Munich, « C »). La pièce « München C » est, selon le texte de la p. 113, un repose-pied recueilli à Nuku Hiva par Langsdorff en 1804. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-101-london-g",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 136,
+      "zoom": 4,
+      "cadre": [
+        510,
+        2250,
+        720,
+        2865
+      ],
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 20,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Décor intérieur de proue de repose-pied d’échasse (London-G)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 101, « London-G »",
+          "page": 124,
+          "contexte": "Abb. 101 : « Plektogene Verzierung : Schaft und Trittstücke der Stelzen » (décor « plectogène » : fût et repose-pieds des échasses). Rangée du bas, « Bug innen, Trittsohle » (intérieur de la proue, semelle du repose-pied) : pièce « London-G » (Londres, G). Hachures parallèles et en chevrons incisées sur la semelle. Dessin de l’ouvrage."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-101-oxford",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 136,
+      "zoom": 4,
+      "cadre": [
+        1110,
+        2250,
+        1390,
+        2865
+      ],
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 20,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Décor intérieur de proue de repose-pied d’échasse (Oxford)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 101, « Oxford »",
+          "page": 124,
+          "contexte": "Abb. 101 : « Plektogene Verzierung : Schaft und Trittstücke der Stelzen » (décor « plectogène » : fût et repose-pieds des échasses). Rangée du bas, « Bug innen, Trittsohle » (intérieur de la proue, semelle du repose-pied) : pièce d’« Oxford ». Hachures et chevrons incisés sur la semelle. Dessin de l’ouvrage."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-101-london-e",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 136,
+      "zoom": 4,
+      "cadre": [
+        1770,
+        2210,
+        2180,
+        2840
+      ],
+      "masques": [
+        [
+          265,
+          420,
+          420,
+          535
+        ],
+        [
+          305,
+          0,
+          410,
+          50
+        ]
+      ],
+      "seuil": 190,
+      "tailleMini": 20,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Décor du bec d’un repose-pied d’échasse (London-E)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 101, « London-E »",
+          "page": 124,
+          "contexte": "Abb. 101 : « Plektogene Verzierung : Schaft und Trittstücke der Stelzen » (décor « plectogène » : fût et repose-pieds des échasses). En bas à droite : « Schnabel London-E » (bec, pièce de Londres « E »), sous un « Basalkopf » (tête de base) ; « Abreibg. K. v. d. St. » (frottis de von den Steinen). Hachures concentriques incisées sur le bec."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-102-1a",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 139,
+      "zoom": 4,
+      "cadre": [
+        320,
+        400,
+        600,
+        1950
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Repose-pied d’échasse à tiki, vue de face (Petersbourg B)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 102, n° 1 a",
+          "page": 127,
+          "contexte": "Abb. 102 : « Vom Geflechtmuster zu Schraffierung (Bug, Tikikörper) und Konturparallelen (Brust, Rücken, Podices) » (du motif de tressage à la hachure : proue, corps du tiki, et parallèles de contour : poitrine, dos, fesses), n° 1 a : « Petersburg-B. Langsdorff 1804 » (Saint-Pétersbourg, B ; rapporté par Langsdorff en 1804) ; la légende situe sur ce repose-pied les hachures du bandeau frontal, du visage (menton) et du ventre et des jambes (1 a), et les parallèles de contour des épaules. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-103-a",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 140,
+      "zoom": 4,
+      "cadre": [
+        570,
+        440,
+        1060,
+        1020
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Visage de proue de pirogue (« Puatahi »)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": "Hiva Oa",
+        "type": "visage-yeux",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 103, a",
+          "page": 128,
+          "contexte": "Abb. 103 : « Buggesichter mit Sparrenmustern » (visages de proue à motifs en chevrons), n° a : « Karoro’s Piroge “Puatahi”. 1/7 n. Gr. VI 15563 Atuona. K. v. d. St. » (pirogue « Puatahi » de Karoro, au 1/7 ; Berlin VI 15563 ; Atuona ; pièce de von den Steinen). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-103-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 140,
+      "zoom": 4,
+      "cadre": [
+        1040,
+        440,
+        1400,
+        1020
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Visage de proue de modèle de pirogue",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "visage-yeux",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 103, b",
+          "page": 128,
+          "contexte": "Abb. 103 : « Buggesichter mit Sparrenmustern » (visages de proue à motifs en chevrons), n° b : « Kanumodell ; 2/3 n. Gr. Vgl. α O 5. Bremen 1864 » (modèle de pirogue, aux 2/3 ; musée de Brême, 1864). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-137",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        535,
+        2140,
+        1020,
+        2920
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "keá tuki popoi",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "figure-humaine",
+        "supports": [
+          "pierre"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pierre à frapper ou à piler la pâte de popoi",
+            "original": "« Stein » zum « Stoßen » oder « Stampfen » des Popoiteigs",
+            "source": "vondensteinen-1928-bodleian",
+            "page": 156
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 137",
+          "page": 153,
+          "contexte": "Abb. 137 : « Einfacher Kuppenkopf. Popoi-Stössel. VI 15884. Hakahetau, Uap. K. v. d. St. » (tête simple en calotte ; pilon à popoi ; Berlin VI 15884 ; Hakahetau, Ua Pou ; pièce de von den Steinen). Von den Steinen (p. 153) : une tête unique, couchée et tournée vers le ciel, au sommet du manche du pilon de pierre, cas très atypique chez les pilons à tête. Le nom vient de la p. 156, qui le donne pour tous les pilons. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-143-a",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [
+        1385,
+        1310,
+        1870,
+        2130
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "upoko tiki",
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "figure-humaine",
+        "supports": [
+          "pierre"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 143, a",
+          "page": 156,
+          "contexte": "Abb. 143, légendée « upoko tiki », n° a : « Hakaui, Nuk. Dunkelgrau, 17 cm. VI 15886 ; K. v. d. St. » (Hakaui, Nuku Hiva ; gris foncé ; 17 cm ; Berlin VI 15886 ; pièce de von den Steinen). Pilon à popoi (« Popoistössel ») à tête quadrilobée (« Vierhügel-Bildung »), que von den Steinen tient pour une double tête fortement usée (p. 156). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-143-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 168,
+      "zoom": 4,
+      "cadre": [
+        1880,
+        1565,
+        2260,
+        2135
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "upoko tiki",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "pierre"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 143, b",
+          "page": 156,
+          "contexte": "Abb. 143, légendée « upoko tiki », n° b : « Stuttgart. Kragen ! 17,5 cm » (musée de Stuttgart ; collerette ; 17,5 cm). Pilon à popoi (« Popoistössel ») dont la gravure de la double tête se prolonge vers le bas en une collerette (« Swastikakragen », p. 156). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-144-a",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 169,
+      "zoom": 4,
+      "cadre": [
+        295,
+        455,
+        850,
+        1295
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "keá tuki popoi",
+        "autresNoms": [],
+        "ile": "Ua Pou",
+        "type": "figure-humaine",
+        "supports": [
+          "pierre"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pierre à frapper ou à piler la pâte de popoi",
+            "original": "« Stein » zum « Stoßen » oder « Stampfen » des Popoiteigs",
+            "source": "vondensteinen-1928-bodleian",
+            "page": 156
+          },
+          {
+            "nature": "rapporte",
+            "texte": "les têtes sont presque toujours appelées « deux chefs » : deux chefs auraient commandé le pilon à un tuhuka (artisan)",
+            "original": "Man benannte die Köpfe fast stets als « zwei Häuptlinge »",
+            "source": "vondensteinen-1928-bodleian",
+            "page": 157
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 144, a",
+          "page": 157,
+          "contexte": "Abb. 144, « Doppelköpfe — Popoistössel » (doubles têtes — pilons à popoi), n° a : « Hakamaii, Uap. 19,5 cm. K. v. d. St. » (Hakamaii, Ua Pou ; 19,5 cm ; pièce de von den Steinen). Acquis à Hakamaii (Ua Pou), mais venu d’Ua Huka, « l’île de la meilleure pierre » (p. 156). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-144-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 169,
+      "zoom": 4,
+      "cadre": [
+        940,
+        415,
+        1480,
+        1295
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "keá tuki popoi",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "pierre"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pierre à frapper ou à piler la pâte de popoi",
+            "original": "« Stein » zum « Stoßen » oder « Stampfen » des Popoiteigs",
+            "source": "vondensteinen-1928-bodleian",
+            "page": 156
+          },
+          {
+            "nature": "rapporte",
+            "texte": "les têtes sont presque toujours appelées « deux chefs » : deux chefs auraient commandé le pilon à un tuhuka (artisan)",
+            "original": "Man benannte die Köpfe fast stets als « zwei Häuptlinge »",
+            "source": "vondensteinen-1928-bodleian",
+            "page": 157
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 144, b",
+          "page": 157,
+          "contexte": "Abb. 144, « Doppelköpfe — Popoistössel » (doubles têtes — pilons à popoi), n° b : « Cherbourg. 16 cm. Tricot, 1842 » (musée de Cherbourg ; 16 cm ; don de Tricot, 1842). Von den Steinen (p. 156) : vue de face, remarquable par l’élan du manche haut et mince. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-144-c",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 169,
+      "zoom": 4,
+      "cadre": [
+        1570,
+        455,
+        2075,
+        1295
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 4000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "keá tuki popoi",
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "pierre"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pierre à frapper ou à piler la pâte de popoi",
+            "original": "« Stein » zum « Stoßen » oder « Stampfen » des Popoiteigs",
+            "source": "vondensteinen-1928-bodleian",
+            "page": 156
+          },
+          {
+            "nature": "rapporte",
+            "texte": "les têtes sont presque toujours appelées « deux chefs » : deux chefs auraient commandé le pilon à un tuhuka (artisan)",
+            "original": "Man benannte die Köpfe fast stets als « zwei Häuptlinge »",
+            "source": "vondensteinen-1928-bodleian",
+            "page": 157
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 144, c",
+          "page": 157,
+          "contexte": "Abb. 144, « Doppelköpfe — Popoistössel » (doubles têtes — pilons à popoi), n° c : « Trocadéro. n. Gr. Bertin » (musée du Trocadéro, collection Bertin). Von den Steinen (p. 156) : l’exemplaire où le « Wangenornament » (ornement de joue) qui distingue les doubles têtes est le plus riche. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-147-a",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 171,
+      "zoom": 4,
+      "cadre": [
+        300,
+        800,
+        545,
+        1750
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Manche d’éventail à tikis superposés (Rupalley)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 147, a",
+          "page": 159,
+          "contexte": "Abb. 147 : « Anker (b) und Doppelanker (c, d). Fächergriffe (Holz) » (ancres (b) et doubles ancres (c, d) ; manches d’éventails, en bois), n° a : « Rupalley-B, 11,5 cm. Untersockel (Chiroide) über glatter Kuppe » (Rupalley B, 11,5 cm ; socle inférieur à « chiroïde » sous une calotte lisse). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-147-b",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 171,
+      "zoom": 4,
+      "cadre": [
+        580,
+        780,
+        1000,
+        1750
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Manche d’éventail à tikis superposés (Douai B)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 147, b",
+          "page": 159,
+          "contexte": "Abb. 147 : « Anker (b) und Doppelanker (c, d). Fächergriffe (Holz) » (ancres (b) et doubles ancres (c, d) ; manches d’éventails, en bois), n° b : « Douai-B. Anker, “Vogel”köpfe. Kissen Trichiroid. 2 Liegeköpfe » (Douai B ; « ancre » à têtes « d’oiseau » ; coussin à trichiroïde ; deux têtes couchées). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-147-c",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 171,
+      "zoom": 4,
+      "cadre": [
+        1040,
+        895,
+        1435,
+        1745
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Manche d’éventail à tikis superposés (Saint-Germain)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 147, c",
+          "page": 159,
+          "contexte": "Abb. 147 : « Anker (b) und Doppelanker (c, d). Fächergriffe (Holz) » (ancres (b) et doubles ancres (c, d) ; manches d’éventails, en bois), n° c : « St.-Germain. Dopp.-Ank. Liege-Huckepack » (Saint-Germain-en-Laye ; double ancre ; tiki couché portant un petit tiki sur le dos, agrandi à la p. 113). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen2b-147-d",
+      "source": "vondensteinen-1928-bodleian",
+      "pagePdf": 171,
+      "zoom": 4,
+      "cadre": [
+        1470,
+        520,
+        2050,
+        1755
+      ],
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 3000,
+      "silhouette": {
+        "flou": 2,
+        "trouMaxi": 1000000
+      },
+      "rotation": 0,
+      "fiche": {
+        "nom": "Manche d’éventail à tikis superposés (Annecy)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": "Nuku Hiva",
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 147, d",
+          "page": 159,
+          "contexte": "Abb. 147 : « Anker (b) und Doppelanker (c, d). Fächergriffe (Holz) » (ancres (b) et doubles ancres (c, d) ; manches d’éventails, en bois), n° d : « Annecy. Dopp.-Ank. 1/1 n. Gr. Stellung umgekehrt wie a, b, c. Eidechse von Stirnglatze zu Stirnglatze. “Pferde”köpfe. Kissen 1 Chiroid. Gegenkuppe grav. Flechtband ; Kissen plastischer Etua » (Annecy ; double ancre, grandeur nature, tikis dans l’ordre inverse de a, b et c ; lézard d’un front à l’autre ; têtes « de cheval »). Von den Steinen (p. 159) : « le plus beau manche de double ancre » ; l’abbé Déjérine l’a reçu en 1857 de la reine Eritapeta-Vaekehu, il vient donc de Nuku Hiva. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-81-14",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 151,
+      "zoom": 4,
+      "cadre": [
+        696,
+        900,
+        964,
+        960
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 40,
+      "rotation": 0,
+      "fiche": {
+        "nom": "nihopeata",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "dents de requin",
+            "original": "Haifischzähne",
+            "source": "vondensteinen-1925",
+            "page": 139
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 81, n° 14",
+          "page": 139,
+          "contexte": "N° 14 : « Wickeldr. » (légende manuscrite, abrégé de Wickeldreiecke). Nom marquisien des nos 11-14 : nihopeata, « dents de requin ». Tableau de la p. 139 (Abb. 81, « Sparrenmuster der Gravierung und Tatauierung », motifs en chevrons de la gravure et du tatouage), numéroté par von den Steinen ; noms marquisiens donnés dans le tableau."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-99-b",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 164,
+      "zoom": 4,
+      "cadre": [
+        497,
+        503,
+        1688,
+        591
+      ],
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 40,
+      "rotation": 0,
+      "fiche": {
+        "nom": "o Pohu me te ia faé",
+        "autresNoms": [],
+        "ile": "Fatu Hiva",
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "Pohu et sa maison",
+            "original": "Pohu und sein Haus",
+            "source": "vondensteinen-1925-bodleian",
+            "page": 152
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 99, b",
+          "page": 152,
+          "contexte": "« POHU-Varianten » (Abb. 99, p. 152), b : « Pohu mit seinem “Haus” » (Pohu avec sa « maison »), Fatu Hiva ; dessin original de Tauakika. Von den Steinen (p. 152) : Tauakika l’intitule « o Pohu me te ia faé », « Pohu et sa maison » ; d’après lui, c’est l’« étua sans jambes », le podoïde entre les écus du tronc étant la maison ; les carrés des pieds ne sont plus qu’un seul dans b. Frise répétée."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-110-1",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [
+        1365,
+        1515,
+        1567,
+        1715
+      ],
+      "masques": [
+        [
+          0,
+          45,
+          100,
+          90
+        ]
+      ],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "kake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pièce en arc",
+            "original": "Bogenstück",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 110, n° 1",
+          "page": 162,
+          "contexte": "« Kake-Formen » (formes de kake), p. 162. Von den Steinen (p. 162) : un ruban en arc, de courbure assez plate à angle droit ; normalement, une terminaison haute et basse faite de dérivés d’étua, si bien que l’on a l’impression qu’une figure est tirée en deux moitiés symétriques ; un des motifs de tatouage les plus fréquents sur les bras et plus encore sur les jambes. Ici : forme n° 1 en partant de la gauche, à ruban hachuré, accompagnée de l’inscription « Kake » de la main du dessinateur (masquée)."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-110-4",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 174,
+      "zoom": 4,
+      "cadre": [
+        1950,
+        1500,
+        2248,
+        1730
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "kake",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "pièce en arc",
+            "original": "Bogenstück",
+            "source": "vondensteinen-1925",
+            "page": 197
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 110, n° 4",
+          "page": 162,
+          "contexte": "« Kake-Formen » (formes de kake), p. 162. Von den Steinen (p. 162) : un ruban en arc, de courbure assez plate à angle droit ; normalement, une terminaison haute et basse faite de dérivés d’étua, si bien que l’on a l’impression qu’une figure est tirée en deux moitiés symétriques ; un des motifs de tatouage les plus fréquents sur les bras et plus encore sur les jambes. Ici : forme n° 4 en partant de la gauche, la plus grande, à ruban noir et blocs de terminaison décorés."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-i1",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        305,
+        575,
+        432,
+        702
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée I, n° 1)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée I, n° 1",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée I, n° 1."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-i2",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        449,
+        576,
+        558,
+        704
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée I, n° 2)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée I, n° 2",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée I, n° 2."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-i3",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        574,
+        576,
+        700,
+        703
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée I, n° 3)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée I, n° 3",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée I, n° 3."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-i4",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        718,
+        566,
+        848,
+        704
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée I, n° 4)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée I, n° 4",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée I, n° 4."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-i5",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        863,
+        563,
+        993,
+        706
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée I, n° 5)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée I, n° 5",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée I, n° 5."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-i6",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        1005,
+        580,
+        1132,
+        705
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée I, n° 6)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée I, n° 6",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée I, n° 6."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-i7",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        1145,
+        561,
+        1273,
+        705
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée I, n° 7)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée I, n° 7",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée I, n° 7."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-ii1",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        310,
+        721,
+        436,
+        848
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée II, n° 1)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée II, n° 1",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée II, n° 1."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-ii2",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        457,
+        723,
+        586,
+        849
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée II, n° 2)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée II, n° 2",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée II, n° 2."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-ii3",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        608,
+        724,
+        732,
+        851
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée II, n° 3)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée II, n° 3",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée II, n° 3."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-ii4",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        767,
+        734,
+        857,
+        841
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée II, n° 4)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée II, n° 4",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée II, n° 4."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-ii6",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        1007,
+        724,
+        1134,
+        850
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée II, n° 6)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée II, n° 6",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée II, n° 6."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-111-ii7",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        1145,
+        723,
+        1270,
+        851
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Variante de kea ou de hopevehine (rangée II, n° 7)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "tatouage",
+          "autre"
+        ],
+        "techniques": [
+          "tatouage",
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 111, rangée II, n° 7",
+          "page": 163,
+          "contexte": "Variantes de kea ou de hopevehine (Abb. 111, « Kea- oder Hopevehine-Varianten », p. 163). Légende : « Reihe I Acephali aus Etua O (S. 153) mit Halsbrücke. In Reihe II Nr. 2 regelmäßiges Tetrapodoid, Nr. 3 Quadrate isoliert, Nr. 5 Pahito » (rangée I : acéphales issus de l’étua O, avec pont du cou ; rangée II, n° 2 : tétrapodoïde régulier, n° 3 : carrés isolés, n° 5 : pahito). Ici : rangée II, n° 7."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-112-d",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        1845,
+        2248,
+        1985,
+        2385
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "vai-o-Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bain de Kena",
+            "original": "Bad des Kena",
+            "source": "vondensteinen-1925-bodleian",
+            "page": 163
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 112, d",
+          "page": 163,
+          "contexte": "Hopevehine (Abb. 112, p. 163), « Hopevehine (a, b), Bad des Kena (c-f) », dessins originaux de tuhuna (« Tuhuna-Originalzeichnungen »). Von den Steinen (p. 163) : « Vai-o-Kena » (bain de Kena) est le nom des motifs c à f ; en c, d et e, la figure se compose de quatre doubles arcs écartés l’un de l’autre, d’où une croix de pointes (« Zwickelkreuz ») ; la position organique des quatre membres est toujours respectée ; f est un motif en rangée (« Reihenmuster »). Ici : d, motif isolé."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-112-f",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 175,
+      "zoom": 4,
+      "cadre": [
+        1118,
+        2655,
+        1885,
+        2795
+      ],
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "vai-o-Kena",
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "bain de Kena",
+            "original": "Bad des Kena",
+            "source": "vondensteinen-1925-bodleian",
+            "page": 163
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 112, f",
+          "page": 163,
+          "contexte": "Hopevehine (Abb. 112, p. 163), « Hopevehine (a, b), Bad des Kena (c-f) », dessins originaux de tuhuna (« Tuhuna-Originalzeichnungen »). Von den Steinen (p. 163) : « Vai-o-Kena » (bain de Kena) est le nom des motifs c à f ; en c, d et e, la figure se compose de quatre doubles arcs écartés l’un de l’autre, d’où une croix de pointes (« Zwickelkreuz ») ; la position organique des quatre membres est toujours respectée ; f est un motif en rangée (« Reihenmuster »). Ici : f, la rangée, qui est ici le dessin d’un tuhuna."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-115-a",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 176,
+      "zoom": 4,
+      "cadre": [
+        550,
+        1440,
+        1228,
+        1800
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "kake et hopevehine (Kena et Tefio au bain)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 115, a",
+          "page": 164,
+          "contexte": "« Kena und Tefio im Bade » (Kena et Tefio au bain), Abb. 115, a : « kake ; hopevehine (pakiei), Strichfigur » ; dessin original de tuhuna, Vaikau, hakaiki. Von den Steinen (p. 164) : deux kake avec un hopevehine entre eux, dans la figure du nombril entre les mains du ventre, et au-dessus un second hopevehine entouré d’une enceinte craquelée de carrés ; dessin à main levée."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-119-b",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 178,
+      "zoom": 4,
+      "cadre": [
+        655,
+        1880,
+        802,
+        2700
+      ],
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 220,
+      "rotation": 0,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 119, b",
+          "page": 166,
+          "contexte": "Abb. 119, « KEA, sekundäre Schildkröte » (kea, tortue secondaire), p. 166. Légende : « a 5, d 4 Stück zu- und abgekehrt. b Panzerbildung, 2 Endköpfe. f (Terrine), g (Ruder) mit 8 mäandrischen Beinen. e, f Afterbildung » (a, 5 pièces, d, 4 pièces tournées vers et contre l’autre ; b formation de carapace, 2 têtes terminales ; f, g à 8 membres en méandres ; e, f formation de l’anus). Ici : b, colonne de 3 figures à contour en pointillé (formation de carapace, deux têtes terminales) ; les contours en pointillé, dessinés en rouge sur la planche de contrôle, ne sont pas repris."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-119-c",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 178,
+      "zoom": 4,
+      "cadre": [
+        805,
+        1880,
+        942,
+        2700
+      ],
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 150,
+      "rotation": 0,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 119, c",
+          "page": 166,
+          "contexte": "Abb. 119, « KEA, sekundäre Schildkröte » (kea, tortue secondaire), p. 166. Légende : « a 5, d 4 Stück zu- und abgekehrt. b Panzerbildung, 2 Endköpfe. f (Terrine), g (Ruder) mit 8 mäandrischen Beinen. e, f Afterbildung » (a, 5 pièces, d, 4 pièces tournées vers et contre l’autre ; b formation de carapace, 2 têtes terminales ; f, g à 8 membres en méandres ; e, f formation de l’anus). Ici : c, colonne de 3 figures à contour en pointillé ; les contours en pointillé ne sont pas repris."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-119-d",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 178,
+      "zoom": 4,
+      "cadre": [
+        962,
+        2005,
+        1102,
+        2700
+      ],
+      "masques": [],
+      "seuil": 165,
+      "tailleMini": 60,
+      "rotation": 0,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 119, d",
+          "page": 166,
+          "contexte": "Abb. 119, « KEA, sekundäre Schildkröte » (kea, tortue secondaire), p. 166. Légende : « a 5, d 4 Stück zu- und abgekehrt. b Panzerbildung, 2 Endköpfe. f (Terrine), g (Ruder) mit 8 mäandrischen Beinen. e, f Afterbildung » (a, 5 pièces, d, 4 pièces tournées vers et contre l’autre ; b formation de carapace, 2 têtes terminales ; f, g à 8 membres en méandres ; e, f formation de l’anus). Ici : d, colonne de 4 pièces tournées vers et contre l’autre."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-e",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1555,
+        388,
+        1765,
+        632
+      ],
+      "masques": [
+        [
+          80,
+          198,
+          180,
+          244
+        ]
+      ],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua en écaille de tortue, ajouré (Étuatafel, E)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "autre"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, E",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), E : « Schildpatt à jour » (écaille de tortue ajourée). Silhouette noire pleine à quatre membres écartés ; la lettre de la planche est masquée. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-f",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1780,
+        400,
+        1905,
+        590
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua gravé sur une massue de bois (Étuatafel, F)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, F",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), F : bois (« Keulengravierung », gravure de massue). Von den Steinen (p. 153) : l’écartement des jambes est normalement très large, comme chez la gravure de massue F et son équivalent tatoué m. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-g",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        540,
+        948,
+        725,
+        1182
+      ],
+      "masques": [
+        [
+          55,
+          182,
+          130,
+          234
+        ]
+      ],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua assis, tête libre entre les mains (Étuatafel, G)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "autre"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, G",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), G : « Schildpatt » (écaille de tortue). Von den Steinen (pp. 152-153) : chez B, G et H, la tête flotte librement entre les mains levées ; G et H sont des « Sitzhocker » (accroupis assis) très réalistes, jambes sans pieds, posés à plat. La lettre de la planche est masquée. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-h",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        777,
+        940,
+        960,
+        1180
+      ],
+      "masques": [
+        [
+          60,
+          190,
+          135,
+          240
+        ]
+      ],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua assis, tête libre entre les mains (Étuatafel, H)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "autre"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, H",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), H : « Schildpatt » (écaille de tortue). Von den Steinen (pp. 152-153) : chez B, G et H, la tête flotte librement entre les mains levées ; G et H sont des « Sitzhocker » (accroupis assis) très réalistes, jambes sans pieds, posés à plat. La lettre de la planche est masquée. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-i",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1012,
+        952,
+        1196,
+        1138
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua à haut du corps humain (Étuatafel, I)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "autre"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, I",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), I : « Schildpatt » (écaille de tortue). Von den Steinen (p. 153) : le « petit dieu I » est, dans sa moitié haute, tout à fait humain ; dans sa moitié basse, malgré des enroulements plus complexes, le même « Sitzhocker » que G et H, avec lesquels il figure sur le même objet. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-r",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1480,
+        1190,
+        1668,
+        1343
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua en bambou (Étuatafel, R)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, R",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), R : bambou. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-s",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1716,
+        1190,
+        1900,
+        1341
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua en bambou (Étuatafel, S)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, S",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), S : bambou. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-maj-o",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        777,
+        1183,
+        940,
+        1372
+      ],
+      "masques": [],
+      "seuil": 140,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "kea",
+        "autresNoms": [],
+        "ile": null,
+        "type": "animal",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "sculpture"
+        ],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tortue",
+            "original": "Schildkröte",
+            "source": "vondensteinen-1925",
+            "page": 197
+          },
+          {
+            "nature": "traduction",
+            "texte": "cloporte, ou tortue, ou plaque sculptée en écaille de tortue",
+            "original": "woodlouse, or tortoise or a carved plaque of tortoise shell",
+            "source": "handy-1922",
+            "page": 25
+          }
+        ],
+        "releve": {
+          "figure": "Abb. 100, O",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), O : dessin original et tatouage ; l’un des quatre étua « tortue-kea » L–O (p. 154). Von den Steinen (p. 154) : ces types tortue de l’etua « kea » se distinguent du pohu par leur taille et leurs membres différenciés, pas encore réduits au carré. Il précise (pp. 153-154) que ces figures ne dérivent pas d’une vraie image de tortue."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-b",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        660,
+        632,
+        770,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, b)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "tatouage"
+        ],
+        "techniques": [
+          "tatouage"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, b",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), b : « Schachmännchen » (petit homme d’échiquier), tatouage (légende : a–c tatouage). Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-c",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        762,
+        632,
+        1002,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, c)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "tatouage"
+        ],
+        "techniques": [
+          "tatouage"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, c",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), c : « Schachmännchen » (petit homme d’échiquier), tatouage (légende : a–c tatouage). Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-d",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        997,
+        632,
+        1115,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, d)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, d",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), d : « Schachmännchen » (petit homme d’échiquier), bois. Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-f",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1215,
+        632,
+        1312,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, f)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, f",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), f : « Schachmännchen » (petit homme d’échiquier), bambou. Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-g",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1310,
+        632,
+        1410,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, g)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, g",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), g : « Schachmännchen » (petit homme d’échiquier), bambou. Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-h",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1407,
+        632,
+        1507,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, h)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, h",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), h : « Schachmännchen » (petit homme d’échiquier), bambou. Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-i",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1503,
+        632,
+        1620,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, i)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, i",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), i : « Schachmännchen » (petit homme d’échiquier), bambou. Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-k",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1634,
+        632,
+        1772,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, k)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, k",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), k : « Schachmännchen » (petit homme d’échiquier), bambou. Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-l",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1783,
+        632,
+        1884,
+        742
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua « Schachmännchen » (Étuatafel, l)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, l",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), l : « Schachmännchen » (petit homme d’échiquier), bambou. Silhouette de petit homme, bras en Y et pieds carrés. Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-u",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        535,
+        1562,
+        690,
+        1690
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua à « mains en U » (Étuatafel, u)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, u",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), u : « U-Hände » (mains en U), bambou. Von den Steinen (p. 153) : du trident, la coupe en arc du doigt médian laisse un bident, une « main en U », très importante dans le tatouage ; v, w, x, z se lisent comme des « Zweihänder » (à deux mains), u comme un « Vierfüßler » (quadrupède), y comme un « Vierhänder » sans tête (à quatre mains). Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-v",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        716,
+        1566,
+        932,
+        1692
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua à « mains en U » (Étuatafel, v)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, v",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), v : « U-Hände » (mains en U), bambou. Von den Steinen (p. 153) : du trident, la coupe en arc du doigt médian laisse un bident, une « main en U », très importante dans le tatouage ; v, w, x, z se lisent comme des « Zweihänder » (à deux mains), u comme un « Vierfüßler » (quadrupède), y comme un « Vierhänder » sans tête (à quatre mains). Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-w",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        943,
+        1568,
+        1105,
+        1700
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua à « mains en U » (Étuatafel, w)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, w",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), w : « U-Hände » (mains en U), bambou. Von den Steinen (p. 153) : du trident, la coupe en arc du doigt médian laisse un bident, une « main en U », très importante dans le tatouage ; v, w, x, z se lisent comme des « Zweihänder » (à deux mains), u comme un « Vierfüßler » (quadrupède), y comme un « Vierhänder » sans tête (à quatre mains). Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-x",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1170,
+        1566,
+        1330,
+        1690
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua à « mains en U » (Étuatafel, x)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, x",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), x : « U-Hände » (mains en U), bambou. Von den Steinen (p. 153) : du trident, la coupe en arc du doigt médian laisse un bident, une « main en U », très importante dans le tatouage ; v, w, x, z se lisent comme des « Zweihänder » (à deux mains), u comme un « Vierfüßler » (quadrupède), y comme un « Vierhänder » sans tête (à quatre mains). Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-y",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1388,
+        1576,
+        1572,
+        1698
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua à « mains en U » (Étuatafel, y)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bambou"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, y",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), y : « U-Hände » (mains en U), bambou. Von den Steinen (p. 153) : du trident, la coupe en arc du doigt médian laisse un bident, une « main en U », très importante dans le tatouage ; v, w, x, z se lisent comme des « Zweihänder » (à deux mains), u comme un « Vierfüßler » (quadrupède), y comme un « Vierhänder » sans tête (à quatre mains). Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
+        }
+      }
+    },
+    {
+      "id": "mq-steinen1b-100-min-z",
+      "source": "vondensteinen-1925-bodleian",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [
+        1576,
+        1580,
+        1905,
+        1692
+      ],
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 100,
+      "rotation": 0,
+      "fiche": {
+        "nom": "Étua à « mains en U » (Étuatafel, z)",
+        "sansNom": true,
+        "autresNoms": [],
+        "ile": null,
+        "type": "geometrique",
+        "supports": [
+          "bois"
+        ],
+        "techniques": [
+          "gravure"
+        ],
+        "dires": [],
+        "releve": {
+          "figure": "Abb. 100, z",
+          "page": 153,
+          "contexte": "Étuatafel (Abb. 100, p. 153), z : « U-Hände » (mains en U), bois. Von den Steinen (p. 153) : du trident, la coupe en arc du doigt médian laisse un bident, une « main en U », très importante dans le tatouage ; v, w, x, z se lisent comme des « Zweihänder » (à deux mains), u comme un « Vierfüßler » (quadrupède), y comme un « Vierhänder » sans tête (à quatre mains). Légende de la planche : « A Etua potiki v. Puamau, Stein. B, C, D Knochen, Pottwalzahn. E Schildpatt à jour. F Holz. G, H, I Schildpatt. K Holz Krabbe. L—O Orig.-Z. und Tat. : Schildkröten-kea. P, Q Pohu. R, S Bambus. a—l Schachmännchen : a—c Tatauierung ; d Holz, e Geflecht ; f—l Bambus. u—z U-Hände (u—y Bambus, z Holz) »."
         }
       }
     }

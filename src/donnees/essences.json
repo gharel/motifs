@@ -196,6 +196,10 @@
       {
         "texte": "La fiche ressource du gouvernement de la Nouvelle-Calédonie sur le masque kanak dit que la figure est « sculptée dans un bois de fer » sans nommer l’espèce : aucun lien établi avec Casuarina collina.",
         "source": 2
+      },
+      {
+        "texte": "Le CIRAD (1992) range sous « bois de fer » Casuarina collina, Gymnostoma deplancheanum et Gymnostoma nodiflorum ; la xylothèque du Cirad donne ces deux noms de Gymnostoma comme synonymes de Casuarina collina. Aucune source consultée ne nomme « bois de fer » une autre espèce.",
+        "source": 3
       }
     ],
     "sources": [
@@ -210,6 +214,14 @@
         "titre": "Histoire des arts, fiches ressources Nouvelle-Calédonie, 1",
         "auteur": "Direction de l'enseignement de la Nouvelle-Calédonie (DENC), gouvernement de la Nouvelle-Calédonie",
         "url": "https://denc.gouv.nc/sites/default/files/documents/histoire_des_arts_-_fiches_ressources_nouvelle-caledonie_-_1.pdf"
+      },
+      {
+        "n": 3,
+        "titre": "Bois des DOM-TOM, tome III : Bois de Nouvelle-Calédonie (listes des bois étudiés, fiche « Acacia noir »)",
+        "auteur": "CIRAD-Forêt (collectif)",
+        "annee": 1992,
+        "url": "https://e.lavoisier.fr/extract/538203",
+        "note": "Extrait de l’édition numérique : sommaire, listes des bois étudiés (noms vernaculaires et noms scientifiques) et fiche « Acacia noir ». Les autres fiches de l’ouvrage n’ont pas été consultées."
       }
     ],
     "images": [
@@ -4364,6 +4376,350 @@
         "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Diospyros_samoensis,_Vailima_Botanical_Garden_Nursery,_2026-10-14_03.jpg",
         "largeur": 786,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "acacia-spirorbis",
+    "nomLatin": "Acacia spirorbis",
+    "famille": "Fabaceae",
+    "noms": [
+      {
+        "nom": "gaïac",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "hmu",
+        "langue": "Bourail, drehu, nengone",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "oïhop",
+        "langue": "iaai",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "faux gaïac",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 2
+      }
+    ],
+    "aires": [
+      "nouvelle-caledonie"
+    ],
+    "durete": {
+      "texte": "Bois dur et imputrescible, selon Endemia.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Autrefois, on fabriquait des casse-tête avec le bois de cette espèce.",
+        "aire": "nouvelle-caledonie",
+        "source": 3
+      },
+      {
+        "texte": "Il sert à fabriquer des piquets, des poteaux et des cases, et comme bois de chauffe.",
+        "aire": "nouvelle-caledonie",
+        "source": 3
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Non protégée par la réglementation de la Nouvelle-Calédonie, selon Endemia.",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "uicn": {
+      "texte": "Préoccupation mineure (LC)",
+      "source": 1
+    },
+    "remarques": [
+      {
+        "texte": "Endemia nomme aussi l’espèce « gaïac mou » ou « gaïac serpent » ; le CIRAD (1992) la range sous « faux gaïac ». Le bois est décrit comme beige-brun, un peu orangé ou marron, dur et résistant aux agents de pourriture (Wikipédia, d’après Barrault).",
+        "source": 3
+      },
+      {
+        "texte": "Espèce très commune sur tout le territoire (Grande Terre, île des Pins, Belep, Loyauté), aussi présente en Australie, en Papouasie-Nouvelle-Guinée et au Vanuatu ; elle sert de plante hôte au santal en plantation.",
+        "source": 1
+      },
+      {
+        "texte": "Aucune source consultée ne documente de sculpture d’art kanak dans ce bois autre que les casse-tête d’autrefois ; la fiche « faux gaïac » du CIRAD (caractères technologiques, utilisations) n’a pas été consultée.",
+        "source": 2
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Acacia spirorbis »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche383"
+      },
+      {
+        "n": 2,
+        "titre": "Bois des DOM-TOM, tome III : Bois de Nouvelle-Calédonie (listes des bois étudiés, fiche « Acacia noir »)",
+        "auteur": "CIRAD-Forêt (collectif)",
+        "annee": 1992,
+        "url": "https://e.lavoisier.fr/extract/538203",
+        "note": "Extrait de l’édition numérique : sommaire, listes des bois étudiés (noms vernaculaires et noms scientifiques) et fiche « Acacia noir ». Les autres fiches de l’ouvrage n’ont pas été consultées."
+      },
+      {
+        "n": 3,
+        "titre": "Faux gaïac (Acacia spirorbis), section « Utilisations »",
+        "auteur": "Wikipédia en français, qui cite Julien Barrault, Plantes des forêts sèches de Nouvelle-Calédonie, guide d’identification, tome 2, Conservatoire d’espaces naturels",
+        "url": "https://fr.wikipedia.org/wiki/Faux_ga%C3%AFac"
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "acacia-spirorbis-arbre.webp",
+        "auteur": "Denis.prévôt",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Acacia_spirorbis.jpg",
+        "largeur": 750,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "acacia-spirorbis-feuille.webp",
+        "auteur": "Monofruit",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Phyllode_d'Acacia_spirorbis.jpg",
+        "largeur": 1000,
+        "hauteur": 898
+      },
+      {
+        "vue": "bois",
+        "fichier": "acacia-spirorbis-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_Nouvelle-Cal%C3%A9donie._Acacia_spirorbis_(Syn._Racosperma_spirorbe)_-_Faux_ga%C3%AFac_-_Famille_des_Mimosac%C3%A9es_(Nouvelle-Cal%C3%A9donie)_-_btv1b101131784.jpg",
+        "largeur": 486,
+        "hauteur": 1000
+      }
+    ]
+  },
+  {
+    "id": "arillastrum-gummiferum",
+    "nomLatin": "Arillastrum gummiferum",
+    "famille": "Myrtaceae",
+    "noms": [
+      {
+        "nom": "chêne gomme",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "kii",
+        "langue": "xârâcùù",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "nom": "touin",
+        "langue": "drubéa",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-caledonie"
+    ],
+    "durete": {
+      "texte": "Bois dur, selon Endemia.",
+      "source": 1
+    },
+    "usages": [
+      {
+        "texte": "Autrefois souvent utilisé pour le gros œuvre (ponts, wharfs, galeries souterraines).",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      },
+      {
+        "texte": "Surexploité aux XIXe et XXe siècles pour la construction de voies ferrées.",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "protection": [
+      {
+        "texte": "Non protégée par la réglementation de la Nouvelle-Calédonie ; présente dans trois aires protégées (Rivière Bleue, barrage de Yaté, pic du Grand Kaori). Endemia recommande de l’intégrer aux codes de l’environnement pour mieux gérer son exploitation.",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "uicn": {
+      "texte": "Vulnérable (VU), critère A2cd, évaluée le 17/11/2017",
+      "source": 1
+    },
+    "remarques": [
+      {
+        "texte": "Arbre endémique de Nouvelle-Calédonie, surtout dans le sud de la Grande Terre, avec un débordement sur la côte est jusqu’à Houaïlou ; il peut atteindre 35 m de haut, avec un tronc souvent tordu et vrillé.",
+        "source": 1
+      },
+      {
+        "texte": "Aucune source consultée ne documente de sculpture dans ce bois ; seuls la construction lourde et les voies ferrées sont mentionnés. Le CIRAD (1992) lui consacre une fiche « chêne gomme » (densité, dureté) qui n’a pas été consultée.",
+        "source": 2
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Endemia.nc, fiche « Arillastrum gummiferum »",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/flore/fiche429"
+      },
+      {
+        "n": 2,
+        "titre": "Bois des DOM-TOM, tome III : Bois de Nouvelle-Calédonie (listes des bois étudiés, fiche « Acacia noir »)",
+        "auteur": "CIRAD-Forêt (collectif)",
+        "annee": 1992,
+        "url": "https://e.lavoisier.fr/extract/538203",
+        "note": "Extrait de l’édition numérique : sommaire, listes des bois étudiés (noms vernaculaires et noms scientifiques) et fiche « Acacia noir ». Les autres fiches de l’ouvrage n’ont pas été consultées."
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "arillastrum-gummiferum-arbre.webp",
+        "auteur": "Denis.prévôt",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Chene_gomme.jpg",
+        "largeur": 635,
+        "hauteur": 1000
+      },
+      {
+        "vue": "feuille",
+        "fichier": "arillastrum-gummiferum-feuille.webp",
+        "auteur": "G. C. Platt, Auckland Museum Herbarium (AK 367788)",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Arillastrum_gummiferum_Panch._(AM_AK367788).jpg",
+        "largeur": 751,
+        "hauteur": 1000
+      },
+      {
+        "vue": "bois",
+        "fichier": "arillastrum-gummiferum-bois.webp",
+        "auteur": "Jean-Pierre Chéreau & Roger Culos",
+        "licence": "CC BY-SA 3.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Arillastrum_gummiferum_MHNT.BOT.2010.6.72.jpg",
+        "largeur": 1000,
+        "hauteur": 497
+      }
+    ]
+  },
+  {
+    "id": "albizia-lebbeck",
+    "nomLatin": "Albizia lebbeck",
+    "famille": "Fabaceae",
+    "noms": [
+      {
+        "nom": "bois noir",
+        "langue": "français",
+        "aire": "nouvelle-caledonie",
+        "source": 1
+      }
+    ],
+    "aires": [
+      "nouvelle-caledonie"
+    ],
+    "densite": {
+      "valeur": "densité relative du bois de cœur d’environ 0,55 à 0,90",
+      "source": 3
+    },
+    "usages": [
+      {
+        "texte": "Dans son aire d’origine asiatique, bois estimé : il se travaille bien et sert aux meubles, parquets, placages, lambris, à la sculpture et aux poteaux (usage général de l’espèce, non documenté pour la Nouvelle-Calédonie).",
+        "source": 3
+      }
+    ],
+    "remarques": [
+      {
+        "texte": "Le CIRAD (1992) range sous « bois noir » Albizia lebbeck ; la fiche d’Endemia sur la roussette (Pteropus) cite « le bois noir Albizia lebbeck » parmi les arbres observés dans son habitat calédonien. Le CIRAD distingue ce « bois noir » de l’« acacia noir » (Archidendropsis granulosa), autre essence calédonienne.",
+        "source": 1
+      },
+      {
+        "texte": "Aucune source consultée ne rattache le « bois noir » à la sculpture kanak. Le nom n’est retenu ici que pour la Nouvelle-Calédonie, d’après le CIRAD.",
+        "source": 1
+      },
+      {
+        "texte": "L’espèce est originaire d’Asie tropicale et a été introduite comme arbre d’ornement et de plantation dans l’ensemble des tropiques (Parrotta) ; sa présence en Nouvelle-Calédonie est attestée par Endemia (fiche de la roussette), sans fiche botanique consultée.",
+        "source": 3
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "titre": "Bois des DOM-TOM, tome III : Bois de Nouvelle-Calédonie (listes des bois étudiés, fiche « Acacia noir »)",
+        "auteur": "CIRAD-Forêt (collectif)",
+        "annee": 1992,
+        "url": "https://e.lavoisier.fr/extract/538203",
+        "note": "Extrait de l’édition numérique : sommaire, listes des bois étudiés (noms vernaculaires et noms scientifiques) et fiche « Acacia noir ». Les autres fiches de l’ouvrage n’ont pas été consultées."
+      },
+      {
+        "n": 2,
+        "titre": "Endemia.nc, fiche « Pteropus tonganus » (roussette), section habitat",
+        "auteur": "Endemia.nc, faune et flore de Nouvelle-Calédonie",
+        "url": "https://endemia.nc/faune/fiche1329"
+      },
+      {
+        "n": 3,
+        "titre": "Albizia lebbeck (L.) Benth., Tropical Tree Seed Manual, Part II, Species Descriptions",
+        "auteur": "John A. Parrotta, International Institute of Tropical Forestry, USDA Forest Service",
+        "url": "https://rngr.net/publications/ttsm/species/Albizia%20lebbeck.pdf/at_download/file"
+      }
+    ],
+    "images": [
+      {
+        "vue": "arbre",
+        "fichier": "albizia-lebbeck-arbre.webp",
+        "auteur": "Forestowlet",
+        "licence": "CC0",
+        "lienLicence": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Albizia_lebbeck_tree_01.JPG",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "feuille",
+        "fichier": "albizia-lebbeck-feuille.webp",
+        "auteur": "M108t",
+        "licence": "CC BY 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bipinnate_leaves_of_Albizia_lebbeck_in_Itabashi_Botanical_Gardens,_Tokyo.jpg",
+        "largeur": 1000,
+        "hauteur": 750
+      },
+      {
+        "vue": "ecorce",
+        "fichier": "albizia-lebbeck-ecorce.webp",
+        "auteur": "Mateusbotanica2020",
+        "licence": "CC BY-SA 4.0",
+        "lienLicence": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ritidoma_albízia.jpg",
+        "largeur": 1000,
+        "hauteur": 666
+      },
+      {
+        "vue": "bois",
+        "fichier": "albizia-lebbeck-bois.webp",
+        "auteur": "Cirad, Programme Bois (xylothèque), numérisation Gallica BnF",
+        "licence": "Domaine public",
+        "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_Nouvelle-Cal%C3%A9donie._Albizia_lebbeck_-_Bois_noir_-_Famille_des_Mimosac%C3%A9es_(Nouvelle-Cal%C3%A9donie)_-_btv1b10113174b.jpg",
+        "largeur": 520,
         "hauteur": 1000
       }
     ]

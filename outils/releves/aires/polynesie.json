@@ -29,6 +29,18 @@
     "lingroth-1905": {
       "fichier": "lingroth-1905-jai35.pdf",
       "telechargement": "https://archive.org/download/sim_royal-anthropological-institute-of-great-britain-ireland_1905_35/sim_royal-anthropological-institute-of-great-britain-ireland_1905_35.pdf"
+    },
+    "hall-1921": {
+      "fichier": "hall-1921.pdf",
+      "telechargement": "https://www.penn.museum/documents/publications/journal/12-3/woodcarvings_austral_islands.pdf"
+    },
+    "ellis-1829-v1": {
+      "fichier": "ellis-1829-vol1.pdf",
+      "telechargement": "https://archive.org/download/polynesianresear01elli_2/polynesianresear01elli_2.pdf"
+    },
+    "ellis-1829-v2": {
+      "fichier": "ellis-1829-vol2.pdf",
+      "telechargement": "https://archive.org/download/polynesianresea12elligoog/polynesianresea12elligoog.pdf"
     }
   },
   "communs": {
@@ -1897,6 +1909,671 @@
           "planche": "XXIII",
           "figure": "1, en bas à droite",
           "contexte": "Planche XXIII, fig. 1 : « fesses et reins tatoués de naturels de Tahiti », d’après les dessins de l’expédition de Cook au British Museum (explication des planches, p. 294). Relevé limité au tatouage des fesses vues de dos, sans le contour du corps : la masse noire et, au-dessus, les arches bordées de points. Ling Roth cite J. R. Forster (p. 284) : « les arches qu’ils dessinent sur leurs fesses portent le nom d’avaree ; les parties des fesses qui ne forment qu’une masse noire sont nommées towmarro »."
+        }
+      }
+    },
+    {
+      "id": "po-hall-55",
+      "source": "hall-1921",
+      "pagePdf": 1,
+      "zoom": 4,
+      "cadre": [615, 190, 1300, 2182],
+      "rotation": 0,
+      "masques": [[466, 78, 530, 125], [365, 125, 520, 360], [372, 360, 520, 740], [380, 740, 520, 1090]],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Pagaie sculptée des îles Australes, à lame ovale",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "55",
+          "page": 180,
+          "contexte": "Fig. 55 : « une « pagaie » des îles Australes. Les proportions gracieuses et la précision délicate du travail en font un chef-d’œuvre de sculpture sur bois primitive. » Lame ovale couverte de rosettes, manche à rosettes, bout conique à figures. Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-56",
+      "source": "hall-1921",
+      "pagePdf": 3,
+      "zoom": 4,
+      "cadre": [525, 190, 1245, 2184],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Pagaie sculptée des îles Australes, à bout rectangulaire",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "56",
+          "page": 182,
+          "contexte": "Fig. 56 : « un bel exemple des « pagaies » à manche terminé par un bout rectangulaire. Il y a une double rangée de figures coiffées de « chapeaux en bicorne », celles du bas sans la jambe inférieure. » Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-57",
+      "source": "hall-1921",
+      "pagePdf": 5,
+      "zoom": 4,
+      "cadre": [450, 274, 1465, 2258],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 145,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 4.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Lame de pagaie sculptée des îles Australes, en losange",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "57",
+          "page": 184,
+          "contexte": "Fig. 57 : « lame d’une « pagaie » de forme losangique, moins courante ». Hall (p. 183) : les lames vont du losange, comme ici, au large ovale plus courant dont la plus grande largeur est vers l’extrémité (fig. 55 et 56) ; le manche est rond ou rectangulaire en coupe et son bout est un rectangle, un trapèze ou un cône. Le manche est coupé par le cadre de la photographie. Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-60",
+      "source": "hall-1921",
+      "pagePdf": 8,
+      "zoom": 4,
+      "cadre": [400, 745, 1384, 1862],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Bout de manche de pagaie à figures accroupies, îles Australes",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "60",
+          "page": 187,
+          "contexte": "Fig. 60 : « bout de la fig. 55 » (bout conique). Hall (p. 183-185) : sur le bout est sculpté un décor de figures humaines accroupies ; sur les bouts coniques les figures sont en relief et portent chacune deux gros disques sur le front. Relevé limité au haut du manche, coupé par le cadre de la photographie. Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-62",
+      "source": "hall-1921",
+      "pagePdf": 10,
+      "zoom": 4,
+      "cadre": [378, 750, 1361, 1886],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Dessus du bout d’une pagaie des îles Australes, en rosace",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "62",
+          "page": 189,
+          "contexte": "Fig. 62 : « dessus du bout de la fig. 55 », vu d’en haut. Hall (p. 191) : le décor denticulé du dessus du bout (fig. 60 et 62) souligne la division en trois lobes du sommet des têtes des figures, et se poursuit en cercles concentriques au milieu de la face supérieure, rosace « pratiquement identique à celles du manche et de la lame du même objet (fig. 55, 60, 63) ». Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-64",
+      "source": "hall-1921",
+      "pagePdf": 13,
+      "zoom": 4,
+      "cadre": [464, 489, 1368, 2120],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Bout plat de manche de pagaie à têtes en relief, îles Australes",
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "64",
+          "page": 192,
+          "contexte": "Fig. 64 : « bout plat à têtes en relief ». Hall (p. 191, renvoi à la fig. 64) : sur certains bouts plats ou trapézoïdaux les figures sont « représentées en relief exactement de la même manière que sur les finials coniques ». Relevé limité au haut du manche, coupé par le cadre de la photographie. Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-67",
+      "source": "hall-1921",
+      "pagePdf": 17,
+      "zoom": 4,
+      "cadre": [248, 279, 1534, 2274],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Lame de pagaie sculptée des îles Australes, à rangées de figures",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "67",
+          "page": 196,
+          "contexte": "Fig. 67 : « lame de la fig. 56 » (la fig. 68 en montre l’avers). Le départ du manche est coupé par le cadre de la photographie. Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-63",
+      "source": "hall-1921",
+      "pagePdf": 11,
+      "zoom": 4,
+      "cadre": [235, 405, 1645, 2190],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Bas de la lame d’une pagaie des îles Australes, à rosaces",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "63",
+          "page": 190,
+          "contexte": "Fig. 63 : « bas de la lame de la fig. 55 ». Hall (p. 191) : la rosace du dessus du bout est « pratiquement identique à celles du manche et de la lame du même objet (fig. 55, 60, 63) ». Le bas de la lame est coupé par le cadre de la photographie. Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-66",
+      "source": "hall-1921",
+      "pagePdf": 15,
+      "zoom": 4,
+      "cadre": [385, 295, 1410, 2275],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Dos du creux d’une louche à nourriture des îles Australes",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "66",
+          "page": 194,
+          "contexte": "Fig. 66 : « dos du creux de la fig. 65 » (fig. 65 : « une cuillère ou louche à nourriture »). Hall (p. 195) cite, parmi les objets « décorés d’une manière précisément semblable » à ces « pagaies », « les cuillères ou louches à nourriture, comme celle qui est figurée ici (fig. 65, 66) ». Le départ du manche est coupé par le cadre de la photographie. Hall, qui parle des îles Australes sans nommer l’île, écrit (p. 195) que rien n’autorise à décrire les « pagaies » comme telles. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-hall-68",
+      "source": "hall-1921",
+      "pagePdf": 19,
+      "zoom": 4,
+      "cadre": [195, 493, 1612, 2116],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 150,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Avers de la lame d’une pagaie des îles Australes, à bandes de losanges",
+        "ile": null,
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "68",
+          "page": 198,
+          "contexte": "Fig. 68 : « avers de la lame de la fig. 56 ». Hall (p. 199) : les éléments du décor sont « peu nombreux » : chevrons en rangées, ou opposés et réunis en rangées de losanges coupés par des lignes droites ; groupes de petits demi-cercles superposés ; rosette ; les panneaux, grands ou petits, qui les groupent sont « le plus souvent cernés de l’ornement en dents de requin » (« shark’s tooth »). Le bas de la lame est coupé par le cadre de la photographie. Henry U. Hall, « Woodcarvings of the Austral Islands », Museum Journal (University Museum, Philadelphie), vol. XII, n° 3, 1921 : objets du musée, que Hall appelle « pagaies » (« paddles ») des îles Australes, sans nommer l’île ; il écrit (p. 179) que leur usage était probablement cérémoniel et (p. 195) que rien n’autorise à les décrire comme des pagaies, désignation seulement suggérée par leur forme. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-ellis-1-211-g",
+      "source": "ellis-1829-v1",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [100, 1340, 570, 2000],
+      "rotation": 0,
+      "masques": [[358, 330, 470, 420], [330, 420, 470, 640], [0, 590, 104, 660]],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Image de bois sculptée, mains au visage",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "« Tahitian Idols », à gauche",
+          "page": 211,
+          "contexte": "William Ellis, Polynesian Researches, 1829, vol. I, p. 210-212 : les petites images sculptées en bois (« small carved wooden images, rude imitations of the human figure ») que le prêtre Patii brûla à Eimeo, par opposition aux « troncs informes de bois couverts de cordelettes de fibre de coco » ; la gravure, légendée « Tahitian Idols » dans la liste des gravures, est annoncée par « les représentations ci-jointes vous donneront quelque idée de la forme et de l’aspect des premières ». Deux figures debout, gravées sur une même ligne de sol, avec leur ombre portée au sol ; l’ombre et la ligne de sol sont écartées du relevé. Gravure sur bois de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-ellis-1-211-d",
+      "source": "ellis-1829-v1",
+      "pagePdf": 240,
+      "zoom": 4,
+      "cadre": [715, 1345, 1065, 2005],
+      "rotation": 0,
+      "masques": [[250, 455, 360, 660], [246, 580, 360, 660]],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Image de bois sculptée, front et joues quadrillés",
+        "sansNom": true,
+        "ile": null,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "« Tahitian Idols », à droite",
+          "page": 211,
+          "contexte": "William Ellis, Polynesian Researches, 1829, vol. I, p. 210-212 : les petites images sculptées en bois (« small carved wooden images, rude imitations of the human figure ») que le prêtre Patii brûla à Eimeo, par opposition aux « troncs informes de bois couverts de cordelettes de fibre de coco » ; la gravure, légendée « Tahitian Idols » dans la liste des gravures, est annoncée par « les représentations ci-jointes vous donneront quelque idée de la forme et de l’aspect des premières ». Deux figures debout, gravées sur une même ligne de sol, avec leur ombre portée au sol ; l’ombre et la ligne de sol sont écartées du relevé. Gravure sur bois de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-ellis-1-282",
+      "source": "ellis-1829-v1",
+      "pagePdf": 311,
+      "zoom": 4,
+      "cadre": [330, 1235, 625, 1745],
+      "rotation": 0,
+      "masques": [[0, 300, 174, 520], [268, 440, 295, 520]],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "pahu, à pied ajouré",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tambour",
+            "original": "pahu, or drum",
+            "source": "ellis-1829-v1",
+            "page": 281
+          }
+        ],
+        "releve": {
+          "figure": "« Tahitian Drums », à gauche",
+          "page": 282,
+          "contexte": "William Ellis, Polynesian Researches, 1829, vol. I, p. 281-282 : « le principal instrument de musique […] était le pahu, ou tambour » ; « tous leurs tambours étaient taillés dans un bloc de bois plein » ; « dans certaines îles, ces instruments étaient très curieusement sculptés ». Gravure légendée « Tahitian Drums » (deux tambours debout, reliés par des cordelettes) : tambour de gauche, dont le pied est ajouré ; les cordelettes sont écartées du relevé. Gravure sur bois de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-ellis-2-182",
+      "source": "ellis-1829-v2",
+      "pagePdf": 200,
+      "zoom": 4,
+      "cadre": [240, 845, 602, 1490],
+      "rotation": 270,
+      "masques": [],
+      "seuil": 225,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 5.0,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "iri",
+        "autresNoms": ["nohoraa"],
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "tabouret",
+            "original": "a stool, which they called iri or nohoraa",
+            "source": "ellis-1829-v2",
+            "page": 182
+          }
+        ],
+        "releve": {
+          "figure": "« Tahitian Stool or Seat »",
+          "page": 182,
+          "contexte": "William Ellis, Polynesian Researches, 1829, vol. II, p. 182 : « ils utilisaient parfois un tabouret, qu’ils appelaient iri ou nohoraa. Il ressemblait à l’oreiller par sa forme et, bien que beaucoup plus grand, était taillé dans une seule pièce de bois » (le tamanu) ; « l’iri était finement poli […], bien que dépourvu de sculpture ou d’autre ornement » ; la taille du siège indiquait le rang de l’hôte. Gravure de la planche « Various Tools and Utensils » (légende « Tahitian Stool or Seat.—Vol. II. p. 182 »), imprimée à l’italienne. Ellis parle des Tahitiens et des îles de la Société en général, sans préciser l’île. Gravure sur bois de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-ellis-2-181",
+      "source": "ellis-1829-v2",
+      "pagePdf": 200,
+      "zoom": 4,
+      "cadre": [245, 1535, 497, 1975],
+      "rotation": 270,
+      "masques": [[0, 0, 100, 96], [0, 255, 70, 366]],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "tuaurua",
+        "ile": null,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [
+          {
+            "nature": "traduction",
+            "texte": "oreiller",
+            "original": "a pillow, which they call tuaurua",
+            "source": "ellis-1829-v2",
+            "page": 181
+          }
+        ],
+        "releve": {
+          "figure": "« A native Pillow »",
+          "page": 181,
+          "contexte": "William Ellis, Polynesian Researches, 1829, vol. II, p. 181 : « un oreiller était considéré comme essentiel. Il était de bois dur, souvent extrêmement fruste, bien que parfois ingénieusement travaillé, ressemblant à un petit tabouret bas, de neuf pouces ou un pied de long, et de quatre ou cinq pouces de haut. Le dessus était courbé pour recevoir la tête ; l’oreiller entier, qu’ils appellent tuaurua, est taillé dans une seule pièce ». Gravure de la planche « Various Tools and Utensils » (légende « A native Pillow.—Vol. II. p. 181 »), imprimée à l’italienne. Ellis parle des Tahitiens et des îles de la Société en général, sans préciser l’île. Les hachures de sol au pied des deux montants sont écartées du relevé. Gravure sur bois de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-aitken-7-b1",
+      "source": "aitken-1930",
+      "pagePdf": 186,
+      "zoom": 4,
+      "cadre": [635, 1535, 775, 2575],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Battoir à tapa à face losangée",
+        "sansNom": true,
+        "ile": "Tubuai",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VII",
+          "figure": "B, 1",
+          "page": "64-66",
+          "contexte": "Aitken, Ethnology of Tubuai, Bishop Museum Bulletin 70, 1930, pl. VII (« Tapa mallets ») : battoir à tapa de toa (Casuarina), dont les quatre faces portent des lignes parallèles ou, pour trois battoirs, une face à losanges. Aitken (p. 65) : « il est possible que certains des battoirs décrits ne viennent pas de Tubuai : ils ressemblent beaucoup aux battoirs recueillis ailleurs aux îles Australes et dans les îles Sous-le-Vent de la Société ». Pl. VII, B, 1 (Bishop Museum B. 4667) : longueur 432 mm ; une face à losanges en relief, « soigneusement faits de lignes ou de canaux diagonaux », les autres faces incisées de rainures fines ou moyennes ; selon Aitken (p. 65), ce dessin de losanges était « évidemment destiné » à la finition, comme celui des battoirs hawaïens, qui laissaient un « filigrane » (« water-mark ») dans l’étoffe au dernier battage. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-aitken-7-c2",
+      "source": "aitken-1930",
+      "pagePdf": 186,
+      "zoom": 4,
+      "cadre": [1585, 1535, 1715, 2575],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 4.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Battoir à tapa à bout en quadrants",
+        "sansNom": true,
+        "ile": "Tubuai",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [
+          {
+            "nature": "rapporte",
+            "texte": "peut-être une marque de propriétaire",
+            "original": "This may be an ownership mark",
+            "source": "aitken-1930",
+            "page": 65
+          }
+        ],
+        "releve": {
+          "planche": "VII",
+          "figure": "C, 2",
+          "page": "64-66",
+          "contexte": "Aitken, Ethnology of Tubuai, Bishop Museum Bulletin 70, 1930, pl. VII (« Tapa mallets ») : battoir à tapa de toa (Casuarina), dont les quatre faces portent des lignes parallèles ou, pour trois battoirs, une face à losanges. Aitken (p. 65) : « il est possible que certains des battoirs décrits ne viennent pas de Tubuai : ils ressemblent beaucoup aux battoirs recueillis ailleurs aux îles Australes et dans les îles Sous-le-Vent de la Société ». Pl. VII, C, 2 (Bishop Museum B. 4669a) : longueur 390 mm ; le corps du battoir se termine par un ornement en quadrants dont le haut et le bas sont taillés 2 mm plus bas que les autres (fig. 1, c, p. 65), « peut-être une marque de propriétaire ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-aitken-7-c3",
+      "source": "aitken-1930",
+      "pagePdf": 186,
+      "zoom": 4,
+      "cadre": [1770, 1535, 1925, 2575],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Battoir à tapa à quatre faces rainurées",
+        "sansNom": true,
+        "ile": "Tubuai",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VII",
+          "figure": "C, 3",
+          "page": "64-66",
+          "contexte": "Aitken, Ethnology of Tubuai, Bishop Museum Bulletin 70, 1930, pl. VII (« Tapa mallets ») : battoir à tapa de toa (Casuarina), dont les quatre faces portent des lignes parallèles ou, pour trois battoirs, une face à losanges. Aitken (p. 65) : « il est possible que certains des battoirs décrits ne viennent pas de Tubuai : ils ressemblent beaucoup aux battoirs recueillis ailleurs aux îles Australes et dans les îles Sous-le-Vent de la Société ». Pl. VII, C, 3 (Bishop Museum B. 4657) : longueur 428 mm, une des trois pièces (C) « utilisées pour faire une seule feuille de tapa », rainures de 0,7 à 2,6 mm de large. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-aitken-8-a",
+      "source": "aitken-1930",
+      "pagePdf": 187,
+      "zoom": 4,
+      "cadre": [520, 1670, 1130, 2660],
+      "rotation": 0,
+      "masques": [[0, 560, 112, 1060]],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Poteau de maison à rosaces, Mataura",
+        "sansNom": true,
+        "ile": "Tubuai",
+        "type": "geometrique",
+        "supports": ["bois"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "planche": "VIII",
+          "figure": "A",
+          "page": "66-67",
+          "contexte": "Aitken, Ethnology of Tubuai, 1930, pl. VIII (« Ancient woodwork ») : « section d’un ancien poteau de maison de Mataura, Tubuai, avec un dessin conventionnel » ; Aitken (p. 66-67) : l’un de deux poteaux sculptés trouvés parmi une trentaine de souches de poteaux sur un ancien emplacement de maison ; le dessin (fig. 2, p. 67) est interrompu en haut du poteau. Planche imprimée de côté. Une bande claire à gauche de la photographie est écartée du relevé. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-aitken-6-d",
+      "source": "aitken-1930",
+      "pagePdf": 185,
+      "zoom": 4,
+      "cadre": [400, 1880, 2000, 2650],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 3.0,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Tabouret à trois pieds (dit planche à poi)",
+        "sansNom": true,
+        "ile": "Tubuai",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "VI",
+          "figure": "D",
+          "page": "67",
+          "contexte": "Aitken, Ethnology of Tubuai, 1930, pl. VI (« Ancient woodwork »), D : « three-legged poi board » ; Aitken (p. 67) : « le tabouret à trois pieds (pl. VI, D), taillé dans un seul bloc de bois, passait pour une planche à poi, mais ne ressemble à aucune de celles qu’on utilise aujourd’hui » (les modernes sont grandes et ont quatre pieds) ; il n’est plus en usage depuis de nombreuses années, et, selon l’un des récits recueillis, il fut déterré en préparant une taroderie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "po-edge-4-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 34,
+      "zoom": 4,
+      "cadre": [455, 560, 2495, 1075],
+      "rotation": 0,
+      "masques": [[205, 25, 275, 70], [1640, 315, 1800, 390]],
+      "seuil": 170,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 2.0,
+        "trouMaxi": 10000000
+      },
+      "image": "dessin",
+      "fiche": {
+        "nom": "Pirogue cousue, Vaitahi (Tuamotu)",
+        "sansNom": true,
+        "ile": "Vaitahi",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "4",
+          "figure": "1",
+          "contexte": "Planche « South Eastern Pacific, Paumotu Archipelago (Tuamotou) » (British Museum) : n° 1, « canoe, Vaitahi, Capt. Wallis 1767 » ; longueur 153 pouces (3,9 m), hauteur 25 pouces d’après les cotes de la planche. Le dessin montre une coque dont les bordés sont cousus, avec ses deux pièces d’extrémité. Dessin de l’album, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail de la couture. Le nom Vaitahi est celui que donne l’album (relevé du capitaine Wallis, 1767) ; les numéros 2 et 3 de la planche sont d’Egmont Island."
+        }
+      }
+    },
+    {
+      "id": "po-edge-17-8",
+      "source": "edge-partington-1890",
+      "pagePdf": 62,
+      "zoom": 4,
+      "cadre": [1320, 1290, 2120, 1530],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 160,
+      "tailleMini": 150,
+      "fiche": {
+        "nom": "Pointe de lance barbelée en os, îles Gambier",
+        "sansNom": true,
+        "ile": null,
+        "type": "objet",
+        "supports": ["os"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "17",
+          "figure": "8",
+          "contexte": "Planche « South East Pacific » (British Museum), planche intitulée « Mangaia » dont le n° 8 est annoté « Gambier Is. » : n° 8, « spear head of bone, Gambier Is. » ; renvoi à Beechey, Voyage to the Pacific, vol. I, p. 143. Longueur 7 pouces (18 cm). Dessin de l’album."
         }
       }
     }

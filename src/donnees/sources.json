@@ -61,6 +61,14 @@
     "statut": "Domaine public (auteur mort en 1942, traducteur en 1939)",
     "lien": "https://archive.org/details/lanouvellecald00sara"
   },
+  "lambert-1900": {
+    "auteur": "P. Lambert, missionnaire mariste",
+    "titre": "Mœurs et superstitions des Néo-Calédoniens",
+    "annee": 1900,
+    "lieu": "Nouméa, Imprimerie nouméenne",
+    "statut": "Domaine public (publié en 1900, plus de 110 ans ; gravures signées Marichal)",
+    "lien": "https://archive.org/details/mursetsuperstit00lambgoog"
+  },
   "vondensteinen-1925": {
     "auteur": "Karl von den Steinen",
     "titre": "Die Marquesaner und ihre Kunst, tome I : Tatauierung",
@@ -77,6 +85,32 @@
     "lieu": "Berlin, Dietrich Reimer (Ernst Vohsen)",
     "statut": "Domaine public (auteur mort en 1929)",
     "lien": "https://sammlungen.ub.uni-frankfurt.de/kolonialbibliothek/content/titleinfo/8216991"
+  },
+  "vondensteinen-1928-bodleian": {
+    "auteur": "Karl von den Steinen",
+    "court": "von den Steinen 1928",
+    "titre": "Die Marquesaner und ihre Kunst, tome II : Plastik (numérisation de la Bodleian)",
+    "annee": 1928,
+    "lieu": "Berlin, Dietrich Reimer (Ernst Vohsen)",
+    "statut": "Domaine public (auteur mort en 1929 ; photographies et dessins d’objets de musées sans auteur nommé, publiés il y a plus de 70 ans)",
+    "lien": "https://dbooks.bodleian.ox.ac.uk/books/PDFs/N10416421.pdf"
+  },
+  "vondensteinen-1925-bodleian": {
+    "auteur": "Karl von den Steinen",
+    "court": "von den Steinen 1925",
+    "titre": "Die Marquesaner und ihre Kunst, tome I : Tatauierung (numérisation de la Bodleian)",
+    "annee": 1925,
+    "lieu": "Berlin, Dietrich Reimer (Ernst Vohsen)",
+    "statut": "Domaine public (auteur mort en 1929)",
+    "lien": "https://dbooks.bodleian.ox.ac.uk/books/PDFs/N10416422.pdf"
+  },
+  "porter-1815": {
+    "auteur": "David Porter",
+    "titre": "Journal of a Cruise made to the Pacific Ocean, in the United States Frigate Essex, in the years 1812, 1813, and 1814",
+    "annee": 1815,
+    "lieu": "Philadelphie, Bradford and Inskeep",
+    "statut": "Domaine public (publié en 1815, plus de 110 ans ; auteur mort en 1843, gravures de William Strickland, mort en 1854)",
+    "lien": "https://archive.org/details/journalofcruise121815port"
   },
   "linton-1923": {
     "auteur": "Ralph Linton",
@@ -147,6 +181,34 @@
     "lieu": "Londres",
     "statut": "Domaine public (auteur mort en 1925 ; dessins de l’expédition de Cook, XVIIIe siècle)",
     "lien": "https://archive.org/details/sim_royal-anthropological-institute-of-great-britain-ireland_1905_35"
+  },
+  "hall-1921": {
+    "auteur": "Henry Usher Hall",
+    "court": "Hall 1921",
+    "titre": "Woodcarvings of the Austral Islands",
+    "annee": 1921,
+    "collection": "The Museum Journal, vol. XII, n° 3, p. 179-199",
+    "lieu": "Philadelphie, University of Pennsylvania, The University Museum",
+    "statut": "Domaine public (publié aux États-Unis en 1921, avant 1931 ; photographies d’objets du musée sans photographe nommé)",
+    "lien": "https://www.penn.museum/sites/journal/938/"
+  },
+  "ellis-1829-v1": {
+    "auteur": "William Ellis",
+    "court": "Ellis 1829, vol. I",
+    "titre": "Polynesian Researches, during a Residence of nearly Six Years in the South Sea Islands, volume 1",
+    "annee": 1829,
+    "lieu": "Londres, Fisher, Son et Jackson",
+    "statut": "Domaine public (publié en 1829, plus de 110 ans ; auteur mort en 1872)",
+    "lien": "https://archive.org/details/polynesianresear01elli_2"
+  },
+  "ellis-1829-v2": {
+    "auteur": "William Ellis",
+    "court": "Ellis 1829, vol. II",
+    "titre": "Polynesian Researches, during a Residence of nearly Six Years in the South Sea Islands, volume 2",
+    "annee": 1829,
+    "lieu": "Londres, Fisher, Son et Jackson",
+    "statut": "Domaine public (publié en 1829, plus de 110 ans ; auteur mort en 1872)",
+    "lien": "https://archive.org/details/polynesianresea12elligoog"
   },
   "rivers-1914": {
     "auteur": "W. H. R. Rivers",

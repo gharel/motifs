@@ -22,7 +22,7 @@
         "debut": 31162251,
         "fin": 31162259,
         "ppp": 288,
-        "autres": [31162163, 31162195, 31162239, 31162243, 31162247, 31162291, 31162295, 31162299, 31162303, 31162307, 31162335, 31162343, 31162347, 31162351, 31162363, 31162367]
+        "autres": [31162163, 31162195, 31162239, 31162243, 31162247, 31162291, 31162295, 31162299, 31162303, 31162307, 31162335, 31162343, 31162347, 31162351, 31162363, 31162367, 31162271, 31162231, 31162227, 31162179, 31162187]
       }
     },
     "edge-partington-1890": {
@@ -32,6 +32,10 @@
     "british-museum-1910": {
       "fichier": "british-museum-handbook-1910.pdf",
       "telechargement": "https://archive.org/download/handbooktoethnog00brituoft/handbooktoethnog00brituoft.pdf"
+    },
+    "lambert-1900": {
+      "fichier": "lambert-1900.pdf",
+      "telechargement": "https://archive.org/download/mursetsuperstit00lambgoog/mursetsuperstit00lambgoog.pdf"
     }
   },
   "communs": {
@@ -2879,35 +2883,6 @@
       }
     },
     {
-      "id": "nc-sarasin1929-64-8",
-      "source": "sarasin-1929",
-      "pagePdf": 20,
-      "zoom": 4,
-      "cadre": [1361, 1206, 1908, 3195],
-      "rotation": 0,
-      "masques": [],
-      "seuil": 218,
-      "tailleMini": 20000,
-      "sansBord": true,
-      "fiche": {
-        "nom": "Bambou gravé, Tchambouenne",
-        "sansNom": true,
-        "type": "figure-humaine",
-        "supports": ["bambou"],
-        "techniques": ["gravure"],
-        "dires": [],
-        "releve": {
-          "planche": "64",
-          "figure": "8",
-          "contexte": "Planche 64 de l’atlas, « Spiele, gravierte Bambusrohre und Holzvogel » (jeux, bambous gravés et oiseau de bois), fig. 8 (musée de Bâle) : bambou gravé de 38 cm de long, Tchambouenne, près d’Oubatche (fig. 7) ; ici une partie du bambou, photographiée en plus grand (texte, p. 53-54 et 156). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le décor gravé."
-        }
-      },
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 150
-      }
-    },
-    {
       "id": "nc-sarasin1929-65-2",
       "source": "sarasin-1929",
       "pagePdf": 21,
@@ -3388,6 +3363,1244 @@
           "planche": "133",
           "figure": "4",
           "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 133 (British Museum, « New Caledonia »), n° 4 : « Human figure carved in wood » (figure humaine sculptée dans le bois). Hauteur 15 pouces environ (environ 38 cm)."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-34-c",
+      "source": "sarasin-1917",
+      "pagePdf": 82,
+      "zoom": 4,
+      "cadre": [640, 755, 850, 1320],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Peigne sculpté, région de Koné",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "34, c",
+          "page": 61,
+          "contexte": "« Peignes calédoniens de diverses formes. [...] c. Région de Koné, longueur 21 cm » (légende) : peigne taillé dans le bois ou le bambou (p. 61). Les dents fines ne se détachent pas toutes sur la photographie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-34-d",
+      "source": "sarasin-1917",
+      "pagePdf": 82,
+      "zoom": 4,
+      "cadre": [850, 820, 1020, 1375],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Peigne sculpté, région de Koné",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "34, d",
+          "page": 61,
+          "contexte": "« Peignes calédoniens de diverses formes. [...] d. Région de Koné, longueur 22 cm » (légende) : peigne taillé dans le bois ou le bambou (p. 61). Les dents fines ne se détachent pas toutes sur la photographie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-34-e",
+      "source": "sarasin-1917",
+      "pagePdf": 82,
+      "zoom": 4,
+      "cadre": [1028, 655, 1238, 1270],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Peigne sculpté, Ouaoué",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "34, e",
+          "page": 61,
+          "contexte": "« Peignes calédoniens de diverses formes. [...] e. Ouaoué, longueur 26 cm » (légende) : peigne taillé dans le bois ou le bambou (p. 61). Les dents fines ne se détachent pas toutes sur la photographie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-34-f",
+      "source": "sarasin-1917",
+      "pagePdf": 82,
+      "zoom": 4,
+      "cadre": [1226, 665, 1370, 1300],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Peigne sculpté, Bopope",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "34, f",
+          "page": 61,
+          "contexte": "« Peignes calédoniens de diverses formes. [...] f. Bopope, longueur 25 cm » (légende) : peigne taillé dans le bois ou le bambou (p. 61). Les dents fines ne se détachent pas toutes sur la photographie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-39-a",
+      "source": "sarasin-1917",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [215, 510, 360, 1410],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Massue, Oubatche",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "39, a",
+          "page": 64,
+          "contexte": "« Fig. 39. Massues calédoniennes de diverses formes. [...] a. Oubatche, longueur 67 cm » (légende). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-39-c",
+      "source": "sarasin-1917",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [665, 668, 765, 1610],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Massue, Koné",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "39, c",
+          "page": 64,
+          "contexte": "« Fig. 39. Massues calédoniennes de diverses formes. [...] c. Koné, longueur 71 cm » (légende). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-39-f",
+      "source": "sarasin-1917",
+      "pagePdf": 87,
+      "zoom": 4,
+      "cadre": [1222, 478, 1400, 1425],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Massue, Oubatche",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "39, f",
+          "page": 64,
+          "contexte": "« Fig. 39. Massues calédoniennes de diverses formes. [...] f. Oubatche, longueur 72 cm » (légende). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-96-gauche",
+      "source": "sarasin-1917",
+      "pagePdf": 206,
+      "zoom": 4,
+      "cadre": [650, 818, 960, 1428],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Hache de danse en bois, à gauche",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "96, à gauche",
+          "page": 173,
+          "contexte": "« Haches de danse, en bois. Longueurs 46 et 55 cm » (légende). Ces haches proviennent de la fête de Maringou, où l’on s’en servit pendant la danse, « aux manches ornés de rameaux feuillés ou de fougères » (p. 173). Hache de gauche. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-96-droite",
+      "source": "sarasin-1917",
+      "pagePdf": 206,
+      "zoom": 4,
+      "cadre": [980, 728, 1350, 1478],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Hache de danse en bois, à droite",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "96, à droite",
+          "page": 173,
+          "contexte": "« Haches de danse, en bois. Longueurs 46 et 55 cm » (légende). Ces haches proviennent de la fête de Maringou, où l’on s’en servit pendant la danse, « aux manches ornés de rameaux feuillés ou de fougères » (p. 173). Hache de droite. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-102",
+      "source": "sarasin-1917",
+      "pagePdf": 215,
+      "zoom": 4,
+      "cadre": [240, 655, 800, 1515],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Instrument de danse des femmes",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "102",
+          "page": 182,
+          "contexte": "« Instrument de danse pour les femmes. Longueur 67 cm » (légende) : bâton dont l’extrémité porte des branches rayonnantes. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-108-a",
+      "source": "sarasin-1917",
+      "pagePdf": 227,
+      "zoom": 4,
+      "cadre": [222, 522, 462, 1615],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Tête de monnaie, à pendeloques de nacre",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "108, a",
+          "page": 194,
+          "contexte": "« Têtes de monnaie. Long. a. 16, b. 19 cm » (légende). Sarasin (p. 195) décrit ces « têtes de monnaie » : certaines recouvertes d’un fin réseau tressé et ornées de petites pendeloques de nacre (fig. 108 a), d’autres représentant un visage humain (fig. 108 b) ; on y attache des cordons de monnaie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-108-b",
+      "source": "sarasin-1917",
+      "pagePdf": 227,
+      "zoom": 4,
+      "cadre": [604, 545, 865, 1585],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Tête de monnaie à visage humain",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "108, b",
+          "page": 194,
+          "contexte": "« Têtes de monnaie. Long. a. 16, b. 19 cm » (légende). Sarasin (p. 195) décrit ces « têtes de monnaie » : certaines recouvertes d’un fin réseau tressé et ornées de petites pendeloques de nacre (fig. 108 a), d’autres représentant un visage humain (fig. 108 b) ; on y attache des cordons de monnaie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-113",
+      "source": "sarasin-1917",
+      "pagePdf": 231,
+      "zoom": 4,
+      "cadre": [1210, 268, 1358, 1918],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Poteau sculpté à cupules",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture", "gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "113",
+          "page": 198,
+          "contexte": "« Poteau avec cupules. Long. 2 m 35 » (légende) : pieu sculpté acheté près de la côte orientale, portant 45 petits creux alignés sur une grande partie de sa longueur (p. 198). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-115",
+      "source": "sarasin-1917",
+      "pagePdf": 233,
+      "zoom": 4,
+      "cadre": [225, 382, 392, 1405],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Couteau de cérémonie",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "115",
+          "page": 200,
+          "contexte": "« Couteau de cérémonie. Long. 40 cm » (légende) : couteau de bois sculpté. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-116",
+      "source": "sarasin-1917",
+      "pagePdf": 233,
+      "zoom": 4,
+      "cadre": [625, 303, 938, 1618],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Planche sculptée de l’intérieur d’une hutte",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "116",
+          "page": 200,
+          "contexte": "« Planche sculptée de l’intérieur d’une hutte. Longueur 2 m 10 » (légende). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1917-117",
+      "source": "sarasin-1917",
+      "pagePdf": 233,
+      "zoom": 4,
+      "cadre": [1125, 288, 1452, 1440],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Figure au sommet d’un poteau central de case",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "117",
+          "page": 200,
+          "contexte": "« Figure ornant l’extrémité supérieure d’un poteau central de case. Hauteur de la sculpture 1 m » (légende). Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-lambert-18",
+      "source": "lambert-1900",
+      "pagePdf": 100,
+      "zoom": 4,
+      "cadre": [893, 905, 1492, 2315],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Poteau de case sculpté",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "18",
+          "page": 77,
+          "contexte": "« (Fig. 18). Poteau de case sculpté » (légende). Lambert écrit que les poteaux des bas-côtés d’une case, qui font saillie à l’intérieur, « sont ordinairement sculptés (voir la gravure 18), ainsi que les parements de la porte et la pièce de bois qui couronne l’édifice ». Les pièces de la gravure sont séparées par des jours : chacune est tracée. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-lambert-24",
+      "source": "lambert-1900",
+      "pagePdf": 132,
+      "zoom": 4,
+      "cadre": [750, 927, 1530, 2599],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Grand masque de fête",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "24",
+          "page": 109,
+          "contexte": "« (Fig. 24). Grand masque de fête. Voir la description et l’usage de ces masques chap. XXI » (légende) : masque recouvert de fibres, au visage de bois. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-lambert-26",
+      "source": "lambert-1900",
+      "pagePdf": 144,
+      "zoom": 4,
+      "cadre": [490, 1256, 955, 2640],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 150
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Flèche de case",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "figure": "26",
+          "page": 121,
+          "contexte": "« (Fig. 26). Flèche de case » (légende). Lambert écrit que le toit d’une case « se termine d’ordinaire par une flèche ornée de divers coquillages et d’un bois sculpté (voir gravure 26) ». Gravure imprimée en noir plein : le contour est celui de la gravure. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-lambert-32",
+      "source": "lambert-1900",
+      "pagePdf": 165,
+      "zoom": 4,
+      "cadre": [1407, 1228, 1794, 2193],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.8,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Peigne à longues dents",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "32, au centre",
+          "page": 142,
+          "contexte": "« (Fig. 32). Démêloirs » (légende) : peigne au milieu de la gravure, entre deux faisceaux de bâtonnets. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-lambert-39-2",
+      "source": "lambert-1900",
+      "pagePdf": 194,
+      "zoom": 4,
+      "cadre": [769, 1054, 1659, 1679],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 190,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Manche de hache coudé",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "39, n° 2",
+          "page": 171,
+          "contexte": "« (Fig. 39). Haches : 1. Pierres en jade ou en serpentine servant de tranchant. 2. Manche seul. 3. Pierre emmanchée » (légende) : manche seul, coudé, destiné à recevoir la pierre ; Lambert dit que, pour emmancher leur petite hache-herminette, les Kanak « prennent un bois recourbé, lui donnent la forme, le poli, et fendent la partie inférieure ; dans cette fente, on introduit la pierre de jade et on l’assujettit par une forte ligature » (p. 170-171). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-lambert-40",
+      "source": "lambert-1900",
+      "pagePdf": 198,
+      "zoom": 4,
+      "cadre": [903, 863, 1543, 2436],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Hache de parade",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "40",
+          "page": 175,
+          "contexte": "« (Fig. 40). Hache de parade » (légende). Lambert décrit ce casse-tête de parade vert : « une pierre de jade, de forme plus ou moins ronde, bien polie, à bords tranchants, percée sur un côté » (p. 171), qui ne sert qu’à parader aux jours de grand concours et « entre dans le trésor des chefs ». Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-lambert-48",
+      "source": "lambert-1900",
+      "pagePdf": 271,
+      "zoom": 4,
+      "cadre": [1305, 814, 1844, 2373],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 170,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "image": "gravure",
+      "fiche": {
+        "nom": "Figure de bois pour évocations",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "figure": "48",
+          "page": 248,
+          "contexte": "« (Fig. 48). Fétiche pour évocations » (légende). Lambert écrit que ce fétiche « était manipulé à la façon des autres pierres dans les cimetières, comme médium auprès des esprits pour attirer la prospérité dans la tribu » (p. 250). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-1",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [250, 355, 925, 970],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bambou à plaque plate, Bopope",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "1",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 1 : peigne de bambou de Bopope, plaque de 16 cm et demi de large, 32 dents de 10 cm ; les bords de la plaque portent des ornements incisés sur fond noir (texte, p. 162). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-5",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [372, 1124, 703, 2180],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bambou à plaque ornée et tige, Ouaoué",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "5",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 5 : peigne de bambou de Ouaoué, côte ouest, forme aberrante : plaque rectangulaire ornée de 7 cm et demi, 15 dents de 10 cm et demi, surmontée d’une pièce ovoïde d’où part une tige à pointe oblique ; les ornements sont obtenus en enlevant la pellicule jaune du bambou (texte, p. 163). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-6",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [724, 1420, 951, 2090],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bambou à plaque effilée, Bopope",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "6",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 6 : peigne de bambou de Bopope, plaque légèrement bombée, 5 cm de large, 7 cm de haut, 12 dents de 9 cm, effilée vers le haut (texte, p. 163). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-7",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [1103, 1188, 1262, 2264],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bambou à long manche recourbé, Bopope",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "7",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 7 : peigne de bambou de Bopope, la plaque effilée se prolonge en un mince manche recourbé vers l’arrière, 4 à 5 dents ; ornements géométriques, fusils et un visage humain gravés (texte, p. 163). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-8",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [1321, 964, 1493, 2444],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bambou à très long manche, Bopope",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "8",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 8 : second peigne de bambou de Bopope à manche recourbé vers l’arrière, 16 cm et demi de prolongement ; ornements géométriques, fusils et un visage humain gravés (texte, p. 163). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-10",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [1822, 1156, 2128, 2043],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.4,
+        "trouMaxi": 800
+      },
+      "fiche": {
+        "nom": "Peigne de bambou à plaque ajourée, Koné",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "10",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 10 : peigne de bambou de la région de Koné, plaque percée de deux rangs de deux jours, terminée par deux pointes portant de petits croissants, 15 dents de 10 cm ; toute la surface est décorée de rangées de points (texte, p. 163). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-11",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [2158, 1252, 2391, 2204],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 800
+      },
+      "fiche": {
+        "nom": "Peigne de bambou à cimier ajouré, Koné",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "11",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 11 : peigne de bambou de la région de Koné, plaque de 5 cm surmontée d’un cimier ajouré en trois rangs de jours demi-circulaires ou hexagonaux, 8 dents de 13 cm (texte, p. 163). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-13",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [660, 2527, 1110, 3197],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bois, Képénéé",
+        "sansNom": true,
+        "ile": "Lifou",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "13",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 13 : peigne de bois brun de Képénéé (Lifou), plaque plate de 10 cm sur 6, 9 dents rondes de 9 cm et demi ; l’une des trois plaques de Lifou porte des ornements grossiers (texte, p. 164). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-14",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [1114, 2501, 1365, 3233],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bois, Képénéé",
+        "sansNom": true,
+        "ile": "Lifou",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "14",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 14 : peigne de bois brun de Képénéé (Lifou), plaque plate de 5 cm de large, 6 cm et demi de haut, 6 dents (texte, p. 164). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-15",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [1380, 2588, 1548, 3185],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bois, Képénéé",
+        "sansNom": true,
+        "ile": "Lifou",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "15",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 15 : peigne de bois brun de Képénéé (Lifou), plaque plate de 3 cm et demi de large, 4 cm et demi de haut, 4 dents (texte, p. 164). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-16",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [1587, 2421, 1905, 3189],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bois à cimier en losanges, Médou-Eni",
+        "sansNom": true,
+        "ile": "Maré",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "16",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 16 : peigne de bois de Médou-Eni (Maré), plaque de 7 cm sur 5 cm et demi, chapeautée d’un cimier de 4 cm divisé par des entailles en deux losanges et une tête pentagonale, comme aux manches de couteaux de bois ; 8 dents de 7 cm. La plaque porte des chiffres et des lettres d’écriture européenne (texte, p. 164). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-17",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [1917, 2469, 2192, 3197],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bois à tige excentrée, Médou-Eni",
+        "sansNom": true,
+        "ile": "Maré",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "17",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 17 : peigne de bois de Médou-Eni (Maré), plaque de 6 cm sur 5 cm portant une tige excentrée à tête entaillée, 6 dents de 8 cm. La plaque porte des chiffres et des lettres d’écriture européenne (texte, p. 164). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-46-18",
+      "source": "sarasin-1929",
+      "pagePdf": 25,
+      "zoom": 4,
+      "cadre": [2191, 2380, 2404, 3279],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 0.7,
+        "trouMaxi": 100
+      },
+      "fiche": {
+        "nom": "Peigne de bois grossier à quatre dents, Pénélo",
+        "sansNom": true,
+        "ile": "Maré",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "46",
+          "figure": "18",
+          "contexte": "Planche 46 de l’atlas (peignes néo-calédoniens et loyaltiens), fig. 18 : peigne de bois très grossier de Pénélo (Maré), plaque épaisse, effilée vers le haut et coupée droit, 4 dents de 11 cm et demi (texte, p. 164). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-36-4",
+      "source": "sarasin-1929",
+      "pagePdf": 26,
+      "zoom": 4,
+      "cadre": [2078, 295, 2342, 1655],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 200,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Figure funéraire de bois, Natikétiouan",
+        "sansNom": true,
+        "ile": "Lifou",
+        "type": "figure-humaine",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "36",
+          "figure": "4",
+          "contexte": "Planche 36 de l’atlas, fig. 4 : figure de bois très altérée, dont il ne reste que la tête et la poitrine, hauteur 1 m 70, donnée à Sarasin par le grand-chef de Nathalo (Lifou). Elle se dressait sur la tombe de ses ancêtres au village côtier de Natikétiouan ; selon lui, ce n’est pas un faîtage mais une figure funéraire (texte, p. 155). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-35-3",
+      "source": "sarasin-1929",
+      "pagePdf": 27,
+      "zoom": 4,
+      "cadre": [1870, 1860, 2380, 3160],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 215,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Faîtage en colonne à trois pointes, Nathalo",
+        "sansNom": true,
+        "ile": "Lifou",
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "usage": "accord-coutumier",
+        "dires": [],
+        "releve": {
+          "planche": "35",
+          "figure": "3",
+          "contexte": "Planche 35 de l’atlas, fig. 3 : faîtage de l’ancienne case du chef à Nathalo (Lifou), colonne ronde ornée du motif calédonien d’un renflement en losange, de deux bourrelets et de deux demi-cônes, qui se termine par trois fortes pointes naturelles. Sarasin écrit que seuls les chefs pouvaient porter de tels faîtages (texte, p. 155). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-23-2",
+      "source": "sarasin-1929",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [885, 350, 1340, 1405],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Hache à lame de pierre sur manche fourchu, Kanala",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "23",
+          "figure": "2",
+          "contexte": "Planche 23 de l’atlas, fig. 2 : hache de Kanala, la lame de pierre prise dans une courte fourche en haut du manche, 35 cm de long (texte, p. 118). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-23-3",
+      "source": "sarasin-1929",
+      "pagePdf": 28,
+      "zoom": 4,
+      "cadre": [1420, 370, 1710, 1510],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Hache à lame de pierre sur manche fourchu, Kanala",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "23",
+          "figure": "3",
+          "contexte": "Planche 23 de l’atlas, fig. 3 : seconde hache de Kanala à courte fourche, 39 cm de long (texte, p. 118). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-sarasin1929-25-1",
+      "source": "sarasin-1929",
+      "pagePdf": 29,
+      "zoom": 4,
+      "cadre": [215, 350, 905, 1800],
+      "rotation": 0,
+      "masques": [],
+      "seuil": 205,
+      "tailleMini": 20000,
+      "silhouette": {
+        "flou": 1.5,
+        "trouMaxi": 10000000
+      },
+      "fiche": {
+        "nom": "Herminette à manche coudé, Kanala",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "25",
+          "figure": "1",
+          "contexte": "Planche 25 de l’atlas, fig. 1 : herminette de Kanala, manche rond de 43 cm et pièce coudée de 19 cm sur laquelle la lame de pierre est ligaturée (texte, p. 121). Pièce de la collection rapportée par Sarasin et donnée au musée de Bâle. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
+        }
+      }
+    },
+    {
+      "id": "nc-edge-132-1",
+      "source": "edge-partington-1890",
+      "pagePdf": 294,
+      "zoom": 4,
+      "cadre": [1385, 160, 1815, 1020],
+      "rotation": 0,
+      "masques": [[215, 0, 290, 45], [255, 270, 335, 330]],
+      "seuil": 165,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Peigne à plaque ornée d’un éventail",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "132",
+          "figure": "1",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 132 (« New Caledonia »), n° 1 : « Comb of pale wood » (peigne de bois clair), longueur 7 pouces environ."
+        }
+      }
+    },
+    {
+      "id": "nc-edge-132-4",
+      "source": "edge-partington-1890",
+      "pagePdf": 294,
+      "zoom": 4,
+      "cadre": [1045, 290, 1310, 965],
+      "rotation": 0,
+      "masques": [[175, 225, 250, 262]],
+      "seuil": 165,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Hache de pierre emmanchée",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bois", "pierre"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "132",
+          "figure": "4",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 132 (« New Caledonia », collection von Hügel, Cambridge), n° 4 : « Stone axe » (hache de pierre)."
+        }
+      }
+    },
+    {
+      "id": "nc-edge-132-5",
+      "source": "edge-partington-1890",
+      "pagePdf": 294,
+      "zoom": 4,
+      "cadre": [676, 248, 935, 1125],
+      "rotation": 0,
+      "masques": [[120, 395, 230, 445]],
+      "seuil": 165,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Massue à visages sculptés",
+        "sansNom": true,
+        "type": "visage-yeux",
+        "supports": ["bois"],
+        "techniques": ["sculpture"],
+        "dires": [],
+        "releve": {
+          "planche": "132",
+          "figure": "5",
+          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 132 (« New Caledonia », British Museum), n° 5 : « Club of dark heavy wood » (massue de bois sombre et lourd), le dessin montre le haut du manche sculpté de visages ; un visage en est dessiné à côté."
         }
       }
     }
