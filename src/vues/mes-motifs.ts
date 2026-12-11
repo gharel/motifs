@@ -22,7 +22,7 @@ export const vueMesMotifs: Vue = {
     const liste = [...mesMotifs()].sort((a, b) => b.modifie.localeCompare(a.modifie));
     section.innerHTML = `
       <div class="tete-vue"><div><h1 id="t-mes-motifs">Mes motifs</h1><p class="ui-note">Vos relevés (pétroglyphe, objet de musée, dessin d’un aîné), vectorisés sur cet appareil et jamais envoyés.</p></div>
-        <a class="ui-btn" href="#/import">${icone("photo")}Importer un motif</a></div>
+        <div class="rangee"><a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/reglages/prive">${icone("cadenas")}Contenu privé</a><a class="ui-btn" href="#/import">${icone("photo")}Importer un motif</a></div></div>
       ${
         liste.length
           ? `<p class="ui-note" style="margin-bottom:12px">${pluriel(liste.length, "motif")} · inclus dans la sauvegarde (Réglages)</p>

@@ -22,8 +22,28 @@
       })();
     </script>
     <script type="module" src="/src/main.ts"></script>
+    <style>
+      /* Écran de lancement (comme Hometastic) : affiché dès la page reçue, retiré par main.ts quand l’appli est prête. */
+      #lancement { position: fixed; inset: 0; z-index: 1000; display: grid; place-content: center; justify-items: center; gap: 14px;
+        background: #ffffff; color: #6b4f37; font: 600 22px/1.2 system-ui, -apple-system, sans-serif; transition: opacity 0.25s ease; }
+      #lancement img { width: 88px; height: 88px; }
+      #lancement .lancement-barre { width: 96px; height: 4px; overflow: hidden; border-radius: 2px; background: rgb(107 79 55 / 0.15); }
+      #lancement .lancement-avance { display: block; width: 100%; height: 100%; border-radius: 2px; background: #8a6a4c;
+        transform-origin: left center; transform: scaleX(0.9); animation: lancement-remplir 3s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+      #lancement.fini .lancement-avance { transform: scaleX(1); animation: none; }
+      @keyframes lancement-remplir { from { transform: scaleX(0.05); } to { transform: scaleX(0.9); } }
+      #lancement.fini { opacity: 0; pointer-events: none; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #lancement { background: #0a0a0a; color: #d9c2a8; } }
+      :root[data-theme="dark"] #lancement { background: #0a0a0a; color: #d9c2a8; }
+      @media (prefers-reduced-motion: reduce) { #lancement { transition: none; } }
+    </style>
   </head>
   <body>
+    <div id="lancement" role="status" aria-label="Chargement de Motifs">
+      <img src="icones/favicon.svg" alt="" />
+      <span>Motifs</span>
+      <span class="lancement-barre" aria-hidden="true"><span class="lancement-avance"></span></span>
+    </div>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
       <defs>
         <symbol id="i-catalogue" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /></symbol>

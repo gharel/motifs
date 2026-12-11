@@ -173,5 +173,9 @@ export const vueReglages: Vue = {
       annoncer(etatPrive.textContent);
     });
     if (params[0] === "calibrer") section.querySelector<HTMLElement>("#calibrer")?.scrollIntoView();
+    if (params[0] === "prive") {
+      section.querySelector<HTMLElement>("#prive")?.scrollIntoView();
+      setTimeout(() => section.querySelector<HTMLInputElement>("#mot-de-passe")?.focus({ preventScroll: true }), 50);
+    }
   },
 };

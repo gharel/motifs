@@ -201,7 +201,19 @@ async function demarrer() {
   }
   if (!location.hash) history.replaceState(null, "", "#/catalogue");
   await afficher();
+  finirLancement();
 }
+
+/** Écran de lancement (index.html) : retiré en fondu quand le premier écran est affiché, au plus tard après 10 s. */
+function finirLancement() {
+  const l = document.getElementById("lancement");
+  if (!l || l.dataset.fin) return;
+  l.dataset.fin = "1";
+  l.classList.add("fini");
+  l.setAttribute("aria-hidden", "true");
+  setTimeout(() => l.remove(), 300);
+}
+setTimeout(finirLancement, 10_000);
 void demarrer();
 
 /** Après une modification de Mes motifs ou une restauration : relire les motifs personnels. */
