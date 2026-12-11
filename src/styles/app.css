@@ -2047,3 +2047,46 @@ a.badge-lien:focus-visible {
   font-size: 13px;
   font-variant-numeric: tabular-nums;
 }
+
+/* Cartes à variantes (spec 028) : la vignette défile ; le lien couvre la vignette, les flèches sont posées dessus. */
+.carte-variantes .lien-vignette {
+  position: absolute;
+  inset: 0;
+}
+.carte-variantes .vignette {
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
+.carte-variantes .lien-texte {
+  color: inherit;
+  text-decoration: none;
+}
+.carte-variantes .lien-texte:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+}
+.variante-carte {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  background: var(--card);
+  opacity: 0.92;
+}
+.variante-carte.precedente {
+  left: 6px;
+}
+.variante-carte.suivante {
+  right: 6px;
+}
+@media (hover: hover) {
+  .carte-variantes:not(:hover):not(:focus-within) .variante-carte {
+    opacity: 0;
+  }
+}
+.grille.compacte .variante-carte {
+  display: none;
+}

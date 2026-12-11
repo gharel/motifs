@@ -1,10 +1,10 @@
 // Catalogue (spec 002) : recherche, filtres combinables, carte des aires, grille de cartes.
 
-import { AIRES, ileDistincte, MATIERES, ORDRE_AIRES, REGIONS, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
-import { nomEntree, regrouper } from "../coeur/entrees";
+import { AIRES, ileDistincte, MATIERES, motif, ORDRE_AIRES, REGIONS, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
+import { nomEntree, regrouper, trier } from "../coeur/entrees";
 import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/recherche";
 import { ecrireReglage, reglage } from "../stockage";
-import { esc, FINE, icone, pluriel } from "../outils";
+import { esc, FINE, icone, NBSP, pluriel } from "../outils";
 import { remplirParLots } from "./lots";
 import type { Motif, Technique } from "../types";
 import type { Vue } from "./vue";
@@ -38,21 +38,79 @@ function options(valeurs: [string, string][], courant: string, tous: string): st
   return `<option value="">${esc(tous)}</option>${valeurs.map(([v, l]) => `<option value="${esc(v)}"${v === courant ? " selected" : ""}>${esc(l)}</option>`).join("")}`;
 }
 
-/** Carte d’un motif ; `variantes` > 1 : carte d’une entrée regroupée (spec 028). */
-export function carte(m: Motif, variantes = 1): string {
+/** Carte d’un motif ; avec plusieurs variantes (spec 028), on les fait défiler sur la vignette (flèches ou glissement). */
+export function carte(m: Motif, variantes: readonly Motif[] = [m]): string {
   const trad = traduction(m) ?? (m.personnel ? (m.autresNoms[0] ?? null) : null);
   const aire = AIRES[m.aire];
-  const nom = variantes > 1 ? nomEntree(m.nom) : m.nom;
-  return `<a class="carte-motif" href="#/motif/${encodeURIComponent(m.id)}" style="--aire:${aire.couleur}">
-    <div class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}${m.personnel ? '<span class="ui-badge">Mon motif</span>' : ""}</div>
-    <div class="texte"><span class="nom">${esc(nom)}</span>${trad ? `<span class="trad">${esc(trad)}</span>` : ""}${variantes > 1 ? `<span class="variantes">${variantes} variantes</span>` : ""}
-    <span class="aire"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}${ileDistincte(m) ? ` · ${esc(ileDistincte(m)!)}` : ""}</span></div>
+  const n = variantes.length;
+  const nom = n > 1 ? nomEntree(m.nom) : m.nom;
+  const lien = `#/motif/${encodeURIComponent(m.id)}`;
+  const badge = m.personnel ? '<span class="ui-badge">Mon motif</span>' : "";
+  const texte = `<span class="nom">${esc(nom)}</span>${trad ? `<span class="trad">${esc(trad)}</span>` : ""}${n > 1 ? `<span class="variantes" data-compteur>1${NBSP}/${NBSP}${n} variantes</span>` : ""}
+    <span class="aire"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}${ileDistincte(m) ? ` · ${esc(ileDistincte(m)!)}` : ""}</span>`;
+  if (n < 2)
+    return `<a class="carte-motif" href="${lien}" style="--aire:${aire.couleur}">
+    <div class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}${badge}</div>
+    <div class="texte">${texte}</div>
   </a>`;
+  const ids = trier(variantes, "livre").map((v) => v.id);
+  return `<div class="carte-motif carte-variantes" style="--aire:${aire.couleur}" data-variantes="${esc(ids.join(" "))}" data-rang="${Math.max(0, ids.indexOf(m.id))}">
+    <div class="vignette"><a class="lien-vignette" href="${lien}" tabindex="-1" aria-hidden="true" draggable="false">${svgMotif(m, 'aria-hidden="true"', "photo")}</a>${badge}
+      <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm variante-carte precedente" type="button" data-pas="-1" aria-label="Variante précédente de ${esc(nom)}">${icone("gauche")}</button>
+      <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm variante-carte suivante" type="button" data-pas="1" aria-label="Variante suivante de ${esc(nom)}">${icone("droite")}</button></div>
+    <a class="texte lien-texte" href="${lien}">${texte}</a>
+  </div>`;
+}
+
+/** Fait défiler les variantes des cartes de `racine` : flèches, et glissement horizontal sur la vignette. */
+export function gererVariantes(racine: HTMLElement): void {
+  const changer = (c: HTMLElement, pas: number) => {
+    const ids = (c.dataset.variantes ?? "").split(" ");
+    const rang = (Number(c.dataset.rang) + pas + ids.length) % ids.length;
+    const v = motif(ids[rang]);
+    if (!v) return;
+    c.dataset.rang = String(rang);
+    c.querySelector(".lien-vignette")!.innerHTML = svgMotif(v, 'aria-hidden="true"', "photo");
+    const lien = `#/motif/${encodeURIComponent(v.id)}`;
+    c.querySelectorAll<HTMLAnchorElement>("a").forEach((a) => (a.href = lien));
+    c.querySelector("[data-compteur]")!.textContent = `${rang + 1}${NBSP}/${NBSP}${ids.length} variantes`;
+  };
+  racine.addEventListener("click", (e) => {
+    const b = (e.target as Element).closest<HTMLElement>(".variante-carte");
+    if (!b) return;
+    e.preventDefault();
+    changer(b.closest<HTMLElement>(".carte-variantes")!, Number(b.dataset.pas));
+  });
+  // Sur la vignette : glisser change de variante, toucher ouvre la fiche (géré ici, le clic natif est neutralisé :
+  // certains navigateurs n’en émettent pas après un glissement).
+  let depart: { x: number; y: number; t: number; carte: HTMLElement } | null = null;
+  racine.addEventListener("pointerdown", (e) => {
+    const v = (e.target as Element).closest<HTMLElement>(".carte-variantes .vignette");
+    depart = v && !(e.target as Element).closest("button") && e.isPrimary ? { x: e.clientX, y: e.clientY, t: e.timeStamp, carte: v.parentElement! } : null;
+  });
+  racine.addEventListener("pointerup", (e) => {
+    if (!depart) return;
+    const dx = e.clientX - depart.x;
+    const dy = e.clientY - depart.y;
+    if (Math.abs(dx) > 40 && Math.abs(dy) < 40) changer(depart.carte, dx < 0 ? 1 : -1);
+    else if (Math.abs(dx) < 10 && Math.abs(dy) < 10 && e.timeStamp - depart.t < 600 && e.button <= 0)
+      location.hash = depart.carte.querySelector<HTMLAnchorElement>(".lien-vignette")!.getAttribute("href")!;
+    depart = null;
+  });
+  racine.addEventListener("pointercancel", () => (depart = null));
+  racine.addEventListener(
+    "click",
+    (e) => {
+      if ((e.target as Element).closest(".lien-vignette")) e.preventDefault();
+    },
+    true,
+  );
 }
 
 /** Vignettes compactes (spec 028) : un réglage de l’appareil, commun au catalogue et à Mes motifs. */
 export function compact(): boolean {
-  return reglage<boolean>("vignettes-compactes", false);
+  // Pas encore choisi : compactes sur téléphone (écran de moins de 640 px), grandes ailleurs.
+  return reglage<boolean | null>("vignettes-compactes", null) ?? matchMedia("(max-width: 639px)").matches;
 }
 export function boutonCompact(): string {
   const c = compact();
@@ -110,7 +168,7 @@ function dessiner(focusSur?: string) {
 
   const grille = section.querySelector(".grille")!;
   grille.classList.toggle("compacte", compact());
-  remplirParLots(grille, entrees, (e) => carte(e.motif, e.variantes.length));
+  remplirParLots(grille, entrees, (e) => carte(e.motif, e.variantes));
   const vide = section.querySelector<HTMLElement>(".vide")!;
   vide.hidden = resultats.length > 0;
   if (!resultats.length) {
@@ -161,6 +219,7 @@ function preparer() {
       <div class="grille"></div>
       <div class="vide" hidden></div>
     </div>`;
+  gererVariantes(section);
   section.addEventListener("input", (e) => {
     const cible = e.target as HTMLInputElement;
     if (cible.id === "recherche") {

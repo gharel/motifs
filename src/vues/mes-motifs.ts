@@ -7,7 +7,7 @@ import { AIRES, definirPersonnels, mesMotifs, ORDRE_AIRES, SUPPORTS, TYPES } fro
 import { annoncer, confirmer, esc, icone, identifiant, NBSP, pluriel } from "../outils";
 import { ecrire, ecrireEnLot, lister } from "../stockage";
 import type { AireOuAutre, MonMotif, Support, TypeMotif } from "../types";
-import { basculerCompact, boutonCompact, carte, compact } from "./catalogue";
+import { basculerCompact, boutonCompact, carte, compact, gererVariantes } from "./catalogue";
 import { remplirParLots } from "./lots";
 import { cleMotif, type Entree, FILTRES_PERSO_VIDES, type FiltresPerso, filtresPersoActifs, filtrerPerso, lettre, nomEntree, regrouper, SOURCES_PERSO, type SourcePerso, sourcePerso } from "../coeur/entrees";
 import type { Vue } from "./vue";
@@ -57,7 +57,7 @@ function cartePerso(e: Entree<MonMotif>): string {
   const m = e.motif;
   const n = e.variantes.length;
   const nom = n > 1 ? nomEntree(m.nom) : m.nom;
-  return `<div class="carte-perso">${carte(m, n)}<div class="rangee actions-perso">
+  return `<div class="carte-perso">${carte(m, e.variantes)}<div class="rangee actions-perso">
     <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/import/${encodeURIComponent(m.id)}" aria-label="Modifier ${esc(m.nom)}">${icone("crayon")}Modifier</a>
     <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-dupliquer="${esc(m.id)}" aria-label="Dupliquer ${esc(m.nom)}">${icone("copier")}</button>
     <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-supprimer="${esc(m.id)}" aria-label="Supprimer ${esc(nom)}${n > 1 ? ` et ses ${n} variantes` : ""}">${icone("poubelle")}</button>
@@ -118,6 +118,10 @@ export const vueMesMotifs: Vue = {
           : `<div class="vide"><p>Aucun motif personnel pour l’instant. Photographiez un relevé (dessin à l’encre, estampage, photo d’objet bien contrastée) ou importez un SVG : il sera tracé ici, sur l’appareil.</p><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/import">Importer un motif</a></div>`
       }`;
     if (liste.length) dessinerListe(section);
+    if (!section.dataset.variantes) {
+      gererVariantes(section);
+      section.dataset.variantes = "1";
+    }
     section.oninput = (e) => {
       const c = e.target as HTMLInputElement;
       if (c.id !== "p-recherche") return;
