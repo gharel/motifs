@@ -19,6 +19,12 @@ async function recharger() {
 // ---------- Liste (specs 009 et 028 : lots, entrées regroupées, filtres) ----------
 
 let filtresPerso: FiltresPerso = { ...FILTRES_PERSO_VIDES };
+/** Mode édition (Modifier, Dupliquer, Supprimer sous chaque carte), le temps de la session. */
+let modeEdition = false;
+
+function boutonEdition(): string {
+  return `<button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-edition aria-pressed="${modeEdition}">${icone(modeEdition ? "coche" : "crayon")}${modeEdition ? "Terminer" : "Modifier la liste"}</button>`;
+}
 
 function lireFiltres(requete: URLSearchParams): FiltresPerso {
   const tri = requete.get("tri");
@@ -66,9 +72,10 @@ function dessinerListe(section: HTMLElement, focusSur?: string) {
   const total = entrees.length === resultats.length ? pluriel(resultats.length, "motif") : `${pluriel(entrees.length, "entrée")} · ${pluriel(resultats.length, "motif")}`;
   section.querySelector(".compteur")!.innerHTML = `<span>${total}${actifs ? "" : " · inclus dans la sauvegarde (Réglages)"}</span>${
     actifs ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" data-effacer>Effacer les filtres</button>` : ""
-  }${boutonCompact()}`;
+  }<span class="bascules">${boutonEdition()}${boutonCompact()}</span>`;
   const grille = section.querySelector(".grille")!;
   grille.classList.toggle("compacte", compact());
+  grille.classList.toggle("edition", modeEdition);
   remplirParLots(grille, entrees, cartePerso);
   const vide = section.querySelector<HTMLElement>(".vide-filtres")!;
   vide.hidden = entrees.length > 0;
@@ -107,7 +114,7 @@ export const vueMesMotifs: Vue = {
         <div class="rangee"><a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/reglages/prive">${icone("cadenas")}Contenu privé</a><a class="ui-btn" href="#/import">${icone("photo")}Importer un motif</a></div></div>
       ${
         liste.length
-          ? `<div class="catalogue">${barreFiltres(liste)}<p class="compteur" aria-live="polite"></p><div class="grille"></div><div class="vide vide-filtres" hidden></div></div>`
+          ? `<div class="catalogue liste-perso">${barreFiltres(liste)}<p class="compteur" aria-live="polite"></p><div class="grille"></div><div class="vide vide-filtres" hidden></div></div>`
           : `<div class="vide"><p>Aucun motif personnel pour l’instant. Photographiez un relevé (dessin à l’encre, estampage, photo d’objet bien contrastée) ou importez un SVG : il sera tracé ici, sur l’appareil.</p><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/import">Importer un motif</a></div>`
       }`;
     if (liste.length) dessinerListe(section);
@@ -129,6 +136,13 @@ export const vueMesMotifs: Vue = {
       if (cible.closest("[data-compact]")) {
         basculerCompact(section);
         section.querySelector<HTMLElement>("[data-compact]")?.focus();
+        return;
+      }
+      if (cible.closest("[data-edition]")) {
+        modeEdition = !modeEdition;
+        section.querySelector(".grille")!.classList.toggle("edition", modeEdition);
+        section.querySelector("[data-edition]")!.outerHTML = boutonEdition();
+        section.querySelector<HTMLElement>("[data-edition]")?.focus();
         return;
       }
       if (cible.closest("[data-effacer]")) {

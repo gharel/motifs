@@ -1,7 +1,7 @@
 // Fiche motif (spec 003) : tracé en grand, ce que disent les sources, relevé, statut d’usage,
 // actions vers l’atelier, le gabarit et le calque, voisins de la même aire.
 
-import { cleEntree, nomEntree } from "../coeur/entrees";
+import { cleEntree, trier } from "../coeur/entrees";
 import { AIRES, alerteUsage, citationCourte, ileDistincte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
@@ -66,7 +66,15 @@ function contenu(m: Motif): string {
       : `<div><dt>Sens</dt><dd>Non documenté.</dd></div>`;
   const v = voisins(m);
   const cle = cleEntree(m.id);
-  const variantes = cle === m.id ? [] : tous().filter((x) => cleEntree(x.id) === cle);
+  const variantes = cle === m.id ? [] : trier(tous().filter((x) => cleEntree(x.id) === cle), "livre");
+  const rang = variantes.findIndex((x) => x.id === m.id);
+  const voisine = (pas: number) => variantes[(rang + pas + variantes.length) % variantes.length];
+  const navVariantes =
+    variantes.length > 1
+      ? `<button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm variante-nav precedente" type="button" data-variante="${esc(voisine(-1).id)}" aria-label="Variante précédente : ${esc(voisine(-1).nom)}" title="Variante précédente">${icone("gauche")}</button>
+         <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm variante-nav suivante" type="button" data-variante="${esc(voisine(1).id)}" aria-label="Variante suivante : ${esc(voisine(1).nom)}" title="Variante suivante">${icone("droite")}</button>
+         <span class="variante-compteur">Variante ${rang + 1}${NBSP}/${NBSP}${variantes.length}</span>`
+      : "";
   return `
     <a class="ui-btn ui-btn--link retour" href="#/${m.personnel ? "mes-motifs" : "catalogue"}">${icone("retour")}${m.personnel ? "Mes motifs" : "Catalogue"}</a>
     <div class="titre-fiche">
@@ -98,6 +106,7 @@ function contenu(m: Motif): string {
         }
         <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" style="--aire:${AIRES[m.aire].couleur}" role="group" aria-label="${m.photo ? "Sculpture" : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
           ${svgMotif(m, `role="img" aria-label="${m.photo ? esc(legendeImage(m)) : `Tracé du motif ${esc(m.nom)}`}"`, "les-deux")}
+          ${navVariantes}
           <div class="commandes">
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="plus" aria-label="Zoomer" title="Zoomer">${icone("zoomplus")}</button>
             <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-zoom="moins" aria-label="Dézoomer" title="Dézoomer">${icone("zoommoins")}</button>
@@ -149,12 +158,6 @@ function contenu(m: Motif): string {
             : ""
         }
         ${
-          variantes.length > 1
-            ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Variantes de cette entrée</h2><p class="ui-card__description">${variantes.length} dessins pour «${FINE}${esc(nomEntree(m.nom))}${FINE}» dans la même case du livre.</p></div>
-              <div class="voisins variantes-entree">${variantes.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"${x.id === m.id ? ' class="courante" aria-current="page"' : ""}><span class="v">${svgMotif(x, 'aria-hidden="true"', "photo")}</span><span class="n">${esc(x.nom)}</span></a>`).join("")}</div></div>`
-            : ""
-        }
-        ${
           v.length
             ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Voisins ${esc(aire.lieu)}</h2><p class="ui-card__description">Même planche ou même type, dans la même aire.</p></div>
               <div class="voisins">${v.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"><span class="v">${svgMotif(x, 'aria-hidden="true"', "photo")}</span><span class="n">${esc(x.nom)}</span></a>`).join("")}</div></div>`
@@ -178,6 +181,37 @@ export const vueMotif: Vue = {
     section.innerHTML = contenu(m);
     const planche = section.querySelector<HTMLElement>("#planche")!;
     const z = zoomable(planche, planche.querySelector("svg")!);
+    // Variantes d’une entrée (spec 028) : flèches, touches ← → et glissement rapide d’un doigt ; l’historique ne s’allonge pas.
+    const allerVariante = (sens: "precedente" | "suivante") => {
+      const id = planche.querySelector<HTMLElement>(`.variante-nav.${sens}`)?.dataset.variante;
+      if (id) location.replace(`#/motif/${encodeURIComponent(id)}`);
+    };
+    planche.querySelector(".variante-nav.precedente")?.addEventListener("click", () => allerVariante("precedente"));
+    planche.querySelector(".variante-nav.suivante")?.addEventListener("click", () => allerVariante("suivante"));
+    if (planche.querySelector("[data-variante]")) {
+      let depart: { x: number; y: number; t: number; n: number } | null = null;
+      let doigts = 0;
+      planche.addEventListener("pointerdown", (e) => {
+        if ((e.target as Element).closest("button")) return;
+        doigts++;
+        depart = doigts === 1 ? { x: e.clientX, y: e.clientY, t: e.timeStamp, n: 1 } : null;
+      });
+      const fin = (e: PointerEvent) => {
+        doigts = Math.max(0, doigts - 1);
+        if (!depart || e.type !== "pointerup") return (depart = null);
+        const dx = e.clientX - depart.x;
+        const dy = e.clientY - depart.y;
+        if (e.timeStamp - depart.t < 600 && Math.abs(dx) > 70 && Math.abs(dy) < 50) allerVariante(dx < 0 ? "suivante" : "precedente");
+        depart = null;
+      };
+      planche.addEventListener("pointerup", fin);
+      planche.addEventListener("pointercancel", fin);
+      section.addEventListener("keydown", (e) => {
+        if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
+        if (e.key === "ArrowLeft") allerVariante("precedente");
+        if (e.key === "ArrowRight") allerVariante("suivante");
+      });
+    }
     planche.querySelectorAll<HTMLButtonElement>("[data-zoom]").forEach((b) =>
       b.addEventListener("click", () => (b.dataset.zoom === "plus" ? z.zoomer(1.4) : b.dataset.zoom === "moins" ? z.zoomer(1 / 1.4) : z.reinitialiser())),
     );

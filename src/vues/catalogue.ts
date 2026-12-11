@@ -106,7 +106,7 @@ function dessiner(focusSur?: string) {
 
   const entrees = regrouper(resultats);
   const total = entrees.length === resultats.length ? pluriel(resultats.length, "motif") : `${pluriel(entrees.length, "entrée")} · ${pluriel(resultats.length, "motif")}`;
-  section.querySelector(".compteur")!.innerHTML = `<span>${total}</span>${n ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="effacer">Effacer les filtres</button>` : ""}${boutonCompact()}`;
+  section.querySelector(".compteur")!.innerHTML = `<span>${total}</span>${n ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="effacer">Effacer les filtres</button>` : ""}<span class="bascules">${boutonCompact()}</span>`;
 
   const grille = section.querySelector(".grille")!;
   grille.classList.toggle("compacte", compact());
