@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { MonMotif } from "../types";
-import { cleEntree, FILTRES_PERSO_VIDES, filtrerPerso, lettre, nomEntree, regrouper, sourcePerso, trier } from "./entrees";
+import { cleEntree, cleMotif, FILTRES_PERSO_VIDES, filtrerPerso, lettre, nomEntree, regrouper, sourcePerso, trier } from "./entrees";
 
 const m = (id: string, nom: string, extra: Partial<MonMotif> = {}) =>
   ({ id, nom, autresNoms: [], aire: "marquises", type: "geometrique", note: "", modifie: "2026-12-01", ...extra }) as MonMotif;
@@ -10,6 +10,16 @@ describe("entrées (spec 028)", () => {
     expect(cleEntree("perso-patutiki-t1-p028-r0-d3")).toBe("perso-patutiki-t1-p028-r0");
     expect(cleEntree("perso-abc-123")).toBe("perso-abc-123");
     expect(cleEntree("mq-handy-01")).toBe("mq-handy-01");
+  });
+
+  it("corpus : même aire et même nom, toutes sources, sans accents ni espaces ; jamais entre aires", () => {
+    const k = (id: string, nom: string, aire = "marquises") => cleMotif({ id, nom, aire });
+    expect(k("mq-handy-1", "Kea")).toBe(k("mq-steinen-2", "kea"));
+    expect(k("mq-handy-3", "Mata hoata")).toBe(k("mq-steinen-4", "matahoata"));
+    expect(k("mq-x", "Tiki")).not.toBe(k("nz-x", "Tiki", "nouvelle-zelande"));
+    expect(cleMotif({ id: "perso-1", nom: "Kea", aire: "marquises", personnel: true })).toBe("perso-1");
+    const r = regrouper([{ id: "a", nom: "Kea", aire: "marquises" }, { id: "b", nom: "Poii", aire: "marquises" }, { id: "c", nom: "kéa", aire: "marquises" }]);
+    expect(r.map((e) => e.variantes.map((v) => v.id))).toEqual([["a", "c"], ["b"]]);
   });
 
   it("nom d’entrée sans le numéro final", () => {

@@ -1,7 +1,7 @@
 // Fiche motif (spec 003) : tracé en grand, ce que disent les sources, relevé, statut d’usage,
 // actions vers l’atelier, le gabarit et le calque, voisins de la même aire.
 
-import { cleEntree, trier } from "../coeur/entrees";
+import { cleMotif, trier } from "../coeur/entrees";
 import { AIRES, alerteUsage, citationCourte, ileDistincte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
@@ -65,8 +65,8 @@ function contenu(m: Motif): string {
       ? `<div><dt>Sens</dt><dd>Non documenté. Handy note qu’à la fin de la pratique, la seule chose sûre était que les motifs passaient pour décoratifs ; elle ne traduit les noms que lorsque la traduction paraît fiable.</dd><dd class="cite">Handy 1922, p.${NBSP}24</dd></div>`
       : `<div><dt>Sens</dt><dd>Non documenté.</dd></div>`;
   const v = voisins(m);
-  const cle = cleEntree(m.id);
-  const variantes = cle === m.id ? [] : trier(tous().filter((x) => cleEntree(x.id) === cle), "livre");
+  const cle = cleMotif(m);
+  const variantes = cle === m.id ? [] : trier(tous().filter((x) => cleMotif(x) === cle), "livre");
   const rang = variantes.findIndex((x) => x.id === m.id);
   const voisine = (pas: number) => variantes[(rang + pas + variantes.length) % variantes.length];
   const navVariantes =

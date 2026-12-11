@@ -9,7 +9,7 @@ import { ecrire, ecrireEnLot, lister } from "../stockage";
 import type { AireOuAutre, MonMotif, Support, TypeMotif } from "../types";
 import { basculerCompact, boutonCompact, carte, compact } from "./catalogue";
 import { remplirParLots } from "./lots";
-import { cleEntree, type Entree, FILTRES_PERSO_VIDES, type FiltresPerso, filtresPersoActifs, filtrerPerso, lettre, nomEntree, regrouper, SOURCES_PERSO, type SourcePerso, sourcePerso } from "../coeur/entrees";
+import { cleMotif, type Entree, FILTRES_PERSO_VIDES, type FiltresPerso, filtresPersoActifs, filtrerPerso, lettre, nomEntree, regrouper, SOURCES_PERSO, type SourcePerso, sourcePerso } from "../coeur/entrees";
 import type { Vue } from "./vue";
 
 async function recharger() {
@@ -162,8 +162,8 @@ export const vueMesMotifs: Vue = {
         await ecrire("mesMotifs", { ...structuredClone(m), id: identifiant("perso"), nom: `${m.nom} (copie)`, cree: maintenant, modifie: maintenant });
         annoncer(`« ${m.nom} » dupliqué.`);
       } else {
-        const cle = cleEntree(m.id);
-        const variantes = mesMotifs().filter((x) => cleEntree(x.id) === cle);
+        const cle = cleMotif(m);
+        const variantes = mesMotifs().filter((x) => cleMotif(x) === cle);
         const nom = variantes.length > 1 ? nomEntree(m.nom) : m.nom;
         const texte = variantes.length > 1 ? `Ses ${variantes.length} variantes seront retirées de cet appareil. Les frises qui les utilisent les perdront.` : "Le motif sera retiré de cet appareil. Les frises qui l’utilisent le perdront.";
         if (!(await confirmer(`Supprimer « ${nom} » ?`, texte, "Supprimer", true))) return;

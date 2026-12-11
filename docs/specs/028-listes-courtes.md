@@ -24,10 +24,12 @@ Tests du cœur (`src/coeur/entrees.test.ts`) : clé d’entrée, nom sans numér
 
 ## Hors périmètre
 
-Pages numérotées (refusées par l’utilisateur). Regroupement des motifs du corpus.
+Pages numérotées (refusées par l’utilisateur). 
 
 ## Notes de livraison
 
 Vérifié sur la version construite (Playwright, son coupé) avec les 899 motifs privés : Mes motifs passe de 899 cartes à 353 entrées, affichées par 24 ; « raie » trouve 3 entrées (10 motifs) ; tome 2 + lettre M + ordre du livre écrits dans l’adresse ; vignettes compactes : page divisée par 1,6 environ ; catalogue 1 497 entrées pour 2 043 motifs. axe-core sans violation et aucun débordement à 320, 390, 820 et 1440 px, clair et sombre (Mes motifs, catalogue, fiche à variantes). En vignettes compactes, les boutons Modifier, Dupliquer et Supprimer de Mes motifs sont cachés (Modifier reste sur la fiche). Pas essayé sur un vrai téléphone.
 
 Retour du 11 décembre (capture iPhone) : carrousel à la place de la carte des variantes, mode édition, espace sous les filtres. Vérifié sur iPhone 13 simulé (WebKit) : actions cachées puis 24 visibles en édition, flèche et glissement passent d’une variante à l’autre.
+
+Ajout du 11 décembre : le **corpus** est regroupé aussi, par aire et nom (sans accents, signes ni espaces, toutes sources confondues : Kea de Handy et de von den Steinen ensemble ; « Mata hoata » avec « matahoata ») ; jamais entre deux aires ; titres descriptifs identiques regroupés de même. Catalogue : 835 entrées pour 1 144 motifs (sans le contenu privé) ; « kaake » : 18 variantes en une carte, carrousel sur la fiche.

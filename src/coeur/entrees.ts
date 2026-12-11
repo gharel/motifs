@@ -16,16 +16,33 @@ export function nomEntree(nom: string): string {
   return nom.replace(/\s*\(\d+\)$/, "");
 }
 
+interface Groupable {
+  id: string;
+  nom?: string;
+  aire?: string;
+  personnel?: boolean;
+}
+
+/**
+ * Clé de l’entrée d’un motif. Te Patutiki : même tome, page et case. Corpus : même aire et même nom
+ * (sans accents, signes ni espaces : « Mata hoata » et « matahoata » vont ensemble), quelle que soit la source.
+ * Autres motifs personnels : pas de regroupement.
+ */
+export function cleMotif(m: Groupable): string {
+  if (VARIANTE.test(m.id) || m.personnel || !m.nom || !m.aire) return cleEntree(m.id);
+  return `corpus:${m.aire}:${normaliser(m.nom).replace(/ /g, "")}`;
+}
+
 export interface Entree<T> {
   motif: T;
   variantes: T[];
 }
 
 /** Regroupe par entrée, dans l’ordre de la première apparition ; `motif` est la première variante rencontrée. */
-export function regrouper<T extends { id: string }>(liste: readonly T[]): Entree<T>[] {
+export function regrouper<T extends Groupable>(liste: readonly T[]): Entree<T>[] {
   const parCle = new Map<string, Entree<T>>();
   for (const m of liste) {
-    const cle = cleEntree(m.id);
+    const cle = cleMotif(m);
     const e = parCle.get(cle);
     if (e) e.variantes.push(m);
     else parCle.set(cle, { motif: m, variantes: [m] });
