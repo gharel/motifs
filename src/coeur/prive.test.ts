@@ -1,0 +1,32 @@
+import { describe, expect, it } from "vitest";
+import type { MonMotif } from "../types";
+import { aRetirer, chiffrer, dechiffrer, MotDePasseIncorrect } from "./prive";
+
+const motif = (id: string, nom = id) => ({ id, nom }) as MonMotif;
+
+describe("contenu privé (spec 027)", () => {
+  it("rend le contenu chiffré avec le bon mot de passe", async () => {
+    const contenu = { mesMotifs: [motif("perso-patutiki-a", "Aa niho")] };
+    const octets = await chiffrer(contenu, "cheval agrafe tonnerre", 1000);
+    expect(new TextDecoder().decode(octets)).not.toContain("Aa niho");
+    expect(await dechiffrer(octets, "cheval agrafe tonnerre")).toEqual(contenu);
+  });
+
+  it("refuse un mauvais mot de passe", async () => {
+    const octets = await chiffrer({ a: 1 }, "bon", 1000);
+    await expect(dechiffrer(octets, "mauvais")).rejects.toBeInstanceOf(MotDePasseIncorrect);
+  });
+
+  it("refuse un fichier étranger", async () => {
+    await expect(dechiffrer(new TextEncoder().encode("{\"application\":\"motifs\"} ".repeat(4)), "x")).rejects.toThrow("pas un contenu privé");
+  });
+
+  it("deux chiffrements du même contenu diffèrent (sel et vecteur au hasard)", async () => {
+    const [a, b] = await Promise.all([chiffrer({ a: 1 }, "m", 1000), chiffrer({ a: 1 }, "m", 1000)]);
+    expect(Array.from(a)).not.toEqual(Array.from(b));
+  });
+
+  it("ne retire que les motifs du contenu privé", () => {
+    expect(aRetirer([motif("perso-1"), motif("perso-patutiki-a"), motif("perso-patutiki-b")])).toEqual(["perso-patutiki-a", "perso-patutiki-b"]);
+  });
+});

@@ -26,7 +26,8 @@ function serviceWorker(): Plugin {
       const fichiers = lister(sortie)
         .map((f) => relative(sortie, f).replaceAll("\\", "/"))
         // Photos d'essences (18 Mo) : gardées à la première vue plutôt qu'à l'installation (sw.js).
-        .filter((f) => f !== "sw.js" && !f.endsWith(".map") && !f.startsWith("essences/"))
+        // Contenu privé chiffré (spec 027) : téléchargé seulement au déverrouillage.
+        .filter((f) => f !== "sw.js" && !f.endsWith(".map") && !f.startsWith("essences/") && !f.startsWith("prive/"))
         .sort();
       const empreinte = createHash("sha256");
       for (const f of fichiers) empreinte.update(f).update(readFileSync(join(sortie, f)));

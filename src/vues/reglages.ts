@@ -1,10 +1,12 @@
-// Réglages : calibrage de l’écran (008), sauvegarde et restauration (001).
+// Réglages : calibrage de l’écran (008), sauvegarde et restauration (001), contenu privé chiffré (027).
 
 import { CARTE, pxParMm } from "../coeur/divers";
+import { aRetirer, dechiffrer, MotDePasseIncorrect } from "../coeur/prive";
 import { lireTexte, nomFichier } from "../coeur/sauvegarde";
 import { definirPersonnels } from "../corpus";
 import { annoncer, confirmer, esc, FINE, icone, nombre, telecharger } from "../outils";
-import { ecrireReglage, exporter, lister, reglage, restaurer } from "../stockage";
+import { ecrireEnLot, ecrireReglage, exporter, lister, reglage, restaurer } from "../stockage";
+import type { MonMotif } from "../types";
 import type { Vue } from "./vue";
 
 export interface Calibrage {
@@ -60,6 +62,17 @@ function contenu(): string {
         </div>
         <p class="ui-note" id="etat-sauvegarde"></p>
       </div>
+      <form class="ui-card pile" id="prive" autocomplete="off">
+        <h2>Contenu privé</h2>
+        <p class="ui-note">Motifs d’usage personnel, gardés chiffrés. Avec le mot de passe, ils rejoignent Mes motifs sur cet appareil, sans rien envoyer.</p>
+        <label class="ui-label" for="mot-de-passe">Mot de passe</label>
+        <input class="ui-input" type="password" id="mot-de-passe" required autocomplete="current-password" spellcheck="false" />
+        <div class="rangee">
+          <button class="ui-btn" type="submit" id="deverrouiller">${icone("cadenas")}Déverrouiller</button>
+          <button class="ui-btn ui-btn--outline" type="button" id="retirer-prive">${icone("poubelle")}Retirer</button>
+        </div>
+        <p class="ui-note" id="etat-prive" role="status"></p>
+      </form>
     </div>`;
 }
 
@@ -124,6 +137,40 @@ export const vueReglages: Vue = {
       } catch (err) {
         etat.textContent = `La restauration a échoué, vos données n’ont pas changé : ${(err as Error).message}`;
       }
+    });
+    const etatPrive = section.querySelector("#etat-prive")!;
+    section.querySelector<HTMLFormElement>("#prive")!.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const champ = section.querySelector<HTMLInputElement>("#mot-de-passe")!;
+      const bouton = section.querySelector<HTMLButtonElement>("#deverrouiller")!;
+      bouton.disabled = true;
+      etatPrive.textContent = "Déchiffrement…";
+      try {
+        const reponse = await fetch("prive/patutiki.bin", { cache: "no-store" });
+        if (!reponse.ok) throw new Error("fichier introuvable (connexion ?)");
+        const contenu = (await dechiffrer(new Uint8Array(await reponse.arrayBuffer()), champ.value)) as { mesMotifs: MonMotif[] };
+        await ecrireEnLot("mesMotifs", contenu.mesMotifs);
+        definirPersonnels(await lister("mesMotifs"));
+        champ.value = "";
+        etatPrive.textContent = `${contenu.mesMotifs.length} motifs ajoutés à Mes motifs.`;
+        annoncer(etatPrive.textContent);
+      } catch (err) {
+        etatPrive.textContent = err instanceof MotDePasseIncorrect ? "Mot de passe incorrect." : `Le déverrouillage a échoué : ${(err as Error).message}`;
+      } finally {
+        bouton.disabled = false;
+      }
+    });
+    section.querySelector("#retirer-prive")!.addEventListener("click", async () => {
+      const ids = aRetirer(await lister("mesMotifs"));
+      if (!ids.length) {
+        etatPrive.textContent = "Aucun motif privé sur cet appareil.";
+        return;
+      }
+      if (!(await confirmer("Retirer le contenu privé ?", `${ids.length} motifs quittent Mes motifs sur cet appareil. Vos autres motifs restent.`, "Retirer", true))) return;
+      await ecrireEnLot("mesMotifs", [], ids);
+      definirPersonnels(await lister("mesMotifs"));
+      etatPrive.textContent = `${ids.length} motifs retirés.`;
+      annoncer(etatPrive.textContent);
     });
     if (params[0] === "calibrer") section.querySelector<HTMLElement>("#calibrer")?.scrollIntoView();
   },

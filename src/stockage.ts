@@ -68,6 +68,20 @@ export async function supprimer(nom: NomMagasin, id: string): Promise<void> {
   await requete(db.transaction(nom, "readwrite").objectStore(nom).delete(id));
 }
 
+/** Écrit (ou remplace, même identifiant) puis supprime, en une seule transaction : tout ou rien. */
+export async function ecrireEnLot<K extends NomMagasin>(nom: K, valeurs: Magasins[K][], aSupprimer: string[] = []): Promise<void> {
+  const db = await ouvrir();
+  const tx = db.transaction(nom, "readwrite");
+  const magasin = tx.objectStore(nom);
+  for (const v of valeurs) magasin.put(v);
+  for (const id of aSupprimer) magasin.delete(id);
+  await new Promise<void>((resoudre, rejeter) => {
+    tx.oncomplete = () => resoudre();
+    tx.onerror = () => rejeter(tx.error);
+    tx.onabort = () => rejeter(tx.error);
+  });
+}
+
 // ---------- Réglages courts (par appareil) ----------
 
 const PREFIXE = "motifs:";
