@@ -7,7 +7,7 @@ import { chiffrer, dechiffrer, PREFIXE_PATUTIKI } from "../../src/coeur/prive.ts
 const [, , entree, sortie] = process.argv;
 const motDePasse = process.env.MOTIFS_MOT_DE_PASSE ?? "";
 if (!entree || !sortie) throw new Error("Usage : node outils/prive/chiffrer.ts <sauvegarde.motifs.json> <sortie.bin>");
-if (motDePasse.length < 20) throw new Error("MOTIFS_MOT_DE_PASSE manque ou fait moins de 20 caractères.");
+if (motDePasse.length < 8) throw new Error("MOTIFS_MOT_DE_PASSE manque ou fait moins de 8 caractères.");
 const sauvegarde = JSON.parse(readFileSync(entree, "utf8")) as { application?: string; mesMotifs?: { id: string; usage: string }[] };
 if (sauvegarde.application !== "motifs" || !Array.isArray(sauvegarde.mesMotifs)) throw new Error("Ce n’est pas une sauvegarde de Motifs.");
 const motifs = sauvegarde.mesMotifs;

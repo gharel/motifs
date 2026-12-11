@@ -22,7 +22,7 @@ Tests du cœur (`src/coeur/prive.test.ts`) : aller-retour chiffrer puis déchiff
 
 ## Hors périmètre
 
-Comptes, partage du mot de passe, changement de mot de passe dans l’appli (on rechiffre avec l’outil). Un mot de passe facile à deviner reviendrait à publier l’ouvrage : il doit rester long et aléatoire.
+Comptes, partage du mot de passe, changement de mot de passe dans l’appli (on rechiffre avec l’outil). Mot de passe : code de 8 chiffres choisi par l’utilisateur (ADR 0007).
 
 ## Notes de livraison
 
