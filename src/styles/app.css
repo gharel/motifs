@@ -1452,12 +1452,12 @@ label.ui-btn:has(input:focus-visible) {
   display: grid;
   gap: 6px;
 }
+/* Badge au-dessus de l’explication : sur deux colonnes, le badge mangeait la moitié de la largeur sur téléphone. */
 .statut {
   display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 4px 10px;
-  align-items: start;
-  padding: 8px 0;
+  justify-items: start;
+  gap: 6px;
+  padding: 10px 0;
   border-bottom: 1px solid var(--border);
 }
 .statut:last-child {
