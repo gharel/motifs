@@ -1,0 +1,65 @@
+import { describe, expect, it } from "vitest";
+import type { MonMotif } from "../types";
+import { cleEntree, FILTRES_PERSO_VIDES, filtrerPerso, lettre, nomEntree, regrouper, sourcePerso, trier } from "./entrees";
+
+const m = (id: string, nom: string, extra: Partial<MonMotif> = {}) =>
+  ({ id, nom, autresNoms: [], aire: "marquises", type: "geometrique", note: "", modifie: "2026-12-01", ...extra }) as MonMotif;
+
+describe("entrées (spec 028)", () => {
+  it("clé d’entrée : sans le numéro de dessin pour Te Patutiki, inchangée sinon", () => {
+    expect(cleEntree("perso-patutiki-t1-p028-r0-d3")).toBe("perso-patutiki-t1-p028-r0");
+    expect(cleEntree("perso-abc-123")).toBe("perso-abc-123");
+    expect(cleEntree("mq-handy-01")).toBe("mq-handy-01");
+  });
+
+  it("nom d’entrée sans le numéro final", () => {
+    expect(nomEntree("Manu (3)")).toBe("Manu");
+    expect(nomEntree("Ipu (ouvert)")).toBe("Ipu (ouvert)");
+  });
+
+  it("regroupe les variantes dans l’ordre de première apparition", () => {
+    const r = regrouper([m("perso-patutiki-t1-p028-r0-d1", "A (2)"), m("x", "X"), m("perso-patutiki-t1-p028-r0-d0", "A (1)"), m("perso-patutiki-t1-p028-r1-d0", "B")]);
+    expect(r.map((e) => [e.motif.id, e.variantes.length])).toEqual([
+      ["perso-patutiki-t1-p028-r0-d1", 2],
+      ["x", 1],
+      ["perso-patutiki-t1-p028-r1-d0", 1],
+    ]);
+  });
+
+  it("source et lettre", () => {
+    expect(sourcePerso("perso-patutiki-t2-p047-r0-d0")).toBe("patutiki-2");
+    expect(sourcePerso("perso-patutiki-t1-p047-r0-d0")).toBe("patutiki-1");
+    expect(sourcePerso("perso-lu8-x")).toBe("releves");
+    expect(lettre("ènana")).toBe("E");
+    expect(lettre("’Ua")).toBe("U");
+    expect(lettre("…")).toBe("#");
+  });
+
+  it("filtre par texte (nom français, note, sans accents), source, lettre, type", () => {
+    const liste = [
+      m("perso-patutiki-t1-p030-r0-d0", "Hai", { autresNoms: ["Raie « Hai »"], note: "talisman protecteur", type: "animal" }),
+      m("perso-patutiki-t2-p031-r0-d0", "Ènana", { autresNoms: ["Homme"], type: "figure-humaine" }),
+      m("perso-1", "Mon relevé"),
+    ];
+    const f = (x: Partial<typeof FILTRES_PERSO_VIDES>) => filtrerPerso(liste, { ...FILTRES_PERSO_VIDES, ...x }).map((y) => y.nom);
+    expect(f({ texte: "raie" })).toEqual(["Hai"]);
+    expect(f({ texte: "PROTECTEUR" })).toEqual(["Hai"]);
+    expect(f({ texte: "enana" })).toEqual(["Ènana"]);
+    expect(f({ source: "releves" })).toEqual(["Mon relevé"]);
+    expect(f({ lettre: "E" })).toEqual(["Ènana"]);
+    expect(f({ type: "animal" })).toEqual(["Hai"]);
+  });
+
+  it("tris : récents, nom, ordre du livre (relevés à la fin)", () => {
+    const liste = [
+      m("perso-1", "Zèbre", { modifie: "2026-12-10" }),
+      m("perso-patutiki-t2-p031-r0-d0", "Ani (1)", { modifie: "2026-12-01" }),
+      m("perso-patutiki-t1-p100-r1-d0", "Manu (1)", { modifie: "2026-12-02" }),
+      m("perso-patutiki-t1-p028-r0-d10", "Aa niho (11)", { modifie: "2026-12-03" }),
+      m("perso-patutiki-t1-p028-r0-d2", "Aa niho (3)", { modifie: "2026-12-03" }),
+    ];
+    expect(trier(liste, "recents")[0].nom).toBe("Zèbre");
+    expect(trier(liste, "nom").map((x) => x.nom)).toEqual(["Aa niho (3)", "Aa niho (11)", "Ani (1)", "Manu (1)", "Zèbre"]);
+    expect(trier(liste, "livre").map((x) => x.nom)).toEqual(["Aa niho (3)", "Aa niho (11)", "Manu (1)", "Ani (1)", "Zèbre"]);
+  });
+});

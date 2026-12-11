@@ -5,40 +5,140 @@ import { binariser, gommer, niveauxDeGris, ramener, redresser, retirerTaches, se
 import { cheminsDeSvg, vectoriser } from "../coeur/vectoriser";
 import { AIRES, definirPersonnels, mesMotifs, ORDRE_AIRES, SUPPORTS, TYPES } from "../corpus";
 import { annoncer, confirmer, esc, icone, identifiant, NBSP, pluriel } from "../outils";
-import { ecrire, lister, supprimer } from "../stockage";
+import { ecrire, ecrireEnLot, lister } from "../stockage";
 import type { AireOuAutre, MonMotif, Support, TypeMotif } from "../types";
-import { carte } from "./catalogue";
+import { basculerCompact, boutonCompact, carte, compact } from "./catalogue";
+import { remplirParLots } from "./lots";
+import { cleEntree, type Entree, FILTRES_PERSO_VIDES, type FiltresPerso, filtresPersoActifs, filtrerPerso, lettre, nomEntree, regrouper, SOURCES_PERSO, type SourcePerso, sourcePerso } from "../coeur/entrees";
 import type { Vue } from "./vue";
 
 async function recharger() {
   definirPersonnels(await lister("mesMotifs"));
 }
 
-// ---------- Liste ----------
+// ---------- Liste (specs 009 et 028 : lots, entrées regroupées, filtres) ----------
+
+let filtresPerso: FiltresPerso = { ...FILTRES_PERSO_VIDES };
+
+function lireFiltres(requete: URLSearchParams): FiltresPerso {
+  const tri = requete.get("tri");
+  return {
+    texte: requete.get("q") ?? "",
+    source: (requete.get("source") as FiltresPerso["source"]) ?? "",
+    lettre: requete.get("lettre") ?? "",
+    type: requete.get("type") ?? "",
+    aire: requete.get("aire") ?? "",
+    tri: tri === "nom" || tri === "livre" ? tri : "recents",
+  };
+}
+
+function ecrireAdressePerso() {
+  const p = new URLSearchParams();
+  if (filtresPerso.texte) p.set("q", filtresPerso.texte);
+  for (const cle of ["source", "lettre", "type", "aire"] as const) if (filtresPerso[cle]) p.set(cle, filtresPerso[cle]);
+  if (filtresPerso.tri !== "recents") p.set("tri", filtresPerso.tri);
+  const q = p.toString();
+  history.replaceState(null, "", `#/mes-motifs${q ? `?${q}` : ""}`);
+}
+
+function choix(id: string, libelle: string, valeurs: [string, string][], courant: string, tous: string | null): string {
+  return `<select class="ui-select" id="${id}" aria-label="${esc(libelle)}">${tous !== null ? `<option value="">${esc(tous)}</option>` : ""}${valeurs
+    .map(([v, l]) => `<option value="${esc(v)}"${v === courant ? " selected" : ""}>${esc(l)}</option>`)
+    .join("")}</select>`;
+}
+
+function cartePerso(e: Entree<MonMotif>): string {
+  const m = e.motif;
+  const n = e.variantes.length;
+  const nom = n > 1 ? nomEntree(m.nom) : m.nom;
+  return `<div class="carte-perso">${carte(m, n)}<div class="rangee actions-perso">
+    <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/import/${encodeURIComponent(m.id)}" aria-label="Modifier ${esc(m.nom)}">${icone("crayon")}Modifier</a>
+    <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-dupliquer="${esc(m.id)}" aria-label="Dupliquer ${esc(m.nom)}">${icone("copier")}</button>
+    <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-supprimer="${esc(m.id)}" aria-label="Supprimer ${esc(nom)}${n > 1 ? ` et ses ${n} variantes` : ""}">${icone("poubelle")}</button>
+  </div></div>`;
+}
+
+function dessinerListe(section: HTMLElement, focusSur?: string) {
+  const tout = mesMotifs();
+  const resultats = filtrerPerso(tout, filtresPerso);
+  const entrees = regrouper(resultats);
+  const actifs = filtresPersoActifs(filtresPerso);
+  const total = entrees.length === resultats.length ? pluriel(resultats.length, "motif") : `${pluriel(entrees.length, "entrée")} · ${pluriel(resultats.length, "motif")}`;
+  section.querySelector(".compteur")!.innerHTML = `<span>${total}${actifs ? "" : " · inclus dans la sauvegarde (Réglages)"}</span>${
+    actifs ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" data-effacer>Effacer les filtres</button>` : ""
+  }${boutonCompact()}`;
+  const grille = section.querySelector(".grille")!;
+  grille.classList.toggle("compacte", compact());
+  remplirParLots(grille, entrees, cartePerso);
+  const vide = section.querySelector<HTMLElement>(".vide-filtres")!;
+  vide.hidden = entrees.length > 0;
+  vide.innerHTML = `<p>Aucun de vos motifs ne correspond${filtresPerso.texte ? ` à «${NBSP}${esc(filtresPerso.texte)}${NBSP}»` : ""}. Essayez un autre mot (nom marquisien, nom français, sens) ou retirez un filtre.</p><button class="ui-btn ui-btn--outline ui-btn--sm" type="button" data-effacer>Effacer les filtres</button>`;
+  ecrireAdressePerso();
+  if (focusSur) section.querySelector<HTMLElement>(focusSur)?.focus();
+}
+
+function barreFiltres(liste: readonly MonMotif[]): string {
+  const f = filtresPerso;
+  const sources = (Object.keys(SOURCES_PERSO) as SourcePerso[]).filter((x) => liste.some((m) => sourcePerso(m.id) === x));
+  const lettres = [...new Set(liste.map((m) => lettre(m.nom)))].sort();
+  const types = (Object.keys(TYPES) as TypeMotif[]).filter((t) => liste.some((m) => m.type === t));
+  const aires = ORDRE_AIRES.filter((a) => liste.some((m) => m.aire === a));
+  const autre = liste.some((m) => m.aire === "autre");
+  return `<div class="rangee barre-filtres">
+      <label class="recherche"><span class="sr-only">Rechercher dans mes motifs</span>${icone("recherche")}
+        <input class="ui-input" type="search" id="p-recherche" placeholder="Nom, nom français, sens${NBSP}: raie, protection…" value="${esc(f.texte)}" autocomplete="off" enterkeyhint="search" /></label>
+      <div class="defilant selecteurs">
+        ${sources.length > 1 ? choix("p-source", "Source", sources.map((x) => [x, SOURCES_PERSO[x]]), f.source, "Toutes les sources") : ""}
+        ${choix("p-lettre", "Lettre initiale", lettres.map((l) => [l, l === "#" ? "Autre signe" : l]), f.lettre, "Toutes les lettres")}
+        ${choix("p-type", "Sujet", types.map((t) => [t, TYPES[t]]), f.type, "Tous les sujets")}
+        ${aires.length + (autre ? 1 : 0) > 1 ? choix("p-aire", "Aire", [...aires.map((a): [string, string] => [a, AIRES[a].nom]), ...(autre ? [["autre", "Autre"] as [string, string]] : [])], f.aire, "Toutes les aires") : ""}
+        ${choix("p-tri", "Tri", [["recents", "Plus récents"], ["nom", "Par nom"], ["livre", "Ordre du livre"]], f.tri, null)}
+      </div>
+    </div>`;
+}
 
 export const vueMesMotifs: Vue = {
-  async afficher(section) {
+  async afficher(section, _params, requete) {
     await recharger().catch(() => {});
-    const liste = [...mesMotifs()].sort((a, b) => b.modifie.localeCompare(a.modifie));
+    filtresPerso = lireFiltres(requete ?? new URLSearchParams());
+    const liste = mesMotifs();
     section.innerHTML = `
       <div class="tete-vue"><div><h1 id="t-mes-motifs">Mes motifs</h1><p class="ui-note">Vos relevés (pétroglyphe, objet de musée, dessin d’un aîné), vectorisés sur cet appareil et jamais envoyés.</p></div>
         <div class="rangee"><a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/reglages/prive">${icone("cadenas")}Contenu privé</a><a class="ui-btn" href="#/import">${icone("photo")}Importer un motif</a></div></div>
       ${
         liste.length
-          ? `<p class="ui-note" style="margin-bottom:12px">${pluriel(liste.length, "motif")} · inclus dans la sauvegarde (Réglages)</p>
-             <div class="grille">${liste
-               .map(
-                 (m) => `<div class="carte-perso">${carte(m)}<div class="rangee actions-perso">
-                   <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/import/${encodeURIComponent(m.id)}" aria-label="Modifier ${esc(m.nom)}">${icone("crayon")}Modifier</a>
-                   <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-dupliquer="${esc(m.id)}" aria-label="Dupliquer ${esc(m.nom)}">${icone("copier")}</button>
-                   <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-supprimer="${esc(m.id)}" aria-label="Supprimer ${esc(m.nom)}">${icone("poubelle")}</button>
-                 </div></div>`,
-               )
-               .join("")}</div>`
+          ? `<div class="catalogue">${barreFiltres(liste)}<p class="compteur" aria-live="polite"></p><div class="grille"></div><div class="vide vide-filtres" hidden></div></div>`
           : `<div class="vide"><p>Aucun motif personnel pour l’instant. Photographiez un relevé (dessin à l’encre, estampage, photo d’objet bien contrastée) ou importez un SVG : il sera tracé ici, sur l’appareil.</p><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/import">Importer un motif</a></div>`
       }`;
+    if (liste.length) dessinerListe(section);
+    section.oninput = (e) => {
+      const c = e.target as HTMLInputElement;
+      if (c.id !== "p-recherche") return;
+      filtresPerso = { ...filtresPerso, texte: c.value };
+      dessinerListe(section);
+    };
+    section.onchange = (e) => {
+      const c = e.target as HTMLSelectElement;
+      const cle = ({ "p-source": "source", "p-lettre": "lettre", "p-type": "type", "p-aire": "aire", "p-tri": "tri" } as const)[c.id as "p-source"];
+      if (!cle) return;
+      filtresPerso = { ...filtresPerso, [cle]: c.value } as FiltresPerso;
+      dessinerListe(section);
+    };
     section.onclick = async (e) => {
-      const b = (e.target as Element).closest<HTMLElement>("[data-dupliquer], [data-supprimer]");
+      const cible = e.target as Element;
+      if (cible.closest("[data-compact]")) {
+        basculerCompact(section);
+        section.querySelector<HTMLElement>("[data-compact]")?.focus();
+        return;
+      }
+      if (cible.closest("[data-effacer]")) {
+        filtresPerso = { ...FILTRES_PERSO_VIDES, tri: filtresPerso.tri };
+        section.querySelector<HTMLInputElement>("#p-recherche")!.value = "";
+        section.querySelectorAll<HTMLSelectElement>(".selecteurs select:not(#p-tri)").forEach((s) => (s.value = ""));
+        dessinerListe(section, "#p-recherche");
+        return;
+      }
+      const b = cible.closest<HTMLElement>("[data-dupliquer], [data-supprimer]");
       if (!b) return;
       const id = b.dataset.dupliquer ?? b.dataset.supprimer!;
       const m = mesMotifs().find((x) => x.id === id);
@@ -48,11 +148,15 @@ export const vueMesMotifs: Vue = {
         await ecrire("mesMotifs", { ...structuredClone(m), id: identifiant("perso"), nom: `${m.nom} (copie)`, cree: maintenant, modifie: maintenant });
         annoncer(`« ${m.nom} » dupliqué.`);
       } else {
-        if (!(await confirmer(`Supprimer « ${m.nom} » ?`, "Le motif sera retiré de cet appareil. Les frises qui l’utilisent le perdront.", "Supprimer", true))) return;
-        await supprimer("mesMotifs", m.id);
-        annoncer(`« ${m.nom} » supprimé.`);
+        const cle = cleEntree(m.id);
+        const variantes = mesMotifs().filter((x) => cleEntree(x.id) === cle);
+        const nom = variantes.length > 1 ? nomEntree(m.nom) : m.nom;
+        const texte = variantes.length > 1 ? `Ses ${variantes.length} variantes seront retirées de cet appareil. Les frises qui les utilisent les perdront.` : "Le motif sera retiré de cet appareil. Les frises qui l’utilisent le perdront.";
+        if (!(await confirmer(`Supprimer « ${nom} » ?`, texte, "Supprimer", true))) return;
+        await ecrireEnLot("mesMotifs", [], variantes.map((x) => x.id));
+        annoncer(`« ${nom} » supprimé.`);
       }
-      await vueMesMotifs.afficher(section, [], new URLSearchParams());
+      await vueMesMotifs.afficher(section, [], new URLSearchParams(location.hash.split("?")[1] ?? ""));
     };
   },
 };

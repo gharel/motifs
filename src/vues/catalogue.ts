@@ -1,7 +1,9 @@
 // Catalogue (spec 002) : recherche, filtres combinables, carte des aires, grille de cartes.
 
 import { AIRES, ileDistincte, MATIERES, ORDRE_AIRES, REGIONS, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
+import { nomEntree, regrouper } from "../coeur/entrees";
 import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/recherche";
+import { ecrireReglage, reglage } from "../stockage";
 import { esc, FINE, icone, pluriel } from "../outils";
 import { remplirParLots } from "./lots";
 import type { Motif, Technique } from "../types";
@@ -36,14 +38,34 @@ function options(valeurs: [string, string][], courant: string, tous: string): st
   return `<option value="">${esc(tous)}</option>${valeurs.map(([v, l]) => `<option value="${esc(v)}"${v === courant ? " selected" : ""}>${esc(l)}</option>`).join("")}`;
 }
 
-export function carte(m: Motif): string {
-  const trad = traduction(m);
+/** Carte d’un motif ; `variantes` > 1 : carte d’une entrée regroupée (spec 028). */
+export function carte(m: Motif, variantes = 1): string {
+  const trad = traduction(m) ?? (m.personnel ? (m.autresNoms[0] ?? null) : null);
   const aire = AIRES[m.aire];
+  const nom = variantes > 1 ? nomEntree(m.nom) : m.nom;
   return `<a class="carte-motif" href="#/motif/${encodeURIComponent(m.id)}" style="--aire:${aire.couleur}">
     <div class="vignette">${svgMotif(m, 'aria-hidden="true"', "photo")}${m.personnel ? '<span class="ui-badge">Mon motif</span>' : ""}</div>
-    <div class="texte"><span class="nom">${esc(m.nom)}</span>${trad ? `<span class="trad">${esc(trad)}</span>` : ""}
+    <div class="texte"><span class="nom">${esc(nom)}</span>${trad ? `<span class="trad">${esc(trad)}</span>` : ""}${variantes > 1 ? `<span class="variantes">${variantes} variantes</span>` : ""}
     <span class="aire"><span class="pastille-aire" style="background:${aire.couleur}"></span>${esc(aire.nom)}${ileDistincte(m) ? ` · ${esc(ileDistincte(m)!)}` : ""}</span></div>
   </a>`;
+}
+
+/** Vignettes compactes (spec 028) : un réglage de l’appareil, commun au catalogue et à Mes motifs. */
+export function compact(): boolean {
+  return reglage<boolean>("vignettes-compactes", false);
+}
+export function boutonCompact(): string {
+  const c = compact();
+  return `<button class="ui-btn ui-btn--ghost ui-btn--sm bascule-compact" type="button" data-compact aria-pressed="${c}">${icone(c ? "catalogue" : "image")}Vignettes compactes</button>`;
+}
+/** Bascule le réglage et la grille de `racine` ; rend la nouvelle valeur. */
+export function basculerCompact(racine: Element): boolean {
+  const c = !compact();
+  ecrireReglage("vignettes-compactes", c);
+  racine.querySelector(".grille")?.classList.toggle("compacte", c);
+  const b = racine.querySelector<HTMLElement>("[data-compact]");
+  if (b) b.outerHTML = boutonCompact();
+  return c;
 }
 
 function ecrireAdresse() {
@@ -82,10 +104,13 @@ function dessiner(focusSur?: string) {
     </div>
     ${(filtres.aire && filtres.aire in AIRES) || filtres.langue ? `<div class="rangee aire-active">${filtres.aire && filtres.aire in AIRES ? `<button class="puce puce-retirer" type="button" id="retirer-aire" aria-label="Retirer le filtre ${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}" style="--aire:${AIRES[filtres.aire as keyof typeof AIRES].couleur}"><span class="pastille-aire"></span>${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}${icone("croix")}</button>` : ""}${filtres.langue ? `<button class="puce puce-retirer" type="button" id="retirer-langue" aria-label="Retirer le filtre Nom ${esc(filtres.langue)}">Nom ${esc(filtres.langue)}${icone("croix")}</button>` : ""}</div>` : ""}    </div>`;
 
-  section.querySelector(".compteur")!.innerHTML = `<span>${pluriel(resultats.length, "motif")}</span>${n ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="effacer">Effacer les filtres</button>` : ""}`;
+  const entrees = regrouper(resultats);
+  const total = entrees.length === resultats.length ? pluriel(resultats.length, "motif") : `${pluriel(entrees.length, "entrée")} · ${pluriel(resultats.length, "motif")}`;
+  section.querySelector(".compteur")!.innerHTML = `<span>${total}</span>${n ? `<button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="effacer">Effacer les filtres</button>` : ""}${boutonCompact()}`;
 
   const grille = section.querySelector(".grille")!;
-  remplirParLots(grille, resultats, carte);
+  grille.classList.toggle("compacte", compact());
+  remplirParLots(grille, entrees, (e) => carte(e.motif, e.variantes.length));
   const vide = section.querySelector<HTMLElement>(".vide")!;
   vide.hidden = resultats.length > 0;
   if (!resultats.length) {
@@ -117,6 +142,7 @@ function choisirAire(aire: string) {
 }
 
 let pret = false;
+let premiere = true;
 function preparer() {
   section.innerHTML = `
     ${friseDeco("frise-tete")}
@@ -151,6 +177,7 @@ function preparer() {
       return;
     }
     if (cle) {
+      if (cle === "bibliotheque") ecrireReglage("catalogue:bibliotheque", cible.value);
       filtres = { ...filtres, [cle]: cible.value };
       dessiner(`#${cible.id}`);
     }
@@ -165,6 +192,11 @@ function preparer() {
     if (cible.closest("#retirer-aire")) {
       filtres = { ...filtres, aire: "", ile: "" };
       dessiner("#f-aire");
+      return;
+    }
+    if (cible.closest("[data-compact]")) {
+      basculerCompact(section);
+      section.querySelector<HTMLElement>("[data-compact]")?.focus();
       return;
     }
     const zone = cible.closest<SVGGElement>("[data-zone]");
@@ -200,6 +232,8 @@ export const vueCatalogue: Vue = {
         langue: requete.get("langue") ?? "",
         bibliotheque: (requete.get("bibliotheque") as Filtres["bibliotheque"]) ?? "",
       };
+    else if (premiere) filtres = { ...filtres, bibliotheque: reglage<Filtres["bibliotheque"]>("catalogue:bibliotheque", "") };
+    premiere = false;
     dessiner();
   },
 };

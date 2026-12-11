@@ -1,6 +1,7 @@
 // Fiche motif (spec 003) : tracé en grand, ce que disent les sources, relevé, statut d’usage,
 // actions vers l’atelier, le gabarit et le calque, voisins de la même aire.
 
+import { cleEntree, nomEntree } from "../coeur/entrees";
 import { AIRES, alerteUsage, citationCourte, ileDistincte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
@@ -64,6 +65,8 @@ function contenu(m: Motif): string {
       ? `<div><dt>Sens</dt><dd>Non documenté. Handy note qu’à la fin de la pratique, la seule chose sûre était que les motifs passaient pour décoratifs ; elle ne traduit les noms que lorsque la traduction paraît fiable.</dd><dd class="cite">Handy 1922, p.${NBSP}24</dd></div>`
       : `<div><dt>Sens</dt><dd>Non documenté.</dd></div>`;
   const v = voisins(m);
+  const cle = cleEntree(m.id);
+  const variantes = cle === m.id ? [] : tous().filter((x) => cleEntree(x.id) === cle);
   return `
     <a class="ui-btn ui-btn--link retour" href="#/${m.personnel ? "mes-motifs" : "catalogue"}">${icone("retour")}${m.personnel ? "Mes motifs" : "Catalogue"}</a>
     <div class="titre-fiche">
@@ -143,6 +146,12 @@ function contenu(m: Motif): string {
         ${
           alerte
             ? `<div class="ui-alert alerte-usage" role="note">${icone("info")}<div class="ui-alert__title">${esc(alerte.titre)}</div><div class="ui-alert__description">${esc(alerte.texte)} <a href="#/reperes">Repères</a></div></div>`
+            : ""
+        }
+        ${
+          variantes.length > 1
+            ? `<div class="ui-card"><div class="ui-card__header"><h2 class="ui-card__title">Variantes de cette entrée</h2><p class="ui-card__description">${variantes.length} dessins pour «${FINE}${esc(nomEntree(m.nom))}${FINE}» dans la même case du livre.</p></div>
+              <div class="voisins variantes-entree">${variantes.map((x) => `<a href="#/motif/${encodeURIComponent(x.id)}"${x.id === m.id ? ' class="courante" aria-current="page"' : ""}><span class="v">${svgMotif(x, 'aria-hidden="true"', "photo")}</span><span class="n">${esc(x.nom)}</span></a>`).join("")}</div></div>`
             : ""
         }
         ${

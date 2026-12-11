@@ -1,0 +1,96 @@
+// Entrées et filtres de Mes motifs (spec 028) : les variantes d’une même entrée du dictionnaire de Huukena
+// (identifiants perso-patutiki-tT-pPPP-rR-dN) ne font qu’une carte.
+
+import type { Motif } from "../types";
+import { normaliser } from "./recherche";
+
+const VARIANTE = /^(perso-patutiki-t(\d)-p(\d+)-r(\d+))-d(\d+)$/;
+
+/** Clé de l’entrée : l’identifiant sans le numéro de dessin, ou l’identifiant lui-même. */
+export function cleEntree(id: string): string {
+  return VARIANTE.exec(id)?.[1] ?? id;
+}
+
+/** « Manu (3) » → « Manu ». */
+export function nomEntree(nom: string): string {
+  return nom.replace(/\s*\(\d+\)$/, "");
+}
+
+export interface Entree<T> {
+  motif: T;
+  variantes: T[];
+}
+
+/** Regroupe par entrée, dans l’ordre de la première apparition ; `motif` est la première variante rencontrée. */
+export function regrouper<T extends { id: string }>(liste: readonly T[]): Entree<T>[] {
+  const parCle = new Map<string, Entree<T>>();
+  for (const m of liste) {
+    const cle = cleEntree(m.id);
+    const e = parCle.get(cle);
+    if (e) e.variantes.push(m);
+    else parCle.set(cle, { motif: m, variantes: [m] });
+  }
+  return [...parCle.values()];
+}
+
+export type SourcePerso = "patutiki-1" | "patutiki-2" | "releves";
+export const SOURCES_PERSO: Record<SourcePerso, string> = { "patutiki-1": "Te Patutiki, tome 1", "patutiki-2": "Te Patutiki, tome 2", releves: "Mes relevés" };
+
+export function sourcePerso(id: string): SourcePerso {
+  const t = VARIANTE.exec(id)?.[2];
+  return t === "1" ? "patutiki-1" : t === "2" ? "patutiki-2" : "releves";
+}
+
+/** Lettre initiale, sans accent ni signe (« ènana » → « E », « ’Ua » → « U ») ; « # » si ce n’est pas une lettre. */
+export function lettre(nom: string): string {
+  const l = normaliser(nom).replace(/[^a-z0-9]/g, "").charAt(0).toUpperCase();
+  return /[A-Z]/.test(l) ? l : "#";
+}
+
+export type Tri = "recents" | "nom" | "livre";
+export interface FiltresPerso {
+  texte: string;
+  source: "" | SourcePerso;
+  lettre: string;
+  type: string;
+  aire: string;
+  tri: Tri;
+}
+export const FILTRES_PERSO_VIDES: FiltresPerso = { texte: "", source: "", lettre: "", type: "", aire: "", tri: "recents" };
+
+export function filtresPersoActifs(f: FiltresPerso): number {
+  return [f.texte.trim(), f.source, f.lettre, f.type, f.aire].filter(Boolean).length;
+}
+
+type Perso = Motif & { note?: string; modifie?: string };
+
+function ordreLivre(id: string): number[] {
+  const m = VARIANTE.exec(id);
+  return m ? [Number(m[2]), Number(m[3]), Number(m[4]), Number(m[5])] : [9, 0, 0, 0];
+}
+
+export function trier<T extends Perso>(liste: readonly T[], tri: Tri): T[] {
+  const copie = [...liste];
+  if (tri === "nom") return copie.sort((a, b) => nomEntree(a.nom).localeCompare(nomEntree(b.nom), "fr") || a.nom.localeCompare(b.nom, "fr", { numeric: true }));
+  if (tri === "livre")
+    return copie.sort((a, b) => {
+      const [x, y] = [ordreLivre(a.id), ordreLivre(b.id)];
+      for (let i = 0; i < x.length; i++) if (x[i] !== y[i]) return x[i] - y[i];
+      return 0;
+    });
+  return copie.sort((a, b) => (b.modifie ?? "").localeCompare(a.modifie ?? ""));
+}
+
+export function filtrerPerso<T extends Perso>(liste: readonly T[], f: FiltresPerso): T[] {
+  const mots = normaliser(f.texte).split(" ").filter(Boolean);
+  const gardes = liste.filter((m) => {
+    if (f.source && sourcePerso(m.id) !== f.source) return false;
+    if (f.lettre && lettre(m.nom) !== f.lettre) return false;
+    if (f.type && m.type !== f.type) return false;
+    if (f.aire && m.aire !== f.aire) return false;
+    if (!mots.length) return true;
+    const index = normaliser([m.nom, ...m.autresNoms, m.note ?? "", m.ile ?? ""].join(" "));
+    return mots.every((x) => index.includes(x));
+  });
+  return trier(gardes, f.tri);
+}

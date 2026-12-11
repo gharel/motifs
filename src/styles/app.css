@@ -1954,3 +1954,62 @@ a.badge-lien:focus-visible {
 :root[data-theme="dark"] .roue { border-color: color-mix(in oklch, var(--marque-sombre) 20%, transparent); border-top-color: var(--marque-sombre); }
 @keyframes roue { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .roue { animation-duration: 2.4s; } }
+
+/* Spec 028 : entrées regroupées et vignettes compactes. */
+.carte-motif .variantes {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--marque);
+}
+:root[data-theme="dark"] .carte-motif .variantes {
+  color: var(--marque-sombre);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .carte-motif .variantes {
+    color: var(--marque-sombre);
+  }
+}
+.compteur .bascule-compact {
+  margin-left: auto;
+}
+.grille.compacte {
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 8px;
+}
+.grille.compacte .carte-motif .vignette svg {
+  inset: 8px;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+}
+.grille.compacte .carte-motif .texte {
+  padding: 6px 8px 8px;
+}
+.grille.compacte .carte-motif .nom {
+  font-size: 13px;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+.grille.compacte .carte-motif .trad,
+.grille.compacte .carte-motif .aire,
+.grille.compacte .carte-motif .ui-badge {
+  display: none;
+}
+.grille.compacte .carte-motif .variantes {
+  font-size: 11px;
+}
+.grille.compacte > .carte-motif,
+.grille.compacte > .carte-perso {
+  contain-intrinsic-size: auto 130px;
+}
+.grille > .carte-perso {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 290px;
+}
+.grille.compacte .actions-perso {
+  display: none;
+}
+.variantes-entree .courante {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-lg, 10px);
+}
