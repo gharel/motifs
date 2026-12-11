@@ -1946,3 +1946,11 @@ a.badge-lien:focus-visible {
   outline: 2px solid var(--ring);
   outline-offset: 2px;
 }
+
+/* Déverrouillage du contenu privé (spec 027) : indicateur pendant le téléchargement et le déchiffrement. */
+.chargement-prive { display: flex; align-items: center; gap: 12px; }
+.chargement-prive[hidden] { display: none; }
+.roue { width: 22px; height: 22px; flex: none; border-radius: 50%; border: 3px solid color-mix(in oklch, var(--marque) 20%, transparent); border-top-color: var(--marque); animation: roue 0.8s linear infinite; }
+:root[data-theme="dark"] .roue { border-color: color-mix(in oklch, var(--marque-sombre) 20%, transparent); border-top-color: var(--marque-sombre); }
+@keyframes roue { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .roue { animation-duration: 2.4s; } }

@@ -71,6 +71,7 @@ function contenu(): string {
           <button class="ui-btn" type="submit" id="deverrouiller">${icone("cadenas")}Déverrouiller</button>
           <button class="ui-btn ui-btn--outline" type="button" id="retirer-prive">${icone("poubelle")}Retirer</button>
         </div>
+        <div class="chargement-prive" id="chargement-prive" hidden><span class="roue" aria-hidden="true"></span><span class="ui-note" id="etape-prive" role="status"></span></div>
         <p class="ui-note" id="etat-prive" role="status"></p>
       </form>
     </div>`;
@@ -143,12 +144,21 @@ export const vueReglages: Vue = {
       e.preventDefault();
       const champ = section.querySelector<HTMLInputElement>("#mot-de-passe")!;
       const bouton = section.querySelector<HTMLButtonElement>("#deverrouiller")!;
+      const chargement = section.querySelector<HTMLElement>("#chargement-prive")!;
+      const etape = (texte: string) => {
+        section.querySelector("#etape-prive")!.textContent = texte;
+        etatPrive.textContent = "";
+      };
       bouton.disabled = true;
-      etatPrive.textContent = "Déchiffrement…";
+      chargement.hidden = false;
       try {
+        etape("Téléchargement du contenu chiffré (2,3 Mo)…");
         const reponse = await fetch("prive/patutiki.bin", { cache: "no-store" });
         if (!reponse.ok) throw new Error("fichier introuvable (connexion ?)");
-        const contenu = (await dechiffrer(new Uint8Array(await reponse.arrayBuffer()), champ.value)) as { mesMotifs: MonMotif[] };
+        const octets = new Uint8Array(await reponse.arrayBuffer());
+        etape("Déchiffrement… jusqu’à une vingtaine de secondes sur un téléphone.");
+        const contenu = (await dechiffrer(octets, champ.value)) as { mesMotifs: MonMotif[] };
+        etape(`Enregistrement de ${contenu.mesMotifs.length} motifs…`);
         await ecrireEnLot("mesMotifs", contenu.mesMotifs);
         definirPersonnels(await lister("mesMotifs"));
         champ.value = "";
@@ -158,6 +168,7 @@ export const vueReglages: Vue = {
         etatPrive.textContent = err instanceof MotDePasseIncorrect ? "Mot de passe incorrect." : `Le déverrouillage a échoué : ${(err as Error).message}`;
       } finally {
         bouton.disabled = false;
+        chargement.hidden = true;
       }
     });
     section.querySelector("#retirer-prive")!.addEventListener("click", async () => {
