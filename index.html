@@ -39,6 +39,18 @@
     </style>
   </head>
   <body>
+    <script>
+      // Réparation : si le code de l’appli ne se charge pas (version gardée en cache dont les fichiers ont disparu),
+      // on efface le service worker et ses caches, puis on recharge une seule fois.
+      addEventListener("error", function (e) {
+        var t = e.target;
+        if (!t || t.tagName !== "SCRIPT" || !/assets\//.test(t.src)) return;
+        try { if (sessionStorage.getItem("motifs:reparation")) return; sessionStorage.setItem("motifs:reparation", "1"); } catch (x) { return; }
+        var sw = navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }) : Promise.resolve();
+        var cs = window.caches ? caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }) : Promise.resolve();
+        Promise.all([sw, cs]).then(function () { location.reload(); }, function () { location.reload(); });
+      }, true);
+    </script>
     <div id="lancement" role="status" aria-label="Chargement de Motifs">
       <img src="icones/favicon.svg" alt="" />
       <span>Motifs</span>

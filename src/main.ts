@@ -209,6 +209,11 @@ function finirLancement() {
   const l = document.getElementById("lancement");
   if (!l || l.dataset.fin) return;
   l.dataset.fin = "1";
+  try {
+    sessionStorage.removeItem("motifs:reparation");
+  } catch {
+    // stockage bloqué
+  }
   l.classList.add("fini");
   l.setAttribute("aria-hidden", "true");
   setTimeout(() => l.remove(), 300);

@@ -5,7 +5,8 @@ const FICHIERS = __FICHIERS__;
 const CACHE = `motifs-${VERSION}`;
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)));
+  // Activée tout de suite : une ancienne version gardée ne doit jamais servir une page dont les fichiers ont disparu du serveur.
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -27,7 +28,19 @@ self.addEventListener("fetch", (e) => {
   e.respondWith(
     (async () => {
       const cache = await caches.open(CACHE);
-      if (requete.mode === "navigate") return (await cache.match("./")) || fetch(requete);
+      // Page d’accueil : réseau d’abord (toujours la page qui va avec les fichiers publiés), copie gardée pour le hors-ligne.
+      if (requete.mode === "navigate") {
+        try {
+          const reponse = await fetch(requete, { cache: "no-store" });
+          if (reponse.ok) {
+            cache.put("./", reponse.clone());
+            return reponse;
+          }
+        } catch {
+          // hors ligne : la copie gardée
+        }
+        return (await cache.match("./")) || fetch(requete);
+      }
       const garde = await cache.match(requete, { ignoreSearch: true });
       if (garde) return garde;
       const reponse = await fetch(requete);
