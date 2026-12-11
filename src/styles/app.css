@@ -2068,3 +2068,15 @@ a.badge-lien:focus-visible {
   outline: 2px solid var(--ring);
   outline-offset: -2px;
 }
+
+/* Recherche et filtres collés sous l’en-tête pendant le défilement (catalogue et Mes motifs). */
+.catalogue > .zone-filtres,
+.liste-perso > .barre-filtres {
+  position: sticky;
+  top: calc(var(--hauteur-entete) + env(safe-area-inset-top));
+  z-index: 10;
+  background: var(--background);
+  margin-inline: -6px;
+  padding: 10px 6px;
+  box-shadow: 0 6px 8px -8px oklch(0 0 0 / 0.25);
+}
