@@ -38,7 +38,7 @@ function options(valeurs: [string, string][], courant: string, tous: string): st
   return `<option value="">${esc(tous)}</option>${valeurs.map(([v, l]) => `<option value="${esc(v)}"${v === courant ? " selected" : ""}>${esc(l)}</option>`).join("")}`;
 }
 
-/** Carte d’un motif ; avec plusieurs variantes (spec 028), on les fait défiler sur la vignette (flèches ou glissement). */
+/** Carte d’un motif ; avec plusieurs variantes (spec 028), on les fait défiler en glissant sur la vignette (flèches seulement sur la fiche). */
 export function carte(m: Motif, variantes: readonly Motif[] = [m]): string {
   const trad = traduction(m) ?? (m.personnel ? (m.autresNoms[0] ?? null) : null);
   const aire = AIRES[m.aire];
@@ -55,14 +55,12 @@ export function carte(m: Motif, variantes: readonly Motif[] = [m]): string {
   </a>`;
   const ids = trier(variantes, "livre").map((v) => v.id);
   return `<div class="carte-motif carte-variantes" style="--aire:${aire.couleur}" data-variantes="${esc(ids.join(" "))}" data-rang="${Math.max(0, ids.indexOf(m.id))}">
-    <div class="vignette"><a class="lien-vignette" href="${lien}" tabindex="-1" aria-hidden="true" draggable="false">${svgMotif(m, 'aria-hidden="true"', "photo")}</a>${badge}
-      <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm variante-carte precedente" type="button" data-pas="-1" aria-label="Variante précédente de ${esc(nom)}">${icone("gauche")}</button>
-      <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm variante-carte suivante" type="button" data-pas="1" aria-label="Variante suivante de ${esc(nom)}">${icone("droite")}</button></div>
+    <div class="vignette"><a class="lien-vignette" href="${lien}" tabindex="-1" aria-hidden="true" draggable="false">${svgMotif(m, 'aria-hidden="true"', "photo")}</a>${badge}</div>
     <a class="texte lien-texte" href="${lien}">${texte}</a>
   </div>`;
 }
 
-/** Fait défiler les variantes des cartes de `racine` : flèches, et glissement horizontal sur la vignette. */
+/** Fait défiler les variantes des cartes de `racine` par glissement horizontal sur la vignette. */
 export function gererVariantes(racine: HTMLElement): void {
   const changer = (c: HTMLElement, pas: number) => {
     const ids = (c.dataset.variantes ?? "").split(" ");
@@ -75,12 +73,6 @@ export function gererVariantes(racine: HTMLElement): void {
     c.querySelectorAll<HTMLAnchorElement>("a").forEach((a) => (a.href = lien));
     c.querySelector("[data-compteur]")!.textContent = `${rang + 1}${NBSP}/${NBSP}${ids.length} variantes`;
   };
-  racine.addEventListener("click", (e) => {
-    const b = (e.target as Element).closest<HTMLElement>(".variante-carte");
-    if (!b) return;
-    e.preventDefault();
-    changer(b.closest<HTMLElement>(".carte-variantes")!, Number(b.dataset.pas));
-  });
   // Sur la vignette : glisser change de variante, toucher ouvre la fiche (géré ici, le clic natif est neutralisé :
   // certains navigateurs n’en émettent pas après un glissement).
   let depart: { x: number; y: number; t: number; carte: HTMLElement } | null = null;
