@@ -52,16 +52,18 @@ export function regrouper<T extends Groupable>(liste: readonly T[]): Entree<T>[]
   return [...parCle.values()];
 }
 
-export type SourcePerso = "patutiki-1" | "patutiki-2" | "petroglyphes" | "releves";
+export type SourcePerso = "patutiki-1" | "patutiki-2" | "petroglyphes" | "bambous" | "releves";
 export const SOURCES_PERSO: Record<SourcePerso, string> = {
   "patutiki-1": "Te Patutiki, tome 1",
   "patutiki-2": "Te Patutiki, tome 2",
   petroglyphes: "Pétroglyphes (ouvrages protégés)",
+  bambous: "Bambous gravés (ouvrages protégés)",
   releves: "Mes relevés",
 };
 
 export function sourcePerso(id: string): SourcePerso {
   if (id.startsWith("perso-petro-")) return "petroglyphes";
+  if (id.startsWith("perso-bambou-")) return "bambous";
   const t = VARIANTE.exec(id)?.[2];
   return t === "1" ? "patutiki-1" : t === "2" ? "patutiki-2" : "releves";
 }

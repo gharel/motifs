@@ -34,5 +34,6 @@ describe("contenu privé (spec 027)", () => {
     expect(aRetirer([motif("perso-petro-sm2007-c01-d1"), motif("perso-carnet-1"), motif("perso-patutiki-a")])).toEqual(["perso-petro-sm2007-c01-d1", "perso-patutiki-a"]);
     expect(estPrive("perso-petro-x")).toBe(true);
     expect(estPrive("perso-petroglyphe")).toBe(false);
+    expect(estPrive("perso-bambou-ld1951-f4")).toBe(true);
   });
 });
