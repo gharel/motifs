@@ -171,6 +171,37 @@ export async function restaurer(f: FichierSauvegarde): Promise<void> {
   for (const [cle, v] of Object.entries(f.reglages)) if (REGLAGES_SAUVES.includes(cle)) ecrireReglage(cle, v);
 }
 
+/** Contenu d’un fichier, par magasin (photos encore en base 64). */
+export function contenusFichier(f: FichierSauvegarde): Record<NomMagasin, { id: string }[]> {
+  return { mesMotifs: f.mesMotifs, frises: f.frises, pieces: f.pieces, photos: f.photos, profondeurs: f.profondeurs } as Record<NomMagasin, { id: string }[]>;
+}
+
+/** Identifiants déjà présents, par magasin. */
+export async function identifiants(): Promise<Record<NomMagasin, string[]>> {
+  const db = await ouvrir();
+  const sortie = {} as Record<NomMagasin, string[]>;
+  for (const nom of MAGASINS) sortie[nom] = (await requete(db.transaction(nom).objectStore(nom).getAllKeys())).map(String);
+  return sortie;
+}
+
+/** Ajoute le contenu du fichier (déjà vérifié) sans rien effacer ; un identifiant existant est mis à jour (spec 030). */
+export async function ajouter(f: FichierSauvegarde): Promise<void> {
+  const photos: Photo[] = [];
+  for (const p of f.photos) photos.push({ id: p.id, date: p.date, type: p.type, legende: p.legende, donnees: await donneesVersBlob(p.donnees) });
+  const db = await ouvrir();
+  const tx = db.transaction(MAGASINS, "readwrite");
+  const contenus: Record<NomMagasin, unknown[]> = { mesMotifs: f.mesMotifs, frises: f.frises, pieces: f.pieces, photos, profondeurs: f.profondeurs };
+  for (const nom of MAGASINS) {
+    const magasin = tx.objectStore(nom);
+    for (const v of contenus[nom]) magasin.put(v);
+  }
+  await new Promise<void>((resoudre, rejeter) => {
+    tx.oncomplete = () => resoudre();
+    tx.onerror = () => rejeter(tx.error);
+    tx.onabort = () => rejeter(tx.error);
+  });
+}
+
 /** URL d’objet d’une photo (à révoquer par l’appelant quand l’écran change). */
 export async function urlPhoto(id: string): Promise<string | null> {
   const p = await lire("photos", id);

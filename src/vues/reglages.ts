@@ -2,10 +2,11 @@
 
 import { CARTE, pxParMm } from "../coeur/divers";
 import { aRetirer, dechiffrer, MotDePasseIncorrect } from "../coeur/prive";
+import { bilanAjout } from "../coeur/ajout";
 import { lireTexte, nomFichier } from "../coeur/sauvegarde";
 import { definirPersonnels } from "../corpus";
 import { annoncer, confirmer, esc, FINE, icone, nombre, telecharger } from "../outils";
-import { ecrireEnLot, ecrireReglage, exporter, lister, reglage, restaurer } from "../stockage";
+import { ajouter, contenusFichier, ecrireEnLot, ecrireReglage, exporter, identifiants, lister, type NomMagasin, reglage, restaurer } from "../stockage";
 import type { MonMotif } from "../types";
 import type { Vue } from "./vue";
 
@@ -55,9 +56,10 @@ function contenu(): string {
       </div>
       <div class="ui-card pile">
         <h2>Sauvegarde</h2>
-        <p class="ui-note">Mes motifs, frises, carnet (photos comprises) et profondeurs, dans un seul fichier à garder où vous voulez. Rien n’est envoyé.</p>
+        <p class="ui-note">Mes motifs, frises, carnet (photos comprises) et profondeurs, dans un seul fichier à garder où vous voulez. Rien n’est envoyé. « Ajouter » verse un fichier dans vos données sans rien effacer ; « Restaurer » les remplace.</p>
         <div class="rangee">
           <button class="ui-btn" type="button" id="sauvegarder">${icone("telecharger")}Sauvegarder</button>
+          <label class="ui-btn ui-btn--outline">${icone("plus")}Ajouter depuis un fichier<input type="file" id="ajouter-fichier" accept=".json,application/json" class="sr-only" /></label>
           <label class="ui-btn ui-btn--outline">${icone("envoyer")}Restaurer<input type="file" id="restaurer" accept=".json,application/json" class="sr-only" /></label>
         </div>
         <p class="ui-note" id="etat-sauvegarde"></p>
@@ -109,6 +111,43 @@ export const vueReglages: Vue = {
         etat.textContent = `Fichier préparé : ${f.mesMotifs.length} motif(s), ${f.frises.length} frise(s), ${f.pieces.length} pièce(s), ${f.photos.length} photo(s).`;
       } catch (e) {
         etat.textContent = `La sauvegarde a échoué : ${(e as Error).message}`;
+      }
+    });
+    section.querySelector<HTMLInputElement>("#ajouter-fichier")!.addEventListener("change", async (e) => {
+      const champ = e.target as HTMLInputElement;
+      const fichier = champ.files?.[0];
+      champ.value = "";
+      if (!fichier) return;
+      const etat = section.querySelector("#etat-sauvegarde")!;
+      const v = lireTexte(await fichier.text());
+      if (!v.ok) {
+        etat.textContent = `Fichier refusé, rien n’a été modifié : ${v.raison}`;
+        return;
+      }
+      const f = v.fichier;
+      const deja = await identifiants();
+      const contenus = contenusFichier(f);
+      let nouveaux = 0;
+      let misAJour = 0;
+      for (const [nom, elements] of Object.entries(contenus) as [NomMagasin, { id: string }[]][]) {
+        const b = bilanAjout(deja[nom], elements);
+        nouveaux += b.nouveaux;
+        misAJour += b.misAJour;
+      }
+      const ok = await confirmer(
+        "Ajouter ce fichier ?",
+        `${nouveaux} élément(s) nouveau(x)${misAJour ? ` et ${misAJour} mis à jour` : ""}, dont ${f.mesMotifs.length} motif(s). Vos autres données restent.`,
+        "Ajouter",
+      );
+      if (!ok) return;
+      try {
+        await ajouter(f);
+        definirPersonnels(await lister("mesMotifs"));
+        const bilan = `Fichier ajouté : ${nouveaux} nouveau(x)${misAJour ? `, ${misAJour} mis à jour` : ""}.`;
+        etat.textContent = bilan;
+        annoncer(bilan);
+      } catch (err) {
+        etat.textContent = `L’ajout a échoué, vos données n’ont pas changé : ${(err as Error).message}`;
       }
     });
     section.querySelector<HTMLInputElement>("#restaurer")!.addEventListener("change", async (e) => {
