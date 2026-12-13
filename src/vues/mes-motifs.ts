@@ -111,11 +111,11 @@ export const vueMesMotifs: Vue = {
     const liste = mesMotifs();
     section.innerHTML = `
       <div class="tete-vue"><div><h1 id="t-mes-motifs">Mes motifs</h1><p class="ui-note">Vos relevés (pétroglyphe, objet de musée, dessin d’un aîné), vectorisés sur cet appareil et jamais envoyés.</p></div>
-        <div class="rangee"><a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/reglages/prive">${icone("cadenas")}Contenu privé</a><a class="ui-btn" href="#/import">${icone("photo")}Importer un motif</a></div></div>
+        <div class="rangee"><a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/reglages/prive">${icone("cadenas")}Contenu privé</a><a class="ui-btn ui-btn--outline" href="#/editeur">${icone("pinceau")}Créer un motif</a><a class="ui-btn" href="#/import">${icone("photo")}Importer un motif</a></div></div>
       ${
         liste.length
           ? `<div class="catalogue liste-perso">${barreFiltres(liste)}<p class="compteur" aria-live="polite"></p><div class="grille"></div><div class="vide vide-filtres" hidden></div></div>`
-          : `<div class="vide"><p>Aucun motif personnel pour l’instant. Photographiez un relevé (dessin à l’encre, estampage, photo d’objet bien contrastée) ou importez un SVG : il sera tracé ici, sur l’appareil.</p><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/import">Importer un motif</a></div>`
+          : `<div class="vide"><p>Aucun motif personnel pour l’instant. Photographiez un relevé (dessin à l’encre, estampage, photo d’objet bien contrastée) ou importez un SVG : il sera tracé ici, sur l’appareil. Vous pouvez aussi le dessiner.</p><div class="rangee"><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/import">Importer un motif</a><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/editeur">Créer un motif</a></div></div>`
       }`;
     if (liste.length) dessinerListe(section);
     if (!section.dataset.variantes) {

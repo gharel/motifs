@@ -1,3 +1,5 @@
+import type { Edition } from "./coeur/editeur";
+
 // Types partagés : corpus (ADR 0002) et données de l’utilisateur (IndexedDB).
 
 export type Aire =
@@ -107,6 +109,8 @@ export interface MonMotif extends Motif {
   personnel: true;
   sourceLibre: string;
   note: string;
+  /** Formes de l’éditeur vectoriel (spec 031), pour rouvrir le motif tel qu’il a été dessiné. */
+  edition?: Edition;
   cree: string;
   modifie: string;
 }

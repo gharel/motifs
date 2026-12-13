@@ -124,6 +124,7 @@ function contenu(m: Motif): string {
           <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/apercu/motif/${encodeURIComponent(m.id)}">${icone("oeil")}Aperçu sur la pièce</a>
           ${m.ordreTrace ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/motif/${encodeURIComponent(m.id)}?trace=1">${icone("lecture")}Tracé animé</a>` : ""}
           ${perso ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/import/${encodeURIComponent(m.id)}">${icone("crayon")}Modifier</a>` : ""}
+          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/editeur/${encodeURIComponent(m.id)}">${icone("points")}${perso ? "Éditer le tracé" : "Éditer une copie"}</a>
         </div>
       </div>
       <div class="pile">

@@ -15,6 +15,7 @@ import { vueAtelier } from "./vues/atelier";
 import { vueGabarit } from "./vues/gabarit";
 import { vueCalque } from "./vues/calque";
 import { vueMesMotifs, vueImport } from "./vues/mes-motifs";
+import { vueEditeur } from "./vues/editeur";
 import { vueCarnet, vuePiece } from "./vues/carnet";
 import { vueEssences } from "./vues/essences";
 import { vueApprendre } from "./vues/apprendre";
@@ -37,6 +38,7 @@ const VUES: Record<string, Vue> = {
   essences: vueEssences,
   "mes-motifs": vueMesMotifs,
   import: vueImport,
+  editeur: vueEditeur,
   reperes: vueReperes,
   reglages: vueReglages,
 };
@@ -108,6 +110,7 @@ const ONGLET: Record<string, string> = {
   essences: "carnet",
   "mes-motifs": "mes-motifs",
   import: "mes-motifs",
+  editeur: "mes-motifs",
   reperes: "reperes",
   reglages: "reglages",
 };

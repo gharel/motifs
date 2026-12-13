@@ -2080,3 +2080,145 @@ a.badge-lien:focus-visible {
   padding: 10px 6px;
   box-shadow: 0 6px 8px -8px oklch(0 0 0 / 0.25);
 }
+
+/* ---------- Éditeur vectoriel (spec 031) ---------- */
+.editeur {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+.ed-barre {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.ed-barre [aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-color: var(--primary);
+}
+.ed-sep {
+  width: 1px;
+  align-self: stretch;
+  background: var(--border);
+  margin-inline: 4px;
+}
+.ed-zone {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+.ed-plan {
+  width: 100%;
+  aspect-ratio: 1;
+  max-height: calc(100dvh - 220px);
+  min-height: 280px;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  touch-action: none;
+  user-select: none;
+  cursor: crosshair;
+}
+.ed-plan[data-mode="selection"],
+.ed-plan[data-mode="points"] {
+  cursor: default;
+}
+.ed-papier {
+  fill: var(--papier);
+}
+.ed-ligne-grille {
+  stroke: color-mix(in oklch, var(--encre) 10%, transparent);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.ed-axe {
+  stroke: color-mix(in oklch, var(--marque) 35%, transparent);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.ed-encre {
+  fill: var(--encre);
+}
+.ed-contour,
+.ed-guide {
+  fill: none;
+  stroke: var(--marque);
+}
+.ed-guide {
+  stroke-dasharray: 6 4;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 1.5;
+}
+.ed-boite {
+  fill: none;
+  stroke: var(--marque);
+}
+.ed-poignee,
+.ed-point {
+  fill: var(--background);
+  stroke: var(--marque);
+  cursor: pointer;
+}
+.ed-point.choisi {
+  fill: var(--marque);
+}
+.ed-panneau {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.ed-bloc {
+  gap: 10px;
+}
+.ed-titre {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.ed-bascule {
+  display: flex;
+  gap: 6px;
+}
+.ed-curseur input {
+  width: 100%;
+}
+.ed-curseur output {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-foreground);
+  margin-left: 4px;
+}
+.ed-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+@media (min-width: 900px) {
+  .editeur {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    grid-template-areas: "barre barre" "zone panneau";
+  }
+  .ed-barre {
+    grid-area: barre;
+  }
+  .ed-zone {
+    grid-area: zone;
+  }
+  .ed-panneau {
+    grid-area: panneau;
+  }
+}
+@media (pointer: coarse) {
+  .ed-barre .ui-btn--icon {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+@media (max-width: 639px) {
+  .ed-barre.defilant {
+    flex-wrap: nowrap;
+  }
+  .ed-barre > * {
+    flex: none;
+  }
+}
