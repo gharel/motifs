@@ -22,6 +22,13 @@ describe("similarité des formes (spec 029)", () => {
     expect(similarite(a, empreinteTrace(miroir, "nonzero"))).toBeGreaterThan(0.95);
   });
 
+  it("sans rotations, une forme couchée ne retrouve pas sa version debout ; les proportions comptent", () => {
+    const debout = empreinteTrace([carre(0, 0, 10).map(([x, y]) => [x, y * 6] as [number, number])], "nonzero");
+    const couche = empreinteTrace([carre(0, 0, 10).map(([x, y]) => [x * 6, y] as [number, number])], "nonzero");
+    expect(similarite(debout, couche)).toBeGreaterThan(0.95);
+    expect(similarite(debout, couche, { rotations: false })).toBeLessThan(0.5);
+  });
+
   it("distingue les formes différentes", () => {
     const c = empreinteTrace([cercle(50, 50, 40)], "nonzero");
     const c2 = empreinteTrace([cercle(50, 50, 38)], "nonzero");

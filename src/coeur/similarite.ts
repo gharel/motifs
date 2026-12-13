@@ -11,6 +11,8 @@ export interface Empreinte {
   bits: Uint8Array;
   /** Nombre de cases encrées. */
   encre: number;
+  /** Largeur sur hauteur de l’encre (1 si vide). */
+  rapport: number;
 }
 
 export const TAILLE = 64;
@@ -27,7 +29,7 @@ function reduire(grand: Uint8Array, n: number, k: number): Empreinte {
   const g = n * k;
   const bits = new Uint8Array(n * n);
   for (let y = 0; y < g; y++) for (let x = 0; x < g; x++) if (grand[y * g + x]) bits[((y / k) | 0) * n + ((x / k) | 0)] = 1;
-  return { n, bits, encre: compter(bits) };
+  return { n, bits, encre: compter(bits), rapport: 1 };
 }
 
 /** Échelle et décalage qui posent la boîte [x0, y0, l, h] au centre d’un carré de côté `g`, avec une marge d’une case. */
@@ -39,7 +41,7 @@ function cadrage(x0: number, y0: number, l: number, h: number, g: number, marge:
 /** Empreinte d’un tracé vectoriel déjà aplati en polylignes. */
 export function empreinteTrace(lignes: readonly Polyligne[], regle: "evenodd" | "nonzero", n = TAILLE): Empreinte {
   const pts = lignes.flat();
-  if (!pts.length) return { n, bits: new Uint8Array(n * n), encre: 0 };
+  if (!pts.length) return { n, bits: new Uint8Array(n * n), encre: 0, rapport: 1 };
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
   for (const [x, y] of pts) {
     x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
@@ -82,7 +84,7 @@ export function empreinteTrace(lignes: readonly Polyligne[], regle: "evenodd" | 
       grand[y * g + x] = 1;
     }
   }
-  return reduire(grand, n, SURECH);
+  return { ...reduire(grand, n, SURECH), rapport: (x1 - x0 || 1) / (y1 - y0 || 1) };
 }
 
 /** Empreinte d’un masque binaire (1 = encre), par exemple une photo détourée. */
@@ -91,7 +93,7 @@ export function empreinteBitmap(masque: Uint8Array, l: number, h: number, n = TA
   for (let y = 0; y < h; y++) for (let x = 0; x < l; x++) if (masque[y * l + x]) {
     x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
   }
-  if (x1 < 0) return { n, bits: new Uint8Array(n * n), encre: 0 };
+  if (x1 < 0) return { n, bits: new Uint8Array(n * n), encre: 0, rapport: 1 };
   const g = n * SURECH;
   const { s, dx, dy } = cadrage(x0, y0, x1 + 1 - x0, y1 + 1 - y0, g, SURECH);
   const grand = new Uint8Array(g * g);
@@ -192,16 +194,32 @@ function descripteursSymetriques(e: Empreinte): Float32Array[] {
   return d;
 }
 
-/** Score de 0 à 1 (cosinus ramené à 0 s’il est négatif), le meilleur des huit symétries de `a`. */
-export function similarite(a: Empreinte, b: Empreinte): number {
+export interface Options {
+  /** Quarts de tour permis (photo prise de travers) ; sinon seulement l’original et ses miroirs (dessin droit). */
+  rotations?: boolean;
+}
+
+/** Les symétries qui gardent l’orientation (identité, miroirs horizontal, vertical, demi-tour). */
+const DROITES = [0, 2, 4, 5];
+
+/**
+ * Score de 0 à 1 : cosinus des descripteurs (ramené à 0 s’il est négatif), le meilleur des symétries permises
+ * de `a`, multiplié par la racine du rapport des proportions (un objet élancé ne ressemble pas à une frise).
+ */
+export function similarite(a: Empreinte, b: Empreinte, options: Options = {}): number {
   if (!a.encre || !b.encre || a.n !== b.n) return 0;
+  const rotations = options.rotations ?? true;
   const db = descripteur(b);
   let meilleur = 0;
-  for (const s of descripteursSymetriques(a)) {
+  descripteursSymetriques(a).forEach((s, k) => {
+    if (!rotations && !DROITES.includes(k)) return;
+    const quart = k === 1 || k === 3 || k === 6 || k === 7;
+    const ra = quart ? 1 / a.rapport : a.rapport;
+    const proportions = (Math.min(ra, b.rapport) / Math.max(ra, b.rapport)) ** 0.25;
     let p = 0;
     for (let i = 0; i < s.length; i++) p += s[i] * db[i];
-    meilleur = Math.max(meilleur, p);
-  }
+    meilleur = Math.max(meilleur, Math.max(0, p) * proportions);
+  });
   return Math.min(1, meilleur);
 }
 
@@ -214,8 +232,8 @@ export interface Candidat {
  * Les `k` candidats les plus proches de `cible`, du plus au moins proche. Avec `entree`, un seul candidat par
  * entrée (le plus proche de ses variantes) : les suggestions couvrent `k` entrées différentes.
  */
-export function plusProches(cible: Empreinte, candidats: readonly Candidat[], k = 3, entree?: (id: string) => string): { id: string; score: number }[] {
-  const tries = candidats.map((c) => ({ id: c.id, score: similarite(cible, c.empreinte) })).sort((p, q) => q.score - p.score);
+export function plusProches(cible: Empreinte, candidats: readonly Candidat[], k = 3, entree?: (id: string) => string, options: Options = {}): { id: string; score: number }[] {
+  const tries = candidats.map((c) => ({ id: c.id, score: similarite(cible, c.empreinte, options) })).sort((p, q) => q.score - p.score);
   if (!entree) return tries.slice(0, k);
   const vues = new Set<string>();
   const sortie: { id: string; score: number }[] = [];

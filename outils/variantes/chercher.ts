@@ -1,7 +1,8 @@
 // Recherche de variantes par la forme (spec 029) : pour chaque motif donné, les plus proches du corpus
 // (et du contenu privé si MOTIFS_MOT_DE_PASSE est fourni ; rien n’est écrit en clair).
 // Usage (Node 24) :
-//   node outils/variantes/chercher.ts motif.svg sauvegarde.motifs.json [--planche planche.html] [-k 5]
+//   node outils/variantes/chercher.ts motif.svg sauvegarde.motifs.json [--planche planche.html] [-k 5] [--aire nouvelle-caledonie] [--droit]
+//   (--droit : dessin d’aplomb, pas de quart de tour)
 //   node outils/variantes/chercher.ts --mesurer [-k 5]   (rappel sur les entrées à variantes du corpus)
 // Une suggestion par entrée (la variante la plus proche) ; l’utilisateur décide toujours.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -37,6 +38,9 @@ const mesurer = args.includes("--mesurer");
 if (mesurer) args.splice(args.indexOf("--mesurer"), 1);
 const planche = option("--planche");
 const k = Number(option("-k") ?? 5);
+const aire = option("--aire");
+const droit = args.includes("--droit");
+if (droit) args.splice(args.indexOf("--droit"), 1);
 
 const empreinte = (t: Trace): Empreinte => empreinteTrace(aplatir(analyser(t.d), 0.5), t.remplissage);
 
@@ -71,7 +75,7 @@ if (mesurer) {
     // Les titres descriptifs identiques (« Peigne en bois ») ne disent pas que les dessins se ressemblent.
     if (m.sansNom || (groupes.get(cle(m))?.length ?? 0) < 2) continue;
     total++;
-    const proches = plusProches(c.empreinte, candidats.filter((x) => x.id !== c.id), k, entree);
+    const proches = plusProches(c.empreinte, candidats.filter((x) => x.id !== c.id), k, entree, { rotations: !droit });
     if (proches.some((p) => cle(parId.get(p.id)!) === cle(m))) trouves++;
   }
   console.log(`Rappel à ${k} : ${trouves} / ${total} motifs (${((100 * trouves) / total).toFixed(0)} %) retrouvent une autre variante de leur entrée.`);
@@ -93,7 +97,8 @@ for (const f of args) {
 }
 if (!cibles.length) throw new Error("Rien à chercher : donnez des fichiers .svg ou .motifs.json, ou --mesurer.");
 
-const resultats = cibles.map((c) => ({ cible: c, proches: plusProches(empreinte(c.trace), candidats.filter((x) => x.id !== c.id), k, entree) }));
+const ciblesIds = new Set(cibles.map((c) => c.id));
+const resultats = cibles.map((c) => ({ cible: c, proches: plusProches(empreinte(c.trace), candidats.filter((x) => x.id !== c.id && (!aire || parId.get(x.id)!.aire === aire) && !ciblesIds.has(x.id)), k, entree, { rotations: !droit }) }));
 for (const { cible, proches } of resultats) {
   console.log(`\n${cible.nom} (${cible.id})`);
   for (const p of proches) {
