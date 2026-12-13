@@ -40,6 +40,19 @@
     "archambault-1908": {
       "fichier": "archambault-1908.pdf",
       "telechargement": "https://archive.org/download/lhommeprhistori00unkngoog/lhommeprhistori00unkngoog.pdf"
+    },
+    "hamy-1883": {
+      "fichier": "hamy-1883.pdf",
+      "telechargement": "https://archive.org/download/lemagasinpittore51unse/lemagasinpittore51unse.pdf"
+    },
+    "riviere-1888": {
+      "fichier": "riviere-1888.pdf",
+      "images": {
+        "modele": "https://archive.org/download/s453id13662980/page/n{page}.jpg",
+        "debut": 510,
+        "fin": 510,
+        "ppp": 300
+      }
     }
   },
   "communs": {
@@ -4920,6 +4933,559 @@
           "figure": "120",
           "page": 307,
           "contexte": "Pierre des Mineurs, vallée de Koua, près de Kouenthio (légende de la fig. 120). Archambault : « des figures d’un instrument qui ressemble tout à fait à un pic emmanché (Fig. 120) » (p. 307)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-01",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [247, 247, 587, 1787],
+      "masques": [[0, 367, 142, 567], [0, 567, 80, 683], [283, 350, 340, 667], [250, 67, 340, 233]],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Grande case à flèche faîtière et chambranles sculptés",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341). Hamy : « le village kanake, ses huttes de chefs en forme de ruche allongée » (p. 340)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-02",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [497, 325, 775, 478],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Oiseau",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-03",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [780, 325, 1095, 478],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Oiseau",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-04",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [247, 610, 375, 943],
+      "masques": [[87, 207, 128, 333]],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Lézard",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-05",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [520, 592, 675, 1130],
+      "masques": [[0, 308, 58, 538]],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Lézard",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-06",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [683, 505, 1062, 675],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Quadrupède",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-07",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [663, 675, 1062, 878],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Quadrupède",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-08",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [667, 867, 1077, 1577],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Homme coiffé du cylindre, lance à la main",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341). Hamy : « Ils ont parfois sur la tête le cylindre de paille représenté jadis par Cook [...] et portent la large ceinture caractéristique » (p. 342)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-09",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1182, 370, 1445, 720],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Homme à la lance",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-10",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1158, 833, 1440, 1215],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Homme à l’arc et au panier",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-11",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1145, 1295, 1448, 1782],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Homme à la hache",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341). Hamy : « une troupe de Kanakes y est dessinée avec la hache de fer sur l’épaule » (p. 340)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-12",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1525, 250, 2238, 833],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Archer et visages ronds",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341). Hamy : les indigènes « chassant à l’arc, brandissant la zagaie » (p. 342)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-13",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1525, 833, 2238, 1393],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Rangée d’hommes coiffés sur une estrade",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-14",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1762, 1418, 2125, 2722],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Case à flèche faîtière surmontée d’un visage",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-15",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [258, 1903, 690, 2305],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Navire à deux mâts",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341). Hamy : d’autres bambous « retracent les impressions que la vue des navires et des constructions des Européens a produites sur l’esprit de l’artiste indigène » (p. 342)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-16",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [837, 1837, 1692, 2693],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Hommes portant la hache sur l’épaule, au-dessus d’un panneau en chevrons",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341). Hamy : « une troupe de Kanakes y est dessinée avec la hache de fer sur l’épaule » (p. 340)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-17",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [157, 2385, 863, 2963],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Archers et porteurs de paniers",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-18",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [883, 2748, 1075, 2970],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Tortue",
+        "sansNom": true,
+        "type": "animal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-19",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1473, 2732, 1750, 3063],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Homme à la lance",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-20",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1473, 3077, 1750, 3558],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Homme à la hache sur l’épaule",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-21",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1750, 2787, 2253, 3558],
+      "masques": [[250, 745, 503, 772]],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Cocotier entre deux arbres",
+        "sansNom": true,
+        "type": "vegetal",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341). Hamy : « ses arbres fruitiers » (p. 340)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-22",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [1047, 2967, 1393, 3450],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Deux personnages",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-hamy-23",
+      "source": "hamy-1883",
+      "pagePdf": 348,
+      "zoom": 5,
+      "cadre": [152, 3072, 898, 3648],
+      "seuil": 195,
+      "tailleMini": 60,
+      "fiche": {
+        "nom": "Rangée d’hommes coiffés sur une estrade",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "page": 341,
+          "contexte": "Gravure d’un bambou du musée d’ethnographie du Trocadéro, rapporté par un officier de la fondation de Nouméa (Hamy, p. 340), déroulée en dessin au trait (« Détails des gravures du bambou », p. 341)."
+        }
+      }
+    },
+    {
+      "id": "nc-riviere-01",
+      "source": "riviere-1888",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [1730, 1206, 1895, 1402],
+      "seuil": 85,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "Chef figuré en triangle",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "47",
+          "page": 501,
+          "contexte": "Bambou gravé de l’île des Pins rapporté en 1875 (Rivière, p. 501). D’après les dires d’un chef de l’île rapportés par Rivière, des losanges y figureraient les Européens et les Kanak « conduits par trois chefs figurés par les dessins ci-dessous » (fig. 47) ; Rivière donne cette explication « sous toutes réserves »."
+        }
+      }
+    },
+    {
+      "id": "nc-riviere-02",
+      "source": "riviere-1888",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [2009, 1236, 2120, 1399],
+      "seuil": 85,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "Chef figuré en triangle",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "47",
+          "page": 501,
+          "contexte": "Bambou gravé de l’île des Pins rapporté en 1875 (Rivière, p. 501). D’après les dires d’un chef de l’île rapportés par Rivière, des losanges y figureraient les Européens et les Kanak « conduits par trois chefs figurés par les dessins ci-dessous » (fig. 47) ; Rivière donne cette explication « sous toutes réserves »."
+        }
+      }
+    },
+    {
+      "id": "nc-riviere-03",
+      "source": "riviere-1888",
+      "pagePdf": 0,
+      "zoom": 4,
+      "cadre": [2227, 1238, 2395, 1426],
+      "seuil": 85,
+      "tailleMini": 80,
+      "fiche": {
+        "nom": "Chef figuré en triangle",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["bambou"],
+        "techniques": ["gravure"],
+        "dires": [],
+        "releve": {
+          "figure": "47",
+          "page": 501,
+          "contexte": "Bambou gravé de l’île des Pins rapporté en 1875 (Rivière, p. 501). D’après les dires d’un chef de l’île rapportés par Rivière, des losanges y figureraient les Européens et les Kanak « conduits par trois chefs figurés par les dessins ci-dessous » (fig. 47) ; Rivière donne cette explication « sous toutes réserves »."
         }
       }
     }

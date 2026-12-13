@@ -416,5 +416,23 @@
     "lieu": "Paris",
     "statut": "Domaine public (auteur mort en 1920)",
     "lien": "https://archive.org/details/lhommeprhistori00unkngoog"
+  },
+  "hamy-1883": {
+    "auteur": "Ernest-Théodore Hamy",
+    "titre": "Bambou gravé de la Nouvelle-Calédonie",
+    "annee": 1883,
+    "collection": "Le Magasin pittoresque, 2e série, t. 1 (51e année), p. 340-342 ; dessins de L. Valentin, gravure de Lefman",
+    "lieu": "Paris",
+    "statut": "Domaine public (publié en 1883 ; Hamy mort en 1908)",
+    "lien": "https://archive.org/details/lemagasinpittore51unse/page/n347"
+  },
+  "riviere-1888": {
+    "auteur": "Émile Rivière",
+    "titre": "Un bambou gravé de l’île des Pins",
+    "annee": 1888,
+    "collection": "Revue scientifique, 3e série, t. 15 (41), p. 501-502",
+    "lieu": "Paris",
+    "statut": "Domaine public (publié en 1888 ; Rivière mort en 1922)",
+    "lien": "https://archive.org/details/s453id13662980/page/n510"
   }
 }
