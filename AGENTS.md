@@ -51,6 +51,7 @@ docs/                     PLAN.md, BENCHMARK.md, adr/, specs/, captures/
 - **Statut d’usage** obligatoire (ADR 0003) ; un motif retiré à la demande d’une communauté ne revient pas.
 - Ouvrages encore protégés (Ottino-Garanger, Huukena…) : cités, jamais reproduits en clair ; seule exception, le contenu privé chiffré de l’utilisateur (ADR 0007), qui n’entre jamais dans le corpus.
 - Numérisations jamais versionnées (`outils/sources/scans/`).
+- **Photos ajoutées à Mes motifs** (sculptures, tatouages, croquis) : avant de détourer, vérifier l’orientation (figures et visages tête en haut, objets longs debout, tête ou pointe en haut) et la perspective (photo prise de biais, page courbée : redresser en plan) ; corriger si besoin, et en cas de doute demander. Ces photos et leurs tracés restent hors du dépôt (sauvegarde `.motifs.json` à restaurer) ; ce qui est protégé n’entre que chiffré (ADR 0007).
 
 ## Règles de l’interface
 
