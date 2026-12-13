@@ -36,6 +36,10 @@
     "lambert-1900": {
       "fichier": "lambert-1900.pdf",
       "telechargement": "https://archive.org/download/mursetsuperstit00lambgoog/mursetsuperstit00lambgoog.pdf"
+    },
+    "archambault-1908": {
+      "fichier": "archambault-1908.pdf",
+      "telechargement": "https://archive.org/download/lhommeprhistori00unkngoog/lhommeprhistori00unkngoog.pdf"
     }
   },
   "communs": {
@@ -4601,6 +4605,321 @@
           "planche": "132",
           "figure": "5",
           "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 132 (« New Caledonia », British Museum), n° 5 : « Club of dark heavy wood » (massue de bois sombre et lourd), le dessin montre le haut du manche sculpté de visages ; un visage en est dessiné à côté."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-01",
+      "source": "archambault-1908",
+      "pagePdf": 306,
+      "zoom": 3,
+      "cadre": [351, 629, 477, 762],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Croix pattée à anneau central",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "103",
+          "page": 295,
+          "contexte": "Roche Chambeyron, cap Dumoulin (légende de la fig. 103)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-02",
+      "source": "archambault-1908",
+      "pagePdf": 306,
+      "zoom": 3,
+      "cadre": [497, 570, 766, 830],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Croix potencée à contours doubles",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "104",
+          "page": 295,
+          "contexte": "Pierre Surprise, vallée de Koua-Méré (légende de la fig. 104). Archambault : « curieuse croix potencée » (p. 295)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-03",
+      "source": "archambault-1908",
+      "pagePdf": 306,
+      "zoom": 3,
+      "cadre": [803, 605, 987, 786],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Croix aux branches fourchues à contours doubles",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "105",
+          "page": 295,
+          "contexte": "groupe des Cent-Pierres, Poro (légende de la fig. 105)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-04",
+      "source": "archambault-1908",
+      "pagePdf": 308,
+      "zoom": 3,
+      "cadre": [383, 858, 602, 1078],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Cercles concentriques à quatre branches",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "106",
+          "page": 297,
+          "contexte": "Roche Chambeyron, cap Dumoulin (légende de la fig. 106)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-05",
+      "source": "archambault-1908",
+      "pagePdf": 308,
+      "zoom": 3,
+      "cadre": [640, 860, 1025, 1062],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Croissants concentriques rayonnants",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "107",
+          "page": 297,
+          "contexte": "Roche Arago, groupe du Sphinx près de Gondé (légende de la fig. 107). Archambault : croissants concentriques « enveloppés parfois de cette nappe de rayons extérieurs (Fig. 107) » (p. 298)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-06",
+      "source": "archambault-1908",
+      "pagePdf": 309,
+      "zoom": 3,
+      "cadre": [742, 796, 952, 1053],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Tige à volutes affrontées",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "109",
+          "page": 298,
+          "contexte": "groupe des Cent-Pierres, Poro (légende de la fig. 109)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-07",
+      "source": "archambault-1908",
+      "pagePdf": 310,
+      "zoom": 3,
+      "cadre": [423, 610, 658, 817],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Spirale ovale à faisceau de sillons",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "110",
+          "page": 299,
+          "contexte": "Roche Bouaratte, près de Hienghène (légende de la fig. 110)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-08",
+      "source": "archambault-1908",
+      "pagePdf": 310,
+      "zoom": 3,
+      "cadre": [703, 653, 892, 808],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Arceaux concentriques à barre transversale",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "111",
+          "page": 299,
+          "contexte": "Roche Grange, vallée de Koua-Méré (légende de la fig. 111). Archambault : « la barre transversale qui relie complètement, parfois, les cercles et les croissants ou arceaux (particulièrement sur la Pierre Grange, Fig. 111) » (p. 299)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-09",
+      "source": "archambault-1908",
+      "pagePdf": 312,
+      "zoom": 3,
+      "cadre": [335, 661, 532, 872],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Spirale dans une couronne festonnée",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "113",
+          "page": 301,
+          "contexte": "Roche Chambeyron, cap Dumoulin (légende de la fig. 113). Archambault : « une ligne chevronnée formant cercle extérieur (roche Chambeyron, Fig. 113) » (p. 301)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-10",
+      "source": "archambault-1908",
+      "pagePdf": 312,
+      "zoom": 3,
+      "cadre": [609, 710, 775, 871],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Double spirale en C adossés",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "114",
+          "page": 301,
+          "contexte": "Roche Henry, à Oubatche (légende de la fig. 114). Archambault : « un signe rappelant notre X manuscrit ou encore un double C à branches très recourbées (Fig. 114) » (p. 301)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-11",
+      "source": "archambault-1908",
+      "pagePdf": 312,
+      "zoom": 3,
+      "cadre": [823, 710, 983, 879],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Croix en hache bipenne",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "115",
+          "page": 301,
+          "contexte": "Roche Chambeyron (légende de la fig. 115). Archambault : « une croix singulière a quelque chose de la hache bipenne des Mycéniens (Fig. 115) » (p. 307)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-12",
+      "source": "archambault-1908",
+      "pagePdf": 314,
+      "zoom": 3,
+      "cadre": [510, 898, 640, 1061],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Ovale à traverses",
+        "sansNom": true,
+        "type": "geometrique",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "116",
+          "page": 303,
+          "contexte": "Jessie’s stone, face ouest (légende de la fig. 116). Archambault y voit un collier : « l’inoubliable collier d’ailleurs en bonne place — pour pénétrer l’énigme (Fig. 116) » (p. 305)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-13",
+      "source": "archambault-1908",
+      "pagePdf": 314,
+      "zoom": 3,
+      "cadre": [688, 915, 801, 1040],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Main aux deux cupules",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "117",
+          "page": 303,
+          "contexte": "Roche Chambeyron (légende de la fig. 117). Archambault : « la paume est remplacée par deux cavités arrondies alignées horizontalement de façon à rappeler les yeux (Fig. 117) » (p. 305)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-14",
+      "source": "archambault-1908",
+      "pagePdf": 316,
+      "zoom": 3,
+      "cadre": [300, 708, 650, 1125],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Figuration humaine",
+        "sansNom": true,
+        "type": "figure-humaine",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "118",
+          "page": 305,
+          "contexte": "Pierre du groupe Feillet, vallée de Ponérihouen (légende de la fig. 118)."
+        }
+      }
+    },
+    {
+      "id": "nc-archambault1908-15",
+      "source": "archambault-1908",
+      "pagePdf": 318,
+      "zoom": 3,
+      "cadre": [823, 713, 1005, 965],
+      "seuil": 150,
+      "tailleMini": 40,
+      "fiche": {
+        "nom": "Pic emmanché",
+        "sansNom": true,
+        "type": "objet",
+        "supports": ["pierre"],
+        "dires": [],
+        "releve": {
+          "figure": "120",
+          "page": 307,
+          "contexte": "Pierre des Mineurs, vallée de Koua, près de Kouenthio (légende de la fig. 120). Archambault : « des figures d’un instrument qui ressemble tout à fait à un pic emmanché (Fig. 120) » (p. 307)."
         }
       }
     }
