@@ -12,6 +12,13 @@ describe("entrées (spec 028)", () => {
     expect(cleEntree("mq-handy-01")).toBe("mq-handy-01");
   });
 
+  it("pétroglyphes privés : les motifs de référence d’une catégorie font une entrée ; le carnet n’est pas regroupé", () => {
+    expect(cleEntree("perso-petro-sm2007-c03-d2")).toBe("perso-petro-sm2007-c03");
+    expect(cleEntree("perso-petro-sm2007-c11")).toBe("perso-petro-sm2007-c11");
+    expect(cleEntree("perso-carnet-p5573-d2")).toBe("perso-carnet-p5573-d2");
+    expect(sourcePerso("perso-petro-sm2007-c03-d2")).toBe("petroglyphes");
+  });
+
   it("corpus : même aire et même nom, toutes sources, sans accents ni espaces ; jamais entre aires", () => {
     const k = (id: string, nom: string, aire = "marquises") => cleMotif({ id, nom, aire });
     expect(k("mq-handy-1", "Kea")).toBe(k("mq-steinen-2", "kea"));

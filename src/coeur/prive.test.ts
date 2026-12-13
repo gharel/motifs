@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { MonMotif } from "../types";
-import { aRetirer, chiffrer, dechiffrer, MotDePasseIncorrect } from "./prive";
+import { aRetirer, chiffrer, dechiffrer, estPrive, MotDePasseIncorrect } from "./prive";
 
 const motif = (id: string, nom = id) => ({ id, nom }) as MonMotif;
 
@@ -28,5 +28,11 @@ describe("contenu privé (spec 027)", () => {
 
   it("ne retire que les motifs du contenu privé", () => {
     expect(aRetirer([motif("perso-1"), motif("perso-patutiki-a"), motif("perso-patutiki-b")])).toEqual(["perso-patutiki-a", "perso-patutiki-b"]);
+  });
+
+  it("retire aussi les pétroglyphes protégés, et seulement le contenu privé", () => {
+    expect(aRetirer([motif("perso-petro-sm2007-c01-d1"), motif("perso-carnet-1"), motif("perso-patutiki-a")])).toEqual(["perso-petro-sm2007-c01-d1", "perso-patutiki-a"]);
+    expect(estPrive("perso-petro-x")).toBe(true);
+    expect(estPrive("perso-petroglyphe")).toBe(false);
   });
 });

@@ -1,14 +1,16 @@
 // Entrées et filtres de Mes motifs (spec 028) : les variantes d’une même entrée du dictionnaire de Huukena
-// (identifiants perso-patutiki-tT-pPPP-rR-dN) ne font qu’une carte.
+// (identifiants perso-patutiki-tT-pPPP-rR-dN) ne font qu’une carte ; de même les motifs de référence d’une
+// catégorie des pétroglyphes privés (perso-petro-…-dN).
 
 import type { Motif } from "../types";
 import { normaliser } from "./recherche";
 
 const VARIANTE = /^(perso-patutiki-t(\d)-p(\d+)-r(\d+))-d(\d+)$/;
+const VARIANTE_PETRO = /^(perso-petro-[a-z0-9-]+?)-d\d+$/;
 
 /** Clé de l’entrée : l’identifiant sans le numéro de dessin, ou l’identifiant lui-même. */
 export function cleEntree(id: string): string {
-  return VARIANTE.exec(id)?.[1] ?? id;
+  return VARIANTE.exec(id)?.[1] ?? VARIANTE_PETRO.exec(id)?.[1] ?? id;
 }
 
 /** « Manu (3) » → « Manu ». */
@@ -29,7 +31,7 @@ interface Groupable {
  * Autres motifs personnels : pas de regroupement.
  */
 export function cleMotif(m: Groupable): string {
-  if (VARIANTE.test(m.id) || m.personnel || !m.nom || !m.aire) return cleEntree(m.id);
+  if (VARIANTE.test(m.id) || VARIANTE_PETRO.test(m.id) || m.personnel || !m.nom || !m.aire) return cleEntree(m.id);
   return `corpus:${m.aire}:${normaliser(m.nom).replace(/ /g, "")}`;
 }
 
@@ -50,10 +52,16 @@ export function regrouper<T extends Groupable>(liste: readonly T[]): Entree<T>[]
   return [...parCle.values()];
 }
 
-export type SourcePerso = "patutiki-1" | "patutiki-2" | "releves";
-export const SOURCES_PERSO: Record<SourcePerso, string> = { "patutiki-1": "Te Patutiki, tome 1", "patutiki-2": "Te Patutiki, tome 2", releves: "Mes relevés" };
+export type SourcePerso = "patutiki-1" | "patutiki-2" | "petroglyphes" | "releves";
+export const SOURCES_PERSO: Record<SourcePerso, string> = {
+  "patutiki-1": "Te Patutiki, tome 1",
+  "patutiki-2": "Te Patutiki, tome 2",
+  petroglyphes: "Pétroglyphes (ouvrages protégés)",
+  releves: "Mes relevés",
+};
 
 export function sourcePerso(id: string): SourcePerso {
+  if (id.startsWith("perso-petro-")) return "petroglyphes";
   const t = VARIANTE.exec(id)?.[2];
   return t === "1" ? "patutiki-1" : t === "2" ? "patutiki-2" : "releves";
 }

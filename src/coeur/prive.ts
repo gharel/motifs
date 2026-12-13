@@ -8,6 +8,15 @@ const ENTETE = new TextEncoder().encode("MOTIFS-PRIVE1");
 export const TOURS = 600_000;
 /** Préfixe des identifiants du contenu Te Patutiki. */
 export const PREFIXE_PATUTIKI = "perso-patutiki-";
+/** Préfixe des pétroglyphes de Nouvelle-Calédonie tirés d’ouvrages protégés (Sand et Monnin 2007…). */
+export const PREFIXE_PETRO = "perso-petro-";
+/** Préfixes de tout ce que porte le fichier chiffré. */
+export const PREFIXES_PRIVES = [PREFIXE_PATUTIKI, PREFIXE_PETRO] as const;
+
+/** Vrai si l’identifiant appartient au contenu privé chiffré. */
+export function estPrive(id: string): boolean {
+  return PREFIXES_PRIVES.some((p) => id.startsWith(p));
+}
 
 export class MotDePasseIncorrect extends Error {
   constructor() {
@@ -56,6 +65,6 @@ export async function dechiffrer(octets: Uint8Array, motDePasse: string): Promis
 }
 
 /** Identifiants des motifs d’un contenu privé, à retirer. */
-export function aRetirer(existants: MonMotif[], prefixe = PREFIXE_PATUTIKI): string[] {
-  return existants.filter((m) => m.id.startsWith(prefixe)).map((m) => m.id);
+export function aRetirer(existants: MonMotif[]): string[] {
+  return existants.filter((m) => estPrive(m.id)).map((m) => m.id);
 }
