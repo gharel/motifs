@@ -106,7 +106,7 @@ export function compact(): boolean {
 }
 export function boutonCompact(): string {
   const c = compact();
-  return `<button class="ui-btn ui-btn--ghost ui-btn--sm bascule-compact" type="button" data-compact aria-pressed="${c}">${icone(c ? "catalogue" : "image")}Vignettes compactes</button>`;
+  return `<button class="ui-btn ui-btn--ghost ui-btn--sm bascule-compact" type="button" data-compact>${icone(c ? "image" : "catalogue")}${c ? "Grandes vignettes" : "Vignettes compactes"}</button>`;
 }
 /** Bascule le réglage et la grille de `racine` ; rend la nouvelle valeur. */
 export function basculerCompact(racine: Element): boolean {
