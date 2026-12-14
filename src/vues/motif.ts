@@ -29,6 +29,11 @@ export function citationComplete(s: Source): string {
 }
 
 /** « Photographie de… », « Dessin de… » ou « Gravure de… » : l’image de la source montrée sur la fiche (spec 020). */
+/** Onglet de l’image d’origine : le dessin, la gravure, la sculpture ou la photographie. */
+function libellePhoto(m: Motif): string {
+  return m.image === "dessin" ? "Dessin" : m.image === "gravure" ? "Gravure" : m.supports.includes("tatouage") ? "Photo" : "Sculpture";
+}
+
 function legendeImage(m: Motif): string {
   const nature = m.image === "dessin" ? "Dessin" : m.image === "gravure" ? "Gravure" : "Photographie";
   return m.personnel ? `${nature} de ${m.nom}` : `${nature} de ${m.nom}, d’après ${citationCourte(m.releve.source)}`;
@@ -101,11 +106,11 @@ function contenu(m: Motif): string {
         ${
           m.photo
             ? `<div class="ui-tabs ui-tabs--block" role="radiogroup" aria-label="Affichage" id="affichage">
-                <button class="ui-tabs__trigger" type="button" role="radio" aria-checked="true" data-affichage="photo">Sculpture</button>
+                <button class="ui-tabs__trigger" type="button" role="radio" aria-checked="true" data-affichage="photo">${libellePhoto(m)}</button>
                 <button class="ui-tabs__trigger" type="button" role="radio" aria-checked="false" data-affichage="contour">Contour</button></div>`
             : ""
         }
-        <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" style="--aire:${AIRES[m.aire].couleur}" role="group" aria-label="${m.photo ? "Sculpture" : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
+        <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" style="--aire:${AIRES[m.aire].couleur}" role="group" aria-label="${m.photo ? libellePhoto(m) : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
           ${svgMotif(m, `role="img" aria-label="${m.photo ? esc(legendeImage(m)) : `Tracé du motif ${esc(m.nom)}`}"`, "les-deux")}
           ${navVariantes}
           <div class="commandes">
