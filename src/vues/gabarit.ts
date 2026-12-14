@@ -9,6 +9,8 @@ import { annoncer, dialogue, esc, FINE, icone, lireNombre, mm, NBSP, nomDeFichie
 import { ecrireReglage, reglage } from "../stockage";
 import type { Motif } from "../types";
 import { enroulementCourant } from "./atelier";
+import { dessinGabaritTatouage, tatouageCourant } from "../tatouage";
+import { motifsDe } from "../coeur/tatouage";
 import { profondeursPour } from "./profondeurs";
 import type { Vue } from "./vue";
 
@@ -29,7 +31,7 @@ const DEFAUT: Reglages = { mode: "hauteur", valeur: 200, format: "a4", orientati
 
 let section: HTMLElement;
 let r: Reglages = { ...DEFAUT };
-let source: { type: "motif" | "frise" | "developpe"; id?: string } = { type: "frise" };
+let source: { type: "motif" | "frise" | "developpe" | "tatouage"; id?: string } = { type: "frise" };
 
 /** Dessin de base (avant mise à l’échelle) et son titre. */
 async function dessinDeBase(): Promise<{ d: Dessin; titre: string; retour: string; naturel: boolean } | null> {
@@ -39,6 +41,12 @@ async function dessinDeBase(): Promise<{ d: Dessin; titre: string; retour: strin
     const d = dessinMotif(m, 100);
     const z = r.profondeurs ? await profondeursPour(`motif:${m.id}`, d) : null;
     return { d: z ?? d, titre: m.nom, retour: `#/motif/${encodeURIComponent(m.id)}`, naturel: false };
+  }
+  if (source.type === "tatouage") {
+    const t = tatouageCourant();
+    if (!motifsDe(t).length) return null;
+    const d = dessinGabaritTatouage(t, t.nom);
+    return { d, titre: d.titre, retour: "#/atelier", naturel: true };
   }
   const f = friseCourante();
   if (!f.sequence.length) return null;
@@ -116,10 +124,10 @@ async function dessiner() {
   const melange = new Set(d.motifs.map((id) => motif(id)?.aire)).size > 1;
   section.innerHTML = `
     <a class="ui-btn ui-btn--link retour" href="${base.retour}">${icone("retour")}${source.type === "motif" ? "Fiche du motif" : "Atelier"}</a>
-    <div class="tete-vue"><div><h1 id="t-gabarit">Gabarit à l’échelle</h1><p class="ui-note">${source.type === "motif" ? esc(pied) : `${esc(base.titre)}${source.type === "developpe" ? "" : ` · ${esc(pied)}`}`}</p></div></div>
+    <div class="tete-vue"><div><h1 id="t-gabarit">Gabarit à l’échelle</h1><p class="ui-note">${source.type === "motif" ? esc(pied) : `${esc(base.titre)}${source.type === "developpe" || source.type === "tatouage" ? "" : ` · ${esc(pied)}`}`}</p></div></div>
     <div class="gabarit">
       <div class="ui-card champs">
-        ${base.naturel ? `<p class="ui-note">Taille de la frise${FINE}: ${mm(base.d.largeur, 0)}${FINE}×${FINE}${mm(base.d.hauteur, 0)}. Changez-la dans l’atelier, ou appliquez une échelle.</p>` : radio("mode", [["hauteur", "Hauteur"], ["largeur", "Largeur"], ["echelle", "Échelle"]], r.mode, "Taille voulue")}
+        ${base.naturel ? `<p class="ui-note">${source.type === "tatouage" ? "Taille du développé" : "Taille de la frise"}${FINE}: ${mm(base.d.largeur, 0)}${FINE}×${FINE}${mm(base.d.hauteur, 0)}. Changez-la dans l’atelier, ou appliquez une échelle.</p>` : radio("mode", [["hauteur", "Hauteur"], ["largeur", "Largeur"], ["echelle", "Échelle"]], r.mode, "Taille voulue")}
         ${
           base.naturel && r.mode !== "echelle"
             ? `<button class="ui-btn ui-btn--outline ui-btn--sm" type="button" data-radio-simple="mode" data-v="echelle" style="justify-self:start">Appliquer une échelle</button>`
@@ -143,7 +151,7 @@ async function dessiner() {
         </div>
         <div class="rangee outils-motif">
           <a class="ui-btn ui-btn--ghost ui-btn--sm" href="${source.type === "motif" ? `#/calque/motif/${encodeURIComponent(source.id ?? "")}` : `#/calque/${source.type}`}">${icone("pleinecran")}Calque à l’écran</a>
-          ${source.type !== "developpe" ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/${source.type === "motif" ? encodeURIComponent(source.id ?? "") : "frise"}">${icone("couches")}Niveaux de profondeur</a>` : ""}
+          ${source.type !== "developpe" && source.type !== "tatouage" ? `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/${source.type === "motif" ? encodeURIComponent(source.id ?? "") : "frise"}">${icone("couches")}Niveaux de profondeur</a>` : ""}
         </div>
       </div>
       <div class="pile">
@@ -261,7 +269,7 @@ export const vueGabarit: Vue = {
   async afficher(s, params) {
     section = s;
     r = { ...DEFAUT, ...reglage<Partial<Reglages>>("gabarit", {}) };
-    const type = params[0] === "motif" ? "motif" : params[0] === "developpe" ? "developpe" : "frise";
+    const type = params[0] === "motif" ? "motif" : params[0] === "developpe" ? "developpe" : params[0] === "tatouage" ? "tatouage" : "frise";
     source = { type, id: params[1] };
     if (type === "motif") {
       const m = motif(params[1] ?? "");

@@ -208,10 +208,10 @@ async function contenuPiece(): Promise<string> {
                   .join("")}${frises
                   .map(
                     (f) =>
-                      `<li><span class="mini">${icone("atelier")}</span><a href="#/atelier?frise=${encodeURIComponent(f.id)}">${esc(f.nom)}</a><span class="ui-note">Frise</span><button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-retirer-frise="${esc(f.id)}" aria-label="Retirer la frise ${esc(f.nom)}">${icone("croix")}</button></li>`,
+                      `<li><span class="mini">${icone("atelier")}</span><a href="#/atelier?frise=${encodeURIComponent(f.id)}">${esc(f.nom)}</a><span class="ui-note">${f.type === "tatouage" ? "Pièce de tatouage" : "Frise"}</span><button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" data-retirer-frise="${esc(f.id)}" aria-label="Retirer la frise ${esc(f.nom)}">${icone("croix")}</button></li>`,
                   )
                   .join("")}</ul>`
-              : `<p class="ui-note">Ajoutez un motif depuis sa fiche (« Ajouter au carnet ») ou une frise depuis l’atelier (« Mes frises »).</p>`
+              : `<p class="ui-note">Ajoutez un motif depuis sa fiche (« Ajouter au carnet ») ou une composition depuis l’atelier (« Mes compositions »).</p>`
           }
         </div>
         <div class="ui-card pile">

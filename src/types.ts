@@ -1,4 +1,5 @@
 import type { Edition } from "./coeur/editeur";
+import type { PieceTatouage } from "./coeur/tatouage";
 
 // Types partagés : corpus (ADR 0002) et données de l’utilisateur (IndexedDB).
 
@@ -131,6 +132,9 @@ export interface Frise {
   negatif: boolean;
   piece?: string | null;
   modifie: string;
+  /** Composition de l’atelier : une frise (par défaut) ou une pièce de tatouage (spec 032). */
+  type?: "frise" | "tatouage";
+  tatouage?: PieceTatouage;
 }
 
 export type Symetrie = "translation" | "miroir" | "retournement" | "demi-tour";

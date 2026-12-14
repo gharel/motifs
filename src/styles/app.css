@@ -936,6 +936,226 @@ input[type="range"] {
   height: auto;
   display: block;
 }
+/* Atelier en étapes (spec 032) */
+.choix-type {
+  margin-bottom: 16px;
+  max-width: 520px;
+}
+.etapes {
+  display: grid;
+  gap: 12px;
+}
+.etape {
+  padding: 0;
+  overflow: hidden;
+}
+.etape__titre {
+  margin: 0;
+  font-size: inherit;
+}
+.etape__bascule {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 16px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.etape__bascule:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+}
+.etape--inactive .etape__bascule {
+  cursor: default;
+  color: var(--muted-foreground);
+}
+.etape__num {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.etape--inactive .etape__num {
+  background: var(--muted);
+  color: var(--muted-foreground);
+}
+.etape__texte {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.etape__nom {
+  font-weight: 600;
+  font-size: 16px;
+}
+.etape__resume {
+  font-size: 13px;
+  color: var(--muted-foreground);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.etape__chevron {
+  flex: 0 0 auto;
+  transition: transform 0.15s;
+}
+.etape__bascule[aria-expanded="true"] .etape__chevron {
+  transform: rotate(90deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .etape__chevron {
+    transition: none;
+  }
+}
+.etape__corps {
+  padding: 4px 16px 16px;
+}
+.plus-reglages > summary {
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.plus-reglages > .champs {
+  padding-top: 8px;
+}
+.rangee.entre {
+  justify-content: space-between;
+}
+.phrase-jointure {
+  margin: 0;
+  font-size: 14px;
+}
+.phrase-jointure:empty {
+  display: none;
+}
+.apercus {
+  align-content: start;
+}
+.apercu-frise .ui-btn svg {
+  height: 16px;
+  width: 16px;
+}
+.piece-3d {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+.curseur {
+  width: min(360px, 100%);
+}
+/* Pièce de tatouage */
+.mesure-corps {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+.schema-mesure {
+  width: 100%;
+  height: auto;
+}
+.liste-elements {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.liste-elements li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.element-liste {
+  flex: 1;
+  justify-content: flex-start;
+  gap: 8px;
+  min-height: 44px;
+  height: auto;
+  text-align: left;
+}
+.element-liste[aria-pressed="true"] {
+  background: var(--accent);
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+.editeur-element {
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.editeur-element > .ui-label {
+  margin: 0;
+}
+.deroule {
+  background: var(--papier);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 12px;
+}
+.deroule svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  touch-action: none;
+}
+.deroule .fond {
+  fill: var(--papier);
+  stroke: var(--muted-foreground);
+  stroke-width: 0.4;
+}
+.deroule .jointure {
+  stroke: var(--primary);
+  stroke-width: 0.8;
+  stroke-dasharray: 3 2;
+}
+.deroule .axe {
+  stroke: var(--muted-foreground);
+  stroke-width: 0.5;
+  stroke-dasharray: 1 2;
+}
+.deroule .cadre rect[data-cadre] {
+  fill: transparent;
+  stroke: var(--primary);
+  stroke-width: 1.2px;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 4 3;
+  cursor: move;
+}
+.deroule .cadre--choisi rect[data-cadre] {
+  stroke-dasharray: none;
+  stroke-width: 2px;
+  fill: color-mix(in oklch, var(--primary) 8%, transparent);
+}
+.deroule rect[data-cadre]:focus-visible {
+  outline: none;
+  stroke: var(--ring);
+  stroke-width: 3px;
+  stroke-dasharray: none;
+}
+.deroule .tat-poignee {
+  fill: var(--primary);
+  cursor: nwse-resize;
+}
 .mesures-profil {
   display: grid;
   gap: 8px;

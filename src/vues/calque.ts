@@ -9,6 +9,8 @@ import { ecrireReglage, reglage } from "../stockage";
 import { enroulementCourant } from "./atelier";
 import { calibrage } from "./reglages";
 import type { Vue } from "./vue";
+import { dessinGabaritTatouage, tatouageCourant } from "../tatouage";
+import { motifsDe } from "../coeur/tatouage";
 
 let section: HTMLElement;
 let racine: HTMLElement | null = null;
@@ -203,7 +205,7 @@ function pageAvant(titre: string, sousTitre: string, motifId: string | null) {
 export const vueCalque: Vue = {
   async afficher(s, params) {
     section = s;
-    const type = params[0] === "motif" ? "motif" : params[0] === "developpe" ? "developpe" : "frise";
+    const type = params[0] === "motif" ? "motif" : params[0] === "developpe" ? "developpe" : params[0] === "tatouage" ? "tatouage" : "frise";
     const id = type === "motif" ? (params[1] ?? "") : null;
     let titre = "", sousTitre = "";
     retour = id ? `#/motif/${encodeURIComponent(id)}` : "#/atelier";
@@ -214,6 +216,14 @@ export const vueCalque: Vue = {
         titre = m.nom;
         const hm = reglage<number>("calque-hauteur", 100);
         const d = dessinMotif(m, hm);
+        sousTitre = `${mm(d.largeur, 0)}${NBSP}×${NBSP}${mm(d.hauteur, 0)}`;
+        return d;
+      }
+      if (type === "tatouage") {
+        const t = tatouageCourant();
+        if (!motifsDe(t).length) return null;
+        const d = dessinGabaritTatouage(t, t.nom);
+        titre = d.titre;
         sousTitre = `${mm(d.largeur, 0)}${NBSP}×${NBSP}${mm(d.hauteur, 0)}`;
         return d;
       }

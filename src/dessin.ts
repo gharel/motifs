@@ -51,12 +51,12 @@ export function optionsEffectives(f: FriseCourante): OptionsFrise {
   return o;
 }
 
-function rectangle(x: number, y: number, l: number, h: number): Commande[] {
+export function rectangle(x: number, y: number, l: number, h: number): Commande[] {
   return [{ t: "M", x, y }, { t: "L", x: x + l, y }, { t: "L", x: x + l, y: y + h }, { t: "L", x, y: y + h }, { t: "Z" }];
 }
 
 /** Formes de la frise composée (motifs, filets, fond si négatif), à plat. */
-function formesFrise(seq: Motif[], c: FriseComposee, negatif: boolean): Forme[] {
+export function formesFrise(seq: Motif[], c: FriseComposee, negatif: boolean): Forme[] {
   const encre = negatif ? "papier" : "encre";
   const formes: Forme[] = [];
   if (negatif) formes.push({ cmds: rectangle(0, 0, c.longueur, c.hauteur), regle: "nonzero", couleur: "encre", fond: true });
@@ -95,6 +95,8 @@ export interface Enroulement {
   dBas: number;
   hauteurBande: number;
   mesures: Mesure[];
+  /** Frise posée sur une pièce ronde (étape 3 de l’atelier) ; sinon elle reste à plat. */
+  posee: boolean;
 }
 
 export const ENROULEMENT_PAR_DEFAUT: Enroulement = {
@@ -111,6 +113,7 @@ export const ENROULEMENT_PAR_DEFAUT: Enroulement = {
     { hauteur: 40, diametre: 120 },
     { hauteur: 80, diametre: 100 },
   ],
+  posee: false,
 };
 
 export interface ResultatEnroulement {
@@ -119,6 +122,8 @@ export interface ResultatEnroulement {
   mesures: [string, string][];
   repetitions: number;
   secteurs: Secteur[];
+  /** Cylindre : l’écart à la jointure et sa correction, dits en clair. */
+  phrase?: string;
   /** Frise effectivement enroulée (pour l’aperçu 3D). */
   frise: { seq: Motif[]; c: FriseComposee };
 }
@@ -126,7 +131,7 @@ export interface ResultatEnroulement {
 const alterne = (f: FriseCourante) => f.symetrie !== "translation";
 
 /** Polygones fermés (anneaux) d’une forme, aplatis. */
-function anneaux(cmds: Commande[]): Polyligne[] {
+export function anneaux(cmds: Commande[]): Polyligne[] {
   return aplatir(cmds, 0.15);
 }
 
@@ -148,14 +153,14 @@ export function couperBande(anneau: Polyligne, y0: number, y1: number): Polylign
   return couper(couper(anneau, (y) => y >= y0, y0), (y) => y <= y1, y1);
 }
 
-function versCommandes(anneau: Polyligne): Commande[] {
+export function versCommandes(anneau: Polyligne): Commande[] {
   const c: Commande[] = anneau.map(([x, y], i) => ({ t: i ? "L" : "M", x, y }) as Commande);
   c.push({ t: "Z" });
   return c;
 }
 
 /** Trait d’un secteur d’anneau (contour de découpe) projeté. */
-function contourSecteur(p: (x: number, y: number) => [number, number], L: number, y0: number, y1: number): Commande[] {
+export function contourSecteur(p: (x: number, y: number) => [number, number], L: number, y0: number, y1: number): Commande[] {
   const pts: Polyligne = [];
   const n = 96;
   for (let i = 0; i <= n; i++) pts.push(p((L * i) / n, y0));
@@ -196,7 +201,11 @@ export function enrouler(f: FriseCourante, e: Enroulement): ResultatEnroulement 
       e.ajustement === "echelle" ? [`${nb((r.echelle - 1) * 100)}${NBSP}%`, `Échelle (hauteur ${nb(opts.hauteur)}${NBSP}mm)`] : [`${nb(r.espacement)}${NBSP}mm`, "Espacement ajusté"],
       [`${r.ecart >= 0 ? "+" : "−"}${nb(Math.abs(r.ecart))}${NBSP}mm (${nb(Math.abs(r.ecartPourcent))}${NBSP}%)`, "Écart à corriger"],
     ];
-    return { dessin: { largeur: c.longueur, hauteur: c.hauteur, formes, traits, motifs: seq.map((m) => m.id), titre: `${f.nom || "Frise"} sur cylindre de ${nb(d)}${NBSP}mm` }, mesures, repetitions: r.repetitions, secteurs: [cone(d, d, c.hauteur)], frise: { seq, c } };
+    const ecartAbs = Math.abs(r.ecart);
+    const constat = ecartAbs < 0.05 ? "La frise tombe juste à la jointure" : r.ecart > 0 ? `Il manque ${nb(ecartAbs)}${NBSP}mm pour fermer la jointure` : `La frise dépasse de ${nb(ecartAbs)}${NBSP}mm à la jointure`;
+    const correction = ecartAbs < 0.05 ? "." : e.ajustement === "echelle" ? ` : la frise passe à ${nb(r.echelle * 100)}${NBSP}% (hauteur ${nb(opts.hauteur)}${NBSP}mm).` : ` : l’espacement passe de ${nb(o.espacement)} à ${nb(r.espacement)}${NBSP}mm.`;
+    const phrase = `${constat} avec ${r.repetitions} passage${r.repetitions > 1 ? "s" : ""}${correction}`;
+    return { phrase, dessin: { largeur: c.longueur, hauteur: c.hauteur, formes, traits, motifs: seq.map((m) => m.id), titre: `${f.nom || "Frise"} sur cylindre de ${nb(d)}${NBSP}mm` }, mesures, repetitions: r.repetitions, secteurs: [cone(d, d, c.hauteur)], frise: { seq, c } };
   }
 
   // Cône et profil : une ou plusieurs bandes coniques, la frise répartie sur toute la hauteur.

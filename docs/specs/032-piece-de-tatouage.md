@@ -1,6 +1,6 @@
 # 032 : pièce de tatouage, et un Atelier plus simple
 
-- Statut : proposée (14 décembre 2026), prochaine à développer
+- Statut : livrée (14 décembre 2026)
 - Lot : 7
 
 ## Contexte
@@ -13,35 +13,35 @@ L’Atelier compose une frise et l’enroule sur une pièce de bois. L’utilisa
 
 Constat (capture du 14 décembre 2026, 1440 px) : trois sélecteurs segmentés gris empilés (forme, mesure, ajustement), une barre vide sans libellé, un encadré gris « Tourner la pièce », deux rangées de boutons de sortie (« Gabarit à l’échelle / Calque » puis « Gabarit du développé / Calque du développé ») ; l’icône du bouton « Choisir dans le catalogue » de l’état vide est démesurée.
 
-- [ ] L’Atelier se lit en quatre étapes numérotées, dans l’ordre du travail : **1. Motifs**, **2. Bande** (hauteur, espacement, répétition, symétrie, filets, négatif), **3. Pièce** (cylindre, cône, profil, mesures, ajustement), **4. Sortie** (gabarit, calque, profondeurs, aperçu). Une étape terminée se replie en une ligne de résumé (« 3 motifs, bande de 40 mm, 4 passages ») qu’un clic rouvre.
-- [ ] Tant qu’il n’y a aucun motif, les étapes 2 à 4 sont repliées et disent ce qui manque ; l’état vide garde un seul appel « Choisir dans le catalogue », à l’icône de taille normale.
-- [ ] Étape 2 : les réglages courants restent visibles (hauteur, espacement, passages) ; symétrie, filets et négatif passent sous « Plus de réglages », replié par défaut et ouvert si l’un d’eux n’est pas à sa valeur par défaut.
-- [ ] Étape 3 : un seul choix de forme visible (Cylindre, Cône, Profil mesuré) ; la mesure (diamètre ou circonférence) devient un champ avec une bascule dans le champ même, et non un second sélecteur ; « Pour tomber juste, ajuster » n’apparaît qu’une fois la mesure saisie, avec une phrase qui dit l’écart (« il manque 3 mm à la jointure : l’espacement passe de 4 à 4,4 mm »).
-- [ ] La barre vide sans libellé disparaît ou reçoit un libellé et un contenu ; « Tourner la pièce » devient un curseur étiqueté sous l’aperçu enroulé, sans encadré gris.
-- [ ] Étape 4 : une seule rangée de sorties ; « Gabarit » et « Calque » sortent la frise à plat, ou le développé quand l’étape 3 est remplie (le libellé le dit : « Gabarit du développé »).
-- [ ] Les blocs gris qui se ressemblent laissent place à des cartes d’étape distinctes ; contraste AA en clair et en sombre, cibles de 44 px, aucune perte de fonction (chaque réglage d’aujourd’hui reste atteignable, en au plus un clic de plus).
+- [x] L’Atelier se lit en quatre étapes numérotées, dans l’ordre du travail : **1. Motifs**, **2. Bande** (hauteur, espacement, répétition, symétrie, filets, négatif), **3. Pièce** (cylindre, cône, profil, mesures, ajustement), **4. Sortie** (gabarit, calque, profondeurs, aperçu). Une étape terminée se replie en une ligne de résumé (« 3 motifs, bande de 40 mm, 4 passages ») qu’un clic rouvre.
+- [x] Tant qu’il n’y a aucun motif, les étapes 2 à 4 sont repliées et disent ce qui manque ; l’état vide garde un seul appel « Choisir dans le catalogue », à l’icône de taille normale.
+- [x] Étape 2 : les réglages courants restent visibles (hauteur, espacement, passages) ; symétrie, filets et négatif passent sous « Plus de réglages », replié par défaut et ouvert si l’un d’eux n’est pas à sa valeur par défaut.
+- [x] Étape 3 : un seul choix de forme visible (Cylindre, Cône, Profil mesuré) ; la mesure (diamètre ou circonférence) devient un champ avec une bascule dans le champ même, et non un second sélecteur ; « Pour tomber juste, ajuster » n’apparaît qu’une fois la mesure saisie, avec une phrase qui dit l’écart (« il manque 3 mm à la jointure : l’espacement passe de 4 à 4,4 mm »).
+- [x] La barre vide sans libellé disparaît ou reçoit un libellé et un contenu ; « Tourner la pièce » devient un curseur étiqueté sous l’aperçu enroulé, sans encadré gris.
+- [x] Étape 4 : une seule rangée de sorties ; « Gabarit » et « Calque » sortent la frise à plat, ou le développé quand l’étape 3 est remplie (le libellé le dit : « Gabarit du développé »).
+- [x] Les blocs gris qui se ressemblent laissent place à des cartes d’étape distinctes ; contraste AA en clair et en sombre, cibles de 44 px, aucune perte de fonction (chaque réglage d’aujourd’hui reste atteignable, en au plus un clic de plus).
 
 ### B. Pièce de tatouage
 
 Accès et forme
-- [ ] Atelier : au-dessus des étapes, un choix « Frise sur une pièce » (l’Atelier d’aujourd’hui) ou « Pièce de tatouage ». Le second ouvre le même parcours, adapté : 1. Motifs, 2. Composition, 3. Zone du corps, 4. Sortie.
-- [ ] Zone du corps : avant-bras, bras, mollet, cuisse, assimilés à un tronc de cône (deux tours mesurés au mètre ruban et une longueur) ; épaule, dos et poitrine en zone plane approchée (largeur et hauteur). Les mesures demandées sont montrées sur un dessin : où passer le mètre ruban.
+- [x] Atelier : au-dessus des étapes, un choix « Frise sur une pièce » (l’Atelier d’aujourd’hui) ou « Pièce de tatouage ». Le second ouvre le même parcours, adapté : 1. Motifs, 2. Composition, 3. Zone du corps, 4. Sortie.
+- [x] Zone du corps : avant-bras, bras, mollet, cuisse, assimilés à un tronc de cône (deux tours mesurés au mètre ruban et une longueur) ; épaule, dos et poitrine en zone plane approchée (largeur et hauteur). Les mesures demandées sont montrées sur un dessin : où passer le mètre ruban.
 
 Composition (une surface, et plus seulement une bande)
-- [ ] Le déroulé de la zone se découpe en **bandes** horizontales qui font le tour (hauteur réglable, filets de bordure) et en **panneaux** (rectangles posés dans une bande, sur la face visible ou à l’intérieur du membre).
-- [ ] Une bande reçoit une frise (les réglages de l’étape Bande : motifs, espacement, symétrie) ; un panneau reçoit un motif seul, mis à l’échelle, en miroir, tourné, ou répété en pavage.
-- [ ] Ajouter, déplacer, redimensionner, supprimer bandes et panneaux au doigt, à la souris et au clavier ; annuler et rétablir ; magnétisme aux bords et à l’axe du membre.
-- [ ] La jointure (arrière du membre) est marquée ; une bande « tombe juste » à la jointure comme une frise de l’Atelier (passages entiers, espacement ajusté).
+- [x] Le déroulé de la zone se découpe en **bandes** horizontales qui font le tour (hauteur réglable, filets de bordure) et en **panneaux** (rectangles posés dans une bande, sur la face visible ou à l’intérieur du membre).
+- [x] Une bande reçoit une frise (les réglages de l’étape Bande : motifs, espacement, symétrie) ; un panneau reçoit un motif seul, mis à l’échelle, en miroir, tourné, ou répété en pavage.
+- [x] Ajouter, déplacer, redimensionner, supprimer bandes et panneaux au doigt, à la souris et au clavier ; annuler et rétablir ; magnétisme aux bords et à l’axe du membre.
+- [x] La jointure (arrière du membre) est marquée ; une bande « tombe juste » à la jointure comme une frise de l’Atelier (passages entiers, espacement ajusté).
 
 Cultures et usages (principes du produit)
-- [ ] Une pièce qui mêle des motifs de plusieurs aires est signalée comme une frise (« cultures séparées »), sans être interdite.
-- [ ] Un motif à usage réservé ou au sens rapporté à vérifier garde son alerte, rappelée dans la composition et sur la sortie.
-- [ ] Aucun nom de zone du corps n’est inventé dans une langue du Pacifique : termes français, sauf nom attesté par une source citée.
+- [x] Une pièce qui mêle des motifs de plusieurs aires est signalée comme une frise (« cultures séparées »), sans être interdite.
+- [x] Un motif à usage réservé ou au sens rapporté à vérifier garde son alerte, rappelée dans la composition et sur la sortie.
+- [x] Aucun nom de zone du corps n’est inventé dans une langue du Pacifique : termes français, sauf nom attesté par une source citée.
 
 Aperçu et sortie
-- [ ] Aperçu : le déroulé à plat, et la pièce enroulée sur le membre (tronc de cône) qu’on fait tourner.
-- [ ] Sortie : le déroulé à l’échelle en PDF découpé en feuilles avec la règle de contrôle (spec 007), et en SVG ; la jointure, l’axe du membre, les tours mesurés et la légende des motifs (nom, aire, source) y figurent.
-- [ ] La pièce s’enregistre comme une frise (« Mes frises » devient « Mes compositions », avec le type) et peut entrer au carnet. Les motifs personnels ne passent jamais dans un lien partagé (spec 018).
+- [x] Aperçu : le déroulé à plat, et la pièce enroulée sur le membre (tronc de cône) qu’on fait tourner.
+- [x] Sortie : le déroulé à l’échelle en PDF découpé en feuilles avec la règle de contrôle (spec 007), et en SVG ; la jointure, l’axe du membre, les tours mesurés et la légende des motifs (nom, aire, source) y figurent.
+- [x] La pièce s’enregistre comme une frise (« Mes frises » devient « Mes compositions », avec le type) et peut entrer au carnet. Les motifs personnels ne passent jamais dans un lien partagé (spec 018).
 
 ## Vérification
 
@@ -55,4 +55,11 @@ Simulation de la peau (teinte, vieillissement de l’encre), stencil thermique e
 
 ## Notes de livraison
 
-À remplir à la livraison.
+- Étape « Pièce » : un choix « À plat » s’ajoute aux trois formes. C’est lui qui dit si l’étape 3 est remplie : la frise reste à plat par défaut, et la sortie devient « Gabarit du développé » dès qu’une forme est choisie (`Enroulement.posee`).
+- La mesure du cylindre passe du diamètre au tour par un lien à côté du libellé (« Mesurer plutôt le tour »), plutôt que par un second sélecteur. La phrase d’écart s’affiche sous l’ajustement (`ResultatEnroulement.phrase`).
+- Repli : une frise déjà composée à l’ouverture a son étape 1 repliée, en résumé ; les autres restent ouvertes, et chaque étape se replie d’un clic. « Aperçu sur la pièce » devient « Aperçu sur photo », pour ne pas le confondre avec l’étape Pièce.
+- Pièce de tatouage : trois étapes (Zone du corps, Bandes et panneaux, Sortie), au lieu de quatre. Les motifs se choisissent pour chaque bande ou panneau, sans étape « Motifs » séparée.
+- Épaule, dos et poitrine sont des zones planes. Une bande y remplit la largeur, sans jointure.
+- Le partage par lien reste réservé aux frises : une pièce de tatouage ne se partage pas.
+- Coeur testé : `src/coeur/tatouage.test.ts`, 11 tests. Interface vérifiée avec Playwright muet : parcours de la frise, ajout de bandes et de panneaux, glisser, déplacement au clavier, annulation, enregistrement, gabarit développé. Axe-core ne relève aucune violation à 1440 px en clair, et à 390 px en clair et en sombre.
+- Pas vérifié : l’impression à 100 % d’un déroulé enroulé sur un vrai avant-bras.

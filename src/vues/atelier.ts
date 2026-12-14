@@ -1,16 +1,18 @@
-// Atelier (specs 005, 006, 018) : composer une frise, l’enrouler sur la pièce, l’enregistrer, la partager.
+// Atelier (specs 005, 006, 018, 032) : composer une frise et l’enrouler sur la pièce, ou composer une
+// pièce de tatouage ; un parcours en étapes, enregistrer, partager.
 
 import { analyser, deformer, transformer, versSvg } from "../coeur/chemin";
 import { decoderFrise, encoderFrise } from "../coeur/divers";
-import { normaliser } from "../coeur/recherche";
-import { AIRES, airesDe, estDuCorpus, motif, phraseMelange, svgMotif, tous, traduction } from "../corpus";
+import { AIRES, airesDe, estDuCorpus, motif, phraseMelange, svgMotif } from "../corpus";
 import { composerFrise, dessinFrise, enrouler, ENROULEMENT_PAR_DEFAUT, svgDessin, type Enroulement, type ResultatEnroulement } from "../dessin";
 import { ecrireFriseCourante, friseCourante, FRISE_VIDE, MAX_SEQUENCE, type FriseCourante } from "../etat-atelier";
 import { annoncer, confirmer, dateCourte, demanderNom, dialogue, esc, FINE, icone, identifiant, lireNombre, mm, pluriel } from "../outils";
 import { ecrire, ecrireReglage, lire, lister, reglage, supprimer } from "../stockage";
-import type { Frise, Motif, Symetrie } from "../types";
+import type { Frise, Symetrie } from "../types";
 import { ajouterAuCarnet } from "./carnet";
-import { remplirParLots } from "./lots";
+import { champ, etape, radio } from "./atelier-ui";
+import { choisirUnMotif } from "./choix-motif";
+import { afficherTatouage, clicTatouage, composantTatouage, ouvrirTatouage, saisieTatouage, toucheTatouage, tatouageAEnregistrer, nouveauTatouage, pointeurTatouage } from "./atelier-tatouage";
 import { friseDeco } from "./frise-deco";
 import type { Vue } from "./vue";
 
@@ -18,6 +20,10 @@ let section: HTMLElement;
 let f: FriseCourante = { ...FRISE_VIDE };
 let e: Enroulement = { ...ENROULEMENT_PAR_DEFAUT };
 let rotation = 20;
+/** Frise sur une pièce, ou pièce de tatouage (spec 032). */
+let type: "frise" | "tatouage" = "frise";
+/** Étapes ouvertes ; une étape terminée se replie en une ligne de résumé. */
+let ouvertes = new Set<number>([1, 2, 3, 4]);
 
 export function enroulementCourant(): Enroulement {
   return { ...ENROULEMENT_PAR_DEFAUT, ...reglage<Partial<Enroulement>>("enroulement", {}) };
@@ -28,15 +34,27 @@ function sauver() {
   ecrireReglage("enroulement", e);
 }
 
-const radio = (nom: string, valeurs: [string, string][], courant: string, etiquette: string) =>
-  `<div class="ui-tabs" role="radiogroup" aria-label="${esc(etiquette)}" data-radio="${nom}">${valeurs
-    .map(([v, l]) => `<button class="ui-tabs__trigger" type="button" role="radio" aria-checked="${v === courant}" data-v="${v}">${esc(l)}</button>`)
-    .join("")}</div>`;
+const enAvance = () => f.symetrie !== FRISE_VIDE.symetrie || f.filets !== FRISE_VIDE.filets || f.negatif || f.epaisseurFilet !== FRISE_VIDE.epaisseurFilet || f.ecartFilet !== FRISE_VIDE.ecartFilet;
 
-const champ = (id: string, libelle: string, valeur: number, unite = "mm", attrs = 'min="0" step="0.5"') =>
-  `<label class="ui-field"><span class="ui-label">${esc(libelle)}</span><span class="unite"><input class="ui-input" id="${id}" type="number" inputmode="decimal" ${attrs} value="${Math.round(valeur * 100) / 100}" /><span>${unite}</span></span></label>`;
+function resumeMotifs(): string {
+  const noms = f.sequence.map((id) => motif(id)?.nom).filter(Boolean) as string[];
+  return noms.length ? `${pluriel(noms.length, "motif")} : ${noms.join(", ")}` : "Aucun motif";
+}
 
-function panneauFrise(): string {
+function resumeBande(): string {
+  const sym = { translation: "", miroir: ", miroir", retournement: ", retournement", "demi-tour": ", demi-tour" }[f.symetrie];
+  const rep = f.mode === "repetitions" ? pluriel(f.repetitions, "passage") : `${mm(f.longueur, 0)} de long`;
+  return `Bande de ${mm(f.hauteur, 0)}, ${rep}${sym}${f.negatif ? ", en négatif" : ""}`;
+}
+
+function resumePiece(): string {
+  if (!e.posee) return "À plat : posez-la sur une pièce ronde pour la faire tomber juste";
+  if (e.forme === "cylindre") return `Cylindre de ${mm(e.saisie === "diametre" ? e.diametre : e.circonference / Math.PI, 0)} de diamètre`;
+  if (e.forme === "cone") return `Cône de ${mm(e.dHaut, 0)} à ${mm(e.dBas, 0)}, ${mm(e.hauteurBande, 0)} de haut`;
+  return `Profil mesuré, ${pluriel(e.mesures.length, "mesure")}`;
+}
+
+function etapeMotifs(): string {
   const seq = f.sequence
     .map((id, i) => {
       const m = motif(id);
@@ -48,26 +66,39 @@ function panneauFrise(): string {
     })
     .join("");
   return `
-    <div class="ui-field"><span class="ui-label">Motifs de la frise (${f.sequence.length}/${MAX_SEQUENCE})</span>
-      <div class="sequence">${seq || '<span class="ui-note">Aucun motif : ajoutez-en un depuis le catalogue ou ici.</span>'}</div>
-      <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="ajouter-motif" style="justify-self:start" ${f.sequence.length >= MAX_SEQUENCE ? "disabled" : ""}>${icone("plus")}Ajouter un motif</button>
-    </div>
+    ${seq ? `<div class="sequence">${seq}</div>` : `<p class="ui-note">Jusqu’à ${MAX_SEQUENCE} motifs, répétés dans l’ordre.</p>`}
+    <div class="rangee">
+      <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="ajouter-motif" ${f.sequence.length >= MAX_SEQUENCE ? "disabled" : ""}>${icone("plus")}Ajouter un motif (${f.sequence.length}/${MAX_SEQUENCE})</button>
+      ${f.sequence.length ? "" : `<a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/catalogue">${icone("catalogue")}Parcourir le catalogue</a>`}
+    </div>`;
+}
+
+function etapeBande(): string {
+  return `
     <div class="champ-ligne">${champ("hauteur", "Hauteur de bande", f.hauteur, "mm", 'min="5" max="1000" step="1"')}${champ("espacement", "Espacement", f.espacement)}</div>
     <div class="ui-field"><span class="ui-label">Répétition</span>${radio("mode", [["repetitions", "Nombre de passages"], ["longueur", "Longueur voulue"]], f.mode, "Répétition")}</div>
     ${f.mode === "repetitions" ? champ("repetitions", "Passages de la séquence", f.repetitions, "fois", 'min="1" max="60" step="1"') : champ("longueur", "Longueur de la frise", f.longueur, "mm", 'min="10" step="1"')}
-    <div class="ui-field"><span class="ui-label">Symétrie (un motif sur deux)</span>${radio("symetrie", [["translation", "Translation"], ["miroir", "Miroir"], ["retournement", "Retournement"], ["demi-tour", "Demi-tour"]], f.symetrie, "Symétrie")}</div>
-    <div class="ui-field"><span class="ui-label">Filets de bordure</span>${radio("filets", [["0", "Aucun"], ["1", "Un"], ["2", "Deux"]], String(f.filets), "Filets de bordure")}</div>
-    ${f.filets ? `<div class="champ-ligne">${champ("epaisseurFilet", "Épaisseur", f.epaisseurFilet, "mm", 'min="0.2" step="0.1"')}${f.filets === 2 ? champ("ecartFilet", "Écart", f.ecartFilet, "mm", 'min="0" step="0.1"') : champ("ecartFilet", "Écart au motif", f.ecartFilet, "mm", 'min="0" step="0.1"')}</div>` : ""}
-    <label class="rangee" style="justify-content:space-between"><span class="ui-label">Négatif (fond plein, motifs en réserve)</span><input class="ui-switch" type="checkbox" role="switch" id="negatif" ${f.negatif ? "checked" : ""} /></label>`;
+    <details class="plus-reglages"${enAvance() ? " open" : ""}><summary>Plus de réglages <span class="ui-note">symétrie, filets, négatif</span></summary>
+      <div class="champs">
+      <div class="ui-field"><span class="ui-label">Symétrie (un motif sur deux)</span>${radio("symetrie", [["translation", "Translation"], ["miroir", "Miroir"], ["retournement", "Retournement"], ["demi-tour", "Demi-tour"]], f.symetrie, "Symétrie")}</div>
+      <div class="ui-field"><span class="ui-label">Filets de bordure</span>${radio("filets", [["0", "Aucun"], ["1", "Un"], ["2", "Deux"]], String(f.filets), "Filets de bordure")}</div>
+      ${f.filets ? `<div class="champ-ligne">${champ("epaisseurFilet", "Épaisseur", f.epaisseurFilet, "mm", 'min="0.2" step="0.1"')}${champ("ecartFilet", f.filets === 2 ? "Écart" : "Écart au motif", f.ecartFilet, "mm", 'min="0" step="0.1"')}</div>` : ""}
+      <label class="rangee" style="justify-content:space-between"><span class="ui-label">Négatif (fond plein, motifs en réserve)</span><input class="ui-switch" type="checkbox" role="switch" id="negatif" ${f.negatif ? "checked" : ""} /></label>
+      </div>
+    </details>`;
 }
 
-function panneauEnroulement(): string {
+function etapePiece(): string {
   let champs = "";
-  if (e.forme === "cylindre")
-    champs = `${radio("saisie", [["diametre", "Diamètre"], ["circonference", "Circonférence mesurée"]], e.saisie, "Mesure")}
-      ${e.saisie === "diametre" ? champ("diametre", "Diamètre de la pièce", e.diametre) : champ("circonference", "Circonférence (ruban)", e.circonference)}
-      <div class="ui-field"><span class="ui-label">Pour tomber juste, ajuster</span>${radio("ajustement", [["espacement", "L’espacement"], ["echelle", "L’échelle"]], e.ajustement, "Ajustement")}</div>`;
-  else if (e.forme === "cone")
+  if (!e.posee) champs = `<p class="ui-note">La frise reste à plat. Choisissez la forme de la pièce pour qu’elle tombe juste à la jointure.</p>`;
+  else if (e.forme === "cylindre") {
+    const diam = e.saisie === "diametre";
+    champs = `<div class="ui-field"><span class="rangee entre"><label class="ui-label" for="${diam ? "diametre" : "circonference"}">${diam ? "Diamètre de la pièce" : "Tour mesuré au ruban"}</label>
+        <button class="ui-btn ui-btn--link ui-btn--sm" type="button" id="bascule-saisie">${diam ? "Mesurer plutôt le tour" : "Saisir plutôt le diamètre"}</button></span>
+        <span class="unite"><input class="ui-input" id="${diam ? "diametre" : "circonference"}" type="number" inputmode="decimal" min="0" step="0.5" value="${Math.round((diam ? e.diametre : e.circonference) * 100) / 100}" /><span>mm</span></span></div>
+      <div class="ui-field"><span class="ui-label">Pour tomber juste, ajuster</span>${radio("ajustement", [["espacement", "L’espacement"], ["echelle", "L’échelle"]], e.ajustement, "Ajustement")}</div>
+      <p class="phrase-jointure" id="phrase-jointure" aria-live="polite"></p>`;
+  } else if (e.forme === "cone")
     champs = `<div class="champ-ligne trois">${champ("dHaut", "Ø en haut", e.dHaut)}${champ("dBas", "Ø en bas", e.dBas)}${champ("hauteurBande", "Hauteur", e.hauteurBande)}</div>
       <p class="ui-note">Hauteur de la bande mesurée le long de l’axe de la pièce ; la frise y est mise à l’échelle.</p>`;
   else
@@ -79,46 +110,57 @@ function panneauEnroulement(): string {
         )
         .join("")}</div>
       <button class="ui-btn ui-btn--ghost ui-btn--sm" type="button" id="ajouter-mesure" style="justify-self:start" ${e.mesures.length >= 8 ? "disabled" : ""}>${icone("plus")}Ajouter une mesure</button>`;
+  return `${radio("forme", [["plat", "À plat"], ["cylindre", "Cylindre"], ["cone", "Cône"], ["profil", "Profil mesuré"]], e.posee ? e.forme : "plat", "Forme de la pièce")}${champs}`;
+}
+
+function etapeSortie(): string {
+  const cible = e.posee ? "developpe" : "frise";
+  return `<div class="rangee">
+      <a class="ui-btn" href="#/gabarit/${cible}">${icone("telecharger")}${e.posee ? "Gabarit du développé" : "Gabarit à l’échelle"}</a>
+      <a class="ui-btn ui-btn--outline" href="#/calque/${cible}">${e.posee ? "Calque du développé" : "Calque"}</a>
+      <a class="ui-btn ui-btn--ghost" href="#/profondeurs/frise">${icone("couches")}Niveaux de profondeur</a>
+      <a class="ui-btn ui-btn--ghost" href="#/apercu/frise">${icone("oeil")}Aperçu sur photo</a>
+    </div>`;
+}
+
+function etapesFrise(): string {
+  const a = f.sequence.length > 0;
+  const manque = "Ajoutez d’abord un motif";
+  return [
+    etape(1, "Motifs", resumeMotifs(), etapeMotifs(), true, ouvertes.has(1)),
+    etape(2, "Bande", a ? resumeBande() : manque, a ? etapeBande() : "", a, ouvertes.has(2)),
+    etape(3, "Pièce", a ? resumePiece() : manque, a ? etapePiece() : "", a, ouvertes.has(3)),
+    etape(4, "Sortie", a ? "Gabarit à imprimer, calque, profondeurs, aperçu" : manque, a ? etapeSortie() : "", a, ouvertes.has(4)),
+  ].join("");
+}
+
+function apercusFrise(): string {
   return `
-    <div class="ui-card__header"><h2 class="ui-card__title">Enrouler sur la pièce</h2><p class="ui-card__description">L’appli propose le nombre entier de passages le plus proche pour que la frise tombe juste à la jointure.</p></div>
-    ${radio("forme", [["cylindre", "Cylindre"], ["cone", "Cône"], ["profil", "Profil mesuré"]], e.forme, "Forme de la pièce")}
-    ${champs}
-    <div class="mesures" id="mesures"></div>
-    <div class="developpe" id="developpe" role="img" aria-label="Développé à plat de la frise enroulée"></div>
-    <div class="piece-3d"><div id="piece-3d" role="img" aria-label="Aperçu de la frise posée sur la pièce, vue de face"></div>
-      <label class="ui-field" style="width:min(360px,100%)"><span class="ui-label">Tourner la pièce</span><input type="range" id="rotation" min="0" max="360" value="${rotation}" /></label></div>
-    <div class="rangee">
-      <a class="ui-btn" href="#/gabarit/developpe">${icone("telecharger")}Gabarit du développé</a>
-      <a class="ui-btn ui-btn--outline" href="#/calque/developpe">Calque du développé</a>
+    ${f.nom ? `<p><strong>${esc(f.nom)}</strong></p>` : ""}
+    <div class="ui-alert alerte-usage" role="note" id="melange" hidden></div>
+    <div class="apercu-frise" id="frise" role="img" aria-label="Aperçu de la frise" tabindex="0"></div>
+    <p class="ui-note" id="longueur-frise"></p>
+    <div class="pile" id="sur-piece" hidden>
+      <div class="mesures" id="mesures"></div>
+      <div class="developpe" id="developpe" role="img" aria-label="Développé à plat de la frise enroulée"></div>
+      <div class="piece-3d"><div id="piece-3d" role="img" aria-label="Aperçu de la frise posée sur la pièce, vue de face"></div>
+        <label class="ui-field curseur"><span class="ui-label">Tourner la pièce</span><input type="range" id="rotation" min="0" max="360" value="${rotation}" /></label></div>
     </div>`;
 }
 
 function contenu(): string {
   return `
-    <div class="tete-vue"><div><h1 id="t-atelier">Atelier</h1><p class="ui-note">Composer une frise, puis l’enrouler sur la pièce.</p></div>
+    <div class="tete-vue"><div><h1 id="t-atelier">Atelier</h1><p class="ui-note">${type === "frise" ? "Composer une frise, puis l’enrouler sur la pièce." : "Composer une pièce de tatouage, puis la remettre à l’échelle au tatoueur."}</p></div>
       <div class="rangee">
-        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="mes-frises">${icone("livre")}Mes frises</button>
+        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="mes-frises">${icone("livre")}Mes compositions</button>
         <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="enregistrer">${icone("enregistrer")}Enregistrer</button>
-        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="partager">${icone("lien")}Partager le lien</button>
-        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="nouvelle">${icone("plus")}Nouvelle frise</button>
+        ${type === "frise" ? `<button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="partager">${icone("lien")}Partager le lien</button>` : ""}
+        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="nouvelle">${icone("plus")}${type === "frise" ? "Nouvelle frise" : "Nouvelle pièce"}</button>
       </div></div>
+    ${radio("type", [["frise", "Frise sur une pièce"], ["tatouage", "Pièce de tatouage"]], type, "Que composer ?").replace('class="ui-tabs"', 'class="ui-tabs choix-type"')}
     <div class="atelier">
-      <div class="ui-card champs" id="panneau-frise"></div>
-      <div class="pile">
-        ${f.nom ? `<p><strong>${esc(f.nom)}</strong></p>` : ""}
-        <div class="ui-alert alerte-usage" role="note" id="melange" hidden></div>
-        <div class="apercu-frise" id="frise" role="img" aria-label="Aperçu de la frise" tabindex="0"></div>
-        <p class="ui-note" id="longueur-frise"></p>
-        <div class="rangee">
-          <a class="ui-btn" href="#/gabarit/frise">${icone("telecharger")}Gabarit à l’échelle</a>
-          <a class="ui-btn ui-btn--outline" href="#/calque/frise">Calque</a>
-        </div>
-        <div class="rangee outils-motif">
-          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/profondeurs/frise">${icone("couches")}Niveaux de profondeur</a>
-          <a class="ui-btn ui-btn--ghost ui-btn--sm" href="#/apercu/frise">${icone("oeil")}Aperçu sur la pièce</a>
-        </div>
-        <div class="ui-card pile" id="panneau-enroulement"></div>
-      </div>
+      <div class="etapes" id="etapes"></div>
+      <div class="pile apercus" id="apercus"></div>
     </div>`;
 }
 
@@ -164,14 +206,25 @@ export function svgPiece(res: ResultatEnroulement, rot: number): string {
     droite.unshift(`${r.toFixed(2)} ${(y * ky).toFixed(2)}`);
   }
   const rMax = Math.max(...bandes.flatMap((b) => [b.dHaut, b.dBas])) / 2;
-  const silhouette = `<path d="M${gauche.join("L")}L${droite.join("L")}Z" fill="var(--muted)" stroke="var(--muted-foreground)" stroke-width="0.6"/>`;
+  const silhouette = `<path d="M${gauche.join("L")}L${droite.join("L")}Z" fill="var(--papier)" stroke="var(--muted-foreground)" stroke-width="0.6"/>`;
   return `<svg viewBox="${-rMax - 4} -4 ${2 * rMax + 8} ${hTotale + 8}">${silhouette}${corps}</svg>`;
 }
 
 function dessiner() {
-  section.querySelector("#panneau-frise")!.innerHTML = panneauFrise();
-  section.querySelector("#panneau-enroulement")!.innerHTML = panneauEnroulement();
+  if (type === "tatouage") return afficherTatouage(section);
+  section.querySelector("#etapes")!.innerHTML = etapesFrise();
+  section.querySelector("#apercus")!.innerHTML = apercusFrise();
   dessinerApercus();
+}
+
+function majResumes() {
+  const r = (n: number, t: string) => {
+    const z = section.querySelector(`#resume-${n}`);
+    if (z && f.sequence.length) z.textContent = t;
+  };
+  r(1, resumeMotifs());
+  r(2, resumeBande());
+  r(3, resumePiece());
 }
 
 function dessinerApercus() {
@@ -181,12 +234,17 @@ function dessinerApercus() {
   if (melange) zoneMelange.innerHTML = `${icone("alerte")}<div class="ui-alert__title">${esc(melange)}</div><div class="ui-alert__description">Rien ne l’empêche, mais chaque motif garde son origine : le gabarit cite chacun. <a href="#/reperes">Pourquoi c’est signalé</a></div>`;
   const frise = section.querySelector<HTMLElement>("#frise")!;
   const note = section.querySelector<HTMLElement>("#longueur-frise")!;
+  if (f.sequence.length) {
+    frise.setAttribute("role", "img");
+    frise.tabIndex = 0;
+  } else {
+    frise.removeAttribute("role");
+    frise.removeAttribute("tabindex");
+  }
   if (!f.sequence.length) {
     frise.innerHTML = `<div class="frise-vide">${friseDeco("filigrane", 7)}<p class="ui-note">Ajoutez jusqu’à six motifs : la frise se compose ici, prête à enrouler sur la pièce.</p><a class="ui-btn ui-btn--outline ui-btn--sm" href="#/catalogue">${icone("catalogue")}Choisir dans le catalogue</a></div>`;
     note.textContent = "";
-    section.querySelector("#mesures")!.innerHTML = "";
-    section.querySelector("#developpe")!.innerHTML = "";
-    section.querySelector("#piece-3d")!.innerHTML = "";
+    section.querySelector<HTMLElement>("#sur-piece")!.hidden = true;
     return;
   }
   const d = dessinFrise(f);
@@ -194,10 +252,16 @@ function dessinerApercus() {
   const { c } = composerFrise(f);
   const aires = airesDe(f.sequence).map((a) => AIRES[a].nom);
   note.textContent = `Longueur${FINE}: ${mm(c.longueur)} pour ${pluriel(c.placements.length, "motif")}, hauteur ${mm(c.hauteur)}${f.mode === "longueur" ? `, espacement ajusté à ${mm(c.placements.length > 1 ? c.placements[1].x - c.placements[0].x - c.placements[0].largeur : f.espacement)}` : ""}. ${aires.length === 1 ? `${aires[0]} seulement.` : ""}`;
+  majResumes();
+  const surPiece = section.querySelector<HTMLElement>("#sur-piece")!;
+  surPiece.hidden = !e.posee;
+  if (!e.posee) return;
   const res = enrouler(f, e);
   const zoneMesures = section.querySelector("#mesures")!;
   const dev = section.querySelector("#developpe")!;
   const piece = section.querySelector("#piece-3d")!;
+  const phrase = section.querySelector("#phrase-jointure");
+  if (phrase) phrase.textContent = res?.phrase ?? "";
   if (!res) {
     zoneMesures.innerHTML = `<p class="ui-note">Mesures incomplètes : renseignez des diamètres et une hauteur positifs.</p>`;
     dev.innerHTML = "";
@@ -210,33 +274,30 @@ function dessinerApercus() {
 }
 
 async function choisirMotif() {
-  const liste = tous();
-  const bouton = (m: Motif) => `<button type="submit" value="${esc(m.id)}"><span class="v">${svgMotif(m)}</span>${esc(m.nom)}<span class="cite">${esc(AIRES[m.aire].nom)}</span></button>`;
-  // Tous les motifs, par lots dans la boîte qui défile (spec 022) ; elle s’arrêtait aux 120 premiers.
-  const remplir = (d: Element, q: string) => {
-    const g = d.querySelector("#choix-grille")!;
-    remplirParLots(g, liste.filter((m) => !q || normaliser(`${m.nom} ${traduction(m) ?? ""} ${m.ile ?? ""} ${AIRES[m.aire].nom}`).includes(normaliser(q))), bouton, g);
-  };
-  const id = await dialogue(
-    `<h2>Ajouter un motif</h2>
-     <label class="recherche"><span class="sr-only">Rechercher</span>${icone("recherche")}<input class="ui-input" type="search" id="choix-q" placeholder="Nom, traduction, aire…" /></label>
-     <div class="choix-motifs" id="choix-grille"></div>
-     <div class="rangee fin"><button class="ui-btn ui-btn--outline" value="">Annuler</button></div>`,
-    (d) => {
-      const q = d.querySelector<HTMLInputElement>("#choix-q")!;
-      remplir(d, "");
-      q.addEventListener("input", () => remplir(d, q.value));
-      q.addEventListener("keydown", (ev) => ev.key === "Enter" && ev.preventDefault());
-    },
-  );
-  if (id && motif(id) && f.sequence.length < MAX_SEQUENCE) {
+  const id = await choisirUnMotif();
+  if (id && f.sequence.length < MAX_SEQUENCE) {
+    if (!f.sequence.length) ouvertes = new Set([1, 2, 3, 4]);
     f.sequence = [...f.sequence, id];
     sauver();
     dessiner();
+    section.querySelector<HTMLElement>("#ajouter-motif")?.focus();
   }
 }
 
 async function enregistrer(): Promise<string | null> {
+  if (type === "tatouage") {
+    const t = tatouageAEnregistrer();
+    if (!t) return null;
+    const nom = await demanderNom("Enregistrer la pièce", t.nom, "Avant-bras de Teiki");
+    if (!nom) return null;
+    const id = t.id ?? identifiant("frise");
+    const existante = (await lister("frises")).find((x) => x.id === id);
+    await ecrire("frises", { ...FRISE_VIDE, id, nom, sequence: t.motifs, type: "tatouage", tatouage: t.piece, piece: existante?.piece ?? null, modifie: new Date().toISOString() });
+    ouvrirTatouage(t.piece, id, nom);
+    annoncer(`Pièce «${FINE}${nom}${FINE}» enregistrée.`);
+    rendre();
+    return id;
+  }
   if (!f.sequence.length) {
     annoncer("Ajoutez au moins un motif avant d’enregistrer.");
     return null;
@@ -249,6 +310,7 @@ async function enregistrer(): Promise<string | null> {
     ...f,
     id,
     nom,
+    type: "frise",
     piece: existante?.piece ?? null,
     modifie: new Date().toISOString(),
   };
@@ -256,25 +318,37 @@ async function enregistrer(): Promise<string | null> {
   f = { ...f, id, nom };
   sauver();
   annoncer(`Frise «${FINE}${nom}${FINE}» enregistrée.`);
-  section.innerHTML = contenu();
-  dessiner();
+  rendre();
   return id;
+}
+
+/** Ouvre une composition enregistrée : frise ou pièce de tatouage. */
+function ouvrir(x: Frise) {
+  if (x.type === "tatouage" && x.tatouage) {
+    ouvrirTatouage(x.tatouage, x.id, x.nom);
+    changerType("tatouage");
+  } else {
+    f = { ...FRISE_VIDE, ...x };
+    sauver();
+    ouvertes = new Set([2, 3, 4]);
+    changerType("frise");
+  }
 }
 
 async function mesFrises() {
   const frises = (await lister("frises")).sort((a, b) => b.modifie.localeCompare(a.modifie));
   const choix = await dialogue(
-    `<h2>Mes frises</h2>
+    `<h2>Mes compositions</h2>
      ${
        frises.length
          ? `<div class="pile-serree">${frises
              .map(
                (x) => `<div class="rangee" style="justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:8px">
-                 <div><strong>${esc(x.nom)}</strong><div class="cite">${pluriel(x.sequence.length, "motif")} · ${esc(dateCourte(x.modifie))}</div></div>
+                 <div><strong>${esc(x.nom)}</strong><div class="cite">${x.type === "tatouage" ? "Pièce de tatouage" : "Frise"} · ${pluriel(x.sequence.length, "motif")} · ${esc(dateCourte(x.modifie))}</div></div>
                  <div class="rangee"><button class="ui-btn ui-btn--sm" value="ouvrir:${esc(x.id)}">Ouvrir</button><button class="ui-btn ui-btn--ghost ui-btn--sm" value="lier:${esc(x.id)}">Au carnet</button><button class="ui-btn ui-btn--ghost ui-btn--icon ui-btn--sm" value="suppr:${esc(x.id)}" aria-label="Supprimer ${esc(x.nom)}">${icone("poubelle")}</button></div></div>`,
              )
              .join("")}</div>`
-         : `<p class="ui-note">Aucune frise enregistrée pour l’instant.</p>`
+         : `<p class="ui-note">Aucune composition enregistrée pour l’instant.</p>`
      }
      <div class="rangee fin"><button class="ui-btn ui-btn--outline" value="">Fermer</button></div>`,
   );
@@ -282,18 +356,26 @@ async function mesFrises() {
   const x = frises.find((y) => y.id === id);
   if (!x) return;
   if (action === "ouvrir") {
-    f = { ...FRISE_VIDE, ...x };
-    sauver();
-    section.innerHTML = contenu();
-    dessiner();
-    annoncer(`Frise «${FINE}${x.nom}${FINE}» ouverte.`);
+    ouvrir(x);
+    annoncer(`«${FINE}${x.nom}${FINE}» ouverte.`);
   } else if (action === "lier") await ajouterAuCarnet("frise", x.id);
-  else if (action === "suppr" && (await confirmer("Supprimer cette frise ?", `«${FINE}${x.nom}${FINE}» sera supprimée de cet appareil.`, "Supprimer", true))) {
+  else if (action === "suppr" && (await confirmer("Supprimer cette composition ?", `«${FINE}${x.nom}${FINE}» sera supprimée de cet appareil.`, "Supprimer", true))) {
     await supprimer("frises", x.id);
     if (f.id === x.id) f = { ...f, id: null };
     sauver();
-    annoncer("Frise supprimée.");
+    annoncer("Composition supprimée.");
   }
+}
+
+function rendre() {
+  section.innerHTML = contenu();
+  dessiner();
+}
+
+function changerType(t: "frise" | "tatouage") {
+  type = t;
+  ecrireReglage("atelier-type", t);
+  rendre();
 }
 
 async function partager() {
@@ -315,6 +397,7 @@ async function partager() {
 }
 
 function lireChamps(cible: HTMLInputElement) {
+  if (type === "tatouage") return saisieTatouage(section, cible);
   const id = cible.id;
   const n = (def: number, min = 0, max = 10000) => lireNombre(cible, def, min, max);
   if (id === "hauteur") f.hauteur = n(f.hauteur, 5, 1000);
@@ -346,18 +429,48 @@ function lireChamps(cible: HTMLInputElement) {
 let pret = false;
 function preparer() {
   section.addEventListener("input", (ev) => lireChamps(ev.target as HTMLInputElement));
+  section.addEventListener("keydown", (ev) => {
+    if (type === "tatouage") toucheTatouage(section, ev);
+  });
+  section.addEventListener("pointerdown", (ev) => {
+    if (type === "tatouage") pointeurTatouage(section, ev);
+  });
   section.addEventListener("click", async (ev) => {
     const cible = ev.target as Element;
+    const bascule = cible.closest<HTMLElement>("[data-etape]");
+    if (bascule) {
+      const n = Number(bascule.dataset.etape);
+      const ouvrirEtape = bascule.getAttribute("aria-expanded") !== "true";
+      bascule.setAttribute("aria-expanded", String(ouvrirEtape));
+      section.querySelector<HTMLElement>(`#corps-${n}`)!.hidden = !ouvrirEtape;
+      if (type === "frise") (ouvrirEtape ? ouvertes.add(n) : ouvertes.delete(n));
+      else composantTatouage(n, ouvrirEtape);
+      return;
+    }
     const r = cible.closest<HTMLElement>("[data-radio] [data-v]");
+    if (r && r.closest<HTMLElement>("[data-radio]")!.dataset.radio === "type") {
+      if (r.dataset.v !== type) changerType(r.dataset.v as "frise" | "tatouage");
+      section.querySelector<HTMLElement>(`[data-radio="type"] [data-v="${type}"]`)?.focus();
+      return;
+    }
+    const id = cible.closest<HTMLElement>("button")?.id;
+    if (id === "enregistrer") return void (await enregistrer());
+    if (id === "mes-frises") return mesFrises();
+    if (id === "nouvelle" && type === "tatouage") {
+      if (await nouveauTatouage()) rendre();
+      return;
+    }
+    if (type === "tatouage") return clicTatouage(section, ev);
     if (r) {
       const nom = r.closest<HTMLElement>("[data-radio]")!.dataset.radio!;
       const v = r.dataset.v!;
       if (nom === "mode") f.mode = v as FriseCourante["mode"];
       else if (nom === "symetrie") f.symetrie = v as Symetrie;
       else if (nom === "filets") f.filets = Number(v) as 0 | 1 | 2;
-      else if (nom === "forme") e.forme = v as Enroulement["forme"];
-      else if (nom === "saisie") e.saisie = v as Enroulement["saisie"];
-      else if (nom === "ajustement") e.ajustement = v as Enroulement["ajustement"];
+      else if (nom === "forme") {
+        e.posee = v !== "plat";
+        if (e.posee) e.forme = v as Enroulement["forme"];
+      } else if (nom === "ajustement") e.ajustement = v as Enroulement["ajustement"];
       sauver();
       dessiner();
       section.querySelector<HTMLElement>(`[data-radio="${nom}"] [data-v="${v}"]`)?.focus();
@@ -371,13 +484,16 @@ function preparer() {
       f.sequence = s;
       sauver();
       dessiner();
+      section.querySelector<HTMLElement>(`[data-deplacer="${j}"][data-sens="${dep.dataset.sens}"]:not(:disabled)`)?.focus();
       return;
     }
     const ret = cible.closest<HTMLElement>("[data-retirer]");
     if (ret) {
       f.sequence = f.sequence.filter((_, i) => i !== Number(ret.dataset.retirer));
+      if (!f.sequence.length) ouvertes = new Set([1, 2, 3, 4]);
       sauver();
       dessiner();
+      section.querySelector<HTMLElement>("#ajouter-motif")?.focus();
       return;
     }
     const retMesure = cible.closest<HTMLElement>("[data-retirer-mesure]");
@@ -387,22 +503,24 @@ function preparer() {
       dessiner();
       return;
     }
-    const id = cible.closest<HTMLElement>("button")?.id;
     if (id === "ajouter-motif") await choisirMotif();
-    else if (id === "ajouter-mesure") {
+    else if (id === "bascule-saisie") {
+      e.saisie = e.saisie === "diametre" ? "circonference" : "diametre";
+      sauver();
+      dessiner();
+      section.querySelector<HTMLElement>("#bascule-saisie")?.focus();
+    } else if (id === "ajouter-mesure") {
       const derniere = e.mesures[e.mesures.length - 1];
       e.mesures = [...e.mesures, { hauteur: (derniere?.hauteur ?? 0) + 40, diametre: derniere?.diametre ?? 100 }];
       sauver();
       dessiner();
-    } else if (id === "enregistrer") await enregistrer();
-    else if (id === "mes-frises") await mesFrises();
-    else if (id === "partager") await partager();
+    } else if (id === "partager") await partager();
     else if (id === "nouvelle") {
-      if (f.sequence.length && !(await confirmer("Nouvelle frise ?", "La frise en cours est remplacée (une frise enregistrée reste dans Mes frises).", "Nouvelle frise"))) return;
+      if (f.sequence.length && !(await confirmer("Nouvelle frise ?", "La frise en cours est remplacée (une frise enregistrée reste dans Mes compositions).", "Nouvelle frise"))) return;
       f = { ...FRISE_VIDE };
+      ouvertes = new Set([1, 2, 3, 4]);
       sauver();
-      section.innerHTML = contenu();
-      dessiner();
+      rendre();
     }
   });
   pret = true;
@@ -413,28 +531,34 @@ export const vueAtelier: Vue = {
     section = s;
     f = friseCourante();
     e = enroulementCourant();
+    type = reglage<"frise" | "tatouage">("atelier-type", "frise");
+    // Une frise déjà composée : l’étape des motifs, terminée, se replie.
+    ouvertes = new Set(f.sequence.length ? [2, 3, 4] : [1, 2, 3, 4]);
     const aOuvrir = requete.get("frise");
     if (aOuvrir) {
-      // Lien depuis le carnet : ouvrir la frise enregistrée.
+      // Lien depuis le carnet : ouvrir la composition enregistrée.
       history.replaceState(null, "", "#/atelier");
       const x = await lire("frises", aOuvrir).catch(() => undefined);
       if (x) {
-        f = { ...FRISE_VIDE, ...x };
-        sauver();
-        annoncer(`Frise «${FINE}${x.nom}${FINE}» ouverte.`);
-      } else annoncer("Cette frise n’existe plus sur cet appareil.");
+        if (!pret) preparer();
+        ouvrir(x);
+        annoncer(`«${FINE}${x.nom}${FINE}» ouverte.`);
+        return;
+      }
+      annoncer("Cette composition n’existe plus sur cet appareil.");
     }
     if (requete.has("m")) {
       const partagee = decoderFrise(requete.toString(), estDuCorpus);
       history.replaceState(null, "", "#/atelier");
       if (partagee) {
         f = { ...FRISE_VIDE, ...partagee, id: null, nom: "" };
+        type = "frise";
+        ecrireReglage("atelier-type", type);
         sauver();
         annoncer("Frise ouverte depuis un lien.");
       } else annoncer("Ce lien ne contient aucun motif connu.");
     }
     if (!pret) preparer();
-    section.innerHTML = contenu();
-    dessiner();
+    rendre();
   },
 };
