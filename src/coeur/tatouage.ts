@@ -45,15 +45,13 @@ export interface Panneau {
   rotation: Rotation;
   /** 1 : motif seul ; n ≥ 2 : pavage de n colonnes. */
   pavage: number;
-  /** Autres motifs du pavage, alternés avec le premier (en damier avec deux motifs). */
+  /** Autres motifs du pavage, posés case après case : autant de motifs que de cases, et tous diffèrent. */
   autres?: string[];
   /** Une case sur deux (en damier) en miroir, retournée ou en demi-tour. */
   alterne?: Symetrie;
-  /** Filet d’encadrement, en mm (0 : aucun). */
-  bordure?: number;
 }
 
-export const MAX_PANNEAU = 4;
+export const MAX_PANNEAU = 24;
 
 export interface PieceTatouage {
   zone: ZoneCorps;
@@ -132,20 +130,16 @@ const multiplier = (a: Matrice, b: Matrice): Matrice => [
   a[1] * b[4] + a[3] * b[5] + a[5],
 ];
 
-type CadrePanneau = Pick<Panneau, "x" | "y" | "largeur" | "hauteur" | "miroir" | "rotation" | "pavage"> & Partial<Pick<Panneau, "alterne" | "bordure">>;
-
-/** Écart entre le filet d’encadrement et les motifs. */
-export const retraitBordure = (p: Partial<Pick<Panneau, "bordure">>): number => (p.bordure && p.bordure > 0 ? p.bordure * 2.5 : 0);
+type CadrePanneau = Pick<Panneau, "x" | "y" | "largeur" | "hauteur" | "miroir" | "rotation" | "pavage"> & Partial<Pick<Panneau, "alterne">>;
 
 /**
  * Motifs d’un panneau : un motif seul mis à la taille du panneau (proportions gardées), ou un pavage
- * de n colonnes et d’autant de rangées qu’il en tient, les motifs alternés en damier et, une case sur
+ * de n colonnes et d’autant de rangées qu’il en tient, les motifs posés case après case et, une case sur
  * deux, en miroir, retournés ou en demi-tour. Miroir horizontal puis rotation. Rend l’indice du motif
  * de chaque case et sa matrice.
  */
 export function placerPanneauMotifs(vbs: Boite[], p: CadrePanneau): { i: number; matrice: Matrice }[] {
-  const r = retraitBordure(p);
-  const zone = { x: p.x + r, y: p.y + r, l: p.largeur - 2 * r, h: p.hauteur - 2 * r };
+  const zone = { x: p.x, y: p.y, l: p.largeur, h: p.hauteur };
   if (!vbs.length || vbs.some((vb) => !(vb.l > 0 && vb.h > 0)) || !(zone.l > 0 && zone.h > 0)) return [];
   const tourne = p.rotation === 90 || p.rotation === 270;
   const ref = vbs[0];
@@ -161,7 +155,9 @@ export function placerPanneauMotifs(vbs: Boite[], p: CadrePanneau): { i: number;
   const sortie: { i: number; matrice: Matrice }[] = [];
   for (let j = 0; j < rangs; j++)
     for (let k = 0; k < cols; k++) {
-      const i = (j + k) % vbs.length;
+      // Case après case ; quand les motifs reviennent à chaque rangée au même endroit, la rangée suivante
+      // décale d’un cran (damier avec deux motifs). Autant de motifs que de cases : tous différents.
+      const i = (k + j * (cols % vbs.length === 0 ? cols + 1 : cols)) % vbs.length;
       const vb = vbs[i];
       const ml = tourne ? vb.h : vb.l, mh = tourne ? vb.l : vb.h;
       const s = Math.min(cl / ml, ch / mh) * marge;

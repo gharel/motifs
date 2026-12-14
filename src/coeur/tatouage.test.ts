@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { arc } from "./enroulement";
-import { aimanter, cibles, composerBande, contenir, dimensions, motifsDe, PIECE_VIDE, placerPanneau, placerPanneauMotifs, retraitBordure, secteurMembre, type Bande, type PieceTatouage } from "./tatouage";
+import { aimanter, cibles, composerBande, contenir, dimensions, motifsDe, PIECE_VIDE, placerPanneau, placerPanneauMotifs, secteurMembre, type Bande, type PieceTatouage } from "./tatouage";
 
 const bande = (o: Partial<Bande> = {}): Bande => ({ id: "b1", y: 0, hauteur: 30, sequence: ["a"], espacement: 4, symetrie: "translation", filets: 0, epaisseurFilet: 1, ecartFilet: 1, ...o });
 const carre = { id: "a", vb: { x: 0, y: 0, l: 100, h: 100 } };
@@ -70,11 +70,13 @@ describe("panneaux variés", () => {
     expect(Math.sign(c[1].matrice[0])).toBe(-1);
     expect(Math.sign(c[1].matrice[3])).toBe(-1);
   });
-  it("la bordure rentre les motifs dans le cadre", () => {
-    const [m] = placerPanneau(carre.vb, { ...cadre, pavage: 1, bordure: 2 });
-    const r = retraitBordure({ bordure: 2 });
-    expect(r).toBe(5);
-    expect(m[0] * 100).toBeCloseTo(60 - 2 * r);
+  it("autant de motifs que de cases : tous différents", () => {
+    const six = Array.from({ length: 6 }, () => carre.vb);
+    expect(placerPanneauMotifs(six, cadre).map((c) => c.i)).toEqual([0, 1, 2, 3, 4, 5]);
+  });
+  it("trois motifs sur trois colonnes : chaque rangée décale, pas de colonne répétée", () => {
+    const i = placerPanneauMotifs([carre.vb, carre.vb, carre.vb], cadre).map((c) => c.i);
+    expect(i).toEqual([0, 1, 2, 1, 2, 0]);
   });
 });
 

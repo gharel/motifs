@@ -39,10 +39,6 @@ export function formesElements(p: PieceTatouage): { id: string; formes: Forme[];
   for (const q of p.panneaux) {
     const ms = [q.motif, ...(q.autres ?? [])].map((id) => (id ? motif(id) : undefined)).filter((m): m is Motif => !!m);
     const formes: Forme[] = [];
-    if (q.bordure && q.bordure > 0) {
-      const e = Math.min(q.bordure, q.largeur / 4, q.hauteur / 4);
-      formes.push({ cmds: [...rectangle(q.x, q.y, q.largeur, q.hauteur), ...rectangle(q.x + e, q.y + e, q.largeur - 2 * e, q.hauteur - 2 * e)], regle: "evenodd", couleur: "encre" });
-    }
     const cases = placerPanneauMotifs(ms.map((m) => aPlacer(m).vb), q);
     for (const c of cases) formes.push({ cmds: transformer(commandesDe(ms[c.i]), c.matrice), regle: ms[c.i].trace.remplissage, couleur: "encre" });
     sortie.push({ id: q.id, formes });

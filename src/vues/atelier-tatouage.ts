@@ -1,9 +1,9 @@
 // Pièce de tatouage dans l’atelier (spec 032) : zone du corps, bandes et panneaux sur le déroulé,
 // aperçu sur le membre, sortie à l’échelle. Déplacer et redimensionner au doigt, à la souris, au clavier.
 
-import { aimanter, cibles, contenir, dimensions, estMembre, MAX_BANDE, MAX_PANNEAU, motifsDe, PIECE_VIDE, ZONES, type Bande, type Panneau, type PieceTatouage, type Rotation, type ZoneCorps } from "../coeur/tatouage";
+import { aimanter, cibles, contenir, dimensions, estMembre, MAX_BANDE, MAX_PANNEAU, motifsDe, placerPanneauMotifs, PIECE_VIDE, ZONES, type Bande, type Panneau, type PieceTatouage, type Rotation, type ZoneCorps } from "../coeur/tatouage";
 import { airesDe, alerteUsage, motif, phraseMelange, svgMotif } from "../corpus";
-import { svgDessin } from "../dessin";
+import { aPlacer, svgDessin } from "../dessin";
 import { annoncer, confirmer, esc, icone, identifiant, lireNombre, mm, pluriel } from "../outils";
 import { dessinDeroule, ecrireTatouage, formesElements, svgMembre, tatouageCourant, type TatouageCourant } from "../tatouage";
 import type { Symetrie } from "../types";
@@ -43,6 +43,12 @@ function restaurer(depuis: string[], vers: string[]) {
 
 const trouver = (id: string): { bande?: Bande; panneau?: Panneau } => ({ bande: etat().bandes.find((b) => b.id === id), panneau: etat().panneaux.find((q) => q.id === id) });
 const element = (id: string): Bande | Panneau | undefined => trouver(id).bande ?? trouver(id).panneau;
+
+/** Nombre de cases du pavage d’un panneau (d’après les proportions de son premier motif). */
+function casesPanneau(q: Panneau): number {
+  const m = q.motif ? motif(q.motif) : undefined;
+  return m ? placerPanneauMotifs([aPlacer(m).vb], q).length : 0;
+}
 
 function nomElement(id: string): string {
   const p = etat();
@@ -139,12 +145,12 @@ function editeur(): string {
     return `<div class="editeur-element" role="group" aria-label="Réglages de ${esc(nomElement(q.id))}"><p class="ui-label">${esc(nomElement(q.id))} : un motif seul, ou un pavage de motifs alternés</p>
       <div class="ui-field"><span class="ui-label">Motifs du panneau</span>${puces ? `<div class="sequence">${puces}</div>` : `<span class="ui-note">Aucun motif.</span>`}
         <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="t-choisir-motif" style="justify-self:start" ${ids.length >= MAX_PANNEAU ? "disabled" : ""}>${icone("plus")}Ajouter un motif (${ids.length}/${MAX_PANNEAU})</button>
-        ${ids.length > 1 ? `<span class="ui-note">Les motifs alternent en damier dans le pavage.</span>` : ""}</div>
+        ${ids.length > 1 ? `<span class="ui-note">${casesPanneau(q) < ids.length ? `${ids.length - casesPanneau(q)} motif${ids.length - casesPanneau(q) > 1 ? "s" : ""} sur ${ids.length} ne tien${ids.length - casesPanneau(q) > 1 ? "nent" : "t"} pas (${casesPanneau(q)} cases) : agrandissez le panneau ou ajoutez des colonnes.` : casesPanneau(q) === ids.length ? "Tous les motifs du pavage sont différents." : `Les motifs se suivent case après case : ajoutez-en ${casesPanneau(q) - ids.length} de plus pour qu’aucun ne revienne (${casesPanneau(q)} cases).`}</span>` : ""}</div>
       <div class="champ-ligne">${champ("t-x", "Depuis la jointure", q.x, "mm", 'min="0" step="1"')}${champ("t-y", "Depuis le haut", q.y, "mm", 'min="0" step="1"')}</div>
       <div class="champ-ligne">${champ("t-largeur", "Largeur", q.largeur, "mm", 'min="5" step="1"')}${champ("t-hauteur", "Hauteur", q.hauteur, "mm", 'min="5" step="1"')}</div>
       <div class="ui-field"><span class="ui-label">Rotation</span>${radio("t-rotation", [["0", "Droit"], ["90", "Quart de tour"], ["180", "Demi-tour"], ["270", "Trois quarts"]], String(q.rotation), "Rotation")}</div>
       <label class="rangee entre"><span class="ui-label">Miroir</span><input class="ui-switch" type="checkbox" role="switch" id="t-miroir" ${q.miroir ? "checked" : ""} /></label>
-      <div class="champ-ligne">${champ("t-pavage", "Colonnes (1 : motif seul)", q.pavage, "", 'min="1" max="16" step="1"')}${champ("t-bordure", "Filet d’encadrement", q.bordure ?? 0, "mm", 'min="0" max="10" step="0.2"')}</div>
+      <div class="champ-ligne">${champ("t-pavage", "Colonnes (1 : motif seul)", q.pavage, "", 'min="1" max="16" step="1"')}</div>
       ${q.pavage > 1 ? `<div class="ui-field"><span class="ui-label">Une case sur deux</span>${radio("t-alterne", [["translation", "Identique"], ["miroir", "Miroir"], ["retournement", "Retournée"], ["demi-tour", "Demi-tour"]], q.alterne ?? "translation", "Une case sur deux")}</div>` : ""}</div>`;
   }
   return "";
@@ -471,7 +477,6 @@ export function saisieTatouage(section: HTMLElement, cible: HTMLInputElement): v
     else if (id === "t-x" && q) remplacer(sel, { x: n(q.x) });
     else if (id === "t-largeur" && q) remplacer(sel, { largeur: n(q.largeur, 5) });
     else if (id === "t-pavage" && q) remplacer(sel, { pavage: Math.round(n(q.pavage, 1, 16)) });
-    else if (id === "t-bordure" && q) remplacer(sel, { bordure: n(q.bordure ?? 0, 0, 10) });
     else if (id === "t-miroir" && q) remplacer(sel, { miroir: cible.checked });
     else if (id === "t-espacement" && b) remplacer(sel, { espacement: n(b.espacement, 0, 200) });
     else if (id === "t-epaisseur" && b) remplacer(sel, { epaisseurFilet: n(b.epaisseurFilet, 0.2, 20) });
