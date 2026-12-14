@@ -74,4 +74,14 @@ Simulation de la peau (teinte, vieillissement de l’encre), stencil thermique e
   Ont aussi été corrigés :
   - Entrée dans une boîte de saisie validait « Annuler » : elle valide maintenant le bouton principal ;
   - Ctrl+Z sur le déroulé emportait le focus : il reste sur l’élément.
+- Panneaux enrichis (15 décembre 2026), après deux pièces d’essai complètes :
+  - jusqu’à 4 motifs par panneau, alternés en damier dans le pavage ;
+  - « Une case sur deux » : identique, miroir, retournée ou demi-tour ;
+  - filet d’encadrement réglable (0 à 10 mm), les motifs rentrent d’autant ;
+  - pavage jusqu’à 16 colonnes.
+- Essais composés par l’interface :
+  - cuisse marquisienne : 7 bandes, 6 panneaux, 23 motifs ; 4 feuilles A4 paysage ;
+  - mollet aux pétroglyphes kanak : 5 bandes, 5 panneaux, 28 motifs ; 4 feuilles A4.
+  Sans erreur, axe 0, PDF et SVG exportés, alerte d’usage affichée pour chaque culture.
+  Défaut trouvé et corrigé : le choix « Une case sur deux » n’apparaissait pas en tapant le nombre de colonnes.
 - Pas vérifié : l’impression à 100 % d’un déroulé enroulé sur un vrai avant-bras.

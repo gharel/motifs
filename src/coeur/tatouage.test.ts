@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { arc } from "./enroulement";
-import { aimanter, cibles, composerBande, contenir, dimensions, motifsDe, PIECE_VIDE, placerPanneau, secteurMembre, type Bande, type PieceTatouage } from "./tatouage";
+import { aimanter, cibles, composerBande, contenir, dimensions, motifsDe, PIECE_VIDE, placerPanneau, placerPanneauMotifs, retraitBordure, secteurMembre, type Bande, type PieceTatouage } from "./tatouage";
 
 const bande = (o: Partial<Bande> = {}): Bande => ({ id: "b1", y: 0, hauteur: 30, sequence: ["a"], espacement: 4, symetrie: "translation", filets: 0, epaisseurFilet: 1, ecartFilet: 1, ...o });
 const carre = { id: "a", vb: { x: 0, y: 0, l: 100, h: 100 } };
@@ -54,6 +54,30 @@ describe("panneaux", () => {
   });
 });
 
+describe("panneaux variés", () => {
+  const cadre = { x: 0, y: 0, largeur: 90, hauteur: 60, miroir: false, rotation: 0 as const, pavage: 3 };
+  it("deux motifs alternent en damier", () => {
+    expect(placerPanneauMotifs([carre.vb, carre.vb], cadre).map((c) => c.i)).toEqual([0, 1, 0, 1, 0, 1]);
+  });
+  it("une case sur deux en miroir : l’échelle horizontale change de signe", () => {
+    const c = placerPanneauMotifs([carre.vb], { ...cadre, alterne: "miroir" });
+    expect(Math.sign(c[0].matrice[0])).toBe(1);
+    expect(Math.sign(c[1].matrice[0])).toBe(-1);
+    expect(Math.sign(c[1].matrice[3])).toBe(1);
+  });
+  it("en demi-tour, les deux échelles changent de signe", () => {
+    const c = placerPanneauMotifs([carre.vb], { ...cadre, alterne: "demi-tour" });
+    expect(Math.sign(c[1].matrice[0])).toBe(-1);
+    expect(Math.sign(c[1].matrice[3])).toBe(-1);
+  });
+  it("la bordure rentre les motifs dans le cadre", () => {
+    const [m] = placerPanneau(carre.vb, { ...cadre, pavage: 1, bordure: 2 });
+    const r = retraitBordure({ bordure: 2 });
+    expect(r).toBe(5);
+    expect(m[0] * 100).toBeCloseTo(60 - 2 * r);
+  });
+});
+
 describe("édition", () => {
   const p: PieceTatouage = { ...PIECE_VIDE, bandes: [bande({ id: "b1", y: 0, hauteur: 30 })], panneaux: [{ id: "p1", x: 40, y: 50, largeur: 60, hauteur: 60, motif: "a", miroir: false, rotation: 0, pavage: 1 }] };
   it("un élément reste dans le déroulé, 5 mm au moins", () => {
@@ -69,5 +93,6 @@ describe("édition", () => {
   });
   it("liste les motifs utilisés sans doublon", () => {
     expect(motifsDe({ ...p, bandes: [...p.bandes, bande({ id: "b2", sequence: ["c", "a"] })] })).toEqual(["a", "c"]);
+    expect(motifsDe({ ...p, panneaux: [{ ...p.panneaux[0], autres: ["d", "a"] }] })).toEqual(["a", "d"]);
   });
 });

@@ -2,7 +2,7 @@
 
 import { boite, deformer, transformer, versSvg, type Commande, type Polyligne } from "./coeur/chemin";
 import { projeteur } from "./coeur/enroulement";
-import { composerBande, dimensions, estMembre, motifsDe, PIECE_VIDE, placerPanneau, secteurMembre, ZONES, type PieceTatouage } from "./coeur/tatouage";
+import { composerBande, dimensions, estMembre, motifsDe, PIECE_VIDE, placerPanneauMotifs, secteurMembre, ZONES, type PieceTatouage } from "./coeur/tatouage";
 import { motif } from "./corpus";
 import { anneaux, aPlacer, commandesDe, contourSecteur, couperBande, formesFrise, rectangle, versCommandes, type Dessin, type Forme, type Trait } from "./dessin";
 import { ecrireReglage, reglage } from "./stockage";
@@ -37,14 +37,15 @@ export function formesElements(p: PieceTatouage): { id: string; formes: Forme[];
     sortie.push({ id: b.id, formes, passages: r.repetitions });
   }
   for (const q of p.panneaux) {
-    const m = q.motif ? motif(q.motif) : undefined;
-    if (!m) {
-      sortie.push({ id: q.id, formes: [] });
-      continue;
+    const ms = [q.motif, ...(q.autres ?? [])].map((id) => (id ? motif(id) : undefined)).filter((m): m is Motif => !!m);
+    const formes: Forme[] = [];
+    if (q.bordure && q.bordure > 0) {
+      const e = Math.min(q.bordure, q.largeur / 4, q.hauteur / 4);
+      formes.push({ cmds: [...rectangle(q.x, q.y, q.largeur, q.hauteur), ...rectangle(q.x + e, q.y + e, q.largeur - 2 * e, q.hauteur - 2 * e)], regle: "evenodd", couleur: "encre" });
     }
-    const vb = aPlacer(m).vb;
-    const cmds = commandesDe(m);
-    sortie.push({ id: q.id, formes: placerPanneau(vb, q).map((mat) => ({ cmds: transformer(cmds, mat), regle: m.trace.remplissage, couleur: "encre" as const })) });
+    const cases = placerPanneauMotifs(ms.map((m) => aPlacer(m).vb), q);
+    for (const c of cases) formes.push({ cmds: transformer(commandesDe(ms[c.i]), c.matrice), regle: ms[c.i].trace.remplissage, couleur: "encre" });
+    sortie.push({ id: q.id, formes });
   }
   return sortie;
 }

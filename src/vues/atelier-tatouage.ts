@@ -1,7 +1,7 @@
 // Pièce de tatouage dans l’atelier (spec 032) : zone du corps, bandes et panneaux sur le déroulé,
 // aperçu sur le membre, sortie à l’échelle. Déplacer et redimensionner au doigt, à la souris, au clavier.
 
-import { aimanter, cibles, contenir, dimensions, estMembre, MAX_BANDE, motifsDe, PIECE_VIDE, ZONES, type Bande, type Panneau, type PieceTatouage, type Rotation, type ZoneCorps } from "../coeur/tatouage";
+import { aimanter, cibles, contenir, dimensions, estMembre, MAX_BANDE, MAX_PANNEAU, motifsDe, PIECE_VIDE, ZONES, type Bande, type Panneau, type PieceTatouage, type Rotation, type ZoneCorps } from "../coeur/tatouage";
 import { airesDe, alerteUsage, motif, phraseMelange, svgMotif } from "../corpus";
 import { svgDessin } from "../dessin";
 import { annoncer, confirmer, esc, icone, identifiant, lireNombre, mm, pluriel } from "../outils";
@@ -129,15 +129,23 @@ function editeur(): string {
       <div class="ui-field"><span class="ui-label">Filets de bordure</span>${radio("t-filets", [["0", "Aucun"], ["1", "Un"], ["2", "Deux"]], String(b.filets), "Filets de bordure")}</div>
       ${b.filets ? `<div class="champ-ligne">${champ("t-epaisseur", "Épaisseur", b.epaisseurFilet, "mm", 'min="0.2" step="0.1"')}${champ("t-ecart", "Écart", b.ecartFilet, "mm", 'min="0" step="0.1"')}</div>` : ""}</div>`;
   if (q) {
-    const m = q.motif ? motif(q.motif) : undefined;
-    return `<div class="editeur-element" role="group" aria-label="Réglages de ${esc(nomElement(q.id))}"><p class="ui-label">${esc(nomElement(q.id))} : un motif seul ou en pavage</p>
-      <div class="rangee sequence">${m ? `<span class="element"><span class="mini">${svgMotif(m)}</span><span>${esc(m.nom)}</span></span>` : `<span class="ui-note">Aucun motif.</span>`}
-        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="t-choisir-motif">${icone(m ? "tourner" : "plus")}${m ? "Changer de motif" : "Choisir le motif"}</button></div>
+    const ids = [q.motif, ...(q.autres ?? [])].filter((x): x is string => !!x);
+    const puces = ids
+      .map((id, i) => {
+        const m = motif(id);
+        return m ? `<span class="element"><span class="mini">${svgMotif(m)}</span><span>${esc(m.nom)}</span><button class="ui-btn ui-btn--ghost ui-btn--icon" type="button" data-t-retirer-p="${i}" aria-label="Retirer ${esc(m.nom)}">${icone("croix")}</button></span>` : "";
+      })
+      .join("");
+    return `<div class="editeur-element" role="group" aria-label="Réglages de ${esc(nomElement(q.id))}"><p class="ui-label">${esc(nomElement(q.id))} : un motif seul, ou un pavage de motifs alternés</p>
+      <div class="ui-field"><span class="ui-label">Motifs du panneau</span>${puces ? `<div class="sequence">${puces}</div>` : `<span class="ui-note">Aucun motif.</span>`}
+        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="t-choisir-motif" style="justify-self:start" ${ids.length >= MAX_PANNEAU ? "disabled" : ""}>${icone("plus")}Ajouter un motif (${ids.length}/${MAX_PANNEAU})</button>
+        ${ids.length > 1 ? `<span class="ui-note">Les motifs alternent en damier dans le pavage.</span>` : ""}</div>
       <div class="champ-ligne">${champ("t-x", "Depuis la jointure", q.x, "mm", 'min="0" step="1"')}${champ("t-y", "Depuis le haut", q.y, "mm", 'min="0" step="1"')}</div>
       <div class="champ-ligne">${champ("t-largeur", "Largeur", q.largeur, "mm", 'min="5" step="1"')}${champ("t-hauteur", "Hauteur", q.hauteur, "mm", 'min="5" step="1"')}</div>
       <div class="ui-field"><span class="ui-label">Rotation</span>${radio("t-rotation", [["0", "Droit"], ["90", "Quart de tour"], ["180", "Demi-tour"], ["270", "Trois quarts"]], String(q.rotation), "Rotation")}</div>
       <label class="rangee entre"><span class="ui-label">Miroir</span><input class="ui-switch" type="checkbox" role="switch" id="t-miroir" ${q.miroir ? "checked" : ""} /></label>
-      ${champ("t-pavage", "Colonnes de pavage (1 : motif seul)", q.pavage, "", 'min="1" max="12" step="1"')}</div>`;
+      <div class="champ-ligne">${champ("t-pavage", "Colonnes (1 : motif seul)", q.pavage, "", 'min="1" max="16" step="1"')}${champ("t-bordure", "Filet d’encadrement", q.bordure ?? 0, "mm", 'min="0" max="10" step="0.2"')}</div>
+      ${q.pavage > 1 ? `<div class="ui-field"><span class="ui-label">Une case sur deux</span>${radio("t-alterne", [["translation", "Identique"], ["miroir", "Miroir"], ["retournement", "Retournée"], ["demi-tour", "Demi-tour"]], q.alterne ?? "translation", "Une case sur deux")}</div>` : ""}</div>`;
   }
   return "";
 }
@@ -149,7 +157,7 @@ function etapeComposition(): string {
       <button class="ui-btn ui-btn--ghost ui-btn--icon ui-btn--sm" type="button" data-t-suppr="${id}" aria-label="Supprimer ${esc(nomElement(id))}">${icone("poubelle")}</button></li>`;
   const lignes = [
     ...p.bandes.map((b) => ligne(b.id, `${mm(b.hauteur, 0)} de haut, ${pluriel(b.sequence.length, "motif")}`)),
-    ...p.panneaux.map((q) => ligne(q.id, `${mm(q.largeur, 0)} × ${mm(q.hauteur, 0)}${q.motif ? `, ${motif(q.motif)?.nom ?? ""}` : ", vide"}`)),
+    ...p.panneaux.map((q) => ligne(q.id, `${mm(q.largeur, 0)} × ${mm(q.hauteur, 0)}${q.motif ? `, ${[q.motif, ...(q.autres ?? [])].map((x) => motif(x)?.nom ?? "").join(", ")}` : ", vide"}`)),
   ].join("");
   return `
     <div class="rangee">
@@ -371,6 +379,7 @@ export async function clicTatouage(section: HTMLElement, ev: Event): Promise<voi
       if (nom === "t-symetrie") remplacer(sel, { symetrie: v as Symetrie });
       else if (nom === "t-filets") remplacer(sel, { filets: Number(v) as 0 | 1 | 2 });
       else if (nom === "t-rotation") remplacer(sel, { rotation: Number(v) as Rotation });
+      else if (nom === "t-alterne") remplacer(sel, { alterne: v as Symetrie });
     }
     sauver();
     toutRedessiner(section, `[data-radio="${nom}"] [data-v="${v}"]`);
@@ -393,6 +402,16 @@ export async function clicTatouage(section: HTMLElement, ev: Event): Promise<voi
     sauver();
     return toutRedessiner(section, "#t-ajouter-motif");
   }
+  const retirerP = cible.closest<HTMLElement>("[data-t-retirer-p]");
+  if (retirerP && sel) {
+    const q = trouver(sel).panneau;
+    if (!q) return;
+    memoriser();
+    const ids = [q.motif, ...(q.autres ?? [])].filter((x): x is string => !!x).filter((_, i) => i !== Number(retirerP.dataset.tRetirerP));
+    remplacer(sel, { motif: ids[0] ?? null, autres: ids.slice(1) });
+    sauver();
+    return toutRedessiner(section, "#t-choisir-motif");
+  }
   const id = cible.closest<HTMLElement>("button")?.id;
   if (id === "t-ajouter-bande") await ajouterBande(section);
   else if (id === "t-ajouter-panneau") await ajouterPanneau(section);
@@ -409,9 +428,12 @@ export async function clicTatouage(section: HTMLElement, ev: Event): Promise<voi
     toutRedessiner(section, "#t-ajouter-motif");
   } else if (id === "t-choisir-motif" && sel) {
     const m = await choisirUnMotif("Motif du panneau");
-    if (m) {
+    const q = trouver(sel).panneau;
+    if (m && q) {
       memoriser();
-      remplacer(sel, { motif: m });
+      const ids = [q.motif, ...(q.autres ?? [])].filter((x): x is string => !!x);
+      if (ids.length < MAX_PANNEAU) ids.push(m);
+      remplacer(sel, { motif: ids[0], autres: ids.slice(1) });
       sauver();
     }
     toutRedessiner(section, "#t-choisir-motif");
@@ -448,7 +470,8 @@ export function saisieTatouage(section: HTMLElement, cible: HTMLInputElement): v
     else if (id === "t-hauteur") remplacer(sel, { hauteur: n(e.hauteur, 5) });
     else if (id === "t-x" && q) remplacer(sel, { x: n(q.x) });
     else if (id === "t-largeur" && q) remplacer(sel, { largeur: n(q.largeur, 5) });
-    else if (id === "t-pavage" && q) remplacer(sel, { pavage: Math.round(n(q.pavage, 1, 12)) });
+    else if (id === "t-pavage" && q) remplacer(sel, { pavage: Math.round(n(q.pavage, 1, 16)) });
+    else if (id === "t-bordure" && q) remplacer(sel, { bordure: n(q.bordure ?? 0, 0, 10) });
     else if (id === "t-miroir" && q) remplacer(sel, { miroir: cible.checked });
     else if (id === "t-espacement" && b) remplacer(sel, { espacement: n(b.espacement, 0, 200) });
     else if (id === "t-epaisseur" && b) remplacer(sel, { epaisseurFilet: n(b.epaisseurFilet, 0.2, 20) });
@@ -456,6 +479,15 @@ export function saisieTatouage(section: HTMLElement, cible: HTMLInputElement): v
   }
   if (["t-tourHaut", "t-tourBas", "t-longueur", "t-largeurZ", "t-hauteurZ"].includes(id)) recadrer();
   sauver();
+  // Passer d’un motif seul à un pavage fait apparaître (ou disparaître) « Une case sur deux ».
+  const q = sel ? trouver(sel).panneau : undefined;
+  if (id === "t-pavage" && q && (q.pavage > 1) !== !!section.querySelector('[data-radio="t-alterne"]')) {
+    const pos = cible.selectionStart;
+    toutRedessiner(section, "#t-pavage");
+    const champ = section.querySelector<HTMLInputElement>("#t-pavage");
+    if (champ && pos !== null) champ.setSelectionRange?.(pos, pos);
+    return;
+  }
   rafraichirApercus(section);
 }
 

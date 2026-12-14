@@ -45,7 +45,15 @@ export interface Panneau {
   rotation: Rotation;
   /** 1 : motif seul ; n ≥ 2 : pavage de n colonnes. */
   pavage: number;
+  /** Autres motifs du pavage, alternés avec le premier (en damier avec deux motifs). */
+  autres?: string[];
+  /** Une case sur deux (en damier) en miroir, retournée ou en demi-tour. */
+  alterne?: Symetrie;
+  /** Filet d’encadrement, en mm (0 : aucun). */
+  bordure?: number;
 }
+
+export const MAX_PANNEAU = 4;
 
 export interface PieceTatouage {
   zone: ZoneCorps;
@@ -124,30 +132,53 @@ const multiplier = (a: Matrice, b: Matrice): Matrice => [
   a[1] * b[4] + a[3] * b[5] + a[5],
 ];
 
+type CadrePanneau = Pick<Panneau, "x" | "y" | "largeur" | "hauteur" | "miroir" | "rotation" | "pavage"> & Partial<Pick<Panneau, "alterne" | "bordure">>;
+
+/** Écart entre le filet d’encadrement et les motifs. */
+export const retraitBordure = (p: Partial<Pick<Panneau, "bordure">>): number => (p.bordure && p.bordure > 0 ? p.bordure * 2.5 : 0);
+
 /**
- * Matrices des motifs d’un panneau : un motif seul mis à la taille du panneau (proportions gardées),
- * ou un pavage de n colonnes et d’autant de rangées qu’il en tient. Miroir horizontal puis rotation.
+ * Motifs d’un panneau : un motif seul mis à la taille du panneau (proportions gardées), ou un pavage
+ * de n colonnes et d’autant de rangées qu’il en tient, les motifs alternés en damier et, une case sur
+ * deux, en miroir, retournés ou en demi-tour. Miroir horizontal puis rotation. Rend l’indice du motif
+ * de chaque case et sa matrice.
  */
-export function placerPanneau(vb: Boite, p: Pick<Panneau, "x" | "y" | "largeur" | "hauteur" | "miroir" | "rotation" | "pavage">): Matrice[] {
-  if (!(vb.l > 0 && vb.h > 0 && p.largeur > 0 && p.hauteur > 0)) return [];
+export function placerPanneauMotifs(vbs: Boite[], p: CadrePanneau): { i: number; matrice: Matrice }[] {
+  const r = retraitBordure(p);
+  const zone = { x: p.x + r, y: p.y + r, l: p.largeur - 2 * r, h: p.hauteur - 2 * r };
+  if (!vbs.length || vbs.some((vb) => !(vb.l > 0 && vb.h > 0)) || !(zone.l > 0 && zone.h > 0)) return [];
   const tourne = p.rotation === 90 || p.rotation === 270;
-  const ml = tourne ? vb.h : vb.l, mh = tourne ? vb.l : vb.h;
+  const ref = vbs[0];
+  const ml0 = tourne ? ref.h : ref.l, mh0 = tourne ? ref.l : ref.h;
   const cols = Math.max(1, Math.round(p.pavage));
-  const cl = p.largeur / cols;
-  const rangs = cols === 1 ? 1 : Math.max(1, Math.floor(p.hauteur / ((cl * mh) / ml)));
-  const ch = p.hauteur / rangs;
+  const cl = zone.l / cols;
+  const rangs = cols === 1 ? 1 : Math.max(1, Math.floor(zone.h / ((cl * mh0) / ml0)));
+  const ch = zone.h / rangs;
   const marge = cols === 1 ? 1 : 0.94;
-  const s = Math.min(cl / ml, ch / mh) * marge;
   const a = (p.rotation * Math.PI) / 180;
   const cos = Math.round(Math.cos(a)), sin = Math.round(Math.sin(a));
-  const centrer: Matrice = [1, 0, 0, 1, -(vb.x + vb.l / 2), -(vb.y + vb.h / 2)];
-  const miroir: Matrice = [p.miroir ? -1 : 1, 0, 0, 1, 0, 0];
   const rot: Matrice = [cos, sin, -sin, cos, 0, 0];
-  const base = multiplier([s, 0, 0, s, 0, 0], multiplier(rot, multiplier(miroir, centrer)));
-  const mats: Matrice[] = [];
+  const sortie: { i: number; matrice: Matrice }[] = [];
   for (let j = 0; j < rangs; j++)
-    for (let i = 0; i < cols; i++) mats.push(multiplier([1, 0, 0, 1, p.x + cl * (i + 0.5), p.y + ch * (j + 0.5)], base));
-  return mats;
+    for (let k = 0; k < cols; k++) {
+      const i = (j + k) % vbs.length;
+      const vb = vbs[i];
+      const ml = tourne ? vb.h : vb.l, mh = tourne ? vb.l : vb.h;
+      const s = Math.min(cl / ml, ch / mh) * marge;
+      const impair = (j + k) % 2 === 1 && cols > 1;
+      const alt = impair ? p.alterne : undefined;
+      const h = p.miroir !== (alt === "miroir" || alt === "demi-tour");
+      const v = alt === "retournement" || alt === "demi-tour";
+      const centrer: Matrice = [1, 0, 0, 1, -(vb.x + vb.l / 2), -(vb.y + vb.h / 2)];
+      const base = multiplier([s, 0, 0, s, 0, 0], multiplier(rot, multiplier([h ? -1 : 1, 0, 0, v ? -1 : 1, 0, 0], centrer)));
+      sortie.push({ i, matrice: multiplier([1, 0, 0, 1, zone.x + cl * (k + 0.5), zone.y + ch * (j + 0.5)], base) });
+    }
+  return sortie;
+}
+
+/** Un seul motif (voir placerPanneauMotifs). */
+export function placerPanneau(vb: Boite, p: CadrePanneau): Matrice[] {
+  return placerPanneauMotifs([vb], p).map((x) => x.matrice);
 }
 
 /** Ramène un élément dans le déroulé (taille minimale 5 mm). */
@@ -190,5 +221,5 @@ export function cibles(p: PieceTatouage, sauf: string): { x: number[]; y: number
 
 /** Identifiants des motifs utilisés, sans doublon, dans l’ordre d’apparition. */
 export function motifsDe(p: PieceTatouage): string[] {
-  return [...new Set([...p.bandes.flatMap((b) => b.sequence), ...p.panneaux.flatMap((q) => (q.motif ? [q.motif] : []))])];
+  return [...new Set([...p.bandes.flatMap((b) => b.sequence), ...p.panneaux.flatMap((q) => [...(q.motif ? [q.motif] : []), ...(q.autres ?? [])])])];
 }
