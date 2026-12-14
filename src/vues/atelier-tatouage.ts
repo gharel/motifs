@@ -77,7 +77,7 @@ function resumeZone(): string {
 function resumeComposition(): string {
   const p = etat();
   if (!p.bandes.length && !p.panneaux.length) return "Aucune bande ni panneau";
-  return [p.bandes.length ? pluriel(p.bandes.length, "bande") : "", p.panneaux.length ? pluriel(p.panneaux.length, "panneau") : "", pluriel(motifsDe(p).length, "motif")].filter(Boolean).join(", ");
+  return [p.bandes.length ? pluriel(p.bandes.length, "bande") : "", p.panneaux.length ? pluriel(p.panneaux.length, "panneau", "panneaux") : "", pluriel(motifsDe(p).length, "motif")].filter(Boolean).join(", ");
 }
 
 const schemaMembre = `<svg class="schema-mesure" viewBox="0 0 160 120" aria-hidden="true">
@@ -201,10 +201,10 @@ const formesSvg = (p: PieceTatouage) => svgDessin({ ...dessinDeroule(p), traits:
 function svgDeroule(): string {
   const p = etat();
   const { l, h } = dimensions(p);
-  const pg = Math.max(4, Math.min(l, h) / 22);
+  const pg = Math.max(3, Math.min(l, h) / 32);
   const cadre = (id: string, x: number, y: number, w: number, hh: number, libelle: string) =>
     `<g class="cadre${sel === id ? " cadre--choisi" : ""}"><rect data-cadre="${id}" x="${x}" y="${y}" width="${w}" height="${hh}" tabindex="0" role="button" aria-pressed="${sel === id}" aria-label="${esc(libelle)}"/>
-     <rect class="tat-poignee" data-poignee="${id}" x="${x + w - pg}" y="${y + hh - pg}" width="${pg}" height="${pg}"/></g>`;
+     ${sel === id ? `<rect class="tat-poignee" data-poignee="${id}" x="${x + w - pg}" y="${y + hh - pg}" width="${pg}" height="${pg}"/>` : ""}</g>`;
   const cadres = [
     ...p.bandes.map((b) => cadre(b.id, 0, b.y, l, b.hauteur, `${nomElement(b.id)}, ${Math.round(b.hauteur)} mm de haut, à ${Math.round(b.y)} mm du haut`)),
     ...p.panneaux.map((q) => cadre(q.id, q.x, q.y, q.largeur, q.hauteur, `${nomElement(q.id)}, ${Math.round(q.largeur)} sur ${Math.round(q.hauteur)} mm, à ${Math.round(q.x)} mm de la jointure et ${Math.round(q.y)} mm du haut`)),
@@ -229,7 +229,7 @@ function apercus(): string {
     ${p.nom ? `<p><strong>${esc(p.nom)}</strong></p>` : ""}
     ${melange ? `<div class="ui-alert alerte-usage" role="note">${icone("alerte")}<div class="ui-alert__title">${esc(melange)}</div><div class="ui-alert__description">Rien ne l’empêche, mais chaque motif garde son origine : le gabarit cite chacun. <a href="#/reperes">Pourquoi c’est signalé</a></div></div>` : ""}
     <div class="deroule" id="deroule">${svgDeroule()}</div>
-    <p class="ui-note">${membre ? "Pointillés aux bords : la jointure, à l’arrière du membre ; au milieu, l’axe de la face visible. " : ""}Faites glisser un élément ; son coin en bas à droite le redimensionne. Au clavier : flèches pour déplacer (Maj : 10 mm), Alt + flèches pour redimensionner, Entrée pour régler, Suppr pour retirer.</p>
+    <p class="ui-note">${membre ? "Pointillés aux bords : la jointure, à l’arrière du membre ; au milieu, l’axe de la face visible. " : ""}Faites glisser un élément ; une fois choisi, son coin en bas à droite le redimensionne. Au clavier : flèches pour déplacer (Maj : 10 mm), Alt + flèches pour redimensionner, Entrée pour régler, Suppr pour retirer.</p>
     <div class="mesures">
       <div class="mesure"><div class="v">${mm(l, 0)}</div><div class="l">${membre ? "Tour moyen du déroulé" : "Largeur"}</div></div>
       <div class="mesure"><div class="v">${mm(h, 0)}</div><div class="l">${membre ? "Longueur le long de la peau" : "Hauteur"}</div></div>
@@ -536,10 +536,12 @@ export function pointeurTatouage(section: HTMLElement, ev: PointerEvent): void {
     r.setAttribute("y", String(n.y));
     r.setAttribute("width", String(w));
     r.setAttribute("height", String(n.hauteur));
-    const pg = svg.querySelector<SVGRectElement>(`[data-poignee="${id}"]`)!;
-    const c = Number(pg.getAttribute("width"));
-    pg.setAttribute("x", String(x + w - c));
-    pg.setAttribute("y", String(n.y + n.hauteur - c));
+    const pg = svg.querySelector<SVGRectElement>(`[data-poignee="${id}"]`);
+    if (pg) {
+      const c = Number(pg.getAttribute("width"));
+      pg.setAttribute("x", String(x + w - c));
+      pg.setAttribute("y", String(n.y + n.hauteur - c));
+    }
   };
   const fin = () => {
     removeEventListener("pointermove", deplacement);

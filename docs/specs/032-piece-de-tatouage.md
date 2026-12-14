@@ -62,4 +62,9 @@ Simulation de la peau (teinte, vieillissement de l’encre), stencil thermique e
 - Épaule, dos et poitrine sont des zones planes. Une bande y remplit la largeur, sans jointure.
 - Le partage par lien reste réservé aux frises : une pièce de tatouage ne se partage pas.
 - Coeur testé : `src/coeur/tatouage.test.ts`, 11 tests. Interface vérifiée avec Playwright muet : parcours de la frise, ajout de bandes et de panneaux, glisser, déplacement au clavier, annulation, enregistrement, gabarit développé. Axe-core ne relève aucune violation à 1440 px en clair, et à 390 px en clair et en sombre.
+- Essai complet du 14 décembre 2026, mené par l’interface. Avant-bras de 265 et 165 mm sur 235 mm, motifs marquisiens :
+  - 4 bandes : ka’ake et mata hoata en miroir avec deux filets, nihoniho en demi-tour, honu, tava et kea en retournement ;
+  - 4 panneaux : enata seul, deux pavages de po’i’i en 3 colonnes (l’un tourné d’un quart de tour et en miroir), mata putona en demi-tour.
+  Chaque bande tombe juste à la jointure (2, 28, 5 et 10 passages). Ont été vérifiés : glisser avec magnétisme, redimensionnement par la poignée, annuler et rétablir, enregistrement puis rechargement, gabarit développé (2 feuilles A4), PDF et SVG à l’échelle, calque, passage au dos puis retour, téléphone en clair et en sombre (axe sans violation).
+  L’essai a fait corriger trois défauts : les filets disparaissaient de l’aperçu dès qu’on tournait le membre (chaque forme est maintenant coupée à la moitié visible), « panneaus » au pluriel, des poignées trop grandes (elles n’apparaissent plus que sur l’élément choisi).
 - Pas vérifié : l’impression à 100 % d’un déroulé enroulé sur un vrai avant-bras.

@@ -1,10 +1,10 @@
 // Pièce de tatouage (spec 032) : état en cours, dessins à plat et développés, aperçu sur le membre.
 
-import { boite, deformer, transformer, versSvg, type Commande } from "./coeur/chemin";
+import { boite, deformer, transformer, versSvg, type Commande, type Polyligne } from "./coeur/chemin";
 import { projeteur } from "./coeur/enroulement";
 import { composerBande, dimensions, estMembre, motifsDe, PIECE_VIDE, placerPanneau, secteurMembre, ZONES, type PieceTatouage } from "./coeur/tatouage";
 import { motif } from "./corpus";
-import { anneaux, aPlacer, commandesDe, contourSecteur, formesFrise, rectangle, versCommandes, type Dessin, type Forme, type Trait } from "./dessin";
+import { anneaux, aPlacer, commandesDe, contourSecteur, couperBande, formesFrise, rectangle, versCommandes, type Dessin, type Forme, type Trait } from "./dessin";
 import { ecrireReglage, reglage } from "./stockage";
 import type { Motif } from "./types";
 
@@ -105,17 +105,28 @@ export function svgMembre(p: PieceTatouage, rot: number): string {
   const phi = (x: number) => (2 * Math.PI * (x - l / 2)) / l + (rot * Math.PI) / 180;
   const proj = (x: number, y: number): [number, number] => {
     const a = phi(x), r = rayon(y);
-    const sx = Math.cos(a) < 0 ? Math.sign(Math.sin(a)) : Math.sin(a);
+    const sx = Math.sin(a);
     return [r * sx, y];
   };
+  // Seule la moitié visible du membre est dessinée : chaque forme est coupée à cette fenêtre (avec ses
+  // copies d’un tour de plus ou de moins), ce qui garde les filets qui font tout le tour.
+  const debut = l / 2 + ((-Math.PI / 2 - (rot * Math.PI) / 180) * l) / (2 * Math.PI);
+  const fin = debut + l / 2;
+  const echanger = (a: Polyligne): Polyligne => a.map(([x, y]) => [y, x]);
   let corps = "";
   for (const e of formesElements(p))
     for (const f of e.formes) {
-      const b = boite(f.cmds);
-      const centre = phi(b.x + b.l / 2);
-      if (b.l < l * 0.9 && Math.cos(centre) < 0.05) continue;
-      const opacite = b.l >= l * 0.9 ? 1 : 0.55 + 0.45 * Math.cos(centre);
-      corps += `<path d="${versSvg(deformer(f.cmds, proj, 2, 0.4))}" fill-rule="${f.regle}" fill="var(--encre)" opacity="${opacite.toFixed(2)}"/>`;
+      const morceaux: Polyligne[] = [];
+      for (const k of [-2 * l, -l, 0, l, 2 * l])
+        for (const a of anneaux(f.cmds)) {
+          const c = echanger(couperBande(echanger(a.map(([x, y]) => [x + k, y])), debut, fin));
+          if (c.length > 2) morceaux.push(c);
+        }
+      if (!morceaux.length) continue;
+      const cmds = morceaux.flatMap(versCommandes);
+      const b = boite(cmds);
+      const opacite = 0.55 + 0.45 * Math.max(0, Math.cos(phi(b.x + b.l / 2)));
+      corps += `<path d="${versSvg(deformer(cmds, proj, 2, 0.4))}" fill-rule="${f.regle}" fill="var(--encre)" opacity="${opacite.toFixed(2)}"/>`;
     }
   const n = 24, g: string[] = [], d: string[] = [];
   for (let i = 0; i <= n; i++) {
