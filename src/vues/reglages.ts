@@ -191,7 +191,7 @@ export const vueReglages: Vue = {
       bouton.disabled = true;
       chargement.hidden = false;
       try {
-        etape("Téléchargement du contenu chiffré (14 Mo environ)…");
+        etape("Téléchargement du contenu chiffré (13 Mo environ)…");
         const reponse = await fetch("prive/patutiki.bin", { cache: "no-store" });
         if (!reponse.ok) throw new Error("fichier introuvable (connexion ?)");
         const octets = new Uint8Array(await reponse.arrayBuffer());

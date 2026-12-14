@@ -26,7 +26,7 @@ Comptes, partage du mot de passe, changement de mot de passe dans l’appli (on 
 
 ## Notes de livraison
 
-14 décembre 2026 : le même fichier porte aussi, à la demande de l’utilisateur, ses relevés personnels (carnets de croquis, dessins de Raymond, casse-têtes, tatouages et sculptures photographiés : 479 motifs, préfixes listés dans `src/coeur/prive.ts`), repris à pleine résolution pour garder le trait fin. Les 222 sculptures gardent aussi leur photo en couleur, détourée sans l’ombre portée (champ `photo` de la spec 020, en data URL WebP puisque rien ne peut être en clair dans `public/`). Un seul mot de passe débloque le tout.
+14 décembre 2026 : le même fichier porte aussi, à la demande de l’utilisateur, ses relevés personnels (carnets de croquis, dessins de Raymond, casse-têtes, tatouages et sculptures photographiés : 479 motifs, préfixes listés dans `src/coeur/prive.ts`), repris à pleine résolution pour garder le trait fin. Les 222 sculptures gardent aussi leur photo en couleur, détourée sans l’ombre portée ; les 58 croquis au crayon, leur dessin en niveaux de gris sans quadrillage (onglet « Dessin ») ; les 16 tatouages, leur photo (onglet « Photo ») ; tous les tracés sont vectorisés lissés (`vectoriser.mjs --echelle`) (champ `photo` de la spec 020, en data URL WebP puisque rien ne peut être en clair dans `public/`). Un seul mot de passe débloque le tout.
 
 Les motifs viennent de la chaîne décrite dans la conversation du 11 décembre (découpe des tableaux, OCR Windows, vectorisation imagetracerjs) ; scripts et sauvegarde en clair restent hors du dépôt, à côté des PDF.
 
