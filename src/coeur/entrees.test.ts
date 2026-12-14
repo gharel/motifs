@@ -18,6 +18,9 @@ describe("entrées (spec 028)", () => {
     expect(cleEntree("perso-carnet-p5573-d2")).toBe("perso-carnet-p5573-d2");
     expect(sourcePerso("perso-petro-sm2007-c03-d2")).toBe("petroglyphes");
     expect(sourcePerso("perso-bambou-ld1951-f4")).toBe("bambous");
+    expect(sourcePerso("perso-raymond-p01-o0")).toBe("croquis");
+    expect(sourcePerso("perso-photos4-tiki-cristo")).toBe("photos");
+    expect(sourcePerso("perso-abc-123")).toBe("releves");
   });
 
   it("corpus : même aire et même nom, toutes sources, sans accents ni espaces ; jamais entre aires", () => {

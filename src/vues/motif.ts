@@ -30,7 +30,7 @@ export function citationComplete(s: Source): string {
 /** « Photographie de… », « Dessin de… » ou « Gravure de… » : l’image de la source montrée sur la fiche (spec 020). */
 function legendeImage(m: Motif): string {
   const nature = m.image === "dessin" ? "Dessin" : m.image === "gravure" ? "Gravure" : "Photographie";
-  return `${nature} de ${m.nom}, d’après ${citationCourte(m.releve.source)}`;
+  return m.personnel ? `${nature} de ${m.nom}` : `${nature} de ${m.nom}, d’après ${citationCourte(m.releve.source)}`;
 }
 
 function dire(d: Dire): string {

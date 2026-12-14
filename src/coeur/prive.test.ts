@@ -31,9 +31,14 @@ describe("contenu privé (spec 027)", () => {
   });
 
   it("retire aussi les pétroglyphes protégés, et seulement le contenu privé", () => {
-    expect(aRetirer([motif("perso-petro-sm2007-c01-d1"), motif("perso-carnet-1"), motif("perso-patutiki-a")])).toEqual(["perso-petro-sm2007-c01-d1", "perso-patutiki-a"]);
+    expect(aRetirer([motif("perso-petro-sm2007-c01-d1"), motif("perso-mien-1"), motif("perso-patutiki-a")])).toEqual(["perso-petro-sm2007-c01-d1", "perso-patutiki-a"]);
     expect(estPrive("perso-petro-x")).toBe(true);
     expect(estPrive("perso-petroglyphe")).toBe(false);
     expect(estPrive("perso-bambou-ld1951-f4")).toBe(true);
+  });
+
+  it("protège aussi les carnets de croquis et les relevés de photos", () => {
+    for (const id of ["perso-carnet-p5558-o0", "perso-raymond-p01-o0", "perso-casse-ra5a0906", "perso-tatou-kaipeka4-bande", "perso-photos2-mur-croix", "perso-photos5-niku-mollet"]) expect(estPrive(id)).toBe(true);
+    expect(estPrive("perso-photos-x")).toBe(false);
   });
 });

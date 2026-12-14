@@ -3,6 +3,7 @@
 // catégorie des pétroglyphes privés (perso-petro-…-dN).
 
 import type { Motif } from "../types";
+import { PREFIXES_CROQUIS, PREFIXES_PHOTOS } from "./prive";
 import { normaliser } from "./recherche";
 
 const VARIANTE = /^(perso-patutiki-t(\d)-p(\d+)-r(\d+))-d(\d+)$/;
@@ -52,18 +53,22 @@ export function regrouper<T extends Groupable>(liste: readonly T[]): Entree<T>[]
   return [...parCle.values()];
 }
 
-export type SourcePerso = "patutiki-1" | "patutiki-2" | "petroglyphes" | "bambous" | "releves";
+export type SourcePerso = "patutiki-1" | "patutiki-2" | "petroglyphes" | "bambous" | "croquis" | "photos" | "releves";
 export const SOURCES_PERSO: Record<SourcePerso, string> = {
   "patutiki-1": "Te Patutiki, tome 1",
   "patutiki-2": "Te Patutiki, tome 2",
   petroglyphes: "Pétroglyphes (ouvrages protégés)",
   bambous: "Bambous gravés (ouvrages protégés)",
+  croquis: "Carnets de croquis",
+  photos: "Relevés de photos",
   releves: "Mes relevés",
 };
 
 export function sourcePerso(id: string): SourcePerso {
   if (id.startsWith("perso-petro-")) return "petroglyphes";
   if (id.startsWith("perso-bambou-")) return "bambous";
+  if (PREFIXES_CROQUIS.some((p) => id.startsWith(p))) return "croquis";
+  if (PREFIXES_PHOTOS.some((p) => id.startsWith(p))) return "photos";
   const t = VARIANTE.exec(id)?.[2];
   return t === "1" ? "patutiki-1" : t === "2" ? "patutiki-2" : "releves";
 }
