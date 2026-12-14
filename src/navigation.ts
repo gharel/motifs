@@ -1,0 +1,48 @@
+// Retour aux listes : on retrouve les filtres et la position de défilement quittés.
+const LISTES = ["catalogue", "mes-motifs"] as const;
+type Liste = (typeof LISTES)[number];
+const memoire = new Map<Liste, { adresse: string; y: number }>();
+
+function liste(adresse: string): Liste | null {
+  const nom = adresse.replace(/^.*?#\/?/, "").split(/[/?]/)[0] || "catalogue";
+  return (LISTES as readonly string[]).includes(nom) ? (nom as Liste) : null;
+}
+
+/** À appeler quand on quitte une vue : retient l’adresse d’une liste, avec ses filtres. */
+export function retenir(ancienneUrl: string): void {
+  const nom = liste(ancienneUrl);
+  if (!nom) return;
+  const i = ancienneUrl.indexOf("#");
+  const adresse = i < 0 ? "#/catalogue" : ancienneUrl.slice(i);
+  const m = memoire.get(nom);
+  memoire.set(nom, { adresse, y: m?.adresse === adresse ? m.y : 0 });
+}
+
+/**
+ * Le défilement est suivi en continu : au moment du changement d’adresse, le navigateur
+ * a parfois déjà défilé (retour par l’historique), trop tard pour le lire.
+ */
+export function suivreDefilement(): void {
+  history.scrollRestoration = "manual";
+  addEventListener(
+    "scroll",
+    () => {
+      const nom = liste(location.hash);
+      if (nom) memoire.set(nom, { adresse: location.hash || "#/catalogue", y: scrollY });
+    },
+    { passive: true },
+  );
+}
+
+/** Lien de retour vers une liste, avec ses filtres. */
+export function adresseRetour(nom: Liste): string {
+  return memoire.get(nom)?.adresse ?? `#/${nom}`;
+}
+
+/** Défilement à rétablir en revenant sur cette adresse, ou null. */
+export function defilementRetenu(adresse: string): number | null {
+  const nom = liste(adresse);
+  const m = nom && memoire.get(nom);
+  // Seulement si l’on revient sur la même liste filtrée : sinon la grille n’est plus la même.
+  return m && m.adresse === adresse ? m.y : null;
+}

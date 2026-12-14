@@ -4,6 +4,7 @@
 import { cleMotif, trier } from "../coeur/entrees";
 import { AIRES, alerteUsage, citationCourte, ileDistincte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
+import { adresseRetour } from "../navigation";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
 import type { Dire, Motif, MonMotif, Source } from "../types";
 import { zoomable } from "../zoom";
@@ -76,7 +77,7 @@ function contenu(m: Motif): string {
          <span class="variante-compteur">Variante ${rang + 1}${NBSP}/${NBSP}${variantes.length}</span>`
       : "";
   return `
-    <a class="ui-btn ui-btn--link retour" href="#/${m.personnel ? "mes-motifs" : "catalogue"}">${icone("retour")}${m.personnel ? "Mes motifs" : "Catalogue"}</a>
+    <a class="ui-btn ui-btn--link retour" href="${adresseRetour(m.personnel ? "mes-motifs" : "catalogue")}">${icone("retour")}${m.personnel ? "Mes motifs" : "Catalogue"}</a>
     <div class="titre-fiche">
       <h1 id="t-motif">${esc(m.nom)}</h1>
       ${m.sansNom ? `<p class="discret">La source ne donne pas de nom à ce motif${FINE}: titre descriptif.</p>` : ""}

@@ -5,6 +5,7 @@ import "./styles/socle-shadcn.css";
 import "./styles/app.css";
 import { definirPersonnels } from "./corpus";
 import { lister } from "./stockage";
+import { defilementRetenu, retenir, suivreDefilement } from "./navigation";
 import { $, $$, FINE } from "./outils";
 import type { Vue } from "./vues/vue";
 import { vueCatalogue } from "./vues/catalogue";
@@ -118,7 +119,8 @@ const ONGLET: Record<string, string> = {
 let vueCourante: string | null = null;
 let premiere = true;
 
-async function afficher(): Promise<void> {
+async function afficher(ancienneUrl?: string): Promise<void> {
+  if (ancienneUrl) retenir(ancienneUrl);
   const brut = location.hash.replace(/^#\/?/, "");
   const [chemin, requete = ""] = brut.split("?");
   const [id, ...params] = chemin.split("/").map((p) => decodeURIComponent(p));
@@ -138,7 +140,8 @@ async function afficher(): Promise<void> {
   const titre = section.querySelector("h1");
   document.title = titre && nom !== "catalogue" ? `${titre.textContent} · Motifs` : "Motifs";
   if (!premiere && changement) {
-    window.scrollTo(0, 0);
+    const y = defilementRetenu(location.hash);
+    window.scrollTo(0, y ?? 0);
     if (titre) {
       titre.setAttribute("tabindex", "-1");
       titre.focus({ preventScroll: true });
@@ -147,7 +150,8 @@ async function afficher(): Promise<void> {
   premiere = false;
 }
 
-addEventListener("hashchange", () => void afficher());
+suivreDefilement();
+addEventListener("hashchange", (e) => void afficher(e.oldURL));
 
 // ---------- Installation ----------
 
