@@ -346,9 +346,10 @@ function supprimerElement(section: HTMLElement, id: string) {
   annoncer(`${nom} supprimé${nom.startsWith("Bande") ? "e" : ""}. Ctrl+Z pour annuler.`);
 }
 
-function annulerOuRetablir(section: HTMLElement, annuler: boolean) {
+function annulerOuRetablir(section: HTMLElement, annuler: boolean, depuis?: string | null) {
   if (restaurer(annuler ? pile : refaire, annuler ? refaire : pile)) {
-    toutRedessiner(section, annuler ? "#t-annuler" : "#t-retablir");
+    // Depuis le déroulé, le focus reste sur l’élément s’il existe encore ; sinon sur le bouton.
+    toutRedessiner(section, depuis && element(depuis) ? `[data-cadre="${depuis}"]` : annuler ? "#t-annuler" : "#t-retablir");
     annoncer(annuler ? "Modification annulée." : "Modification rétablie.");
   }
 }
@@ -482,7 +483,7 @@ export function toucheTatouage(section: HTMLElement, ev: KeyboardEvent): void {
     const k = ev.key.toLowerCase();
     if (k === "z" || k === "y") {
       ev.preventDefault();
-      annulerOuRetablir(section, k === "z" && !ev.shiftKey);
+      annulerOuRetablir(section, k === "z" && !ev.shiftKey, cible.getAttribute("data-cadre"));
     }
     return;
   }

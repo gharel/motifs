@@ -111,11 +111,11 @@ async function dessiner() {
   const n = t.feuilles.length;
   const pied = piedDe(d.motifs);
   const valeurLibelle = r.mode === "hauteur" ? "Hauteur" : r.mode === "largeur" ? "Largeur" : "Échelle";
-  const pasX = t.fenetre.l - t.recouvrement, pasY = t.fenetre.h - t.recouvrement;
+  const taillePage = Math.max(6, Math.min(t.fenetre.l, t.fenetre.h) / 14);
   const grille = t.feuilles
     .map(
       (f) =>
-        `<rect x="${f.x}" y="${f.y}" width="${t.fenetre.l}" height="${t.fenetre.h}" fill="none" stroke="var(--primary)" stroke-width="${Math.max(0.6, t.couvert.l / 400)}" stroke-dasharray="6 4"/><text x="${f.x + pasX / 2}" y="${f.y + pasY / 2}" font-size="${Math.max(8, t.couvert.l / 30)}" fill="var(--primary)" text-anchor="middle" font-family="sans-serif" font-weight="600">${f.ligne}-${f.colonne}</text>`,
+        `<rect x="${f.x}" y="${f.y}" width="${t.fenetre.l}" height="${t.fenetre.h}" fill="none" stroke="var(--primary)" stroke-width="${Math.max(0.6, t.couvert.l / 400)}" stroke-dasharray="6 4"/><text x="${f.x + taillePage * 0.4}" y="${f.y + taillePage * 1.2}" font-size="${taillePage}" fill="var(--primary)" stroke="var(--muted)" stroke-width="${taillePage / 5}" paint-order="stroke" font-family="sans-serif" font-weight="600">${f.ligne}-${f.colonne}</text>`,
     )
     .join("");
   const apercu = svgDessin(d, { contour: r.style === "contour" ? r.epaisseurContour : null })

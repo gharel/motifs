@@ -96,6 +96,22 @@ export function ajuster(texte: string, taille: number, largeur: number): string 
   return `${t.trimEnd()}…`;
 }
 
+/** Coupe un texte en lignes qui tiennent dans la largeur donnée (aux espaces). */
+export function couperLignes(texte: string, taille: number, largeur: number): string[] {
+  const lignes: string[] = [];
+  let ligne = "";
+  for (const m of texte.split(" ")) {
+    if (ligne && largeurTexte(`${ligne} ${m}`, taille) > largeur) {
+      lignes.push(ligne);
+      ligne = m;
+    } else ligne = ligne ? `${ligne} ${m}` : m;
+  }
+  if (ligne) lignes.push(ligne);
+  return lignes;
+}
+
+const SUITE = " (légende complète sur le plan d’assemblage)";
+
 /** Règle de contrôle de 50 mm et sa consigne. */
 function regle(p: PagePdf, x: number, y: number): void {
   p.gris(0, true).epaisseur(0.3).ligne(x, y, x + 50, y);
@@ -108,37 +124,42 @@ function pied(p: PagePdf, o: OptionsGabarit, gauche: string): void {
   const yRegle = p.hauteur - BANDE_PIED + 8;
   regle(p, MARGE, yRegle);
   const l = p.largeur - 2 * MARGE;
-  p.gris(0).texte(MARGE, yRegle + 5, 2.4, ajuster(o.pied, 2.4, l));
+  // Une légende trop longue pour la feuille renvoie au plan d’assemblage, qui la donne en entier.
+  const suite = gauche === "Plan d’assemblage" ? " (légende complète ci-dessus)" : SUITE;
+  const legende = largeurTexte(o.pied, 2.4) <= l ? o.pied : `${ajuster(o.pied, 2.4, l - largeurTexte(suite, 2.4))}${suite}`;
+  p.gris(0).texte(MARGE, yRegle + 5, 2.4, legende);
   p.gris(0.35).texte(MARGE, yRegle + 9, 2.2, ajuster(`${gauche} · Motifs, gharel.github.io/motifs · tracés CC BY 4.0`, 2.2, l));
 }
 
 function planAssemblage(doc: DocumentPdf, d: Dessin, t: Tuilage, o: OptionsGabarit, titre: string): void {
   const p = doc.page(t.page.l, t.page.h);
   const l = t.page.l - 2 * MARGE;
-  p.gris(0).texte(MARGE, MARGE + 6, 5, ajuster(`Plan d’assemblage : ${titre}`, 5, l), "gauche", true);
+  // Titre en entier, sur deux lignes au plus.
+  const titres = couperLignes(`Plan d’assemblage : ${titre}`, 5, l);
+  const lignesTitre = titres.length > 2 ? [titres[0], ajuster(titres.slice(1).join(" "), 5, l)] : titres;
+  lignesTitre.forEach((x, i) => p.gris(0).texte(MARGE, MARGE + 6 + i * 6, 5, x, "gauche", true));
+  const dy = (lignesTitre.length - 1) * 6;
   const fmt = (v: number) => v.toLocaleString("fr-FR", { maximumFractionDigits: 0 });
-  p.texte(MARGE, MARGE + 13, 3, `${fmt(d.largeur)} × ${fmt(d.hauteur)} mm, ${t.feuilles.length} feuille${t.feuilles.length > 1 ? "s" : ""} ${FORMATS[o.format].nom} (${t.colonnes} × ${t.lignes}), recouvrement ${fmt(t.recouvrement)} mm.`);
+  p.texte(MARGE, MARGE + 13 + dy, 3, `${fmt(d.largeur)} × ${fmt(d.hauteur)} mm, ${t.feuilles.length} feuille${t.feuilles.length > 1 ? "s" : ""} ${FORMATS[o.format].nom} (${t.colonnes} × ${t.lignes}), recouvrement ${fmt(t.recouvrement)} mm.`);
   const consignes = [
     "1. Imprimer toutes les feuilles à 100 % (taille réelle, sans « ajuster à la page »).",
     "2. Mesurer la règle de 50 mm en bas de chaque feuille.",
     "3. Couper le bord droit et le bas de chaque feuille le long des pointillés, puis coller sur la voisine en faisant coïncider les repères.",
   ];
-  consignes.forEach((c, i) => p.texte(MARGE, MARGE + 20 + i * 5, 2.8, ajuster(c, 2.8, l)));
-  let yHaut = MARGE + 20 + consignes.length * 5 + 2;
+  consignes.forEach((c, i) => p.texte(MARGE, MARGE + 20 + dy + i * 5, 2.8, ajuster(c, 2.8, l)));
+  let yHaut = MARGE + 20 + dy + consignes.length * 5 + 2;
   if (o.avertissement) {
-    const mots = o.avertissement.split(" ");
-    let ligne = "";
-    const lignes: string[] = [];
-    for (const m of mots) {
-      if (largeurTexte(`${ligne} ${m}`, 2.8) > l) {
-        lignes.push(ligne.trim());
-        ligne = m;
-      } else ligne += ` ${m}`;
-    }
-    lignes.push(ligne.trim());
+    const lignes = couperLignes(o.avertissement, 2.8, l);
     p.rgb(0.6, 0.1, 0.1);
     lignes.forEach((x, i) => p.texte(MARGE, yHaut + 4 + i * 4, 2.8, x));
     yHaut += 4 + lignes.length * 4 + 2;
+  }
+  // Légende des motifs en entier quand elle ne tient pas en pied de feuille.
+  if (largeurTexte(o.pied, 2.4) > l) {
+    const lignes = o.pied.split(" ; ").flatMap((x) => couperLignes(x, 2.6, l));
+    p.gris(0).texte(MARGE, yHaut + 4, 2.8, "Légende des motifs :", "gauche", true);
+    lignes.forEach((x, i) => p.gris(0.15).texte(MARGE, yHaut + 8 + i * 3.6, 2.6, x));
+    yHaut += 8 + lignes.length * 3.6;
   }
   if (d.profondeurs?.length) {
     // Légende des profondeurs : un carré hachuré par niveau présent et sa profondeur.
@@ -169,10 +190,10 @@ function planAssemblage(doc: DocumentPdf, d: Dessin, t: Tuilage, o: OptionsGabar
   p.sauver().brut(`${k} 0 0 ${k} ${ox} ${oy} cm`).sauver().brut(`1 0 0 1 ${t.decalage.x} ${t.decalage.y} cm`);
   contenu(p, d, { ...o, axes: false });
   p.restaurer();
-  const pasX = t.fenetre.l - t.recouvrement, pasY = t.fenetre.h - t.recouvrement;
   for (const f of t.feuilles) {
+    // Numéro dans le coin de la feuille : il ne couvre plus le milieu du dessin.
     p.rgb(0.1, 0.35, 0.75, true).epaisseur(0.6 / k).rectangle(f.x, f.y, t.fenetre.l, t.fenetre.h);
-    p.rgb(0.1, 0.35, 0.75).texte(f.x + pasX / 2, f.y + pasY / 2 + 2 / k, 5 / k, `${f.ligne}-${f.colonne}`, "centre", true);
+    p.rgb(0.1, 0.35, 0.75).texte(f.x + 2.5 / k, f.y + 6 / k, 4.5 / k, `${f.ligne}-${f.colonne}`, "gauche", true);
   }
   p.restaurer();
   pied(p, o, "Plan d’assemblage");

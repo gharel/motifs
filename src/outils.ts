@@ -117,6 +117,16 @@ export function dialogue(html: string, avant?: (d: HTMLDialogElement) => void): 
     }
     avant?.(d);
     d.returnValue = "";
+    // Entrée dans un champ valide avec le bouton principal, et non avec le premier bouton (« Annuler »).
+    const form = d.querySelector("form")!;
+    form.addEventListener("keydown", (e) => {
+      const champ = e.target as HTMLElement;
+      if (e.key !== "Enter" || e.defaultPrevented || !champ.matches("input:not([type=search]):not([type=checkbox]):not([type=radio])")) return;
+      const principal = form.querySelector<HTMLButtonElement>(".rangee.fin .ui-btn:not(.ui-btn--outline):not(.ui-btn--ghost)[value]");
+      if (!principal) return;
+      e.preventDefault();
+      form.requestSubmit(principal);
+    });
     d.addEventListener("close", () => resoudre(d.returnValue), { once: true });
     d.showModal();
   });

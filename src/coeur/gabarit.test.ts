@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { analyser } from "./chemin";
-import { ajuster, gabaritPdf, mettreAEchelle, planchesPdf, type OptionsGabarit } from "./gabarit";
+import { ajuster, couperLignes, gabaritPdf, mettreAEchelle, planchesPdf, type OptionsGabarit } from "./gabarit";
+import { largeurTexte } from "./pdf";
 import type { Dessin } from "./types-dessin";
 
 const lire = (o: Uint8Array) => Array.from(o, (c) => String.fromCharCode(c)).join("");
@@ -54,5 +55,15 @@ describe("ajuster", () => {
     expect(ajuster("court", 3, 100)).toBe("court");
     const t = ajuster("un texte bien trop long pour la place disponible", 3, 30);
     expect(t.endsWith("…")).toBe(true);
+  });
+});
+
+describe("couperLignes", () => {
+  it("coupe un texte long aux espaces, chaque ligne tient dans la largeur, sans rien perdre", () => {
+    const texte = "ka’ake · Marquises · Handy 1922, pl. XXIII, B, b ; mata hoata · Marquises · Handy 1922, pl. XXIII, B, a ; honu · Marquises";
+    const lignes = couperLignes(texte, 2.6, 60);
+    expect(lignes.length).toBeGreaterThan(1);
+    expect(lignes.join(" ")).toBe(texte);
+    for (const l of lignes) expect(largeurTexte(l, 2.6)).toBeLessThanOrEqual(60);
   });
 });

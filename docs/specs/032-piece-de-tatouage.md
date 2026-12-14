@@ -67,4 +67,11 @@ Simulation de la peau (teinte, vieillissement de l’encre), stencil thermique e
   - 4 panneaux : enata seul, deux pavages de po’i’i en 3 colonnes (l’un tourné d’un quart de tour et en miroir), mata putona en demi-tour.
   Chaque bande tombe juste à la jointure (2, 28, 5 et 10 passages). Ont été vérifiés : glisser avec magnétisme, redimensionnement par la poignée, annuler et rétablir, enregistrement puis rechargement, gabarit développé (2 feuilles A4), PDF et SVG à l’échelle, calque, passage au dos puis retour, téléphone en clair et en sombre (axe sans violation).
   L’essai a fait corriger trois défauts : les filets disparaissaient de l’aperçu dès qu’on tournait le membre (chaque forme est maintenant coupée à la moitié visible), « panneaus » au pluriel, des poignées trop grandes (elles n’apparaissent plus que sur l’élément choisi).
+- Défauts trouvés en relisant le PDF de l’essai, corrigés :
+  - le titre du plan d’assemblage était coupé : il passe maintenant sur deux lignes ;
+  - la légende des sources était tronquée en pied de feuille : le plan d’assemblage la donne en entier, et chaque feuille y renvoie ;
+  - les numéros de feuille couvraient le dessin, à l’écran comme dans le PDF : ils sont maintenant dans le coin de la feuille.
+  Ont aussi été corrigés :
+  - Entrée dans une boîte de saisie validait « Annuler » : elle valide maintenant le bouton principal ;
+  - Ctrl+Z sur le déroulé emportait le focus : il reste sur l’élément.
 - Pas vérifié : l’impression à 100 % d’un déroulé enroulé sur un vrai avant-bras.
