@@ -1,0 +1,58 @@
+# 032 : pièce de tatouage, et un Atelier plus simple
+
+- Statut : proposée (14 décembre 2026), prochaine à développer
+- Lot : 7
+
+## Contexte
+
+L’Atelier compose une frise et l’enroule sur une pièce de bois. L’utilisateur veut aussi composer une **pièce de tatouage** à partir des motifs (catalogue et Mes motifs), comme le font les tatoueurs marquisiens : des bandes qui font le tour d’un membre et des panneaux remplis de motifs, puis remettre au tatoueur un déroulé à l’échelle. En regardant l’Atelier pour l’y loger, sa partie « Enrouler sur la pièce » paraît complexe : tous les réglages sont ouverts d’emblée, en blocs gris qui se ressemblent, avant même qu’une frise existe. On la revoit en même temps, puisque la pièce de tatouage reprend le même chemin (composer, poser sur une forme, sortir à l’échelle).
+
+## Critères d’acceptation
+
+### A. Atelier : un parcours en étapes
+
+Constat (capture du 14 décembre 2026, 1440 px) : trois sélecteurs segmentés gris empilés (forme, mesure, ajustement), une barre vide sans libellé, un encadré gris « Tourner la pièce », deux rangées de boutons de sortie (« Gabarit à l’échelle / Calque » puis « Gabarit du développé / Calque du développé ») ; l’icône du bouton « Choisir dans le catalogue » de l’état vide est démesurée.
+
+- [ ] L’Atelier se lit en quatre étapes numérotées, dans l’ordre du travail : **1. Motifs**, **2. Bande** (hauteur, espacement, répétition, symétrie, filets, négatif), **3. Pièce** (cylindre, cône, profil, mesures, ajustement), **4. Sortie** (gabarit, calque, profondeurs, aperçu). Une étape terminée se replie en une ligne de résumé (« 3 motifs, bande de 40 mm, 4 passages ») qu’un clic rouvre.
+- [ ] Tant qu’il n’y a aucun motif, les étapes 2 à 4 sont repliées et disent ce qui manque ; l’état vide garde un seul appel « Choisir dans le catalogue », à l’icône de taille normale.
+- [ ] Étape 2 : les réglages courants restent visibles (hauteur, espacement, passages) ; symétrie, filets et négatif passent sous « Plus de réglages », replié par défaut et ouvert si l’un d’eux n’est pas à sa valeur par défaut.
+- [ ] Étape 3 : un seul choix de forme visible (Cylindre, Cône, Profil mesuré) ; la mesure (diamètre ou circonférence) devient un champ avec une bascule dans le champ même, et non un second sélecteur ; « Pour tomber juste, ajuster » n’apparaît qu’une fois la mesure saisie, avec une phrase qui dit l’écart (« il manque 3 mm à la jointure : l’espacement passe de 4 à 4,4 mm »).
+- [ ] La barre vide sans libellé disparaît ou reçoit un libellé et un contenu ; « Tourner la pièce » devient un curseur étiqueté sous l’aperçu enroulé, sans encadré gris.
+- [ ] Étape 4 : une seule rangée de sorties ; « Gabarit » et « Calque » sortent la frise à plat, ou le développé quand l’étape 3 est remplie (le libellé le dit : « Gabarit du développé »).
+- [ ] Les blocs gris qui se ressemblent laissent place à des cartes d’étape distinctes ; contraste AA en clair et en sombre, cibles de 44 px, aucune perte de fonction (chaque réglage d’aujourd’hui reste atteignable, en au plus un clic de plus).
+
+### B. Pièce de tatouage
+
+Accès et forme
+- [ ] Atelier : au-dessus des étapes, un choix « Frise sur une pièce » (l’Atelier d’aujourd’hui) ou « Pièce de tatouage ». Le second ouvre le même parcours, adapté : 1. Motifs, 2. Composition, 3. Zone du corps, 4. Sortie.
+- [ ] Zone du corps : avant-bras, bras, mollet, cuisse, assimilés à un tronc de cône (deux tours mesurés au mètre ruban et une longueur) ; épaule, dos et poitrine en zone plane approchée (largeur et hauteur). Les mesures demandées sont montrées sur un dessin : où passer le mètre ruban.
+
+Composition (une surface, et plus seulement une bande)
+- [ ] Le déroulé de la zone se découpe en **bandes** horizontales qui font le tour (hauteur réglable, filets de bordure) et en **panneaux** (rectangles posés dans une bande, sur la face visible ou à l’intérieur du membre).
+- [ ] Une bande reçoit une frise (les réglages de l’étape Bande : motifs, espacement, symétrie) ; un panneau reçoit un motif seul, mis à l’échelle, en miroir, tourné, ou répété en pavage.
+- [ ] Ajouter, déplacer, redimensionner, supprimer bandes et panneaux au doigt, à la souris et au clavier ; annuler et rétablir ; magnétisme aux bords et à l’axe du membre.
+- [ ] La jointure (arrière du membre) est marquée ; une bande « tombe juste » à la jointure comme une frise de l’Atelier (passages entiers, espacement ajusté).
+
+Cultures et usages (principes du produit)
+- [ ] Une pièce qui mêle des motifs de plusieurs aires est signalée comme une frise (« cultures séparées »), sans être interdite.
+- [ ] Un motif à usage réservé ou au sens rapporté à vérifier garde son alerte, rappelée dans la composition et sur la sortie.
+- [ ] Aucun nom de zone du corps n’est inventé dans une langue du Pacifique : termes français, sauf nom attesté par une source citée.
+
+Aperçu et sortie
+- [ ] Aperçu : le déroulé à plat, et la pièce enroulée sur le membre (tronc de cône) qu’on fait tourner.
+- [ ] Sortie : le déroulé à l’échelle en PDF découpé en feuilles avec la règle de contrôle (spec 007), et en SVG ; la jointure, l’axe du membre, les tours mesurés et la légende des motifs (nom, aire, source) y figurent.
+- [ ] La pièce s’enregistre comme une frise (« Mes frises » devient « Mes compositions », avec le type) et peut entrer au carnet. Les motifs personnels ne passent jamais dans un lien partagé (spec 018).
+
+## Vérification
+
+- Cœur, testé : développé du tronc de cône à partir de deux tours et d’une longueur (même calcul que la spec 006), placement des bandes et panneaux, ajustement à la jointure, mise en feuilles du déroulé, signalement des mélanges d’aires.
+- Interface, Playwright muet (`--mute-audio`, voix et sons remplacés) : parcours en étapes de l’Atelier sans perte de fonction (chaque réglage d’aujourd’hui retrouvé), état vide, composition d’une pièce de tatouage au clavier et à la souris, axe-core sans violation à 390 et 1440 px, en clair et en sombre.
+- À la main : imprimer un déroulé d’avant-bras à 100 %, le découper et l’enrouler sur un avant-bras mesuré au mètre ruban.
+
+## Hors périmètre
+
+Simulation de la peau (teinte, vieillissement de l’encre), stencil thermique et imprimante à transfert, corps en 3D à double courbure (épaule et dos restent des zones planes approchées), composition générée automatiquement, motifs inventés « inspirés de ».
+
+## Notes de livraison
+
+À remplir à la livraison.

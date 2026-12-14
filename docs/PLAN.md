@@ -101,6 +101,7 @@ Vite et TypeScript sans framework, comme Horizon (ADR 0001) ; PWA avec service w
 | 4 | 009, 010 | Un motif importé d’une photo et une pièce du carnet avec photos, sauvegarde et restauration |
 | 5 | Corpus Polynésie, Nouvelle-Calédonie, Vanuatu (004) et propositions validées (012 à 018) | Selon les sources trouvées |
 | 6 | 019 filtre par technique, 020 sculptures photographiées (demandes du 5 décembre 2026) | Filtre au catalogue, photographies détourées sur les fiches |
+| 7 | **032 pièce de tatouage et Atelier en étapes : prochaine à développer** (demande du 14 décembre 2026) | Un déroulé d’avant-bras imprimé à 100 % qui s’enroule juste ; Atelier en quatre étapes sans perte de fonction |
 
 ## 11. Hors périmètre
 
