@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { analyser, boite } from "./chemin";
-import { escaliers, lisserTrace } from "./lissage";
+import { escaliers, LISSAGE_CORPUS, lisserTrace } from "./lissage";
 
 // Disque de rayon 40 vectorisé « pixel par pixel » : un contour en marches d’escalier.
 function disquePixellise(r: number): string {
@@ -39,5 +39,23 @@ describe("lissage des tracés pixellisés", () => {
   it("laisse tel quel un tracé sans marches", () => {
     const d = "M10 10C40 0 60 0 90 10L50 90Z";
     expect(lisserTrace(d, "0 0 100 100")).toEqual({ d, lisse: false });
+  });
+});
+
+describe("lissage du corpus", () => {
+  it("retire les poussières et allège un contour tremblé sans le déplacer", () => {
+    // cercle de rayon 300 au contour tremblé (±0,6), plus une poussière de 1 px
+    const pts: string[] = [];
+    for (let a = 0; a < 720; a++) {
+      const r = 300 + (a % 2 ? 0.6 : -0.6);
+      pts.push(`${Math.round(400 + r * Math.cos((a * Math.PI) / 360))} ${Math.round(400 + r * Math.sin((a * Math.PI) / 360))}`);
+    }
+    const d = "M" + pts.join("L") + "ZM10 10L11 10L11 11Z";
+    const r = lisserTrace(d, "0 0 800 800", LISSAGE_CORPUS);
+    expect(r.lisse).toBe(true);
+    expect(r.d.length).toBeLessThan(d.length / 2);
+    const b = boite(analyser(r.d));
+    expect(b.x).toBeGreaterThan(95); // la poussière est partie
+    expect(Math.abs(b.l - 600)).toBeLessThan(3);
   });
 });
