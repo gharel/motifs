@@ -2,6 +2,8 @@
 const LISTES = ["catalogue", "mes-motifs"] as const;
 type Liste = (typeof LISTES)[number];
 const memoire = new Map<Liste, { adresse: string; y: number }>();
+/** Dernière liste quittée : la fiche y ramène, même pour un motif personnel ouvert depuis le catalogue. */
+let derniere: Liste | null = null;
 
 function liste(adresse: string): Liste | null {
   const nom = adresse.replace(/^.*?#\/?/, "").split(/[/?]/)[0] || "catalogue";
@@ -12,6 +14,7 @@ function liste(adresse: string): Liste | null {
 export function retenir(ancienneUrl: string): void {
   const nom = liste(ancienneUrl);
   if (!nom) return;
+  derniere = nom;
   const i = ancienneUrl.indexOf("#");
   const adresse = i < 0 ? "#/catalogue" : ancienneUrl.slice(i);
   const m = memoire.get(nom);
@@ -32,6 +35,11 @@ export function suivreDefilement(): void {
     },
     { passive: true },
   );
+}
+
+/** Liste où revenir depuis une fiche : celle d’où l’on vient, sinon `defaut`. */
+export function listeDeRetour(defaut: Liste): Liste {
+  return derniere ?? defaut;
 }
 
 /** Lien de retour vers une liste, avec ses filtres. */

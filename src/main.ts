@@ -6,6 +6,7 @@ import "./styles/app.css";
 import { definirPersonnels } from "./corpus";
 import { lister } from "./stockage";
 import { defilementRetenu, retenir, suivreDefilement } from "./navigation";
+import { chargerJusqua } from "./vues/lots";
 import { $, $$, FINE } from "./outils";
 import type { Vue } from "./vues/vue";
 import { vueCatalogue } from "./vues/catalogue";
@@ -141,6 +142,7 @@ async function afficher(ancienneUrl?: string): Promise<void> {
   document.title = titre && nom !== "catalogue" ? `${titre.textContent} · Motifs` : "Motifs";
   if (!premiere && changement) {
     const y = defilementRetenu(location.hash);
+    if (y) chargerJusqua(y + innerHeight);
     window.scrollTo(0, y ?? 0);
     if (titre) {
       titre.setAttribute("tabindex", "-1");

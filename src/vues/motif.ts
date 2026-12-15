@@ -4,7 +4,7 @@
 import { cleMotif, trier } from "../coeur/entrees";
 import { AIRES, alerteUsage, citationCourte, ileDistincte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
-import { adresseRetour } from "../navigation";
+import { adresseRetour, listeDeRetour } from "../navigation";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
 import type { Dire, Motif, MonMotif, Source } from "../types";
 import { zoomable } from "../zoom";
@@ -81,8 +81,9 @@ function contenu(m: Motif): string {
          <button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm variante-nav suivante" type="button" data-variante="${esc(voisine(1).id)}" aria-label="Variante suivante : ${esc(voisine(1).nom)}" title="Variante suivante">${icone("droite")}</button>
          <span class="variante-compteur">Variante ${rang + 1}${NBSP}/${NBSP}${variantes.length}</span>`
       : "";
+  const liste = listeDeRetour(m.personnel ? "mes-motifs" : "catalogue");
   return `
-    <a class="ui-btn ui-btn--link retour" href="${adresseRetour(m.personnel ? "mes-motifs" : "catalogue")}">${icone("retour")}${m.personnel ? "Mes motifs" : "Catalogue"}</a>
+    <a class="ui-btn ui-btn--link retour" href="${adresseRetour(liste)}">${icone("retour")}${liste === "mes-motifs" ? "Mes motifs" : "Catalogue"}</a>
     <div class="titre-fiche">
       <h1 id="t-motif">${esc(m.nom)}</h1>
       ${m.sansNom ? `<p class="discret">La source ne donne pas de nom à ce motif${FINE}: titre descriptif.</p>` : ""}
