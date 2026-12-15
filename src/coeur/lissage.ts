@@ -2,7 +2,7 @@
 // (petits côtés horizontaux et verticaux à angle droit), visibles dès qu’on agrandit le motif.
 // On repère ces marches, on lisse le contour à l’échelle du pixel en gardant les vrais coins,
 // puis on retire les points inutiles. Un tracé sans marches est rendu tel quel.
-import { aplatir, analyser, versRelatif, type Commande } from "./chemin";
+import { aplatir, analyser, type Commande } from "./chemin";
 
 type Pt = [number, number];
 
@@ -138,12 +138,14 @@ function lisserPolygone(p: Pt[], pixel: number, force = 1.1, tolerance = 0.3): P
 export interface OptionsLissage {
   /** Part minimale de sommets en marche d’escalier pour intervenir (ignorée si `tous`). */
   seuil?: number;
-  /** Lisser aussi les tracés sans marches : petites bosses, tremblés, points en trop. */
+  /** Lisser tous les tracés, avec ou sans marches : petites bosses, tremblés, points en trop. */
   tous?: boolean;
   /** Écart-type du lissage, en pixels source. */
   force?: number;
   /** Écart toléré à la simplification, en pixels source. */
   tolerance?: number;
+  /** Rendre des courbes lisses entre les sommets gardés (sinon des segments droits). */
+  courbes?: boolean;
   /** Contours plus petits que ce nombre de pixels de côté : poussières, retirées. */
   poussiere?: number;
 }
@@ -156,33 +158,97 @@ export function lisserTrace(d: string, viewBox: string, o: OptionsLissage | numb
   const cmds = analyser(d);
   const esc = escaliers(cmds, taille);
   if (!opt.tous && esc.part < (opt.seuil ?? 0.01)) return { d, lisse: false };
-  // pixel source : la marche d’escalier si on en voit, sinon l’unité du relevé (au moins 1/1200 de sa taille)
-  const pixel = esc.part >= 0.01 ? esc.pixel : Math.max(1, taille / 1200);
-  // décimale seulement pour les très petits relevés : ailleurs, l’entier reste sous le pixel source
-  const decimale = taille < 250;
-  const n = (v: number) => (decimale ? String(Math.round(v * 10) / 10) : String(Math.round(v)));
-  // chaque contour, aplati (les petites courbes du vectoriseur comprises), est lissé puis simplifié
-  let sortie = "";
+  // pixel source : la marche d’escalier si on en voit, sinon l’unité du relevé (coordonnées en pixels de la numérisation)
+  const pixel = esc.part >= 0.01 ? esc.pixel : 1;
+  // une décimale pour les petits relevés (le demi-pixel s’y verrait), l’entier ailleurs
+  const q = taille < 250 ? 10 : 1;
+  const contours: Pt[][] = [];
   for (const ligne of aplatir(cmds, 0.2)) {
     const pts = ligne.slice();
     const [a, b] = [pts[0], pts[pts.length - 1]];
     if (a[0] === b[0] && a[1] === b[1]) pts.pop();
     if (pts.length < 3) continue;
     if (opt.poussiere) {
-      const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1]);
+      const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
       if (Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) < opt.poussiere * pixel) continue;
     }
-    const l = lisserPolygone(pts, pixel, opt.force, opt.tolerance);
-    if (l.length < 3) continue;
-    sortie += `M${n(l[0][0])} ${n(l[0][1])}` + l.slice(1).map(([x, y]) => `L${n(x)} ${n(y)}`).join("") + "Z";
+    // un petit contour (trou de hachure, point) garde sa forme : lissage et simplification à sa mesure
+    const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+    const cote = Math.min(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
+    const echelle = Math.min(1, cote / (8 * pixel));
+    const l = lisserPolygone(pts, pixel, (opt.force ?? 1.1) * Math.max(0.4, echelle), (opt.tolerance ?? 0.3) * Math.max(0.15, echelle));
+    if (l.length >= 3) contours.push(l);
+    else contours.push(simplifier(pts, 0.3 * pixel));
   }
-  if (!sortie) return { d, lisse: false };
-  // coordonnées entières : écriture relative, plus courte (ADR 0002, spec 022)
-  if (!decimale) sortie = versRelatif(sortie);
-  // sans marches à effacer, on ne garde le lissage que s’il allège le tracé
-  if (esc.part < 0.01 && sortie.length > d.length) return { d, lisse: false };
-  return { d: sortie, lisse: true };
+  if (!contours.length) return { d, lisse: false };
+  return { d: ecrireRelatif(contours, q, opt.courbes), lisse: true };
+}
+
+/**
+ * Contours fermés en écriture relative, sur une grille de 1/q : courte, et sans dérive d’arrondi.
+ * Avec `courbes`, chaque contour devient une suite de courbes de Bézier qui passent par ses sommets
+ * (tangentes de Catmull-Rom), sauf aux vrais coins (plus de 55°), qui restent vifs.
+ */
+export function ecrireRelatif(contours: [number, number][][], q = 1, courbes = false): string {
+  const nb = (v: number) => {
+    const t = String(v / q);
+    return t.startsWith("0.") ? t.slice(1) : t.startsWith("-0.") ? "-" + t.slice(2) : t;
+  };
+  const g = (v: number) => Math.round(v * q);
+  let sortie = "", cx = 0, cy = 0;
+  for (const c of contours) {
+    const u = c.filter((p, i) => i === 0 || g(p[0]) !== g(c[i - 1][0]) || g(p[1]) !== g(c[i - 1][1]));
+    if (u.length < 3) continue;
+    const n = u.length;
+    const P = (i: number) => u[(i + n) % n];
+    const coin = u.map((_, i) => {
+      const a = P(i - 1), b = P(i), d = P(i + 1);
+      const v1 = [b[0] - a[0], b[1] - a[1]], v2 = [d[0] - b[0], d[1] - b[1]];
+      const cos = (v1[0] * v2[0] + v1[1] * v2[1]) / (Math.hypot(v1[0], v1[1]) * Math.hypot(v2[0], v2[1]) || 1);
+      return cos < 0.57;
+    });
+    let s = "", derniere = "";
+    const nombres = (vals: number[]) => {
+      let t = "";
+      for (const v of vals) {
+        const x = nb(v);
+        t += (t ? (x.startsWith("-") ? "" : " ") : "") + x;
+      }
+      return t;
+    };
+    const cmd = (lettre: string, vals: number[]) => {
+      const corps = nombres(vals);
+      if (lettre === derniere) s += (corps.startsWith("-") ? "" : " ") + corps;
+      else s += lettre + corps;
+      derniere = lettre;
+    };
+    const X = u.map((p) => [g(p[0]), g(p[1])]);
+    cmd("m", [X[0][0] - cx, X[0][1] - cy]);
+    for (let i = 0; i < n; i++) {
+      const j = (i + 1) % n;
+      const [x0, y0] = X[i], [x1, y1] = X[j];
+      if (!courbes || (coin[i] && coin[j])) {
+        if (j !== 0) cmd("l", [x1 - x0, y1 - y0]);
+        continue;
+      }
+      const a = P(i - 1), b = P(i), d = P(i + 1), e = P(i + 2);
+      const L = Math.hypot(d[0] - b[0], d[1] - b[1]);
+      const tangente = (av: number[], ap: number[]) => {
+        const t = [ap[0] - av[0], ap[1] - av[1]], m = Math.hypot(t[0], t[1]) || 1;
+        return [(t[0] / m) * (L / 3), (t[1] / m) * (L / 3)];
+      };
+      const t1 = coin[i] ? [0, 0] : tangente(a, d);
+      const t2 = coin[j] ? [0, 0] : tangente(b, e);
+      const c1 = [g(b[0] + t1[0]), g(b[1] + t1[1])], c2 = [g(d[0] - t2[0]), g(d[1] - t2[1])];
+      cmd("c", [c1[0] - x0, c1[1] - y0, c2[0] - x0, c2[1] - y0, x1 - x0, y1 - y0]);
+    }
+    s += "z";
+    sortie += s;
+    cx = X[0][0];
+    cy = X[0][1];
+  }
+  return sortie;
 }
 
 /** Réglage retenu pour tout le corpus (spec 033). */
-export const LISSAGE_CORPUS: OptionsLissage = { tous: true, force: 1.3, tolerance: 0.35, poussiere: 2.5 };
+export const LISSAGE_CORPUS: OptionsLissage = { tous: true, force: 1.3, tolerance: 0.8, poussiere: 1.5, courbes: true };

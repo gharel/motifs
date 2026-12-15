@@ -1,6 +1,7 @@
-// Vectorisation sur l’appareil (ADR 0004) : masque noir et blanc → un chemin pair-impair, coordonnées entières.
+// Vectorisation sur l’appareil (ADR 0004) : masque noir et blanc → un chemin pair-impair, lissé comme le corpus.
 // Mêmes réglages que la chaîne de relevé (outils/releves/vectoriser.mjs).
 
+import { LISSAGE_CORPUS, lisserTrace } from "./lissage";
 import ImageTracer from "imagetracerjs";
 import { analyser, boite, versSvg } from "./chemin";
 import { masqueVersRgba } from "./image";
@@ -69,7 +70,9 @@ export function vectoriser(masque: Uint8Array, largeur: number, hauteur: number)
     const v = nombres.trim().split(/\s+/).map(Number);
     return c + v.map((n, i) => String(i % 2 === 0 ? n - x0 : n - y0)).join(" ");
   });
-  return { d: decale, viewBox: `0 0 ${l} ${h}` };
+  // même lissage que le corpus : pas de marches de pixels, pas de poussières, des courbes souples (spec 033)
+  const viewBox = `0 0 ${l} ${h}`;
+  return { d: lisserTrace(decale, viewBox, LISSAGE_CORPUS).d, viewBox };
 }
 
 /** Chemins d’un fichier SVG importé : tous les <path>, <polygon>, <rect>, <circle>, <ellipse>, en absolu. */

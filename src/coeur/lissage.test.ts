@@ -59,3 +59,19 @@ describe("lissage du corpus", () => {
     expect(Math.abs(b.l - 600)).toBeLessThan(3);
   });
 });
+
+describe("écriture relative", () => {
+  it("se relit aux mêmes points, en entiers comme en dixièmes", async () => {
+    const { ecrireRelatif } = await import("./lissage");
+    const c: [number, number][][] = [[[10.04, 5], [20.26, 5.5], [15, -3.33]], [[0.5, 0.5], [1.2, 0.5], [1.2, 1.9]]];
+    for (const q of [1, 10]) {
+      const d = ecrireRelatif(c, q);
+      const pts = analyser(d).filter((k) => k.t !== "Z").map((k) => [(k as { x: number }).x, (k as { y: number }).y]);
+      const attendu = c.flat().map(([x, y]) => [Math.round(x * q) / q, Math.round(y * q) / q]);
+      pts.forEach(([x, y], i) => {
+        expect(x).toBeCloseTo(attendu[i][0], 6);
+        expect(y).toBeCloseTo(attendu[i][1], 6);
+      });
+    }
+  });
+});

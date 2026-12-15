@@ -10,8 +10,8 @@ describe("vectoriser", () => {
     for (let y = 20; y < 30; y++) for (let x = 25; x < 35; x++) m[y * l + x] = 0;
     const r = vectoriser(m, l, h)!;
     expect(r).not.toBeNull();
-    expect(r.d.match(/M/g)).toHaveLength(2);
-    expect(r.d).toMatch(/^[MLQZ0-9 -]+$/);
+    expect(r.d.match(/m/gi)).toHaveLength(2);
+    expect(r.d).toMatch(/^[mlcz0-9 .-]+$/); // écriture relative, lissée (spec 033)
     const b = boite(analyser(r.d));
     expect(b.l).toBeGreaterThan(28);
     expect(b.l).toBeLessThan(33);
