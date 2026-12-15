@@ -6,49 +6,42 @@ import { aplatir, analyser, type Commande } from "./chemin";
 
 type Pt = [number, number];
 
-/** Taille du pixel source et part des sommets en marche d’escalier. */
+/**
+ * Taille du pixel source et part des sommets en marche d’escalier. Une marche : deux côtés courts,
+ * presque horizontal et vertical, à angle presque droit, dont les virages alternent (gauche, droite…),
+ * ce qui la distingue d’un vrai coin de motif. Tolère les marches déjà adoucies ou agrandies
+ * (image source plus petite que le relevé : pixel de 3 unités ou plus).
+ */
 export function escaliers(cmds: Commande[], taille: number): { part: number; pixel: number } {
-  const court = Math.max(2.5, taille * 0.006);
+  const court = Math.max(2.5, taille * 0.05);
   let n = 0, esc = 0;
   const longueurs: number[] = [];
-  for (const l of polygones(cmds)) {
-    n += l.length;
-    for (let i = 0; i < l.length; i++) {
-      const a = l[(i + l.length - 1) % l.length], b = l[i], c = l[(i + 1) % l.length];
-      const u = [b[0] - a[0], b[1] - a[1]], v = [c[0] - b[0], c[1] - b[1]];
+  const presqueAxe = (u: Pt) => {
+    const l = Math.hypot(u[0], u[1]);
+    return l >= 0.5 && l <= court && Math.min(Math.abs(u[0]), Math.abs(u[1])) <= 0.25 * l;
+  };
+  for (const ligne of aplatir(cmds, 0.05)) {
+    const p = ligne.slice();
+    if (p.length > 2 && p[0][0] === p[p.length - 1][0] && p[0][1] === p[p.length - 1][1]) p.pop();
+    const m = p.length;
+    if (m < 4) continue;
+    n += m;
+    const seg = p.map((a, i) => [p[(i + 1) % m][0] - a[0], p[(i + 1) % m][1] - a[1]] as Pt);
+    const tour = seg.map((u, i) => Math.sign(u[0] * seg[(i + 1) % m][1] - u[1] * seg[(i + 1) % m][0]));
+    for (let i = 0; i < m; i++) {
+      const u = seg[i], v = seg[(i + 1) % m];
+      if (!presqueAxe(u) || !presqueAxe(v)) continue;
       const lu = Math.hypot(u[0], u[1]), lv = Math.hypot(v[0], v[1]);
-      if (lu && lv && lu <= court && lv <= court && axe(u) && axe(v) && u[0] * v[0] + u[1] * v[1] === 0) {
-        esc++;
-        longueurs.push(lu, lv);
-      }
+      if (Math.abs(u[0] * v[0] + u[1] * v[1]) > 0.3 * lu * lv) continue;
+      if (!tour[i] || (tour[(i + 1) % m] !== -tour[i] && tour[(i - 1 + m) % m] !== -tour[i])) continue;
+      esc++;
+      longueurs.push(lu, lv);
     }
   }
   longueurs.sort((x, y) => x - y);
   return { part: n ? esc / n : 0, pixel: longueurs.length ? Math.max(1, longueurs[Math.floor(longueurs.length / 4)]) : 1 };
 }
 
-const axe = (w: number[]) => w[0] === 0 || w[1] === 0;
-
-/** Sommets de chaque sous-chemin (extrémités des segments et des courbes), sans répéter le premier. */
-function polygones(cmds: Commande[]): Pt[][] {
-  const res: Pt[][] = [];
-  let cur: Pt[] = [];
-  const fin = () => {
-    if (cur.length > 2) {
-      const [a, b] = [cur[0], cur[cur.length - 1]];
-      if (a[0] === b[0] && a[1] === b[1]) cur.pop();
-      res.push(cur);
-    }
-    cur = [];
-  };
-  for (const c of cmds) {
-    if (c.t === "M") { fin(); cur.push([c.x, c.y]); }
-    else if (c.t !== "Z") cur.push([c.x, c.y]);
-    else fin();
-  }
-  fin();
-  return res;
-}
 
 /** Rééchantillonne un polygone fermé à pas régulier. */
 function reechantillonner(p: Pt[], pas: number): Pt[] {
