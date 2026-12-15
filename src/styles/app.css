@@ -361,6 +361,14 @@ h1[tabindex="-1"]:focus {
 .petit {
   font-size: 13px;
 }
+.ref-id {
+  color: var(--muted-foreground);
+  margin-top: 4px;
+}
+.ref-id-valeur {
+  font-size: inherit;
+  user-select: all;
+}
 input[type="range"] {
   width: 100%;
   accent-color: var(--primary);
