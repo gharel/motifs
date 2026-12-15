@@ -2442,3 +2442,8 @@ a.badge-lien:focus-visible {
     flex: none;
   }
 }
+
+/* Le fond de l’aperçu reste clair (papier) en thème sombre : la note garde un gris foncé lisible. */
+.apercu-frise .frise-vide .ui-note {
+  color: #5c564d;
+}

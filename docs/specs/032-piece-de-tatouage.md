@@ -84,4 +84,12 @@ Simulation de la peau (teinte, vieillissement de l’encre), stencil thermique e
   - mollet aux pétroglyphes kanak : 5 bandes, 5 panneaux, 47 motifs, des panneaux aux motifs tous différents ; 4 feuilles A4.
   Sans erreur, axe 0, PDF et SVG exportés, alerte d’usage affichée pour chaque culture.
   Défaut trouvé et corrigé : le choix « Une case sur deux » n’apparaissait pas en tapant le nombre de colonnes.
+- Mode aléatoire (15 décembre 2026) : bouton « Au hasard » de l’Atelier, pour la frise comme pour la pièce (`src/coeur/hasard.ts`, `src/vues/hasard.ts`). Les motifs sont tirés dans une réserve au choix : une aire qui a au moins 6 motifs, Mes motifs, ou toutes les aires ; le choix est retenu.
+  - Le tirage est sans remise, à partir d’une graine, donc reproductible en test.
+  - Les objets ne sont gardés que gravés, pétroglyphes ou tatoués : une silhouette d’herminette faisait une tache pleine.
+  - Pour une pièce, les motifs relevés en tatouage passent d’abord, s’il y en a au moins 20.
+  - Frise : 1 à 4 motifs, une symétrie, des filets, parfois en négatif.
+  - Pièce, sur la zone et les mesures en cours : bandes en haut et en bas, parfois flanquées d’une bande fine ; rangées de panneaux avec un sujet figuré au centre de la face visible et des pavages de part et d’autre, en miroir ou différents ; sur un membre, un pavage de plus de chaque côté de la jointure. La place qui reste se répartit entre les rangées de panneaux.
+  - Ctrl+Z revient à la pièce d’avant.
+  - Essai sur 6 zones et 3 réserves : sans erreur, axe 0, 390 px clair et sombre sans débordement. Le contraste de la note de la frise vide en thème sombre a été corrigé au passage.
 - Pas vérifié : l’impression à 100 % d’un déroulé enroulé sur un vrai avant-bras.

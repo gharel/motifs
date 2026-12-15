@@ -4,6 +4,7 @@
 import { aimanter, cibles, contenir, dimensions, estMembre, MAX_BANDE, MAX_PANNEAU, motifsDe, placerPanneauMotifs, PIECE_VIDE, ZONES, type Bande, type Panneau, type PieceTatouage, type Rotation, type ZoneCorps } from "../coeur/tatouage";
 import { airesDe, alerteUsage, motif, phraseMelange, svgMotif } from "../corpus";
 import { aPlacer, svgDessin } from "../dessin";
+import { graine, tatouageAuHasard, type Candidat } from "../coeur/hasard";
 import { annoncer, confirmer, esc, icone, identifiant, lireNombre, mm, pluriel } from "../outils";
 import { dessinDeroule, ecrireTatouage, formesElements, svgMembre, tatouageCourant, type TatouageCourant } from "../tatouage";
 import type { Symetrie } from "../types";
@@ -301,6 +302,19 @@ export function tatouageAEnregistrer(): { piece: PieceTatouage; id: string | nul
     return null;
   }
   return { piece: p, id: etat().id, nom: etat().nom, motifs };
+}
+
+/** Motifs de la pièce en cours (pour proposer son aire au tirage au hasard). */
+export const tatouageAEnregistrerMotifs = (): string[] => motifsDe(piece());
+
+/** Remplace la pièce par une pièce tirée au hasard sur la même zone ; Ctrl+Z revient à la précédente. */
+export function hasardTatouage(section: HTMLElement, reserve: Candidat[], n: number) {
+  memoriser();
+  t = { ...etat(), ...tatouageAuHasard(piece(), reserve, graine(n), identifiant) };
+  sel = null;
+  ouvertes.add(2);
+  sauver();
+  afficherTatouage(section);
 }
 
 export async function nouveauTatouage(): Promise<boolean> {

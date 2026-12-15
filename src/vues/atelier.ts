@@ -12,8 +12,10 @@ import type { Frise, Symetrie } from "../types";
 import { ajouterAuCarnet } from "./carnet";
 import { champ, etape, radio } from "./atelier-ui";
 import { choisirUnMotif } from "./choix-motif";
-import { afficherTatouage, clicTatouage, composantTatouage, ouvrirTatouage, saisieTatouage, toucheTatouage, tatouageAEnregistrer, nouveauTatouage, pointeurTatouage } from "./atelier-tatouage";
+import { afficherTatouage, hasardTatouage, tatouageAEnregistrerMotifs, clicTatouage, composantTatouage, ouvrirTatouage, saisieTatouage, toucheTatouage, tatouageAEnregistrer, nouveauTatouage, pointeurTatouage } from "./atelier-tatouage";
 import { friseDeco } from "./frise-deco";
+import { demanderHasard } from "./hasard";
+import { friseAuHasard, graine } from "../coeur/hasard";
 import type { Vue } from "./vue";
 
 let section: HTMLElement;
@@ -152,6 +154,7 @@ function contenu(): string {
   return `
     <div class="tete-vue"><div><h1 id="t-atelier">Atelier</h1><p class="ui-note">${type === "frise" ? "Composer une frise, puis l’enrouler sur la pièce." : "Composer une pièce de tatouage, puis la remettre à l’échelle au tatoueur."}</p></div>
       <div class="rangee">
+        <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="hasard">${icone("hasard")}Au hasard</button>
         <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="mes-frises">${icone("livre")}Mes compositions</button>
         <button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="enregistrer">${icone("enregistrer")}Enregistrer</button>
         ${type === "frise" ? `<button class="ui-btn ui-btn--outline ui-btn--sm" type="button" id="partager">${icone("lien")}Partager le lien</button>` : ""}
@@ -456,6 +459,20 @@ function preparer() {
     const id = cible.closest<HTMLElement>("button")?.id;
     if (id === "enregistrer") return void (await enregistrer());
     if (id === "mes-frises") return mesFrises();
+    if (id === "hasard") {
+      const h = await demanderHasard(type, type === "frise" ? airesDe(f.sequence)[0] : airesDe(tatouageAEnregistrerMotifs())[0]);
+      if (!h) return section.querySelector<HTMLElement>("#hasard")?.focus();
+      if (type === "tatouage") hasardTatouage(section, h.reserve, h.graine);
+      else {
+        f = { ...f, ...friseAuHasard(h.reserve, graine(h.graine)) };
+        ouvertes = new Set([1, 2, 3, 4]);
+        sauver();
+        dessiner();
+      }
+      annoncer(`${type === "frise" ? "Frise tirée" : "Pièce tirée"} au hasard dans ${h.nom}.`);
+      section.querySelector<HTMLElement>("#hasard")?.focus();
+      return;
+    }
     if (id === "nouvelle" && type === "tatouage") {
       if (await nouveauTatouage()) rendre();
       return;
