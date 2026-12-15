@@ -437,64 +437,6 @@
           "contexte": "Planche 171, « Kingsmill Islands » (« The Heape Collection »), légende manuscrite : « Sharks teeth Swords » pour les nos 2, 3, 4 et 7 ; nos 5 et 6 « from the Pitt Rivers Collection Oxford ». Note de l’album : « The wood of which the weapons from this group are made is generally drift & the teeth are fastened between strips of the ribs of the palm leaf, the lashings of sinnet going right round & not thro’ perforated holes in the wood as in other groups » (le bois de ces armes est le plus souvent du bois flotté ; les dents sont fixées entre des bandes de nervures de palme, les ligatures de sennit faisant le tour sans passer par des trous percés dans le bois, comme dans d’autres groupes). Figure n° 7, longueur inscrite : 60 pouces."
         }
       }
-    },
-    {
-      "id": "ki-bm1910-137-h",
-      "source": "british-museum-1910",
-      "pagePdf": 189,
-      "zoom": 4,
-      "cadre": [1000, 262, 1160, 1745],
-      "rotation": 0,
-      "masques": [],
-      "seuil": 200,
-      "tailleMini": 20000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 9000
-      },
-      "image": "gravure",
-      "fiche": {
-        "nom": "Lance à parer",
-        "sansNom": true,
-        "ile": null,
-        "type": "objet",
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "figure": "137 h",
-          "page": 156,
-          "contexte": "Fig. 137 h, lance à parer (« parrying spear »). Fig. 137, « Types of spears from Polynesia and Micronesia » (p. 156) : « h. Gilbert Islands (parrying spear). i. Gilbert Islands. » Le Handbook écrit que les armes bordées de dents de requin sont caractéristiques des îles Gilbert (p. 171). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
-      "id": "ki-bm1910-137-i",
-      "source": "british-museum-1910",
-      "pagePdf": 189,
-      "zoom": 4,
-      "cadre": [1190, 262, 1320, 1745],
-      "rotation": 0,
-      "masques": [],
-      "seuil": 200,
-      "tailleMini": 20000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 9000
-      },
-      "image": "gravure",
-      "fiche": {
-        "nom": "Lance à bords dentés",
-        "sansNom": true,
-        "ile": null,
-        "type": "objet",
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "figure": "137 i",
-          "page": 156,
-          "contexte": "Fig. 137 i, lance des îles Gilbert (sans autre précision). Fig. 137, « Types of spears from Polynesia and Micronesia » (p. 156) : « h. Gilbert Islands (parrying spear). i. Gilbert Islands. » Le Handbook écrit que les armes bordées de dents de requin sont caractéristiques des îles Gilbert (p. 171). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
     }
   ]
 }

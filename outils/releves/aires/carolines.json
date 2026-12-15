@@ -253,68 +253,6 @@
           "contexte": "Planche lithographiée de Kubary (dessinée par lui), pl. XI, fig. 8 : les anneaux de l’avant-bras (tatouage de Sonsorol, « Sonsol »)."
         }
       }
-    },
-    {
-      "id": "fm-edge-179-2",
-      "source": "edge-partington-1890",
-      "pagePdf": 396,
-      "zoom": 4,
-      "cadre": [1700, 90, 1950, 1600],
-      "rotation": 0,
-      "masques": [],
-      "seuil": 160,
-      "tailleMini": 3000,
-      "silhouette": {
-        "flou": 2,
-        "trouMaxi": 10000000
-      },
-      "image": "dessin",
-      "fiche": {
-        "nom": "Pagaie de danse",
-        "sansNom": true,
-        "ile": "Mortlock",
-        "type": "objet",
-        "supports": ["bois"],
-        "techniques": ["sculpture", "peinture"],
-        "dires": [],
-        "releve": {
-          "planche": "179",
-          "figure": "2",
-          "page": null,
-          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 179 (collection Pitt Rivers, Oxford, « Caroline Islands »), no 2 : « A dance paddle with blade ornamented in yellow & black », Mortlock Id. ; longueur 60 pouces. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
-      "id": "fm-edge-179-1",
-      "source": "edge-partington-1890",
-      "pagePdf": 396,
-      "zoom": 4,
-      "cadre": [600, 330, 1650, 970],
-      "rotation": 0,
-      "masques": [],
-      "seuil": 160,
-      "tailleMini": 3000,
-      "silhouette": {
-        "flou": 2,
-        "trouMaxi": 10000000
-      },
-      "image": "dessin",
-      "fiche": {
-        "nom": "Herminette à lame ligaturée",
-        "sansNom": true,
-        "ile": null,
-        "type": "objet",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "planche": "179",
-          "figure": "1",
-          "page": null,
-          "contexte": "Dessin à la plume de l’album d’Edge-Partington et Heape, pl. 179 (collection Pitt Rivers, Oxford, « Caroline Islands »), no 1 : herminette (« Adze ») dont la lame est ligaturée à la cordelette, avec au-dessus une bande d’écorce noire (?) ornée de rangs de cauris rouges (« red cowry eyes ») ; longueur 60 pouces. Dessin de l’ouvrage, détouré ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
     }
   ]
 }

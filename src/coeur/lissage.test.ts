@@ -1,0 +1,43 @@
+import { describe, expect, it } from "vitest";
+import { analyser, boite } from "./chemin";
+import { escaliers, lisserTrace } from "./lissage";
+
+// Disque de rayon 40 vectorisé « pixel par pixel » : un contour en marches d’escalier.
+function disquePixellise(r: number): string {
+  const pts: [number, number][] = [];
+  for (let a = 0; a < 360; a += 1) {
+    const x = Math.round(50 + r * Math.cos((a * Math.PI) / 180));
+    const y = Math.round(50 + r * Math.sin((a * Math.PI) / 180));
+    const p = pts[pts.length - 1];
+    if (p && p[0] !== x && p[1] !== y) pts.push([x, p[1]]); // marche : d’abord horizontal, puis vertical
+    if (!p || p[0] !== x || p[1] !== y) pts.push([x, y]);
+  }
+  return "M" + pts.map(([x, y]) => `${x} ${y}`).join("L") + "Z";
+}
+
+describe("lissage des tracés pixellisés", () => {
+  it("repère les marches d’escalier et les retire en gardant la forme", () => {
+    const d = disquePixellise(40);
+    expect(escaliers(analyser(d), 100).part).toBeGreaterThan(0.3);
+    const r = lisserTrace(d, "0 0 100 100");
+    expect(r.lisse).toBe(true);
+    const cmds = analyser(r.d);
+    expect(escaliers(cmds, 100).part).toBeLessThan(0.02);
+    expect(cmds.length).toBeLessThan(analyser(d).length / 2);
+    const b = boite(cmds);
+    expect(Math.abs(b.l - 80)).toBeLessThan(2);
+    expect(Math.abs(b.h - 80)).toBeLessThan(2);
+  });
+
+  it("garde les vrais coins d’un carré", () => {
+    const r = lisserTrace("M10 10L90 10L90 90L10 90Z" + disquePixellise(5).replace(/M50/, "M50"), "0 0 100 100");
+    const b = boite(analyser(r.d));
+    expect(b.x).toBeLessThan(10.6);
+    expect(b.x + b.l).toBeGreaterThan(89.4);
+  });
+
+  it("laisse tel quel un tracé sans marches", () => {
+    const d = "M10 10C40 0 60 0 90 10L50 90Z";
+    expect(lisserTrace(d, "0 0 100 100")).toEqual({ d, lisse: false });
+  });
+});

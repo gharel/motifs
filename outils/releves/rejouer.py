@@ -210,6 +210,8 @@ def rejouer_aire(fichier, planche, dossier_controle, hauteur):
         with open(sortie, "w", encoding="utf-8", newline="\n") as f:
             json.dump(motifs, f, ensure_ascii=False, indent=2)
             f.write("\n")
+        # marches d'escalier du vectoriseur : lissées à l'échelle du pixel (src/coeur/lissage.ts)
+        subprocess.run(["npx", "tsx", str(ICI / "lisser.ts"), str(sortie)], check=True, shell=sys.platform == "win32")
         print(f"{aire} : {len(motifs)} motifs écrits dans {sortie}")
     print(f"{aire} : {len(groupes)} planche(s) de contrôle dans {sortie_controle}")
 

@@ -28,7 +28,7 @@ Pour préparer de nouveaux relevés, `reperer.py <pdf> <page>` propose des cadre
 
 - Publié **avant 1916** (plus de 110 ans) : retenu sans enquête sur les dates des illustrateurs, graveurs, lithographes ou photographes (décision de l’utilisateur du 8 décembre 2026 ; le risque qu’un contributeur soit mort après 1956 est accepté). Les refus plus bas fondés sur une seule date de contributeur ne valent plus pour ces ouvrages.
 - Publié à partir de 1916 : auteur et contributeurs morts depuis plus de 70 ans, ou publication américaine d’avant 1931.
-- Gravure ou lithographie ombrée d’un objet seul qui se détache du fond : en silhouette avec l’image (`"image": "gravure"`). Plusieurs objets qui se chevauchent : écartés.
+- Gravure ou lithographie ombrée d’un objet seul : ne plus la relever en silhouette pleine (spec 033, 15 décembre 2026 : les 476 silhouettes ont été retirées). Plusieurs objets qui se chevauchent : écartés.
 - Fonds fouillés : Internet Archive, Gallica et Persée, Biodiversity Heritage Library, HathiTrust (vue complète), e-rara, MDZ (Munich), Google Books, Wikimedia Commons, en français, anglais, allemand et néerlandais ; récits et atlas de voyages, revues savantes, catalogues de musées, albums de planches.
 
 ## Les numérisations

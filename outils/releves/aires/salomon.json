@@ -395,64 +395,6 @@
       }
     },
     {
-      "id": "sb-guppy-74-10",
-      "source": "guppy-1887",
-      "pagePdf": 106,
-      "zoom": 4,
-      "cadre": [790, 1190, 1315, 1980],
-      "rotation": 0,
-      "masques": [[435, 365, 485, 405]],
-      "seuil": 225,
-      "tailleMini": 20000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 3000
-      },
-      "fiche": {
-        "nom": "Dieu de pirogue",
-        "sansNom": true,
-        "ile": null,
-        "type": "figure-humaine",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "planche": "face à la p. 74",
-          "figure": "10",
-          "contexte": "Planche photographique face à la p. 74 : « 10. Canoe-God, lashed to the stem » (dieu de pirogue, attaché à l’étrave). Au texte (p. 138), dans le détroit de Bougainville, de petites figures de bois sont fixées à l’étrave des pirogues comme divinités protectrices, coiffées d’un chapeau d’allure européenne ; p. 139, le motif de nacre incrustée du dieu de pirogue ne serait qu’un chevron brisé. La légende ne nomme pas d’île. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
-      "id": "sb-guppy-74-5b",
-      "source": "guppy-1887",
-      "pagePdf": 106,
-      "zoom": 4,
-      "cadre": [500, 1340, 670, 1965],
-      "rotation": 0,
-      "masques": [[155, 0, 205, 390], [0, 0, 75, 535], [132, 210, 152, 252]],
-      "seuil": 225,
-      "tailleMini": 8000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 400
-      },
-      "fiche": {
-        "nom": "Massue",
-        "sansNom": true,
-        "ile": "Makira (San Cristoval)",
-        "type": "objet",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "planche": "face à la p. 74",
-          "figure": "5, à droite",
-          "contexte": "Planche photographique face à la p. 74 : « 5. St. Christoval Clubs » (massues de San Cristoval), celle de droite. Au texte (p. 73), cette massue sert aussi d’arme défensive : sa lame plate et recourbée détourne une lance ou une flèche ; lourde, elle coule, ce n’est donc pas une pagaie. Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
       "id": "sb-guppy-138-flotteur",
       "source": "guppy-1887",
       "pagePdf": 174,
@@ -528,36 +470,6 @@
       }
     },
     {
-      "id": "sb-bm1910-105",
-      "source": "british-museum-1910",
-      "pagePdf": 158,
-      "zoom": 4,
-      "cadre": [325, 875, 1040, 1192],
-      "rotation": 0,
-      "masques": [[637, 289, 683, 317]],
-      "seuil": 215,
-      "tailleMini": 15000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 800
-      },
-      "image": "gravure",
-      "fiche": {
-        "nom": "Bol à nourriture sculpté",
-        "sansNom": true,
-        "ile": "Makira (San Cristoval)",
-        "type": "animal",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "figure": "105",
-          "page": 127,
-          "contexte": "Fig. 105, « Carved wooden food-bowl. San Cristoval, Solomon Islands » (bol à nourriture en bois sculpté, San Cristoval). Au texte, dans l’est des Salomon, les motifs d’oiseaux et de poissons dominent. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
       "id": "sb-bm1910-114",
       "source": "british-museum-1910",
       "pagePdf": 168,
@@ -604,126 +516,6 @@
           "figure": "122 b",
           "page": 142,
           "contexte": "Fig. 122, « Wooden clubs from the Solomon Islands », b : San Cristoval (massue de bois)."
-        }
-      }
-    },
-    {
-      "id": "sb-bm1910-122c",
-      "source": "british-museum-1910",
-      "pagePdf": 175,
-      "zoom": 4,
-      "cadre": [632, 288, 808, 2032],
-      "rotation": 0,
-      "masques": [],
-      "seuil": 190,
-      "tailleMini": 15000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 10000000
-      },
-      "image": "gravure",
-      "fiche": {
-        "nom": "Massue à lame sculptée",
-        "sansNom": true,
-        "ile": "Santa Isabel (Ysabel)",
-        "type": "objet",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "figure": "122 c",
-          "page": 142,
-          "contexte": "Fig. 122, « Wooden clubs from the Solomon Islands », c : Ysabel (massue de bois). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
-      "id": "sb-bm1910-122d",
-      "source": "british-museum-1910",
-      "pagePdf": 175,
-      "zoom": 4,
-      "cadre": [905, 285, 1125, 2025],
-      "rotation": 0,
-      "masques": [[175, 645, 220, 1740]],
-      "seuil": 190,
-      "tailleMini": 15000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 10000000
-      },
-      "image": "gravure",
-      "fiche": {
-        "nom": "Massue à lame en feuille",
-        "sansNom": true,
-        "ile": "Nggela (Florida)",
-        "type": "objet",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "figure": "122 d",
-          "page": 142,
-          "contexte": "Fig. 122, « Wooden clubs from the Solomon Islands », d : Florida (massue de bois). Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
-      "id": "sb-codrington-25",
-      "source": "codrington-1891",
-      "pagePdf": 338,
-      "zoom": 4,
-      "cadre": [612, 396, 925, 1000],
-      "rotation": 0,
-      "masques": [],
-      "seuil": 180,
-      "tailleMini": 3000,
-      "silhouette": {
-        "flou": 1.0,
-        "trouMaxi": 300
-      },
-      "image": "gravure",
-      "fiche": {
-        "nom": "Flotteur pour la pêche au poisson volant",
-        "sansNom": true,
-        "ile": "Santa Cruz",
-        "type": "objet",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "figure": "Santa Cruz float",
-          "page": 317,
-          "contexte": "« Santa Cruz float » (flotteur de Santa Cruz), conservé au Blackmore Museum de Salisbury, p. 317. Au texte : pour pêcher le poisson volant depuis une pirogue, il faut une ligne très longue et légère ; à Santa Cruz et aux îles Salomon on emploie un flotteur, un bâton court ou un fût de bois surmonté d’une forme d’oiseau, lesté d’une pierre. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
-        }
-      }
-    },
-    {
-      "id": "sb-codrington-26",
-      "source": "codrington-1891",
-      "pagePdf": 338,
-      "zoom": 4,
-      "cadre": [1004, 257, 1256, 1967],
-      "rotation": 0,
-      "masques": [[0, 833, 116, 1433], [0, 1433, 106, 1710]],
-      "seuil": 180,
-      "tailleMini": 10000,
-      "silhouette": {
-        "flou": 1.0,
-        "trouMaxi": 300
-      },
-      "image": "gravure",
-      "fiche": {
-        "nom": "Flotteur à figure d’oiseau",
-        "sansNom": true,
-        "ile": "Malaita (Malanta)",
-        "type": "animal",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "figure": "Malanta float",
-          "page": 317,
-          "contexte": "« Malanta float » (flotteur de Malanta), de la collection de l’auteur, dessiné par le Rév. H. H. Minchin, p. 317. En note : sur les flotteurs des îles Salomon où figure un oiseau, la ligne s’enroule dans le creux du dos de l’oiseau et sur une saillie faite pour cela en dessous ; ces flotteurs ne servent qu’à prendre le poisson volant. Gravure de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
         }
       }
     },
@@ -1088,35 +880,6 @@
           "figure": "frigate hawk",
           "page": 292,
           "contexte": "Gravures rupestres du point d’eau de Madoa, à Ulawa (p. 292-293) : sur la paroi au-dessus du bassin, de nombreuses gravures, cachées sous la mousse ; « the first is a frigate hawk (p. 292) » (la première est une frégate). La tradition les attribue aux Masi."
-        }
-      }
-    },
-    {
-      "id": "sb-fox-fig11",
-      "source": "fox-1924",
-      "pagePdf": 332,
-      "zoom": 4,
-      "cadre": [170, 1405, 1252, 1540],
-      "rotation": 270,
-      "masques": [[915, 20, 1038, 63]],
-      "seuil": 175,
-      "tailleMini": 8000,
-      "silhouette": {
-        "flou": 1.5,
-        "trouMaxi": 300
-      },
-      "fiche": {
-        "nom": "Arme à figures humaines accroupies",
-        "sansNom": true,
-        "ile": null,
-        "type": "figure-humaine",
-        "supports": ["bois"],
-        "techniques": ["sculpture"],
-        "dires": [],
-        "releve": {
-          "planche": "fig. 11, face à la p. 292",
-          "figure": "arme du milieu",
-          "contexte": "Planche « Weapons with carved human figures » (armes à figures humaines sculptées), fig. 11 face à la p. 292 : l’arme du milieu. Au texte (p. 292), ces figures accroupies, avec un appendice en natte tombant de la tête dans le dos et une sorte de chapeau, sont les mêmes que celles des lances et des poteaux de maisons ; en note, cette attitude se nomme herebasi, « tenant l’arc ». Photographie de l’ouvrage, détourée ; le contour, pour le gabarit, est sa silhouette pleine, sans le détail sculpté."
         }
       }
     }

@@ -59,7 +59,8 @@ describe("corpus", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  for (const [aire, liste] of Object.entries(parAire)) {
+  // une aire peut être vide (ses seuls relevés étaient des silhouettes, retirées) : rien à vérifier
+  for (const [aire, liste] of Object.entries(parAire).filter(([, l]) => l.length)) {
     describe(aire, () => {
       it.each(liste.map((m) => [m.id, m] as const))("%s : champs, source, usage, tracé", (_id, m) => {
         expect(m.aire, "chaque motif dans le fichier de son aire").toBe(aire);

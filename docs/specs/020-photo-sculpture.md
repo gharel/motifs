@@ -17,6 +17,8 @@ Les sculptures connues seulement par une photographie (flèches faîtières de l
 - [ ] La photographie a un texte alternatif (« Photographie de … d’après Sarasin 1929 »).
 - [ ] Une sculpture connue par une gravure ou un dessin (Codrington 1891, Edge-Partington 1890…) suit le même chemin ; le relevé le dit (`image` : `gravure` ou `dessin`) et la fiche écrit « Gravure de… », « Dessin de… » (ajout du 5 décembre 2026).
 
+> Mise à jour du 15 décembre 2026 (spec 033) : les relevés en silhouette pleine sont retirés du corpus et leurs photographies avec eux.
+
 ## Vérification
 
 Test du corpus : chaque `photo` existe dans `public/photos/` et a les proportions du tracé. Captures de la fiche (sculpture, contour, zoom) en clair et sombre, axe-core, poids des photos.
