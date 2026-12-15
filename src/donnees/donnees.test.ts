@@ -176,3 +176,20 @@ describe("régions et frise décorative (spec 025)", () => {
     for (const m of f) expect(m.trace.d).toBeTruthy();
   });
 });
+
+describe("numéros (num)", () => {
+  const unique = (nums: unknown[], quoi: string) => {
+    for (const n of nums) {
+      expect(Number.isInteger(n) && (n as number) > 0, `${quoi} : num entier positif`).toBe(true);
+    }
+    expect(new Set(nums).size, `${quoi} : num uniques`).toBe(nums.length);
+  };
+
+  it("chaque motif du corpus a un num entier, unique sur tout le corpus", () => {
+    unique(tous.map((m) => m.num), "motifs");
+  });
+
+  it("chaque essence a un num entier, unique", () => {
+    unique((essencesJson as { num?: number }[]).map((e) => e.num), "essences");
+  });
+});

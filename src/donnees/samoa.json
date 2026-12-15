@@ -1,6 +1,7 @@
 [
   {
     "id": "sa-edge-93-3-decor",
+    "num": 633,
     "nom": "Décor sculpté d’une massue",
     "sansNom": true,
     "autresNoms": [],
@@ -32,6 +33,7 @@
   },
   {
     "id": "sa-hiroa-329-d",
+    "num": 634,
     "nom": "Aso fa’atala",
     "autresNoms": [],
     "aire": "samoa",
@@ -70,6 +72,7 @@
   },
   {
     "id": "sa-hiroa-329-f",
+    "num": 635,
     "nom": "Fa’alaupaongo",
     "autresNoms": [],
     "aire": "samoa",
@@ -108,6 +111,7 @@
   },
   {
     "id": "sa-hiroa-329-g1",
+    "num": 636,
     "nom": "Fa’asingano",
     "autresNoms": [],
     "aire": "samoa",
@@ -146,6 +150,7 @@
   },
   {
     "id": "sa-hiroa-329-h",
+    "num": 637,
     "nom": "Fa’amuli’ali’ao",
     "autresNoms": [],
     "aire": "samoa",
@@ -184,6 +189,7 @@
   },
   {
     "id": "sa-hiroa-329-i",
+    "num": 638,
     "nom": "Fa’a’upenga",
     "autresNoms": [],
     "aire": "samoa",
@@ -222,6 +228,7 @@
   },
   {
     "id": "sa-hiroa-329-j",
+    "num": 639,
     "nom": "Vaetuli",
     "autresNoms": [
       "Vae’ali"
@@ -269,6 +276,7 @@
   },
   {
     "id": "sa-hiroa-329-l",
+    "num": 640,
     "nom": "Anufe",
     "autresNoms": [],
     "aire": "samoa",
@@ -307,6 +315,7 @@
   },
   {
     "id": "sa-hiroa-329-m",
+    "num": 641,
     "nom": "Anufe",
     "autresNoms": [],
     "aire": "samoa",
@@ -345,6 +354,7 @@
   },
   {
     "id": "sa-hiroa-329-n",
+    "num": 642,
     "nom": "Atualoa",
     "autresNoms": [],
     "aire": "samoa",
@@ -383,6 +393,7 @@
   },
   {
     "id": "sa-hiroa-329-o",
+    "num": 643,
     "nom": "Atualoa",
     "autresNoms": [],
     "aire": "samoa",
@@ -421,6 +432,7 @@
   },
   {
     "id": "sa-hiroa-329-p",
+    "num": 644,
     "nom": "Ngongo",
     "autresNoms": [],
     "aire": "samoa",
@@ -459,6 +471,7 @@
   },
   {
     "id": "sa-hiroa-337-a",
+    "num": 645,
     "nom": "Atualoa",
     "autresNoms": [],
     "aire": "samoa",
@@ -497,6 +510,7 @@
   },
   {
     "id": "sa-hiroa-337-g",
+    "num": 646,
     "nom": "Ngongo",
     "autresNoms": [],
     "aire": "samoa",
@@ -535,6 +549,7 @@
   },
   {
     "id": "sa-hiroa-337-k",
+    "num": 647,
     "nom": "Aveau",
     "autresNoms": [
       "Fa’aaveau"
@@ -575,6 +590,7 @@
   },
   {
     "id": "sa-hiroa-337-m",
+    "num": 648,
     "nom": "Toluse",
     "autresNoms": [],
     "aire": "samoa",
@@ -605,6 +621,7 @@
   },
   {
     "id": "sa-hiroa-337-n",
+    "num": 649,
     "nom": "Fa’afetu",
     "autresNoms": [],
     "aire": "samoa",
@@ -643,6 +660,7 @@
   },
   {
     "id": "sa-hiroa-337-o",
+    "num": 650,
     "nom": "’Alu’alu",
     "autresNoms": [],
     "aire": "samoa",
@@ -681,6 +699,7 @@
   },
   {
     "id": "sa-hiroa-337-p2",
+    "num": 651,
     "nom": "Malu",
     "autresNoms": [],
     "aire": "samoa",
@@ -711,6 +730,7 @@
   },
   {
     "id": "sa-hiroa-337-p4",
+    "num": 652,
     "nom": "Malu",
     "autresNoms": [],
     "aire": "samoa",
@@ -741,6 +761,7 @@
   },
   {
     "id": "sa-hiroa-317-a",
+    "num": 653,
     "nom": "Rangées de petits triangles de massue",
     "sansNom": true,
     "autresNoms": [],
@@ -772,6 +793,7 @@
   },
   {
     "id": "sa-hiroa-317-b",
+    "num": 654,
     "nom": "Triangles allongés de massue",
     "sansNom": true,
     "autresNoms": [],
@@ -803,6 +825,7 @@
   },
   {
     "id": "sa-hiroa-317-c",
+    "num": 655,
     "nom": "Combinaison de triangles sur une tête de massue en forme d’oreille",
     "sansNom": true,
     "autresNoms": [],
@@ -834,6 +857,7 @@
   },
   {
     "id": "sa-hiroa-317-d",
+    "num": 656,
     "nom": "Losanges et triangles de massue",
     "sansNom": true,
     "autresNoms": [],

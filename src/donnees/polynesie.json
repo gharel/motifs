@@ -1,6 +1,7 @@
 [
   {
     "id": "po-stolpe-30",
+    "num": 289,
     "nom": "Pommeau de pagaie à figures",
     "sansNom": true,
     "autresNoms": [],
@@ -32,6 +33,7 @@
   },
   {
     "id": "po-stolpe-53",
+    "num": 290,
     "nom": "Décor de manche d’herminette",
     "sansNom": true,
     "autresNoms": [],
@@ -63,6 +65,7 @@
   },
   {
     "id": "po-stolpe-56",
+    "num": 291,
     "nom": "Pommeau ATOPA, face",
     "sansNom": true,
     "autresNoms": [],
@@ -94,6 +97,7 @@
   },
   {
     "id": "po-stolpe-57",
+    "num": 292,
     "nom": "Pommeau ATOPA, revers",
     "sansNom": true,
     "autresNoms": [],
@@ -125,6 +129,7 @@
   },
   {
     "id": "po-aitken-fig2",
+    "num": 293,
     "nom": "Rosaces d’un poteau de maison",
     "sansNom": true,
     "autresNoms": [],
@@ -156,6 +161,7 @@
   },
   {
     "id": "po-aitken-fig1-c",
+    "num": 294,
     "nom": "Bout de battoir à tapa",
     "sansNom": true,
     "autresNoms": [],
@@ -195,6 +201,7 @@
   },
   {
     "id": "po-aitken-40-c-face",
+    "num": 295,
     "nom": "Pilon à deux ergots, Ra’ivavae",
     "sansNom": true,
     "autresNoms": [],
@@ -226,6 +233,7 @@
   },
   {
     "id": "po-aitken-40-c-profil",
+    "num": 296,
     "nom": "Pilon à deux ergots, Ra’ivavae",
     "sansNom": true,
     "autresNoms": [],
@@ -257,6 +265,7 @@
   },
   {
     "id": "po-edge-11-3",
+    "num": 297,
     "nom": "Planchette sculptée des deux faces, Ra’ivavae",
     "sansNom": true,
     "autresNoms": [],
@@ -288,6 +297,7 @@
   },
   {
     "id": "po-edge-24-5",
+    "num": 298,
     "nom": "Figure de bois sculptée, Tahiti",
     "sansNom": true,
     "autresNoms": [],
@@ -319,6 +329,7 @@
   },
   {
     "id": "po-edge-24-7",
+    "num": 299,
     "nom": "Ornement sacré de pirogue à deux figures, Tahiti",
     "sansNom": true,
     "autresNoms": [],
@@ -350,6 +361,7 @@
   },
   {
     "id": "po-edge-24-8",
+    "num": 300,
     "nom": "Figure sur cheville à coquillage, Tahiti",
     "sansNom": true,
     "autresNoms": [],
@@ -381,6 +393,7 @@
   },
   {
     "id": "po-edge-24-9",
+    "num": 301,
     "nom": "Figure sur bâton en zigzag, Tahiti",
     "sansNom": true,
     "autresNoms": [],
@@ -412,6 +425,7 @@
   },
   {
     "id": "po-edge-26-2",
+    "num": 302,
     "nom": "Tahiri Anunaehau",
     "autresNoms": [
       "Anunaehau"
@@ -452,6 +466,7 @@
   },
   {
     "id": "po-lingroth-23-1",
+    "num": 303,
     "nom": "towmarro et avaree",
     "autresNoms": [],
     "aire": "polynesie",
@@ -497,6 +512,7 @@
   },
   {
     "id": "po-edge-17-8",
+    "num": 304,
     "nom": "Pointe de lance barbelée en os, îles Gambier",
     "sansNom": true,
     "autresNoms": [],

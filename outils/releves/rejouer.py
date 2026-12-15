@@ -93,6 +93,31 @@ def _sans_vide(paires):
     return OrderedDict((k, v) for k, v in paires if v is not None or k in TOUJOURS)
 
 
+def _numeroter(motifs, sortie):
+    """Garde le numéro (`num`) de chaque motif déjà écrit ; un nouveau motif reçoit max + 1 sur tout le corpus."""
+    existants = {}
+    for f in DONNEES.glob("*.json"):
+        if f.name in ("sources.json", "usages.json", "organisations.json", "essences.json"):
+            continue
+        for m in json.loads(f.read_text(encoding="utf-8")):
+            if "num" in m:
+                existants[m["id"]] = m["num"]
+    suivant = max(existants.values(), default=0) + 1
+    resultat = []
+    for m in motifs:
+        num = existants.get(m["id"])
+        if num is None:
+            num, suivant = suivant, suivant + 1
+        nouveau = {}
+        for k, v in m.items():
+            if k != "num":
+                nouveau[k] = v
+            if k == "id":
+                nouveau["num"] = num
+        resultat.append(nouveau)
+    return resultat
+
+
 def motif(rel, conf, svg):
     largeur, hauteur = map(int, re.search(r'viewBox="0 0 (\d+) (\d+)"', svg).groups())
     d = re.search(r' d="([^"]*)"', svg).group(1)
@@ -207,6 +232,7 @@ def rejouer_aire(fichier, planche, dossier_controle, hauteur):
 
     if not planche:
         sortie = DONNEES / f"{aire}.json"
+        motifs = _numeroter(motifs, sortie)
         with open(sortie, "w", encoding="utf-8", newline="\n") as f:
             json.dump(motifs, f, ensure_ascii=False, indent=2)
             f.write("\n")

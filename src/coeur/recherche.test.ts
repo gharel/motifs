@@ -62,3 +62,16 @@ describe("filtrer", () => {
     expect(filtrer(tous, { ...FILTRES_VIDES, bibliotheque: "publique" })).toHaveLength(3);
   });
 });
+
+describe("recherche par numéro", () => {
+  const a = base({ id: "n1", nom: "alpha", num: 412 });
+  const b = base({ id: "n2", nom: "beta", num: 3, personnel: true, aire: "autre" });
+  const liste = [a, b];
+  it("trouve un motif par son numéro", () => {
+    for (const q of ["412", "n° 412", "#412"]) expect(filtrer(liste, { ...FILTRES_VIDES, texte: q })).toEqual([a]);
+  });
+  it("distingue les motifs personnels par le préfixe « perso »", () => {
+    expect(filtrer(liste, { ...FILTRES_VIDES, texte: "perso 3" })).toEqual([b]);
+    expect(filtrer(liste, { ...FILTRES_VIDES, texte: "3" })).toEqual([]);
+  });
+});

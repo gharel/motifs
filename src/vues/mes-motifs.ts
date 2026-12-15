@@ -554,6 +554,7 @@ async function enregistrer() {
   const t = trace!;
   const m: MonMotif = {
     id: edition?.id ?? identifiant("perso"),
+    ...(edition?.num != null ? { num: edition.num } : {}),
     nom: fiche.nom,
     autresNoms: [],
     langue: null,

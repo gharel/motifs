@@ -12,6 +12,7 @@ interface Ref {
 }
 interface Essence {
   id: string;
+  num?: number;
   nomLatin: string;
   famille?: string;
   noms: (Ref & { nom: string; langue?: string })[];
@@ -71,7 +72,7 @@ function fiche(e: Essence): string {
       ? `<div class="pile-serree ${classe}"><h3>${titre}</h3><ul class="liste-essence">${items.map((u) => `<li>${u.aire ? `${pastille(u.aire)}<span class="sr-only">${AIRES[u.aire].nom} : </span>` : ""}${esc(u.texte)}${ref(e, u)}</li>`).join("")}</ul></div>`
       : "";
   return `<article class="ui-card pile" id="essence-${e.id}">
-    <div><h2><i>${esc(e.nomLatin)}</i></h2>${e.famille ? `<p class="ui-note">${esc(e.famille)}</p>` : ""}<p class="petit ref-id">Essence n°${"\u00a0"}<code class="ref-id-valeur">${esc(e.id)}</code></p></div>
+    <div><h2><i>${esc(e.nomLatin)}</i></h2>${e.famille ? `<p class="ui-note">${esc(e.famille)}</p>` : ""}<p class="petit ref-id">Essence n°${"\u00a0"}${e.num ?? "?"} · <code class="ref-id-valeur">${esc(e.id)}</code></p></div>
     ${vues(e)}
     <div class="pile-serree"><h3>Noms</h3>
       ${parAire.map(([a, l]) => `<p>${pastille(a)}<strong>${AIRES[a].nom}</strong> : ${l.map((n) => `${esc(n.nom)}${n.langue && n.langue !== "français" ? ` <span class="ui-note">(${esc(n.langue)})</span>` : ""}${ref(e, n)}`).join(", ")}</p>`).join("")}

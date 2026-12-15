@@ -1,6 +1,7 @@
 [
   {
     "id": "pg-haddon-f53",
+    "num": 453,
     "nom": "Massue, décor gravé",
     "sansNom": true,
     "autresNoms": [],
@@ -32,6 +33,7 @@
   },
   {
     "id": "pg-haddon-f57",
+    "num": 454,
     "nom": "Manche de spatule",
     "sansNom": true,
     "autresNoms": [],
@@ -63,6 +65,7 @@
   },
   {
     "id": "pg-haddon-f58",
+    "num": 455,
     "nom": "Massue, décor guilloché",
     "sansNom": true,
     "autresNoms": [],
@@ -94,6 +97,7 @@
   },
   {
     "id": "pg-haddon-f60",
+    "num": 456,
     "nom": "Massue, décor",
     "sansNom": true,
     "autresNoms": [],
@@ -125,6 +129,7 @@
   },
   {
     "id": "pg-haddon-f63",
+    "num": 457,
     "nom": "Manche de spatule, îles d’Entrecasteaux",
     "sansNom": true,
     "autresNoms": [],
@@ -156,6 +161,7 @@
   },
   {
     "id": "pg-haddon-f66",
+    "num": 458,
     "nom": "Massue, panneau central",
     "sansNom": true,
     "autresNoms": [],
@@ -187,6 +193,7 @@
   },
   {
     "id": "pg-haddon-f82",
+    "num": 459,
     "nom": "Bol en bois, rebord sculpté",
     "sansNom": true,
     "autresNoms": [],
@@ -218,6 +225,7 @@
   },
   {
     "id": "pg-haddon-f92",
+    "num": 460,
     "nom": "Bol en bois, rebord sculpté",
     "sansNom": true,
     "autresNoms": [],
@@ -249,6 +257,7 @@
   },
   {
     "id": "pg-haddon-v-66",
+    "num": 461,
     "nom": "Gama",
     "sansNom": false,
     "autresNoms": [],
@@ -281,6 +290,7 @@
   },
   {
     "id": "pg-haddon-v-67",
+    "num": 462,
     "nom": "Gama",
     "sansNom": false,
     "autresNoms": [],
@@ -313,6 +323,7 @@
   },
   {
     "id": "pg-haddon-v-73",
+    "num": 463,
     "nom": "Gama",
     "sansNom": false,
     "autresNoms": [],
@@ -345,6 +356,7 @@
   },
   {
     "id": "pg-haddon-v-82",
+    "num": 464,
     "nom": "Buruburu",
     "sansNom": false,
     "autresNoms": [],
@@ -376,6 +388,7 @@
   },
   {
     "id": "pg-haddon-v-83",
+    "num": 465,
     "nom": "Tambour sculpté",
     "sansNom": true,
     "autresNoms": [],
@@ -407,6 +420,7 @@
   },
   {
     "id": "pg-haddon-vi-86",
+    "num": 466,
     "nom": "Naua",
     "sansNom": false,
     "autresNoms": [
@@ -442,6 +456,7 @@
   },
   {
     "id": "pg-haddon-vi-87",
+    "num": 467,
     "nom": "Naua",
     "sansNom": false,
     "autresNoms": [
@@ -477,6 +492,7 @@
   },
   {
     "id": "pg-haddon-vi-88",
+    "num": 468,
     "nom": "Naua",
     "sansNom": false,
     "autresNoms": [
@@ -512,6 +528,7 @@
   },
   {
     "id": "pg-haddon-vi-91",
+    "num": 469,
     "nom": "Bouclier oblong",
     "sansNom": true,
     "autresNoms": [],
@@ -544,6 +561,7 @@
   },
   {
     "id": "pg-haddon-vi-93",
+    "num": 470,
     "nom": "Bouclier ovale",
     "sansNom": true,
     "autresNoms": [],
@@ -576,6 +594,7 @@
   },
   {
     "id": "pg-haddon-vi-95",
+    "num": 471,
     "nom": "Bouclier ovale",
     "sansNom": true,
     "autresNoms": [],
@@ -608,6 +627,7 @@
   },
   {
     "id": "pg-haddon-vii-118",
+    "num": 472,
     "nom": "Oiseau, modèle",
     "sansNom": true,
     "autresNoms": [],
@@ -639,6 +659,7 @@
   },
   {
     "id": "pg-haddon-viii-121",
+    "num": 473,
     "nom": "Cuiller en noix de coco",
     "sansNom": true,
     "autresNoms": [],
@@ -670,6 +691,7 @@
   },
   {
     "id": "pg-haddon-viii-126",
+    "num": 474,
     "nom": "Toratora",
     "sansNom": false,
     "autresNoms": [],
@@ -701,6 +723,7 @@
   },
   {
     "id": "pg-haddon-viii-127",
+    "num": 475,
     "nom": "Toratora",
     "sansNom": false,
     "autresNoms": [],
@@ -732,6 +755,7 @@
   },
   {
     "id": "pg-haddon-viii-132",
+    "num": 476,
     "nom": "Extrémité de massue",
     "sansNom": true,
     "autresNoms": [],
@@ -763,6 +787,7 @@
   },
   {
     "id": "pg-haddon-ix-136",
+    "num": 477,
     "nom": "Pipe en bambou, motif de bande, Maiva",
     "sansNom": true,
     "autresNoms": [],
@@ -794,6 +819,7 @@
   },
   {
     "id": "pg-haddon-ix-137",
+    "num": 478,
     "nom": "Pipe en bambou, lézard et oiseaux",
     "sansNom": true,
     "autresNoms": [],
@@ -825,6 +851,7 @@
   },
   {
     "id": "pg-haddon-ix-139",
+    "num": 479,
     "nom": "Pipe en bambou, têtes d’oiseaux, Maiva",
     "sansNom": true,
     "autresNoms": [],
@@ -856,6 +883,7 @@
   },
   {
     "id": "pg-haddon-ix-140",
+    "num": 480,
     "nom": "Pipe en bambou, décor, Maiva",
     "sansNom": true,
     "autresNoms": [],
@@ -887,6 +915,7 @@
   },
   {
     "id": "pg-haddon-ix-141",
+    "num": 481,
     "nom": "Pipe en bambou, décor, Maiva",
     "sansNom": true,
     "autresNoms": [],
@@ -918,6 +947,7 @@
   },
   {
     "id": "pg-haddon-ix-143",
+    "num": 482,
     "nom": "Spatule à chaux en os, île Yule",
     "sansNom": true,
     "autresNoms": [],
@@ -949,6 +979,7 @@
   },
   {
     "id": "pg-haddon-ix-144",
+    "num": 483,
     "nom": "Spatule à chaux en os, île Yule",
     "sansNom": true,
     "autresNoms": [],
@@ -980,6 +1011,7 @@
   },
   {
     "id": "pg-haddon-ix-145",
+    "num": 484,
     "nom": "Fourchette en os, île Yule",
     "sansNom": true,
     "autresNoms": [],
@@ -1011,6 +1043,7 @@
   },
   {
     "id": "pg-haddon-ix-148",
+    "num": 485,
     "nom": "Ornement de front en écaille ajourée",
     "sansNom": true,
     "autresNoms": [],
@@ -1042,6 +1075,7 @@
   },
   {
     "id": "pg-haddon-ix-150",
+    "num": 486,
     "nom": "Pipe en bambou, décor",
     "sansNom": true,
     "autresNoms": [],
@@ -1073,6 +1107,7 @@
   },
   {
     "id": "pg-haddon-x-151",
+    "num": 487,
     "nom": "Pipe en bambou, décor, Koiari",
     "sansNom": true,
     "autresNoms": [],
@@ -1104,6 +1139,7 @@
   },
   {
     "id": "pg-haddon-x-152",
+    "num": 488,
     "nom": "Pipe en bambou, décor, Kupele",
     "sansNom": true,
     "autresNoms": [],
@@ -1135,6 +1171,7 @@
   },
   {
     "id": "pg-haddon-x-154",
+    "num": 489,
     "nom": "Pipe en bambou, décor, Kupele",
     "sansNom": true,
     "autresNoms": [],
@@ -1166,6 +1203,7 @@
   },
   {
     "id": "pg-haddon-x-158",
+    "num": 490,
     "nom": "Pipe en bambou, décor",
     "sansNom": true,
     "autresNoms": [],
@@ -1197,6 +1235,7 @@
   },
   {
     "id": "pg-haddon-x-161",
+    "num": 491,
     "nom": "Pipe en bambou, panneau",
     "sansNom": true,
     "autresNoms": [],
@@ -1228,6 +1267,7 @@
   },
   {
     "id": "pg-haddon-x-162",
+    "num": 492,
     "nom": "Pipe en bambou, panneau",
     "sansNom": true,
     "autresNoms": [],
@@ -1259,6 +1299,7 @@
   },
   {
     "id": "pg-haddon-x-164",
+    "num": 493,
     "nom": "Pipe en bambou, panneau",
     "sansNom": true,
     "autresNoms": [],
@@ -1290,6 +1331,7 @@
   },
   {
     "id": "pg-haddon-x-165",
+    "num": 494,
     "nom": "Pipe en bambou, panneau",
     "sansNom": true,
     "autresNoms": [],
@@ -1321,6 +1363,7 @@
   },
   {
     "id": "pg-haddon-xi-170",
+    "num": 495,
     "nom": "Calebasse à chaux, décor, Kerepunu",
     "sansNom": true,
     "autresNoms": [],
@@ -1352,6 +1395,7 @@
   },
   {
     "id": "pg-haddon-xi-171",
+    "num": 496,
     "nom": "Calebasse à chaux, décor, Kerepunu",
     "sansNom": true,
     "autresNoms": [],
@@ -1383,6 +1427,7 @@
   },
   {
     "id": "pg-haddon-xi-178",
+    "num": 497,
     "nom": "Pipe en bambou, décor, baie Cloudy",
     "sansNom": true,
     "autresNoms": [],
@@ -1414,6 +1459,7 @@
   },
   {
     "id": "pg-haddon-xi-179",
+    "num": 498,
     "nom": "Pipe en bambou, décor, baie Cloudy",
     "sansNom": true,
     "autresNoms": [],
@@ -1445,6 +1491,7 @@
   },
   {
     "id": "pg-haddon-xi-180",
+    "num": 499,
     "nom": "Pipe en bambou, décor, baie Cloudy",
     "sansNom": true,
     "autresNoms": [],
@@ -1476,6 +1523,7 @@
   },
   {
     "id": "pg-haddon-xi-182",
+    "num": 500,
     "nom": "Pipe en bambou, décor, baie Cloudy",
     "sansNom": true,
     "autresNoms": [],
@@ -1507,6 +1555,7 @@
   },
   {
     "id": "pg-haddon-xi-183",
+    "num": 501,
     "nom": "Pipe en bambou, décor, baie Cloudy",
     "sansNom": true,
     "autresNoms": [],
@@ -1538,6 +1587,7 @@
   },
   {
     "id": "pg-haddon-xii-184",
+    "num": 502,
     "nom": "Ornement de tombe, Suau",
     "sansNom": true,
     "autresNoms": [],
@@ -1570,6 +1620,7 @@
   },
   {
     "id": "pg-haddon-xii-186",
+    "num": 503,
     "nom": "Manche de spatule",
     "sansNom": true,
     "autresNoms": [],
@@ -1601,6 +1652,7 @@
   },
   {
     "id": "pg-haddon-xii-188",
+    "num": 504,
     "nom": "Manche de pagaie, Tauwara",
     "sansNom": true,
     "autresNoms": [],
@@ -1632,6 +1684,7 @@
   },
   {
     "id": "pg-haddon-xii-190",
+    "num": 505,
     "nom": "Manche de pagaie, Tassai",
     "sansNom": true,
     "autresNoms": [],
@@ -1663,6 +1716,7 @@
   },
   {
     "id": "pg-haddon-xii-192",
+    "num": 506,
     "nom": "Manche de spatule",
     "sansNom": true,
     "autresNoms": [],
@@ -1694,6 +1748,7 @@
   },
   {
     "id": "pg-haddon-xii-194",
+    "num": 507,
     "nom": "Manche de pagaie",
     "sansNom": true,
     "autresNoms": [],
@@ -1725,6 +1780,7 @@
   },
   {
     "id": "pg-haddon-xii-195",
+    "num": 508,
     "nom": "Manche de spatule, Tauwara",
     "sansNom": true,
     "autresNoms": [],
@@ -1756,6 +1812,7 @@
   },
   {
     "id": "pg-haddon-xii-200",
+    "num": 509,
     "nom": "Manche de spatule",
     "sansNom": true,
     "autresNoms": [],
@@ -1787,6 +1844,7 @@
   },
   {
     "id": "pg-parkinson-65-1",
+    "num": 510,
     "nom": "Bande décorative 1 de la figure 65",
     "sansNom": true,
     "autresNoms": [],
@@ -1818,6 +1876,7 @@
   },
   {
     "id": "pg-parkinson-65-2",
+    "num": 511,
     "nom": "Bande décorative 2 de la figure 65",
     "sansNom": true,
     "autresNoms": [],
@@ -1849,6 +1908,7 @@
   },
   {
     "id": "pg-parkinson-65-3",
+    "num": 512,
     "nom": "Bande décorative 3 de la figure 65",
     "sansNom": true,
     "autresNoms": [],
@@ -1880,6 +1940,7 @@
   },
   {
     "id": "pg-parkinson-65-4",
+    "num": 513,
     "nom": "Bande décorative 4 de la figure 65",
     "sansNom": true,
     "autresNoms": [],
@@ -1911,6 +1972,7 @@
   },
   {
     "id": "pg-parkinson-65-5",
+    "num": 514,
     "nom": "Bande décorative 5 de la figure 65",
     "sansNom": true,
     "autresNoms": [],
@@ -1942,6 +2004,7 @@
   },
   {
     "id": "pg-parkinson-65-6",
+    "num": 515,
     "nom": "Bande décorative 6 de la figure 65",
     "sansNom": true,
     "autresNoms": [],

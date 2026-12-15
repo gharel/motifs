@@ -101,7 +101,7 @@ function contenu(m: Motif): string {
         ${m.langue && !m.sansNom ? badgeLien({ langue: m.langue }, "outline", `Nom ${esc(m.langue)}`, !!perso) : ""}
         ${perso ? '<span class="ui-badge">Mon motif</span>' : ""}
       </div>
-      <p class="petit ref-id">Motif n°${NBSP}<code class="ref-id-valeur">${esc(m.id)}</code></p>
+      <p class="petit ref-id">${perso ? "Motif perso" : "Motif"} n°${NBSP}${m.num ?? "?"} · <code class="ref-id-valeur">${esc(m.id)}</code></p>
     </div>
     <div class="fiche">
       <div class="pile">

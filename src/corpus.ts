@@ -2,6 +2,7 @@
 // Les fichiers d’aire absents (aire pas encore relevée) sont simplement ignorés.
 
 import type { Aire, AireOuAutre, Motif, MonMotif, Source, Support, Technique, TypeMotif, Usage } from "./types";
+import { ecrireEnLot } from "./stockage";
 import usagesJson from "./donnees/usages.json";
 
 const aires = import.meta.glob<Motif[]>("./donnees/{marquises,polynesie,nouvelle-caledonie,vanuatu,palaos,carolines,papouasie-nouvelle-guinee,detroit-de-torres,salomon,nauru,iles-marshall,nouvelle-zelande,rotuma,fidji,tuvalu,kiribati,tonga,samoa,tokelau,niue,iles-cook,hawai,rapa-nui}.json", { eager: true, import: "default" });
@@ -15,8 +16,24 @@ export const SOURCES: Record<string, Source> = Object.values(sourcesJson)[0] ?? 
 const parId = new Map(CORPUS.map((m) => [m.id, m]));
 let personnels: MonMotif[] = [];
 
+/** Donne un `num` (max + 1) aux motifs personnels qui n’en ont pas ou en partagent un ; renvoie ceux qui ont changé. */
+export function numeroter(liste: MonMotif[]): MonMotif[] {
+  const pris = new Set<number>();
+  const aNumeroter: MonMotif[] = [];
+  for (const m of liste) {
+    if (typeof m.num === "number" && Number.isInteger(m.num) && m.num > 0 && !pris.has(m.num)) pris.add(m.num);
+    else aNumeroter.push(m);
+  }
+  let suivant = Math.max(0, ...pris) + 1;
+  aNumeroter.sort((a, b) => (a.cree ?? "").localeCompare(b.cree ?? "") || a.id.localeCompare(b.id));
+  for (const m of aNumeroter) m.num = suivant++;
+  return aNumeroter;
+}
+
 export function definirPersonnels(liste: MonMotif[]): void {
   for (const m of personnels) parId.delete(m.id);
+  const changes = numeroter(liste);
+  if (changes.length) void ecrireEnLot("mesMotifs", changes).catch(() => {});
   personnels = liste;
   for (const m of liste) parId.set(m.id, m);
 }

@@ -39,6 +39,9 @@ export function correspond(m: Motif, f: Filtres): boolean {
   if (f.bibliotheque === "mienne" && !m.personnel) return false;
   const q = normaliser(f.texte);
   if (!q) return true;
+  // Un numéro seul (« 412 », « n° 412 », « #412 ») trouve le motif de ce numéro (sans exclure les autres résultats du texte, par ex. une année) ; « perso 3 », le motif personnel n° 3.
+  const numero = /^(perso )?(?:n ?o? ?|#)?(\d+)$/.exec(q.replace(/[°º]/g, ""));
+  if (numero && m.num === Number(numero[2]) && !!m.personnel === !!numero[1]) return true;
   const index = texteIndexe(m);
   return q.split(" ").every((mot) => index.includes(mot));
 }

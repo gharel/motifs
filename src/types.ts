@@ -65,6 +65,8 @@ export interface ObjetReference {
 
 export interface Motif {
   id: string;
+  /** Numéro court, stable, unique dans sa série (corpus ou Mes motifs) ; écrit dans les données, jamais calculé à l’affichage. */
+  num?: number;
   nom: string;
   /** La source ne nomme pas ce motif : `nom` est alors un titre descriptif (« Frise de pagaie »). */
   sansNom?: boolean;

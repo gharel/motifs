@@ -1,6 +1,7 @@
 [
   {
     "id": "mh-kramer-37-a",
+    "num": 584,
     "nom": "Motif en L",
     "sansNom": true,
     "autresNoms": [],
@@ -33,6 +34,7 @@
   },
   {
     "id": "mh-kramer-37-b",
+    "num": 585,
     "nom": "Motif en croix",
     "sansNom": true,
     "autresNoms": [],
@@ -65,6 +67,7 @@
   },
   {
     "id": "mh-kramer-37-c",
+    "num": 586,
     "nom": "Carré à quatre triangles hachurés en moulinet",
     "sansNom": true,
     "autresNoms": [],
@@ -97,6 +100,7 @@
   },
   {
     "id": "mh-kramer-37-d",
+    "num": 587,
     "nom": "Carré à quatre pales courbes en moulinet",
     "sansNom": true,
     "autresNoms": [],
@@ -129,6 +133,7 @@
   },
   {
     "id": "mh-kramer-37-e",
+    "num": 588,
     "nom": "Bande en zigzag de parallélogrammes hachurés",
     "sansNom": true,
     "autresNoms": [],
@@ -161,6 +166,7 @@
   },
   {
     "id": "mh-kramer-37-f",
+    "num": 589,
     "nom": "Bande à poteaux",
     "sansNom": true,
     "autresNoms": [],
@@ -193,6 +199,7 @@
   },
   {
     "id": "mh-kramer-37-g",
+    "num": 590,
     "nom": "Motif en équerres emboîtées",
     "sansNom": true,
     "autresNoms": [],
@@ -225,6 +232,7 @@
   },
   {
     "id": "mh-kramer-37-h",
+    "num": 591,
     "nom": "Bande de losanges hachurés",
     "sansNom": true,
     "autresNoms": [],
@@ -257,6 +265,7 @@
   },
   {
     "id": "mh-kramer-37-i",
+    "num": 592,
     "nom": "Bande de triangles hachurés",
     "sansNom": true,
     "autresNoms": [],
@@ -289,6 +298,7 @@
   },
   {
     "id": "mh-kramer-39a-feu",
+    "num": 593,
     "nom": "Motif des crochets à feu",
     "sansNom": true,
     "autresNoms": [],

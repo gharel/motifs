@@ -1,6 +1,7 @@
 [
   {
     "id": "rt-gardiner-1",
+    "num": 594,
     "nom": "Fuol",
     "autresNoms": [],
     "aire": "rotuma",
@@ -39,6 +40,7 @@
   },
   {
     "id": "rt-gardiner-2",
+    "num": 595,
     "nom": "Sas",
     "autresNoms": [],
     "aire": "rotuma",
@@ -69,6 +71,7 @@
   },
   {
     "id": "rt-gardiner-3",
+    "num": 596,
     "nom": "Suun",
     "autresNoms": [],
     "aire": "rotuma",

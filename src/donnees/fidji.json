@@ -1,6 +1,7 @@
 [
   {
     "id": "fj-edge-98-9",
+    "num": 597,
     "nom": "Malomo",
     "autresNoms": [],
     "aire": "fidji",
@@ -31,6 +32,7 @@
   },
   {
     "id": "fj-edge-99-b",
+    "num": 598,
     "nom": "Massue à lame quadrillée",
     "sansNom": true,
     "autresNoms": [],
@@ -62,6 +64,7 @@
   },
   {
     "id": "fj-edge-104-1",
+    "num": 599,
     "nom": "Massue à tête ornée de spirales",
     "sansNom": true,
     "autresNoms": [],
@@ -93,6 +96,7 @@
   },
   {
     "id": "fj-edge-104-3",
+    "num": 600,
     "nom": "Massue à tête évasée quadrillée",
     "sansNom": true,
     "autresNoms": [],
@@ -124,6 +128,7 @@
   },
   {
     "id": "fj-edge-104-7",
+    "num": 601,
     "nom": "Massue à bossages sculptés",
     "sansNom": true,
     "autresNoms": [],
@@ -155,6 +160,7 @@
   },
   {
     "id": "fj-edge-104-8",
+    "num": 602,
     "nom": "Massue à décor en dents de scie",
     "sansNom": true,
     "autresNoms": [],
@@ -186,6 +192,7 @@
   },
   {
     "id": "fj-edge-107-1",
+    "num": 603,
     "nom": "Lance à tête sculptée de barbes",
     "sansNom": true,
     "autresNoms": [],
@@ -217,6 +224,7 @@
   },
   {
     "id": "fj-edge-107-7",
+    "num": 604,
     "nom": "Lance à tête sculptée en renflements",
     "sansNom": true,
     "autresNoms": [],
@@ -248,6 +256,7 @@
   },
   {
     "id": "fj-edge-111-8",
+    "num": 605,
     "nom": "Plat en forme de figure humaine",
     "sansNom": true,
     "autresNoms": [],
@@ -279,6 +288,7 @@
   },
   {
     "id": "fj-edge-112-3",
+    "num": 606,
     "nom": "Plat à huile rectangulaire à bord incisé",
     "sansNom": true,
     "autresNoms": [],
@@ -310,6 +320,7 @@
   },
   {
     "id": "fj-edge-112-4",
+    "num": 607,
     "nom": "Plat à huile en goutte à bord incisé",
     "sansNom": true,
     "autresNoms": [],
@@ -341,6 +352,7 @@
   },
   {
     "id": "fj-edge-112-6",
+    "num": 608,
     "nom": "Bol à kava allongé à bord incisé",
     "sansNom": true,
     "autresNoms": [],
@@ -372,6 +384,7 @@
   },
   {
     "id": "fj-edge-112-11",
+    "num": 609,
     "nom": "Bol à kava à pieds",
     "sansNom": true,
     "autresNoms": [],
@@ -403,6 +416,7 @@
   },
   {
     "id": "fj-edge-112-13",
+    "num": 610,
     "nom": "Plat à huile à manche fourchu",
     "sansNom": true,
     "autresNoms": [],
@@ -434,6 +448,7 @@
   },
   {
     "id": "fj-edge-121-1",
+    "num": 611,
     "nom": "Bloc à imprimer le tapa",
     "sansNom": true,
     "autresNoms": [],
@@ -465,6 +480,7 @@
   },
   {
     "id": "fj-edge-123",
+    "num": 612,
     "nom": "Fourchette sculptée, Viti Levu",
     "sansNom": true,
     "autresNoms": [],
@@ -496,6 +512,7 @@
   },
   {
     "id": "fj-edge-124-2",
+    "num": 613,
     "nom": "Bloc de feuille de palmier à imprimer le tapa",
     "sansNom": true,
     "autresNoms": [],
@@ -527,6 +544,7 @@
   },
   {
     "id": "fj-brigham-15-bas",
+    "num": 614,
     "nom": "Masi à carrés de triangles, Taveuni",
     "sansNom": true,
     "autresNoms": [],
@@ -558,6 +576,7 @@
   },
   {
     "id": "fj-brigham-16-haut",
+    "num": 615,
     "nom": "Masi à étoiles et lignes torsadées",
     "sansNom": true,
     "autresNoms": [],
