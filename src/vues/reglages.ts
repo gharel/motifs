@@ -7,6 +7,7 @@ import { lireTexte, nomFichier } from "../coeur/sauvegarde";
 import { definirPersonnels } from "../corpus";
 import { annoncer, confirmer, esc, FINE, icone, nombre, telecharger } from "../outils";
 import { ajouter, contenusFichier, ecrireEnLot, ecrireReglage, exporter, identifiants, lister, type NomMagasin, reglage, restaurer } from "../stockage";
+import { abonnerMaj, appliquerMaj, etatMaj, majOccupee, rechercherMaj, TEXTES_MAJ } from "../maj";
 import type { MonMotif } from "../types";
 import type { Vue } from "./vue";
 
@@ -76,12 +77,31 @@ function contenu(): string {
         <div class="chargement-prive" id="chargement-prive" hidden><span class="roue" aria-hidden="true"></span><span class="ui-note" id="etape-prive" role="status"></span></div>
         <p class="ui-note" id="etat-prive" role="status"></p>
       </form>
+      <div class="ui-card pile">
+        <h2>Version</h2>
+        <div class="rangee"><button class="ui-btn ui-btn--outline" type="button" id="maj-rechercher">Rechercher une mise à jour</button></div>
+        <p class="ui-note" id="maj-etat" role="status"></p>
+      </div>
     </div>`;
 }
+
+/** Version (spec 034) : l’écran est redessiné à chaque visite, un seul abonnement suit le bouton affiché. */
+function afficherMaj() {
+  const bouton = document.querySelector<HTMLButtonElement>("#maj-rechercher");
+  if (!bouton) return;
+  const etat = etatMaj();
+  bouton.textContent = etat === "prete" ? "Mettre à jour" : "Rechercher une mise à jour";
+  bouton.classList.toggle("ui-btn--outline", etat !== "prete");
+  bouton.setAttribute("aria-disabled", String(majOccupee(etat)));
+  document.querySelector("#maj-etat")!.textContent = TEXTES_MAJ[etat];
+}
+abonnerMaj(afficherMaj);
 
 export const vueReglages: Vue = {
   afficher(section, params) {
     section.innerHTML = contenu();
+    afficherMaj();
+    section.querySelector("#maj-rechercher")!.addEventListener("click", () => void (etatMaj() === "prete" ? appliquerMaj() : rechercherMaj()));
     const cadre = section.querySelector<HTMLElement>("#cadre")!;
     const curseur = section.querySelector<HTMLInputElement>("#curseur")!;
     const regler = (l: number) => {

@@ -5,8 +5,9 @@ const FICHIERS = __FICHIERS__;
 const CACHE = `motifs-${VERSION}`;
 
 self.addEventListener("install", (e) => {
+  // « no-cache » : une copie gardée par le navigateur (10 min sur GitHub Pages) ne doit pas entrer dans la nouvelle version.
   // Activée tout de suite : une ancienne version gardée ne doit jamais servir une page dont les fichiers ont disparu du serveur.
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS.map((f) => new Request(f, { cache: "no-cache" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -19,7 +20,7 @@ self.addEventListener("activate", (e) => {
 });
 
 self.addEventListener("message", (e) => {
-  if (e.data === "activer") self.skipWaiting();
+  if (e.data === "activer" || e.data?.type === "SKIP_WAITING") self.skipWaiting();
 });
 
 self.addEventListener("fetch", (e) => {

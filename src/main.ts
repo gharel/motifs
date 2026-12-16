@@ -4,6 +4,7 @@ import "@fontsource-variable/inter";
 import "./styles/socle-shadcn.css";
 import "./styles/app.css";
 import { definirPersonnels } from "./corpus";
+import { abonnerMaj, appliquerMaj, demarrerMaj, etatMaj } from "./maj";
 import { lister } from "./stockage";
 import { defilementRetenu, retenir, suivreDefilement } from "./navigation";
 import { chargerJusqua } from "./vues/lots";
@@ -177,28 +178,17 @@ addEventListener("appinstalled", () => (boutonInstaller.hidden = true));
 
 // ---------- Service worker : hors ligne et mise à jour annoncée ----------
 
-if ("serviceWorker" in navigator && import.meta.env.PROD) {
-  navigator.serviceWorker.register("./sw.js").then((enregistrement) => {
-    const proposer = (sw: ServiceWorker | null) => {
-      if (!sw) return;
-      $("#maj").hidden = false;
-      $("#maj-recharger").onclick = () => sw.postMessage("activer");
-    };
-    if (enregistrement.waiting && navigator.serviceWorker.controller) proposer(enregistrement.waiting);
-    enregistrement.addEventListener("updatefound", () => {
-      const nouveau = enregistrement.installing;
-      nouveau?.addEventListener("statechange", () => {
-        if (nouveau.state === "installed" && navigator.serviceWorker.controller) proposer(nouveau);
-      });
-    });
-  });
-  let rechargement = false;
-  navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (rechargement || $("#maj").hidden) return;
-    rechargement = true;
-    location.reload();
-  });
+/** La page vient du réseau d’abord (sw.js) : elle est souvent déjà la nouvelle version quand le service worker finit. */
+async function pageDejaAJour(): Promise<boolean> {
+  const script = document.querySelector('script[type="module"][src]')?.getAttribute("src");
+  const reponse = await fetch("./", { cache: "no-store" });
+  return !!script && reponse.ok && (await reponse.text()).includes(script);
 }
+
+// Jamais de rechargement sans accord : un motif peut être en cours dans l’atelier ou l’éditeur.
+if (import.meta.env.PROD) demarrerMaj({ url: "./sw.js", dejaAJour: pageDejaAJour });
+abonnerMaj(() => ($("#maj").hidden = etatMaj() !== "prete"));
+$("#maj-recharger").addEventListener("click", () => void appliquerMaj());
 
 // ---------- Démarrage ----------
 
