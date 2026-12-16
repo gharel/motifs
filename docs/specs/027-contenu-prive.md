@@ -10,7 +10,7 @@ L’utilisateur possède le dictionnaire de Teiki Huukena, *Hamani ha’a tuhuka
 ## Critères d’acceptation
 
 - [x] `public/prive/patutiki.bin` est chiffré (AES-GCM 256, clé tirée du mot de passe par PBKDF2-SHA-256, 600 000 tours, sel et vecteur tirés au hasard) ; ni le mot de passe ni le contenu en clair ne sont dans le dépôt.
-- [x] Réglages, carte « Contenu privé » : champ mot de passe et bouton « Déverrouiller ». Bon mot de passe : les motifs s’ajoutent à « Mes motifs » sans toucher aux autres (même identifiant : remplacé) ; message « 899 motifs ajoutés ». Mauvais mot de passe : « Mot de passe incorrect », rien ne change.
+- [x] Réglages, carte « Contenu privé » : champ mot de passe et bouton « Déverrouiller ». Bon mot de passe : les motifs s’ajoutent à « Mes motifs » sans toucher aux autres (même identifiant : remplacé ; motif privé absent du paquet : retiré, depuis le 16 décembre 2026) ; message « 899 motifs ajoutés ». Mauvais mot de passe : « Mot de passe incorrect », rien ne change.
 - [x] Bouton « Retirer » : enlève les motifs de ce contenu (identifiants `perso-patutiki-`), et seulement eux, après confirmation.
 - [x] Le fichier chiffré n’est téléchargé qu’au déverrouillage : absent de la liste d’installation du service worker.
 - [x] Une fois ajoutés, ce sont des motifs personnels ordinaires (statut `personnel`, jamais partagés) ; leur source rappelle « Usage personnel, ne pas diffuser ».

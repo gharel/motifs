@@ -198,7 +198,10 @@ export const vueReglages: Vue = {
         etape("Déchiffrement… jusqu’à une vingtaine de secondes sur un téléphone.");
         const contenu = (await dechiffrer(octets, champ.value)) as { mesMotifs: MonMotif[] };
         etape(`Enregistrement de ${contenu.mesMotifs.length} motifs…`);
-        await ecrireEnLot("mesMotifs", contenu.mesMotifs);
+        // Les motifs privés qui ont quitté le paquet depuis la dernière fois quittent aussi l’appareil.
+        const presents = new Set(contenu.mesMotifs.map((m) => m.id));
+        const perimes = aRetirer(await lister("mesMotifs")).filter((id) => !presents.has(id));
+        await ecrireEnLot("mesMotifs", contenu.mesMotifs, perimes);
         definirPersonnels(await lister("mesMotifs"));
         champ.value = "";
         etatPrive.textContent = `${contenu.mesMotifs.length} motifs ajoutés à Mes motifs.`;
