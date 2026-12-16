@@ -64,6 +64,7 @@ docs/                     PLAN.md, BENCHMARK.md, adr/, specs/, captures/
 
 ## Git et publication
 
+- Versions : à chaque publication notable, augmenter la version de `package.json`, ajouter une entrée à `CHANGELOG.md` et poser l’étiquette `vX.Y.Z` (depuis la 0.2.0).
 - Dépôt public `gharel/motifs`, branche `main`, GitHub Pages par Actions (actions épinglées par SHA).
 - Ne pas committer `node_modules/`, `dist/`, numérisations, `.env`.
 - Fins de ligne LF. Pas de `push --force` ni de réécriture d’historique sans demande explicite.
