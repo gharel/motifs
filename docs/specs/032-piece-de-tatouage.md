@@ -92,4 +92,9 @@ Simulation de la peau (teinte, vieillissement de l’encre), stencil thermique e
   - Pièce, sur la zone et les mesures en cours : bandes en haut et en bas, parfois flanquées d’une bande fine ; rangées de panneaux avec un sujet figuré au centre de la face visible et des pavages de part et d’autre, en miroir ou différents ; sur un membre, un pavage de plus de chaque côté de la jointure. La place qui reste se répartit entre les rangées de panneaux.
   - Ctrl+Z revient à la pièce d’avant.
   - Essai sur 6 zones et 3 réserves : sans erreur, axe 0, 390 px clair et sombre sans débordement. Le contraste de la note de la frise vide en thème sombre a été corrigé au passage.
+- Tirage au hasard revu (16 décembre 2026), après 64 frises et pièces regardées (Marquises, Te Patutiki, pétroglyphes de Nouvelle-Calédonie et de Lifou) :
+  - les pièces avaient de grands vides : les rangées se partagent maintenant la hauteur sans s’étirer, les panneaux couvrent toute la largeur, le sujet central s’empile s’il ne remplit pas la rangée, les cases d’un pavage ont des proportions voisines, et une bande garde, de plusieurs tirages, celui dont les motifs se serrent le mieux ;
+  - une seule technique par composition (des bambous finement gravés se mêlaient aux pétroglyphes), finesse voisine dans une frise, motifs simples dans les bandes fines et les petites cases ;
+  - ni aplat plein, ni figure la tête en bas (selon le type donné au motif) ;
+  - réserves ajoutées : « Pétroglyphes » par aire (corpus et Mes motifs), et Mes motifs par aire.
 - Pas vérifié : l’impression à 100 % d’un déroulé enroulé sur un vrai avant-bras.

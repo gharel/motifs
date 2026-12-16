@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { friseAuHasard, graine, tatouageAuHasard, type Candidat } from "./hasard";
+import { friseAuHasard, graine, tatouageAuHasard, trier, type Candidat } from "./hasard";
 import { dimensions, PIECE_VIDE, ZONES, type PieceTatouage, type ZoneCorps } from "./tatouage";
 
 const types = ["figure-humaine", "visage-yeux", "animal", "geometrique", "objet", "vegetal"];
@@ -28,7 +28,41 @@ describe("friseAuHasard", () => {
   });
 });
 
+describe("qualité du tirage", () => {
+  const de = (id: string, plus: Partial<Candidat>): Candidat => ({ id, vb: { x: 0, y: 0, l: 60, h: 60 }, type: "geometrique", ...plus });
+  it("pas d’aplat plein", () => {
+    const r = [...Array.from({ length: 8 }, (_, i) => de(`a${i}`, {})), de("noir", { plein: true })];
+    expect(trier(r, false).some((c) => c.id === "noir")).toBe(false);
+  });
+  it("une seule technique par frise et par pièce", () => {
+    const r = [...Array.from({ length: 30 }, (_, i) => de(`p${i}`, { techniques: ["petroglyphe"] })), ...Array.from({ length: 30 }, (_, i) => de(`g${i}`, { techniques: ["gravure"] }))];
+    for (let s = 1; s < 30; s++) {
+      expect(new Set(friseAuHasard(r, graine(s)).sequence.map((id) => id[0])).size).toBe(1);
+      const p = tatouageAuHasard(PIECE_VIDE, r, graine(s), ident);
+      expect(new Set([...p.bandes.flatMap((b) => b.sequence), ...p.panneaux.flatMap((q) => [q.motif!, ...(q.autres ?? [])])].map((id) => id[0])).size).toBe(1);
+    }
+  });
+  it("une figure n’est jamais posée la tête en bas", () => {
+    const r = Array.from({ length: 30 }, (_, i) => de(`f${i}`, { type: "figure-humaine" }));
+    for (let s = 1; s < 40; s++) {
+      expect(["translation", "miroir"]).toContain(friseAuHasard(r, graine(s)).symetrie);
+      const p = tatouageAuHasard(PIECE_VIDE, r, graine(s), ident);
+      for (const x of [...p.bandes.map((b) => b.symetrie), ...p.panneaux.map((q) => q.alterne ?? "translation")]) expect(["translation", "miroir"]).toContain(x);
+      for (const q of p.panneaux) expect(q.rotation).toBe(0);
+    }
+  });
+});
+
 describe("tatouageAuHasard", () => {
+  it("les panneaux couvrent la pièce : moins d’un cinquième du déroulé, écarts compris, reste sans bande ni panneau", () => {
+    for (const zone of Object.keys(ZONES) as ZoneCorps[])
+      for (let s = 1; s <= 25; s++) {
+        const p = tatouageAuHasard({ ...PIECE_VIDE, ...ZONES[zone].defaut, zone }, reserve, graine(s), ident);
+        const { l, h } = dimensions(p);
+        const pris = p.bandes.reduce((t, b) => t + b.hauteur * l, 0) + p.panneaux.reduce((t, q) => t + q.hauteur * q.largeur, 0);
+        expect(pris / (l * h)).toBeGreaterThan(0.8);
+      }
+  });
   const zones = Object.keys(ZONES) as ZoneCorps[];
   it("sur chaque zone : tout dans le déroulé, bandes sans chevauchement, des panneaux, jusqu’en bas", () => {
     for (const zone of zones)

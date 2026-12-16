@@ -15,7 +15,7 @@ registerHooks({
   },
 });
 
-type Contenu = { mesMotifs: { id: string; usage: string }[] };
+type Contenu = { mesMotifs: { id: string; usage: string; trace?: { viewBox?: string; d?: string; remplissage?: string } }[] };
 
 process.once("message", async (contenu: Contenu) => {
   let reponse: { contenu?: Contenu; erreur?: string };
@@ -27,6 +27,8 @@ process.once("message", async (contenu: Contenu) => {
     if (rendu) {
       if (!Array.isArray(rendu.mesMotifs)) throw new Error("Le traitement ne rend pas de mesMotifs.");
       for (const m of rendu.mesMotifs) if (!estPrive(m.id) || m.usage !== "personnel") throw new Error(`Motif inattendu : ${m.id}.`);
+      // Sans règle de remplissage, les blancs intérieurs d’un tracé se bouchent : le motif devient un pavé noir.
+      for (const m of rendu.mesMotifs) if (!m.trace?.d || !m.trace.viewBox || !["evenodd", "nonzero"].includes(m.trace.remplissage ?? "")) throw new Error(`Tracé incomplet (d, viewBox ou remplissage) : ${m.id}.`);
       if (new Set(rendu.mesMotifs.map((m) => m.id)).size !== rendu.mesMotifs.length) throw new Error("Identifiants en double.");
       if (rendu.mesMotifs.length < avant && !module.retraits) throw new Error(`Il manque ${avant - rendu.mesMotifs.length} motif(s) ; exporter « retraits = true » si c’est voulu.`);
     }

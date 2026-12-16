@@ -3,7 +3,7 @@
 
 import type { Symetrie } from "../types";
 import type { Boite } from "./chemin";
-import { contenir, dimensions, estMembre, placerPanneauMotifs, type Bande, type Panneau, type PieceTatouage, type Rotation } from "./tatouage";
+import { composerBande, contenir, dimensions, estMembre, placerPanneauMotifs, type Bande, type Panneau, type PieceTatouage } from "./tatouage";
 
 /** Tirage dans [0, 1). */
 export type Alea = () => number;
@@ -20,30 +20,43 @@ export function graine(n: number): Alea {
   };
 }
 
-/** Un motif de la réserve : sa boîte (pour ses proportions), son sujet et ses techniques. */
+/** Un motif de la réserve : sa boîte (pour ses proportions), son sujet, ses techniques et la finesse de son tracé. */
 export interface Candidat {
   id: string;
   vb: Boite;
   type: string;
   techniques?: string[];
+  /** Richesse du tracé (longueur de son chemin) : un motif très détaillé s’empâte en petit. */
+  detail?: number;
+  /** Aplat presque plein (bande noire) : une tache dans une composition tirée au hasard. */
+  plein?: boolean;
 }
 
+const TRACES = ["tatouage", "petroglyphe", "gravure"];
+
 /**
- * Motifs qui se prêtent à une composition : les objets ne sont gardés que gravés, pétroglyphes ou
- * tatoués (une silhouette d’herminette ou de casse-tête ferait une tache pleine). Pour un tatouage,
+ * Motifs qui se prêtent à une composition : ni aplat plein, ni objet, sauf gravé, pétroglyphe ou
+ * tatoué (une silhouette d’herminette ou de casse-tête ferait une tache pleine). Pour un tatouage,
  * les motifs relevés en tatouage passent d’abord, s’ils sont assez nombreux.
  */
 export function trier(reserve: Candidat[], tatouage: boolean): Candidat[] {
-  const traces = new Set(["tatouage", "petroglyphe", "gravure"]);
-  const ok = reserve.filter((c) => c.type !== "objet" || (c.techniques ?? []).some((t) => traces.has(t)));
+  const ok = reserve.filter((c) => !c.plein && (c.type !== "objet" || (c.techniques ?? []).some((t) => TRACES.includes(t))));
   const base = ok.length >= 6 ? ok : reserve;
   if (!tatouage) return base;
   const tatoues = base.filter((c) => c.techniques?.includes("tatouage"));
   return tatoues.length >= 20 ? tatoues : base;
 }
 
+/**
+ * Une seule main par composition : si la réserve mêle des techniques (pétroglyphes au trait épais et
+ * bambous finement gravés), on en tire une, d’autant plus souvent qu’elle est fournie.
+ */
+function uneTechnique(reserve: Candidat[], a: Alea, minimum: number): Candidat[] {
+  const groupes = [...new Set(reserve.map((c) => c.techniques?.[0] ?? ""))].map((t) => reserve.filter((c) => (c.techniques?.[0] ?? "") === t)).filter((g) => g.length >= minimum);
+  return groupes.length ? pese(a, groupes.map((g): [Candidat[], number] => [g, g.length])) : reserve;
+}
+
 const entre = (a: Alea, min: number, max: number) => min + a() * (max - min);
-const entier = (a: Alea, min: number, max: number) => Math.floor(entre(a, min, max + 1));
 const un = <T>(a: Alea, liste: readonly T[]): T => liste[Math.min(liste.length - 1, Math.floor(a() * liste.length))];
 /** Tirage pondéré : [valeur, poids]. */
 function pese<T>(a: Alea, choix: [T, number][]): T {
@@ -73,11 +86,20 @@ export function tireur(reserve: Candidat[], a: Alea) {
 
 /** Motifs qui se répètent bien en bande : ni trop étroits, ni déjà des frises très allongées. */
 const pourBande = (c: Candidat) => ratio(c) >= 0.45 && ratio(c) <= 3;
+/** Sujets qui ont un haut et un bas : on ne les pose pas la tête en bas. */
+const FIGURES = ["figure-humaine", "visage-yeux", "animal", "vegetal", "objet"];
 /** Motifs pour un panneau central : un sujet figuré de préférence. */
 const pourCentre = (c: Candidat) => ["figure-humaine", "visage-yeux", "animal"].includes(c.type) && ratio(c) >= 0.4 && ratio(c) <= 2.2;
 const pourPavage = (c: Candidat) => ratio(c) >= 0.5 && ratio(c) <= 2;
 
 const SYMETRIES: [Symetrie, number][] = [["translation", 3], ["miroir", 3], ["retournement", 2], ["demi-tour", 2]];
+const symetriePour = (cs: Candidat[], a: Alea): Symetrie => pese(a, cs.some((c) => FIGURES.includes(c.type)) ? SYMETRIES.slice(0, 2) : SYMETRIES);
+
+/** Finesse en dessous de laquelle se trouve la part `q` de la réserve. */
+function seuilDetail(reserve: Candidat[], q: number): number {
+  const d = reserve.map((c) => c.detail ?? 0).sort((x, y) => x - y);
+  return d[Math.floor((d.length - 1) * q)] ?? Infinity;
+}
 
 export interface FriseAuHasard {
   sequence: string[];
@@ -88,11 +110,16 @@ export interface FriseAuHasard {
 
 /** Frise au hasard : un à quatre motifs, une symétrie, des filets. */
 export function friseAuHasard(reserve: Candidat[], a: Alea): FriseAuHasard {
-  const tirer = tireur(trier(reserve, false), a);
-  const n = pese(a, [[1, 2], [2, 3], [3, 3], [4, 2]]);
+  const tirer = tireur(uneTechnique(trier(reserve, false), a, 12), a);
+  const n = pese(a, [[1, 2], [2, 4], [3, 3], [4, 1]]);
+  const motifs = [tirer(pourBande)];
+  // Les suivants ont une finesse voisine du premier : le poids du trait reste égal d’un bout à l’autre.
+  const d = motifs[0].detail ?? 0;
+  const voisin = (c: Candidat) => pourBande(c) && (c.detail ?? 0) <= d * 3 && (c.detail ?? 0) >= d / 3;
+  while (motifs.length < n) motifs.push(tirer(voisin));
   return {
-    sequence: Array.from({ length: n }, () => tirer(pourBande).id),
-    symetrie: pese(a, SYMETRIES),
+    sequence: motifs.map((c) => c.id),
+    symetrie: symetriePour(motifs, a),
     filets: pese<0 | 1 | 2>(a, [[0, 1], [1, 2], [2, 2]]),
     negatif: a() < 0.1,
   };
@@ -101,107 +128,128 @@ export function friseAuHasard(reserve: Candidat[], a: Alea): FriseAuHasard {
 /** Rangée de la composition : une bande qui fait le tour, ou une rangée de panneaux. */
 type Rangee = { sorte: "bande"; h: number } | { sorte: "panneaux"; h: number };
 
-/** Découpe la hauteur en rangées : bandes en haut et en bas, une ou plusieurs rangées de panneaux entre. */
-function rangees(h: number, a: Alea): Rangee[] {
-  const ecart = Math.max(2, Math.min(5, h * 0.012));
-  const sortie: Rangee[] = [];
-  const bande = (min: number, max: number) => ({ sorte: "bande" as const, h: Math.min(max, Math.max(min, entre(a, min, max))) });
-  const groupe = () => {
+/**
+ * Découpe la hauteur en rangées : des groupes de bandes en haut, en bas et entre les rangées de
+ * panneaux, qui se partagent exactement la hauteur restante. Aucune rangée n’est étirée.
+ */
+function rangees(h: number, ecart: number, a: Alea): Rangee[] {
+  const bande = (min: number, max: number): Rangee => ({ sorte: "bande", h: entre(a, min, Math.max(min, max)) });
+  const groupe = (): Rangee[] => {
     // Une bande large, parfois flanquée d’une bande fine.
-    const g: Rangee[] = [bande(14, Math.min(30, h * 0.12))];
-    if (a() < 0.6) g[a() < 0.5 ? "push" : "unshift"](bande(7, 11));
+    const g = [bande(Math.min(14, h * 0.15), Math.min(30, h * 0.12))];
+    if (h > 120 && a() < 0.6) g[a() < 0.5 ? "push" : "unshift"](bande(7, 11));
     return g;
   };
-  const panneaux = () => ({ sorte: "panneaux" as const, h: entre(a, Math.max(35, h * 0.2), Math.max(40, Math.min(140, h * 0.38))) });
-  const total = (r: Rangee[]) => r.reduce((s, x) => s + x.h + ecart, 0);
-  sortie.push(...groupe());
-  // Panneaux et bandes alternent tant qu’il reste de la place pour une rangée de panneaux et un groupe final.
-  for (let i = 0; i < 6; i++) {
-    const p = panneaux();
-    if (total(sortie) + p.h + ecart + 30 > h) break;
-    sortie.push(p);
-    const g = groupe();
-    if (total(sortie) + total(g) > h) break;
-    sortie.push(...g);
-  }
-  if (!sortie.some((r) => r.sorte === "panneaux") && h > 60) sortie.splice(1, 0, { sorte: "panneaux", h: Math.max(20, h - total(sortie) - ecart - 4) });
-  // Une bande ferme toujours le bas.
-  if (sortie[sortie.length - 1].sorte !== "bande") sortie.push(bande(12, 22));
-  // La place qui reste se répartit entre les rangées de panneaux, et non dans une seule rangée étirée.
-  const reste = h - total(sortie) + ecart;
-  const rangs = sortie.filter((r) => r.sorte === "panneaux");
-  const somme = rangs.reduce((s, r) => s + r.h, 0);
-  if (rangs.length && somme + reste > 20) for (const r of rangs) r.h += (reste * r.h) / somme;
-  else sortie[sortie.length - 1].h += reste;
-  return sortie.filter((r) => r.h >= 5);
+  // Entre 60 et 110 mm par rangée de panneaux et son groupe de bandes.
+  const n = Math.max(1, Math.min(6, Math.round((h - 25) / entre(a, 70, 120))));
+  const groupes = Array.from({ length: n + 1 }, groupe);
+  const pris = groupes.flat().reduce((s, r) => s + r.h, 0) + (groupes.flat().length + n - 1) * ecart;
+  const parts = Array.from({ length: n }, () => entre(a, 0.8, 1.25));
+  const somme = parts.reduce((s, p) => s + p, 0);
+  return groupes.flatMap((g, i) => (i < n ? [...g, { sorte: "panneaux" as const, h: Math.max(5, ((h - pris) * parts[i]) / somme) }] : g));
 }
 
-function bandeAuHasard(id: string, y: number, haut: number, tirer: ReturnType<typeof tireur>, a: Alea): Bande {
+/** Bande au hasard : de plusieurs tirages, celui dont les motifs se serrent le mieux sur la longueur. */
+function bandeAuHasard(id: string, y: number, haut: number, l: number, membre: boolean, tirer: ReturnType<typeof tireur>, simple: number, a: Alea): Bande {
   const fine = haut < 12;
-  const n = fine ? 1 : pese(a, [[1, 3], [2, 3], [3, 2]]);
-  return {
-    id,
-    y,
-    hauteur: haut,
-    sequence: Array.from({ length: n }, () => tirer(pourBande).id),
-    espacement: arrondi(entre(a, fine ? 0.5 : 1, fine ? 2 : 4) * 2) / 2,
-    symetrie: pese(a, SYMETRIES),
-    filets: fine ? pese<0 | 1 | 2>(a, [[0, 3], [1, 1]]) : pese<0 | 1 | 2>(a, [[0, 1], [1, 2], [2, 2]]),
-    epaisseurFilet: 1,
-    ecartFilet: 1.5,
-  };
+  const ok = (c: Candidat) => pourBande(c) && (!fine || (c.detail ?? 0) <= simple);
+  let mieux: Bande | null = null, note = Infinity;
+  for (let k = 0; k < 8 && note > haut * 0.12; k++) {
+    const n = fine ? 1 : pese(a, [[1, 3], [2, 4], [3, 1]]);
+    const motifs = Array.from({ length: n }, () => tirer(ok));
+    const b: Bande = {
+      id,
+      y,
+      hauteur: haut,
+      sequence: motifs.map((c) => c.id),
+      espacement: arrondi(entre(a, fine ? 0.5 : 1, fine ? 1.5 : 2.5) * 2) / 2,
+      symetrie: symetriePour(motifs, a),
+      filets: fine ? pese<0 | 1 | 2>(a, [[0, 3], [1, 1]]) : pese<0 | 1 | 2>(a, [[0, 1], [1, 3], [2, 1]]),
+      epaisseurFilet: 1,
+      ecartFilet: 1.5,
+    };
+    const r = composerBande(motifs, b, l, membre);
+    const e = r ? r.espacement : 1e6;
+    if (!mieux || e < note) [mieux, note] = [b, e];
+  }
+  return mieux!;
 }
 
-/** Un panneau pavé : colonnes, autant de motifs que de cases (tous différents) ou deux en damier. */
-function pavage(id: string, cadre: { x: number; y: number; largeur: number; hauteur: number }, tirer: ReturnType<typeof tireur>, a: Alea): Panneau {
-  const premier = tirer(pourPavage);
-  const colonnes = Math.max(1, Math.min(6, Math.round(cadre.largeur / Math.max(12, (cadre.hauteur / entier(a, 2, 4)) * ratio(premier)))));
-  const base: Panneau = { id, ...cadre, motif: premier.id, miroir: false, rotation: 0, pavage: Math.max(2, colonnes), alterne: pese(a, SYMETRIES) };
+type Cadre = { x: number; y: number; largeur: number; hauteur: number };
+
+/**
+ * Un panneau pavé : les colonnes qui remplissent le mieux la hauteur avec des cases de bonne taille,
+ * et un, deux (en damier), quelques-uns ou autant de motifs que de cases, tous de proportions voisines.
+ */
+function pavage(id: string, cadre: Cadre, tirer: ReturnType<typeof tireur>, simple: number, a: Alea): Panneau {
+  const cible = Math.max(12, Math.min(entre(a, 20, 34), cadre.largeur / 2, cadre.hauteur / 1.5));
+  const ok = (c: Candidat) => pourPavage(c) && (cible > 22 || (c.detail ?? 0) <= simple);
+  const premier = tirer(ok);
+  const r = ratio(premier);
+  let colonnes = 2, note = Infinity;
+  for (let c = 2; c <= 10; c++) {
+    const cl = cadre.largeur / c, rangs = cadre.hauteur / (cl / r);
+    // Vide laissé dans la hauteur, et écart à la taille voulue.
+    const n = (rangs < 1 ? 2 : rangs / Math.floor(rangs) - 1) + Math.abs(Math.log(Math.sqrt((cl * cl) / r) / cible)) * 0.8;
+    if (n < note) [colonnes, note] = [c, n];
+  }
+  const base: Panneau = { id, ...cadre, motif: premier.id, miroir: false, rotation: 0, pavage: colonnes };
   const cases = placerPanneauMotifs([premier.vb], base).length;
-  const nb = pese(a, [[1, 1], [2, 2], [Math.min(cases, 24), 6]]);
-  return { ...base, autres: Array.from({ length: Math.max(0, nb - 1) }, () => tirer(pourPavage).id) };
+  const nb = Math.min(cases, pese(a, [[1, 2], [2, 4], [3, 1], [Math.min(cases, 24), 3]]));
+  const voisin = (c: Candidat) => ok(c) && ratio(c) <= r * 1.3 && ratio(c) >= r / 1.3;
+  const autres = Array.from({ length: nb - 1 }, () => tirer(voisin));
+  return { ...base, alterne: symetriePour([premier, ...autres], a), autres: autres.map((c) => c.id) };
 }
 
 /**
  * Pièce de tatouage au hasard sur la zone donnée : bandes qui font le tour, et rangées de panneaux
- * autour de l’axe de la face visible (un motif figuré au centre, des pavages de part et d’autre,
- * symétriques ou non). Les mesures de la zone restent celles de `base`.
+ * autour de l’axe de la face visible (un ou plusieurs motifs figurés empilés au centre, des pavages de
+ * part et d’autre, symétriques ou non) qui couvrent toute la largeur. Les mesures restent celles de `base`.
  */
 export function tatouageAuHasard(base: PieceTatouage, reserve: Candidat[], a: Alea, ident: (prefixe: string) => string): PieceTatouage {
   const { l, h } = dimensions(base);
-  const tirer = tireur(trier(reserve, true), a);
-  const ecart = Math.max(2, Math.min(5, h * 0.012));
+  const membre = estMembre(base);
+  const choisis = uneTechnique(trier(reserve, true), a, 20);
+  const simple = seuilDetail(choisis, 0.4);
+  const tirer = tireur(choisis, a);
+  const ecart = Math.max(2, Math.min(4, h * 0.01));
   const bandes: Bande[] = [];
   const panneaux: Panneau[] = [];
+  const rangs = rangees(h, ecart, a);
   let y = 0;
-  for (const r of rangees(h, a)) {
-    const haut = Math.min(r.h, h - y);
-    if (r.sorte === "bande") bandes.push(contenir(bandeAuHasard(ident("bande"), arrondi(y), arrondi(haut), tirer, a), l, h));
-    else {
-      // Centre : un sujet figuré, aussi large que ses proportions le permettent.
-      const c = tirer(pourCentre);
-      const lc = Math.min(l * 0.34, Math.max(haut * 0.5, haut * ratio(c)));
-      const xc = l / 2 - lc / 2;
-      const rot = pese<Rotation>(a, [[0, 6], [180, 1]]);
-      panneaux.push(contenir({ id: ident("panneau"), x: arrondi(xc), y: arrondi(y), largeur: arrondi(lc), hauteur: arrondi(haut), motif: c.id, miroir: false, rotation: rot, pavage: 1 }, l, h));
-      // Côtés : un pavage de chaque côté, le second en miroir du premier ou tiré à part.
-      const place = (l - lc) / 2 - 2 * ecart;
-      if (place > 15) {
-        const ls = estMembre(base) ? Math.min(place, entre(a, place * 0.55, place)) : place;
-        const gauche = pavage(ident("panneau"), { x: arrondi(xc - ecart - ls), y: arrondi(y), largeur: arrondi(ls), hauteur: arrondi(haut) }, tirer, a);
-        const droite = a() < 0.6 ? { ...gauche, id: ident("panneau"), x: arrondi(xc + lc + ecart), miroir: true } : pavage(ident("panneau"), { x: arrondi(xc + lc + ecart), y: arrondi(y), largeur: arrondi(ls), hauteur: arrondi(haut) }, tirer, a);
-        panneaux.push(contenir(gauche, l, h), contenir(droite, l, h));
-        // Membre : le dos, de part et d’autre de la jointure, reçoit un pavage de plus.
-        const dos = xc - 2 * ecart - ls;
-        if (estMembre(base) && dos > 20 && a() < 0.75) {
-          const lp = dos - ecart;
-          const p = pavage(ident("panneau"), { x: 0, y: arrondi(y), largeur: arrondi(lp), hauteur: arrondi(haut) }, tirer, a);
-          panneaux.push(contenir(p, l, h), contenir({ ...p, id: ident("panneau"), x: arrondi(l - lp), miroir: !p.miroir }, l, h));
-        }
-      }
+  for (const [i, r] of rangs.entries()) {
+    const y0 = arrondi(y);
+    const haut = i === rangs.length - 1 ? h - y0 : arrondi(y + r.h) - y0;
+    y += r.h + ecart;
+    if (haut < 5) continue;
+    if (r.sorte === "bande") {
+      bandes.push(contenir(bandeAuHasard(ident("bande"), y0, haut, l, membre, tirer, simple, a), l, h));
+      continue;
     }
-    y += haut + ecart;
-    if (y >= h) break;
+    // Centre : un sujet figuré, ou plusieurs empilés, qui remplissent la hauteur de la rangée.
+    const lmax = l * 0.36;
+    const etages = Math.max(1, Math.min(4, Math.round(haut / lmax)));
+    const he = (haut - (etages - 1) * ecart) / etages;
+    const vise = Math.min(2, lmax / he);
+    const c = tirer((x) => pourCentre(x) && ratio(x) <= vise * 1.15 && ratio(x) >= Math.min(0.7, vise * 0.7));
+    const lc = arrondi(Math.max(l * 0.12, Math.min(lmax, he * ratio(c))));
+    const xc = arrondi(l / 2 - lc / 2);
+    for (let e = 0; e < etages; e++)
+      panneaux.push(contenir({ id: ident("panneau"), x: xc, y: arrondi(y0 + e * (he + ecart)), largeur: lc, hauteur: Math.floor(he), motif: c.id, miroir: e % 2 === 1, rotation: 0, pavage: 1 }, l, h));
+    // Côtés : un pavage de chaque côté, le second en miroir du premier ou tiré à part.
+    const place = xc - arrondi(ecart);
+    if (place <= 15) continue;
+    // Membre assez large : le dos, de part et d’autre de la jointure, reçoit son propre pavage.
+    const dos = membre && place > 75 && a() < 0.75 ? arrondi(place * entre(a, 0.35, 0.45)) : 0;
+    const ls = dos ? place - dos - arrondi(ecart) : place;
+    const paire = (xg: number, largeur: number, memes: boolean) => {
+      const gauche = pavage(ident("panneau"), { x: xg, y: y0, largeur, hauteur: haut }, tirer, simple, a);
+      const xd = l - xg - largeur;
+      const droite = memes ? { ...gauche, id: ident("panneau"), x: xd, miroir: true } : pavage(ident("panneau"), { x: xd, y: y0, largeur, hauteur: haut }, tirer, simple, a);
+      panneaux.push(contenir(gauche, l, h), contenir(droite, l, h));
+    };
+    paire(place - ls, ls, a() < 0.7);
+    if (dos) paire(0, dos, true);
   }
   return { ...base, bandes, panneaux };
 }

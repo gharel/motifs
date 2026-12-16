@@ -32,6 +32,8 @@ export function numeroter(liste: MonMotif[]): MonMotif[] {
 
 export function definirPersonnels(liste: MonMotif[]): void {
   for (const m of personnels) parId.delete(m.id);
+  // Sans règle de remplissage, le navigateur boucherait les blancs du tracé (pavé noir).
+  for (const m of liste) m.trace.remplissage ??= "evenodd";
   const changes = numeroter(liste);
   if (changes.length) void ecrireEnLot("mesMotifs", changes).catch(() => {});
   personnels = liste;
