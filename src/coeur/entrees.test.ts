@@ -17,6 +17,9 @@ describe("entrées (spec 028)", () => {
     expect(cleEntree("perso-petro-sm2007-c11")).toBe("perso-petro-sm2007-c11");
     expect(cleEntree("perso-carnet-p5573-d2")).toBe("perso-carnet-p5573-d2");
     expect(sourcePerso("perso-petro-sm2007-c03-d2")).toBe("petroglyphes");
+    expect(sourcePerso("perso-petro-lifou-p01-a")).toBe("photos");
+    expect(sourcePerso("perso-photos6-poteau-tortue")).toBe("photos");
+    expect(cleEntree("perso-petro-lifou-figure-d3")).toBe("perso-petro-lifou-figure");
     expect(sourcePerso("perso-bambou-ld1951-f4")).toBe("bambous");
     expect(sourcePerso("perso-raymond-p01-o0")).toBe("croquis");
     expect(sourcePerso("perso-photos4-tiki-cristo")).toBe("photos");

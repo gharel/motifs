@@ -8,14 +8,14 @@ const ENTETE = new TextEncoder().encode("MOTIFS-PRIVE1");
 export const TOURS = 600_000;
 /** Préfixe des identifiants du contenu Te Patutiki. */
 export const PREFIXE_PATUTIKI = "perso-patutiki-";
-/** Préfixe des pétroglyphes de Nouvelle-Calédonie tirés d’ouvrages protégés (Sand et Monnin 2007…). */
+/** Préfixe des pétroglyphes de Nouvelle-Calédonie tirés d’ouvrages protégés (Sand et Monnin 2007…) ; aussi les peintures murales de Lifou photographiées (perso-petro-lifou-…). */
 export const PREFIXE_PETRO = "perso-petro-";
 /** Préfixe des bambous gravés de Nouvelle-Calédonie tirés d’ouvrages protégés (Lobsiger-Dellenbach 1951…). */
 export const PREFIXE_BAMBOU = "perso-bambou-";
 /** Préfixes des carnets de croquis relevés par l’utilisateur (carnet de croquis, dessins de Raymond). */
 export const PREFIXES_CROQUIS = ["perso-carnet-", "perso-raymond-"] as const;
 /** Préfixes des relevés tirés des photos de l’utilisateur (casse-têtes, tatouages, sculptures, peintures). */
-export const PREFIXES_PHOTOS = ["perso-casse-", "perso-tatou-", "perso-photos2-", "perso-photos3-", "perso-photos4-", "perso-photos5-"] as const;
+export const PREFIXES_PHOTOS = ["perso-casse-", "perso-tatou-", "perso-photos2-", "perso-photos3-", "perso-photos4-", "perso-photos5-", "perso-photos6-"] as const;
 /** Préfixes de tout ce que porte le fichier chiffré. */
 export const PREFIXES_PRIVES = [PREFIXE_PATUTIKI, PREFIXE_PETRO, PREFIXE_BAMBOU, ...PREFIXES_CROQUIS, ...PREFIXES_PHOTOS] as const;
 

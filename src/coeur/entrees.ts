@@ -65,6 +65,7 @@ export const SOURCES_PERSO: Record<SourcePerso, string> = {
 };
 
 export function sourcePerso(id: string): SourcePerso {
+  if (id.startsWith("perso-petro-lifou-")) return "photos"; // peintures murales de Lifou photographiées
   if (id.startsWith("perso-petro-")) return "petroglyphes";
   if (id.startsWith("perso-bambou-")) return "bambous";
   if (PREFIXES_CROQUIS.some((p) => id.startsWith(p))) return "croquis";
