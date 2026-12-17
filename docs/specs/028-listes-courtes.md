@@ -10,7 +10,7 @@ Avec les 899 motifs du contenu privé (spec 027), Mes motifs affiche tout d’un
 ## Critères d’acceptation
 
 - [x] **Entrées regroupées** : les variantes d’une même entrée (`perso-patutiki-tT-pPPP-rR-dN`, même tome, page et case) ne font qu’une carte, au nom sans numéro, avec « N variantes » ; dans le catalogue et dans Mes motifs. Les autres motifs ne sont pas regroupés. Une recherche qui ne trouve qu’une variante montre la carte de l’entrée par cette variante.
-- [x] **Fiche** d’une variante : carrousel sur l’image (flèches, « Variante 2 / 5 », touches ← →, glissement d’un doigt), sans allonger l’historique.
+- [x] **Fiche** d’une variante : carrousel sur l’image (flèches, « Variante 2 / 5 », glissement d’un doigt sur l’image ; depuis la 0.3.0, les touches ← → passent au motif précédent ou suivant de la liste, voir la note du 18 décembre), sans allonger l’historique.
 - [x] **Mode édition** dans Mes motifs : Modifier, Dupliquer et Supprimer n’apparaissent sous les cartes qu’après « Modifier la liste » ; badge « Mon motif » caché dans cette liste ; compteur détaché des filtres.
 - [x] **Mes motifs par lots de 24**, comme le catalogue (spec 022).
 - [x] **Filtres de Mes motifs**, dans l’adresse (`#/mes-motifs?q=…`) : recherche (nom, autres noms, note, sans accents), source (Te Patutiki tome 1, tome 2, mes relevés), lettre initiale, sujet, aire, tri (récents, nom, ordre du livre). « Effacer les filtres » quand un filtre est actif ; message quand rien ne correspond.
@@ -35,3 +35,5 @@ Retour du 11 décembre (capture iPhone) : carrousel à la place de la carte des 
 Ajout du 11 décembre : le **corpus** est regroupé aussi, par aire et nom (sans accents, signes ni espaces, toutes sources confondues : Kea de Handy et de von den Steinen ensemble ; « Mata hoata » avec « matahoata ») ; jamais entre deux aires ; titres descriptifs identiques regroupés de même. Catalogue : 835 entrées pour 1 144 motifs (sans le contenu privé) ; « kaake » : 18 variantes en une carte, carrousel sur la fiche.
 
 Ajout du 11 décembre (suite) : les variantes défilent dès la galerie (catalogue et Mes motifs) par glissement (flèches retirées des cartes le 12 décembre, elles gênaient ; elles restent sur la fiche) : horizontal d’un doigt, toucher ouvre la fiche de la variante affichée. Vignettes compactes par défaut sous 640 px tant que l’utilisateur n’a pas choisi. Vérifié par de vrais évènements tactiles (Chromium, Pixel 7) : glisser puis toucher ouvre la variante 2 ; axe-core sans violation à 320, 390, 820 et 1440 px.
+
+Changement du 18 décembre 2026 (0.3.0) : les touches ← → et le balayage horizontal hors de l’image passent désormais au motif précédent ou suivant de la liste filtrée et triée (code commun `src/fiches.ts`). Les variantes restent accessibles par les flèches du carrousel et le glissement sur l’image, qui porte `data-sans-balayage`.
