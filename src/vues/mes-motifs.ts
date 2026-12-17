@@ -5,6 +5,7 @@ import { binariser, gommer, niveauxDeGris, ramener, redresser, retirerTaches, se
 import { cheminsDeSvg, vectoriser } from "../coeur/vectoriser";
 import { AIRES, definirPersonnels, mesMotifs, ORDRE_AIRES, SUPPORTS, TYPES } from "../corpus";
 import { annoncer, confirmer, esc, icone, identifiant, NBSP, pluriel } from "../outils";
+import { retenirListeMotifs } from "../navigation";
 import { ecrire, ecrireEnLot, lister } from "../stockage";
 import type { AireOuAutre, MonMotif, Support, TypeMotif } from "../types";
 import { basculerCompact, boutonCompact, carte, compact, gererVariantes } from "./catalogue";
@@ -34,7 +35,7 @@ function lireFiltres(requete: URLSearchParams): FiltresPerso {
     lettre: requete.get("lettre") ?? "",
     type: requete.get("type") ?? "",
     aire: requete.get("aire") ?? "",
-    tri: tri === "nom" || tri === "livre" ? tri : "recents",
+    tri: tri === "nom" || tri === "livre" || tri === "num" ? tri : "recents",
   };
 }
 
@@ -76,6 +77,7 @@ function dessinerListe(section: HTMLElement, focusSur?: string) {
   const grille = section.querySelector(".grille")!;
   grille.classList.toggle("compacte", compact());
   grille.classList.toggle("edition", modeEdition);
+  retenirListeMotifs("mes-motifs", entrees.map((e) => e.motif.id));
   remplirParLots(grille, entrees, cartePerso);
   const vide = section.querySelector<HTMLElement>(".vide-filtres")!;
   vide.hidden = entrees.length > 0;
@@ -99,7 +101,7 @@ function barreFiltres(liste: readonly MonMotif[]): string {
         ${choix("p-lettre", "Lettre initiale", lettres.map((l) => [l, l === "#" ? "Autre signe" : l]), f.lettre, "Toutes les lettres")}
         ${choix("p-type", "Sujet", types.map((t) => [t, TYPES[t]]), f.type, "Tous les sujets")}
         ${aires.length + (autre ? 1 : 0) > 1 ? choix("p-aire", "Aire", [...aires.map((a): [string, string] => [a, AIRES[a].nom]), ...(autre ? [["autre", "Autre"] as [string, string]] : [])], f.aire, "Toutes les aires") : ""}
-        ${choix("p-tri", "Tri", [["recents", "Plus récents"], ["nom", "Par nom"], ["livre", "Ordre du livre"]], f.tri, null)}
+        ${choix("p-tri", "Tri", [["recents", "Plus récents"], ["nom", "Par nom"], ["livre", "Ordre du livre"], ["num", "N° croissant"]], f.tri, null)}
       </div>
     </div>`;
 }

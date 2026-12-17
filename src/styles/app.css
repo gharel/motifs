@@ -355,6 +355,30 @@ h1[tabindex="-1"]:focus {
   padding-left: 0;
   margin-bottom: 8px;
 }
+/* Fiche : « retour » à gauche, fiche précédente et suivante de la liste à droite. */
+.entete-fiche {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.entete-fiche .retour {
+  margin-bottom: 0;
+}
+.nav-fiches {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+.nav-fiches__rang {
+  min-width: 4.5em;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+}
 .discret {
   color: var(--muted-foreground);
 }

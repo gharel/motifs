@@ -54,3 +54,26 @@ export function defilementRetenu(adresse: string): number | null {
   // Seulement si l’on revient sur la même liste filtrée : sinon la grille n’est plus la même.
   return m && m.adresse === adresse ? m.y : null;
 }
+
+// ---------- Liste des fiches (précédent et suivant) ----------
+
+const CLE_VOISINS = "motifs:voisins";
+
+/** À appeler à chaque rendu d’une liste de motifs : retient les identifiants tels qu’ils s’affichent (filtrés, triés, un par entrée). */
+export function retenirListeMotifs(liste: Liste, ids: readonly string[]): void {
+  try {
+    sessionStorage.setItem(CLE_VOISINS, JSON.stringify({ liste, ids }));
+  } catch {
+    // stockage plein ou bloqué : la fiche se rabattra sur l’ordre du catalogue
+  }
+}
+
+/** Identifiants de la dernière liste affichée, ou null. */
+export function listeMotifsRetenue(): { liste: Liste; ids: string[] } | null {
+  try {
+    const v = JSON.parse(sessionStorage.getItem(CLE_VOISINS) ?? "null");
+    return v && (LISTES as readonly string[]).includes(v.liste) && Array.isArray(v.ids) ? v : null;
+  } catch {
+    return null;
+  }
+}

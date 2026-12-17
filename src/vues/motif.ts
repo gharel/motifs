@@ -1,10 +1,12 @@
 // Fiche motif (spec 003) : tracé en grand, ce que disent les sources, relevé, statut d’usage,
 // actions vers l’atelier, le gabarit et le calque, voisins de la même aire.
 
-import { cleMotif, trier } from "../coeur/entrees";
+import { cleMotif, regrouper, trier } from "../coeur/entrees";
+import { voisinage, type Voisinage } from "../coeur/voisins";
 import { AIRES, alerteUsage, citationCourte, ileDistincte, lienReleve, MATIERES, motif, referenceReleve, source, SUPPORTS, svgMotif, TECHNIQUES, tous, TYPES } from "../corpus";
 import { ajouterALaFrise, MAX_SEQUENCE } from "../etat-atelier";
-import { adresseRetour, listeDeRetour } from "../navigation";
+import { suivreBalayage } from "../fiches";
+import { adresseRetour, listeDeRetour, listeMotifsRetenue } from "../navigation";
 import { annoncer, esc, FINE, icone, NBSP, naviguer } from "../outils";
 import type { Dire, Motif, MonMotif, Source } from "../types";
 import { zoomable } from "../zoom";
@@ -52,6 +54,22 @@ function voisins(m: Motif): Motif[] {
   return [...planche, ...type].slice(0, 8);
 }
 
+/**
+ * Place du motif dans la liste d’où l’on vient (filtrée et triée, un identifiant par entrée) ; à défaut,
+ * dans l’ordre du catalogue (ou de Mes motifs pour un motif personnel).
+ */
+function placeDansLaListe(m: Motif): Voisinage | null {
+  const cle = (id: string) => {
+    const x = motif(id);
+    return x ? cleMotif(x) : id;
+  };
+  const retenue = listeMotifsRetenue();
+  const v = retenue && voisinage(retenue.ids, m.id, cle);
+  if (v) return v;
+  const defaut = regrouper(tous().filter((x) => !!x.personnel === !!m.personnel)).map((e) => e.motif.id);
+  return voisinage(defaut, m.id, cle);
+}
+
 export function lienSignalement(m: Motif, champ = ""): string {
   const titre = `Erreur sur le motif ${m.nom} (${m.id})`;
   const corps = `Motif : ${m.nom} (${m.id})\nRelevé : ${referenceReleve(m)}\nChamp concerné : ${champ}\n\nCe qui ne va pas :\n\nSource proposée (ouvrage, page, lien) :\n`;
@@ -82,8 +100,19 @@ function contenu(m: Motif): string {
          <span class="variante-compteur">Variante ${rang + 1}${NBSP}/${NBSP}${variantes.length}</span>`
       : "";
   const liste = listeDeRetour(m.personnel ? "mes-motifs" : "catalogue");
+  const place = placeDansLaListe(m);
+  const nomDe = (id: string | null) => (id ? (motif(id)?.nom ?? "") : "");
+  const bouton = (sens: "precedent" | "suivant", cible: string | null) =>
+    `<button class="ui-btn ui-btn--outline ui-btn--icon ui-btn--sm" type="button" data-fiche="${sens}" ${cible ? `data-cible="${esc(cible)}"` : "disabled"} aria-label="${sens === "precedent" ? "Motif précédent" : "Motif suivant"}${cible ? `${FINE}: ${esc(nomDe(cible))}` : " (aucun)"}" title="${sens === "precedent" ? "Motif précédent" : "Motif suivant"}">${icone(sens === "precedent" ? "gauche" : "droite")}</button>`;
   return `
-    <a class="ui-btn ui-btn--link retour" href="${adresseRetour(liste)}">${icone("retour")}${liste === "mes-motifs" ? "Mes motifs" : "Catalogue"}</a>
+    <div class="entete-fiche">
+      <a class="ui-btn ui-btn--link retour" href="${adresseRetour(liste)}">${icone("retour")}${liste === "mes-motifs" ? "Mes motifs" : "Catalogue"}</a>
+      ${
+        place && place.total > 1
+          ? `<nav class="nav-fiches" aria-label="Fiche précédente ou suivante">${bouton("precedent", place.precedent)}<span class="nav-fiches__rang">${place.rang + 1}${NBSP}/${NBSP}${place.total}</span>${bouton("suivant", place.suivant)}</nav>`
+          : ""
+      }
+    </div>
     <div class="titre-fiche">
       <h1 id="t-motif">${esc(m.nom)}</h1>
       ${m.sansNom ? `<p class="discret">La source ne donne pas de nom à ce motif${FINE}: titre descriptif.</p>` : ""}
@@ -112,7 +141,7 @@ function contenu(m: Motif): string {
                 <button class="ui-tabs__trigger" type="button" role="radio" aria-checked="false" data-affichage="contour">Contour</button></div>`
             : ""
         }
-        <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" style="--aire:${AIRES[m.aire].couleur}" role="group" aria-label="${m.photo ? libellePhoto(m) : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
+        <div class="planche${m.photo ? " vue-photo" : ""}" id="planche" data-sans-balayage style="--aire:${AIRES[m.aire].couleur}" role="group" aria-label="${m.photo ? libellePhoto(m) : "Tracé du motif"} ${esc(m.nom)} : faites glisser pour déplacer, pincez ou utilisez les boutons pour zoomer">
           ${svgMotif(m, `role="img" aria-label="${m.photo ? esc(legendeImage(m)) : `Tracé du motif ${esc(m.nom)}`}"`, "les-deux")}
           ${navVariantes}
           <div class="commandes">
@@ -178,11 +207,15 @@ function contenu(m: Motif): string {
 }
 
 let courant: Motif | null = null;
+/** Arrête le suivi des balayages et des flèches de la fiche affichée. */
+let arreterBalayage: (() => void) | null = null;
 
 export const vueMotif: Vue = {
   async afficher(section, params, requete) {
     const m = motif(params[0] ?? "");
     courant = m ?? null;
+    arreterBalayage?.();
+    arreterBalayage = null;
     if (!m) {
       section.innerHTML = `<a class="ui-btn ui-btn--link retour" href="#/catalogue">${icone("retour")}Catalogue</a><h1 id="t-motif">Motif introuvable</h1><p class="ui-note" style="margin-top:8px">Ce motif n’existe pas ou plus dans Motifs (un motif retiré à la demande d’une communauté ne revient pas).</p>`;
       return;
@@ -190,7 +223,7 @@ export const vueMotif: Vue = {
     section.innerHTML = contenu(m);
     const planche = section.querySelector<HTMLElement>("#planche")!;
     const z = zoomable(planche, planche.querySelector("svg")!);
-    // Variantes d’une entrée (spec 028) : flèches, touches ← → et glissement rapide d’un doigt ; l’historique ne s’allonge pas.
+    // Variantes d’une entrée (spec 028) : flèches et glissement rapide d’un doigt sur l’image (les touches ← → passent d’une fiche à l’autre) ; l’historique ne s’allonge pas.
     const allerVariante = (sens: "precedente" | "suivante") => {
       const id = planche.querySelector<HTMLElement>(`.variante-nav.${sens}`)?.dataset.variante;
       if (id) location.replace(`#/motif/${encodeURIComponent(id)}`);
@@ -215,12 +248,17 @@ export const vueMotif: Vue = {
       };
       planche.addEventListener("pointerup", fin);
       planche.addEventListener("pointercancel", fin);
-      section.addEventListener("keydown", (e) => {
-        if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) return;
-        if (e.key === "ArrowLeft") allerVariante("precedente");
-        if (e.key === "ArrowRight") allerVariante("suivante");
-      });
     }
+    // Fiche précédente ou suivante de la liste d’où l’on vient : boutons, flèches du clavier, balayage d’un doigt.
+    // location.replace : « Retour » ramène à la liste, pas à la fiche d’avant.
+    const allerFiche = (sens: -1 | 1): boolean => {
+      const id = section.querySelector<HTMLElement>(`[data-fiche="${sens < 0 ? "precedent" : "suivant"}"]`)?.dataset.cible;
+      if (!id) return false;
+      location.replace(`#/motif/${encodeURIComponent(id)}`);
+      return true;
+    };
+    section.querySelectorAll<HTMLElement>("[data-fiche]").forEach((b) => b.addEventListener("click", () => allerFiche(b.dataset.fiche === "precedent" ? -1 : 1)));
+    arreterBalayage = suivreBalayage(section, { aller: allerFiche, arrivee: ".fiche" });
     planche.querySelectorAll<HTMLButtonElement>("[data-zoom]").forEach((b) =>
       b.addEventListener("click", () => (b.dataset.zoom === "plus" ? z.zoomer(1.4) : b.dataset.zoom === "moins" ? z.zoomer(1 / 1.4) : z.reinitialiser())),
     );
@@ -243,5 +281,9 @@ export const vueMotif: Vue = {
       const { animerTrace } = await import("./trace-anime");
       animerTrace(section, m);
     }
+  },
+  quitter() {
+    arreterBalayage?.();
+    arreterBalayage = null;
   },
 };

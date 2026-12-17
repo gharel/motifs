@@ -4,6 +4,7 @@ import "@fontsource-variable/inter";
 import "./styles/socle-shadcn.css";
 import "./styles/app.css";
 import { definirPersonnels } from "./corpus";
+import { allerEnHaut } from "./fiches";
 import { abonnerMaj, appliquerMaj, demarrerMaj, etatMaj } from "./maj";
 import { lister } from "./stockage";
 import { defilementRetenu, retenir, suivreDefilement } from "./navigation";
@@ -138,14 +139,22 @@ async function afficher(ancienneUrl?: string): Promise<void> {
     else a.removeAttribute("aria-current");
   });
   const section = $<HTMLElement>(`.vue[data-vue="${nom}"]`);
+  // Une liste garde sa position tant que seuls ses filtres changent ; tout autre écran, y compris une autre fiche
+  // de la même vue (motif → motif voisin), s’ouvre en haut.
+  const estListe = nom === "catalogue" || nom === "mes-motifs";
+  const arrivee = changement || !estListe;
+  // Avant le rendu : la page ne garde pas la position (ni l’inertie) de l’écran quitté, qui l’emmènerait en bas de la nouvelle fiche.
+  if (arrivee && !estListe && !premiere) window.scrollTo(0, 0);
   await VUES[nom].afficher(section, params, new URLSearchParams(requete));
   const titre = section.querySelector("h1");
   document.title = titre && nom !== "catalogue" ? `${titre.textContent} · Motifs` : "Motifs";
-  if (!premiere && changement) {
-    const y = defilementRetenu(location.hash);
-    if (y) chargerJusqua(y + innerHeight);
-    window.scrollTo(0, y ?? 0);
-    if (titre) {
+  if (arrivee && (!premiere || !estListe)) {
+    const y = estListe ? defilementRetenu(location.hash) : null;
+    if (y) {
+      chargerJusqua(y + innerHeight);
+      window.scrollTo(0, y);
+    } else allerEnHaut();
+    if (titre && !premiere) {
       titre.setAttribute("tabindex", "-1");
       titre.focus({ preventScroll: true });
     }

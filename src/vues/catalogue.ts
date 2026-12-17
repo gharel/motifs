@@ -1,8 +1,9 @@
 // Catalogue (spec 002) : recherche, filtres combinables, carte des aires, grille de cartes.
 
 import { AIRES, ileDistincte, MATIERES, motif, ORDRE_AIRES, REGIONS, SUPPORTS, svgMotif, TECHNIQUES, tous, traduction, TYPES } from "../corpus";
-import { nomEntree, regrouper, trier } from "../coeur/entrees";
+import { nomEntree, regrouper, trier, triCatalogue, type TriCatalogue } from "../coeur/entrees";
 import { filtrer, filtresActifs, FILTRES_VIDES, type Filtres } from "../coeur/recherche";
+import { retenirListeMotifs } from "../navigation";
 import { ecrireReglage, reglage } from "../stockage";
 import { esc, FINE, icone, NBSP, pluriel } from "../outils";
 import { remplirParLots } from "./lots";
@@ -12,6 +13,8 @@ import { ZONES } from "./carte-aires";
 import { friseDeco } from "./frise-deco";
 
 let filtres: Filtres = { ...FILTRES_VIDES };
+/** Ordre de la liste : celui du corpus, ou par numéro. Gardé dans l’adresse comme les filtres, mais ce n’est pas un filtre. */
+let tri: TriCatalogue = "defaut";
 let section: HTMLElement;
 
 /** Carte des aires (specs 021 et 023) : contours réels, îles grossies, une zone ovale par aire du corpus, noms posés en mer. */
@@ -122,13 +125,14 @@ function ecrireAdresse() {
   const p = new URLSearchParams();
   if (filtres.texte) p.set("q", filtres.texte);
   for (const cle of ["technique", "aire", "ile", "type", "support", "langue", "bibliotheque"] as const) if (filtres[cle]) p.set(cle, filtres[cle]);
+  if (tri !== "defaut") p.set("tri", tri);
   const requete = p.toString();
   history.replaceState(null, "", `#/catalogue${requete ? `?${requete}` : ""}`);
 }
 
 function dessiner(focusSur?: string) {
   const motifs = tous();
-  const resultats = filtrer(motifs, filtres);
+  const resultats = tri === "num" ? trier(filtrer(motifs, filtres), "num") : filtrer(motifs, filtres);
   const baseIles = filtrer(motifs, { ...filtres, ile: "", texte: "" });
   const iles = [...new Set(baseIles.map(ileDistincte).filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b, "fr"));
   const parAire = (a: string) => filtrer(motifs, { ...filtres, aire: a, ile: "" }).length;
@@ -150,6 +154,7 @@ function dessiner(focusSur?: string) {
       <select class="ui-select" id="f-type" aria-label="Sujet">${options(Object.entries(TYPES), filtres.type, "Tous les sujets")}</select>
       <select class="ui-select" id="f-ile" aria-label="Île">${options(iles.map((i) => [i, i]), filtres.ile, "Toutes les îles")}</select>
       <select class="ui-select" id="f-support" aria-label="Matière">${options(matieres.map((s) => [s, SUPPORTS[s]]), filtres.support, "Toutes les matières")}</select>
+      <select class="ui-select" id="f-tri" aria-label="Tri">${options([["num", "N° croissant"]], tri, "Ordre du catalogue")}</select>
       ${aMesMotifs ? `<select class="ui-select" id="f-bibliotheque" aria-label="Bibliothèque">${options([["publique", "Bibliothèque publique"], ["mienne", "Mes motifs"]], filtres.bibliotheque, "Toutes les bibliothèques")}</select>` : ""}</div>
     </div>
     ${(filtres.aire && filtres.aire in AIRES) || filtres.langue ? `<div class="rangee aire-active">${filtres.aire && filtres.aire in AIRES ? `<button class="puce puce-retirer" type="button" id="retirer-aire" aria-label="Retirer le filtre ${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}" style="--aire:${AIRES[filtres.aire as keyof typeof AIRES].couleur}"><span class="pastille-aire"></span>${esc(AIRES[filtres.aire as keyof typeof AIRES].nom)}${icone("croix")}</button>` : ""}${filtres.langue ? `<button class="puce puce-retirer" type="button" id="retirer-langue" aria-label="Retirer le filtre Nom ${esc(filtres.langue)}">Nom ${esc(filtres.langue)}${icone("croix")}</button>` : ""}</div>` : ""}    </div>`;
@@ -160,6 +165,7 @@ function dessiner(focusSur?: string) {
 
   const grille = section.querySelector(".grille")!;
   grille.classList.toggle("compacte", compact());
+  retenirListeMotifs("catalogue", entrees.map((e) => e.motif.id));
   remplirParLots(grille, entrees, (e) => carte(e.motif, e.variantes));
   const vide = section.querySelector<HTMLElement>(".vide")!;
   vide.hidden = resultats.length > 0;
@@ -222,6 +228,11 @@ function preparer() {
   section.addEventListener("change", (e) => {
     const cible = e.target as HTMLSelectElement;
     const cle = { "f-technique": "technique", "f-ile": "ile", "f-type": "type", "f-support": "support", "f-bibliotheque": "bibliotheque" }[cible.id] as keyof Filtres | undefined;
+    if (cible.id === "f-tri") {
+      tri = triCatalogue(cible.value);
+      dessiner("#f-tri");
+      return;
+    }
     if (cible.id === "f-aire") {
       filtres = { ...filtres, aire: cible.value, ile: "" };
       dessiner("#f-aire");
@@ -272,7 +283,8 @@ export const vueCatalogue: Vue = {
   afficher(s, _params, requete) {
     section = s;
     if (!pret) preparer();
-    if ([...requete.keys()].length)
+    if ([...requete.keys()].length) {
+      tri = triCatalogue(requete.get("tri"));
       filtres = {
         texte: requete.get("q") ?? "",
         aire: requete.get("aire") ?? "",
@@ -283,7 +295,7 @@ export const vueCatalogue: Vue = {
         langue: requete.get("langue") ?? "",
         bibliotheque: (requete.get("bibliotheque") as Filtres["bibliotheque"]) ?? "",
       };
-    else if (premiere) filtres = { ...filtres, bibliotheque: reglage<Filtres["bibliotheque"]>("catalogue:bibliotheque", "") };
+    } else if (premiere) filtres = { ...filtres, bibliotheque: reglage<Filtres["bibliotheque"]>("catalogue:bibliotheque", "") };
     premiere = false;
     dessiner();
   },

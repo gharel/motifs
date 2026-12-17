@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { MonMotif } from "../types";
-import { cleEntree, cleMotif, FILTRES_PERSO_VIDES, filtrerPerso, lettre, nomEntree, regrouper, sourcePerso, trier } from "./entrees";
+import { cleEntree, cleMotif, FILTRES_PERSO_VIDES, filtrerPerso, lettre, nomEntree, regrouper, sourcePerso, trier, triCatalogue } from "./entrees";
 
 const m = (id: string, nom: string, extra: Partial<MonMotif> = {}) =>
   ({ id, nom, autresNoms: [], aire: "marquises", type: "geometrique", note: "", modifie: "2026-12-01", ...extra }) as MonMotif;
@@ -85,5 +85,21 @@ describe("entrées (spec 028)", () => {
     expect(trier(liste, "recents")[0].nom).toBe("Zèbre");
     expect(trier(liste, "nom").map((x) => x.nom)).toEqual(["Aa niho (3)", "Aa niho (11)", "Ani (1)", "Manu (1)", "Zèbre"]);
     expect(trier(liste, "livre").map((x) => x.nom)).toEqual(["Aa niho (3)", "Aa niho (11)", "Manu (1)", "Ani (1)", "Zèbre"]);
+  });
+
+  it("tri par numéro : croissant, corpus avant Mes motifs, sans numéro à la fin", () => {
+    const liste = [
+      m("perso-b", "B", { num: 1, personnel: true }),
+      m("c-12", "C", { num: 12 }),
+      m("c-sans", "S"),
+      m("c-2", "D", { num: 2 }),
+      m("c-100", "E", { num: 100 }),
+      m("perso-a", "A", { personnel: true }),
+    ];
+    expect(trier(liste, "num").map((x) => x.id)).toEqual(["c-2", "c-12", "c-100", "c-sans", "perso-b", "perso-a"]);
+    expect(liste[0].id).toBe("perso-b"); // la liste d’origine n’est pas modifiée
+    expect(triCatalogue("num")).toBe("num");
+    expect(triCatalogue("n’importe quoi")).toBe("defaut");
+    expect(triCatalogue(null)).toBe("defaut");
   });
 });

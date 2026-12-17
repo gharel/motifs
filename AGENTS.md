@@ -21,6 +21,8 @@ Application web installable, hors ligne, sans compte : des motifs du Pacifique (
 ```
 index.html                Coque : en-tête, navigation, écrans
 src/main.ts               Thème, navigation par adresse, service worker, démarrage
+src/fiches.ts             Copie identique du maître perso/socle/fiches.ts (allerEnHaut, suivreBalayage) : ne pas modifier ici
+src/navigation.ts         Retour aux listes (position) et liste des fiches voisines (sessionStorage)
 src/coeur/                Logique pure testée : recherche, frises, développés, tuilage, PDF, calibrage, nettoyage d’image
 src/donnees/              Corpus : sources.json, un fichier par aire, usages.json (textes d’alerte)
 src/stockage.ts           IndexedDB (base motifs), sauvegarde et restauration
@@ -60,6 +62,7 @@ docs/                     PLAN.md, BENCHMARK.md, adr/, specs/, captures/
 - Thème commun : `skazy-outils:theme`, bouton `#bouton-theme` à trois états, `darkreader-lock`.
 - Textes en français, typographie française (’, « », espaces insécables avant `: ; ! ? »` et entre nombre et unité : « 50 mm »). Pas d’emoji ; icônes Lucide au trait.
 - Hiérarchie des actions : une action principale pleine, les autres en contour ; les outils secondaires (carnet, profondeurs, aperçu, calque) en boutons fantômes petits, toujours avec leur icône. Aires dans une liste groupée par région, l’aire choisie en puce qu’on retire. Sur téléphone, filtres sur une ligne qu’on fait glisser (`.defilant`) ; quatre choix exclusifs sur deux lignes de deux.
+- Fiches : toute ouverture de fiche (même motif → motif) remet la page en haut (`allerEnHaut`, `main.ts`) ; les listes gardent leur position au retour. Balayage gauche/droite et flèches ← → passent à la fiche voisine de la liste d’où l’on vient (`location.replace`, pour que « Retour » ramène à la liste) ; une zone où le doigt sert déjà (planche zoomable) porte `data-sans-balayage`. Tri « N° croissant » dans le catalogue (`tri=num`) et Mes motifs.
 - Vérifier à 320, 390, 820 et 1440 px, clair et sombre, axe-core sans violation, aucun débordement horizontal.
 
 ## Git et publication

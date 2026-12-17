@@ -80,7 +80,7 @@ export function lettre(nom: string): string {
   return /[A-Z]/.test(l) ? l : "#";
 }
 
-export type Tri = "recents" | "nom" | "livre";
+export type Tri = "recents" | "nom" | "livre" | "num";
 export interface FiltresPerso {
   texte: string;
   source: "" | SourcePerso;
@@ -102,8 +102,23 @@ function ordreLivre(id: string): number[] {
   return m ? [Number(m[2]), Number(m[3]), Number(m[4]), Number(m[5])] : [9, 0, 0, 0];
 }
 
+/** Tri du catalogue : l’ordre du corpus, ou par numéro (`m.num`). */
+export type TriCatalogue = "defaut" | "num";
+export function triCatalogue(valeur: string | null | undefined): TriCatalogue {
+  return valeur === "num" ? "num" : "defaut";
+}
+
+/**
+ * Par numéro croissant : le corpus d’abord, puis Mes motifs (les deux séries sont numérotées chacune de 1),
+ * les motifs sans numéro à la fin, à égalité par identifiant.
+ */
+function parNumero(a: { id: string; num?: number; personnel?: boolean }, b: { id: string; num?: number; personnel?: boolean }): number {
+  return Number(!!a.personnel) - Number(!!b.personnel) || (a.num ?? Infinity) - (b.num ?? Infinity) || a.id.localeCompare(b.id, "fr", { numeric: true });
+}
+
 export function trier<T extends Perso>(liste: readonly T[], tri: Tri): T[] {
   const copie = [...liste];
+  if (tri === "num") return copie.sort(parNumero);
   if (tri === "nom") return copie.sort((a, b) => nomEntree(a.nom).localeCompare(nomEntree(b.nom), "fr") || a.nom.localeCompare(b.nom, "fr", { numeric: true }));
   if (tri === "livre")
     return copie.sort((a, b) => {
