@@ -1,6 +1,6 @@
 # Journal des versions
 
-## Non publié
+## 0.3.0 : 18 décembre 2026
 
 - **Ouverture d’une fiche toujours en haut** : après avoir fait défiler une liste, ou en passant d’un motif à un motif voisin, la fiche s’ouvre en haut, même quand l’inertie du doigt continue sur iPhone. « Retour » ramène à la liste, à la position quittée.
 - **Tri par numéro** : « N° croissant » dans le catalogue (écrit dans l’adresse, `tri=num`) et dans Mes motifs.
